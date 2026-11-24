@@ -31,10 +31,12 @@ jobs:
             exit 1
           fi
       - name: Summarize abstracts
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 summarize.py
       - name: Create weekly podcast episode
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 podcast.py

@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 OUTPUT = DATA / 'summaries.json'
-MODEL = os.environ.get('GEMINI_MODEL', 'gemini-2.0-flash')
+MODEL = os.environ.get('GEMINI_MODEL', 'gemini-flash-latest')
 
 
 def paper_id(work):

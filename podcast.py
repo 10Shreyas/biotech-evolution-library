@@ -60,7 +60,7 @@ def main():
     prompt = ('Write a concise spoken script (about 2 to 3 minutes) for a weekly biotechnology research roundup. '
               'Use only these titles, journals, dates, summaries and why lines. Do not add claims. '
               'Begin with a brief welcome and end with a sign-off.\n' + json.dumps(papers, ensure_ascii=False))
-    model = os.environ.get('GEMINI_MODEL', 'gemini-2.0-flash')
+    model = os.environ.get('GEMINI_MODEL', 'gemini-flash-latest')
     url = f'https://generativelanguage.googleapis.com/v1beta/models/{urllib.parse.quote(model, safe="-")}:generateContent?key={urllib.parse.quote(key)}'
     req = urllib.request.Request(url, json.dumps({'contents': [{'parts': [{'text': prompt}]}]}).encode(),
                                  {'Content-Type': 'application/json'}, method='POST')
