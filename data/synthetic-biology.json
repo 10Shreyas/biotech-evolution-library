@@ -1,29 +1,410 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-11-24T22:11:57.934700+00:00",
+  "fetched_at": "2026-11-25T14:02:09.420391+00:00",
   "period": {
-    "from": "2026-10-25",
-    "to": "2026-11-24"
+    "from": "2026-10-26",
+    "to": "2026-11-25"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 35,
-    "Metabolic Engineering": 16,
-    "Nature Chemical Biology": 27,
-    "Nature Biotechnology": 34,
+    "ACS Synthetic Biology": 37,
+    "Metabolic Engineering": 18,
+    "Nature Chemical Biology": 31,
+    "Nature Biotechnology": 35,
     "Synthetic Biology": 2,
     "Cell Systems": 9,
-    "Molecular Systems Biology": 5,
-    "Journal of Biological Engineering": 9,
+    "Molecular Systems Biology": 6,
+    "Journal of Biological Engineering": 10,
     "Synthetic and Systems Biotechnology": 14,
     "Current Opinion in Biotechnology": 1,
     "Biotechnology Journal": 16,
     "Trends in biotechnology": 19,
-    "ACS Chemical Biology": 28,
+    "ACS Chemical Biology": 29,
     "Nature Reviews Bioengineering": 7,
     "Microbial Biotechnology": 25
   },
   "works": [
+    {
+      "title": "Structure-Guided Engineering of Cas12a Activators for Uracil-DNA Glycosylase Activity Detection",
+      "authors": [
+        "Jianhong Zhang",
+        "Xin He",
+        "Jing Huang",
+        "Siyi Fu",
+        "Ruili Xia",
+        "Cheng Cheng",
+        "Guowei He",
+        "Ling Cao",
+        "Jianmei Chen",
+        "Lirong Guo",
+        "Xiang Lv",
+        "Liping Deng",
+        "Jing Shi",
+        "Pu Li"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00929",
+      "abstract": "Directly transducing enzyme-induced DNA remodeling into programmable CRISPR output remains challenging. Here, we report a structure-guided Cas12a activation strategy that couples uracil-DNA glycosylase (UDG)-initiated base excision repair to amplified fluorescence signaling. By exploiting the distinct activation requirements of double-stranded and single-stranded DNA under different protospacer-adjacent motif contexts, we defined a structural gating rule and incorporated it into a repair-responsive DNA activator. UDG-mediated uracil excision followed by apurinic/apyrimidinic endonuclease 1 (APE1) cleavage exposed a concealed toehold, triggered toehold-mediated strand displacement with crRNA, and activated Cas12a trans-cleavage. Under optimized conditions, the system enabled kinetic quantification of UDG activity over 0.005−0.5 U/mL, with an estimated detection limit of 9.5 × 10−4 U/mL and high specificity. Cell-number-dependent responses were further obtained from MCF-7 and MCF-10A cell lysates. These findings demonstrate that rational engineering of Cas12a activator architecture enables the development of a structurally gated biosensor for sensitive UDG activity detection.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00929",
+      "openalex_id": "https://openalex.org/W7239377348",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Combined Transcriptomics and Redox Analysis Reveals Integration Host Factor Regulating Efficient l -Isoleucine Biosynthesis in Escherichia coli",
+      "authors": [
+        "Tengteng Zhu",
+        "Wei Ding",
+        "Zongqian Li",
+        "Lu Liu",
+        "Huiyan Liu",
+        "Haitian Fang"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00812",
+      "abstract": "Abstract l-isoleucine, an essential amino acid of significant value, is extensively utilized in the food, feed, and pharmaceutical industries. However, its production efficiency remains limited due to the complex regulatory constraints governing the biosynthetic pathway. Integration host factor (IHF) is a global transcriptional regulator in Escherichia coli, but its genome-wide influence on l-isoleucine biosynthesis remains insufficiently characterized. To investigate the regulatory function of IHF in modulating l-isoleucine biosynthesis efficiency, an IHF-deficient strain and an IHF-overexpressing strain were constructed using the CRISPR-Cas9 system, while an IHF-complemented strain was generated for validation. Subsequently, IHF was shown to be upregulate transcription of the known ilvGMEDA operon and, more importantly, exert broader transcriptional control over genes involved in glycolysis, the tricarboxylic acid (TCA) cycle, and amino acid biosynthesis pathways. Concurrently, IHF-overexpression mediates an increase in the intracellular NADPH/NADP+ ratio. Notably, these regulatory effects on transcription and redox balance are subunit stoichiometry-dependent, as imbalanced expression of ihfα and ihfβ constrains functional heterodimer formation and limits activation of the ilvGMEDA operon. Shake-flask fermentation of the IHF-overexpressing strain reached an l-isoleucine titer of 2.97 g/L, a 42.11% increase relative to the wild-type strain. Fed-batch fermentation for 48 h produced an l-isoleucine titer of 6.29 g/L with a yield of 0.11 g/g glucose. Collectively, these findings establish IHF as a key regulatory node modulating the efficiency of l-isoleucine biosynthesis, extending its known role beyond a single operon to a subunit stoichiometry-sensitive regulon involving transcriptional and redox regulation, and identify IHF as a potential metabolic engineering target.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00812",
+      "openalex_id": "https://openalex.org/W7239425858",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "scBiopsy-seq as a highly sensitive platform for temporal single-cell RNA-sequencing analysis",
+      "authors": [
+        "Linfeng Cai",
+        "Shiyan Lin",
+        "Minghao Qiu",
+        "Lin Li",
+        "Na Xing",
+        "Fuyuan Li",
+        "Jiajia Liu",
+        "Yuning Zou",
+        "Dianyi Liang",
+        "Shanshan Liang",
+        "Jianhua Guo",
+        "He Huang",
+        "Xing Jun Xu",
+        "Chaoyong James Yang",
+        "Jin Li"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1038/s41589-026-02375-y",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1101/2025.03.26.645409",
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41589-026-02375-y",
+      "openalex_id": "https://openalex.org/W4408986150",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineered integrase ePai enables efficient large DNA fragment integration",
+      "authors": [
+        "Ziheng Chen",
+        "Kailong Zhuang",
+        "Mingyao Wang",
+        "Angyang Sun",
+        "Pengchong Fu",
+        "Xinyi Chen",
+        "Na Zhang",
+        "Minrui Zhu",
+        "Jian Zhao",
+        "Xuedi Zhang",
+        "Guanjun Gao"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1038/s41589-026-02383-y",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41589-026-02383-y",
+      "openalex_id": "https://openalex.org/W7239353563",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A paralog- and conformation-specific intrabody reveals spatial EPAC1 signaling",
+      "authors": [
+        "Wei Lin",
+        "Hyunjun Choe",
+        "Wenli Yang",
+        "Sheng Li",
+        "Fang C. Mei",
+        "Mark Andrew White",
+        "Yuan Zhong",
+        "Li Li",
+        "Xin Li",
+        "Ki Baek Lee",
+        "Sheng Pan",
+        "Ningyan Zhang",
+        "Zhiqiang An",
+        "Xin Ge",
+        "Xiaodong Cheng"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1038/s41589-026-02387-8",
+      "abstract": "Compartmentalization shapes cAMP signaling, but tools to dissect effector function at specific subcellular locations are limited. EPAC1, a dynamic cAMP-activated guanine nucleotide exchange factor, regulates diverse cellular processes, yet its close similarity to EPAC2 and the lack of conformationally selective probes have hindered mechanistic studies. Here we developed a recombinant single-chain variable fragment (scFv-C11) that selectively binds EPAC1 with nanomolar affinity via solution-phase phage display, using full-length EPAC1 as bait and EPAC2 for counterselection. scFv-C11 shows no EPAC2 binding and robustly detects endogenous EPAC1. Cross-linking, hydrogen–deuterium exchange mass spectrometry and molecular modeling analyses reveal that scFv-C11 locks EPAC1 in an autoinhibited conformation and prevents cAMP binding. Targeting scFv-C11 to specific subcellular compartments reveals distinct roles of EPAC1 in membrane-associated Akt signaling, cytoplasmic mTOR signaling and nuclear condensate formation. This paralog- and conformation-selective intrabody serves as a programmable tool for dissecting spatial EPAC1 signaling and as a promising therapeutic lead.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02387-8",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02387-8",
+      "openalex_id": "https://openalex.org/W7239376370",
+      "primary_topic": {
+        "id": "https://openalex.org/T10169",
+        "display_name": "Protein Kinase Regulation and GTPase Signaling",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "EPAC control goes regional",
+      "authors": [
+        "Ross W. Cheloha"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1038/s41589-026-02368-x",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41589-026-02368-x",
+      "openalex_id": "https://openalex.org/W7239442854",
+      "primary_topic": {
+        "id": "https://openalex.org/T10169",
+        "display_name": "Protein Kinase Regulation and GTPase Signaling",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Modular mRNA-encoded helper proteins enhance DNA delivery",
+      "authors": [
+        "Manthan N. Patel",
+        "Heewon Park",
+        "Nicolas Marzolini",
+        "Conor Dickson",
+        "Sarah O’Neill",
+        "Saw Yunn Nwe",
+        "Hsiang-Yung Wang",
+        "Shanay H. Desai",
+        "Taylor V. Brysgel",
+        "Sachchidanand Tiwari",
+        "Yufei Wang",
+        "Rhea Maheshwari",
+        "Eno‐Obong Essien",
+        "Jacob Samuel Brenner"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1038/s41587-026-03351-6",
+      "abstract": "DNA delivery is limited by inefficient nuclear translocation and restrictive intracellular environments. Here we present mRNA-enhanced DNA delivery (MEND), a system that codelivers mRNA-encoded helper proteins to actively prime cells for enhanced DNA processing. We demonstrate three classes of MEND proteins: DNA translocators, host modulators and immune dampeners. MEND’s modular framework boosts transgene expression across various delivery vehicles and DNA formats in vitro and in vivo with LNP delivery.",
+      "oa_url": "https://doi.org/10.1038/s41587-026-03351-6",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41587-026-03351-6",
+      "openalex_id": "https://openalex.org/W7239403148",
+      "primary_topic": {
+        "id": "https://openalex.org/T10725",
+        "display_name": "RNA Interference and Gene Delivery",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Cis genetic variation drives gene expression changes in the E. coli and P. aeruginosa pangenomes",
+      "authors": [
+        "Damaris Fufor Bamu",
+        "Thu-Hien Vu",
+        "Matylda Zietek",
+        "Ann Kathrin Heroven",
+        "Jelena Erdmann",
+        "Athanasios Typas",
+        "Susanne Häußler",
+        "Marco Galardini"
+      ],
+      "journal": "Molecular Systems Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1038/s44320-026-00245-2",
+      "abstract": "Bacteria use gene regulation to dynamically adapt to changes in their environment, including resistance to stress and the occupation of new niches. Gene expression is known to vary within a species pangenome, but the extent to which these changes could be explained by genetic variants in cis regulatory regions has so far been poorly investigated. Statistical genetics offers a hypothesis-free approach to this problem, as opposed to mechanistic models, which can be used only for reference isolates that are not representative of the whole species. In this study, we assembled two genomic and transcriptomic datasets for Escherichia coli (N = 117) and Pseudomonas aeruginosa (N = 413) and identified associations between genetic variants in cis regulatory regions and recorded gene expression variation. We identified at least one associated variant in up to 39% of the tested genes in both species. We partly validated the associations in-silico and in-vitro for E. coli, reinforcing the difficulty of identifying a single mechanism generating gene expression diversity. We then investigated the relevance of regulatory variants in explaining the variability in antimicrobial resistance in both species using two additional publicly available datasets, identifying a large number of these variants across antimicrobial compounds. This work, which is the first cis -eQTL study for bacterial species, confirms the role of genetic variation in often overlooked regions of bacterial genomes in influencing molecular and clinically relevant phenotypes.",
+      "oa_url": "https://doi.org/10.1038/s44320-026-00245-2",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s44320-026-00245-2",
+      "openalex_id": "https://openalex.org/W4411223058",
+      "primary_topic": {
+        "id": "https://openalex.org/T10120",
+        "display_name": "Bacterial Genetics and Biotechnology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering next-generation bioPROTACs: design principles and synthetic control systems",
+      "authors": [
+        "Tae Jeong Koo",
+        "Sang-Ho Kim",
+        "Seung Min Yoo"
+      ],
+      "journal": "Journal of Biological Engineering",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1186/s13036-026-00799-7",
+      "abstract": "Targeted protein degradation has emerged as a transformative therapeutic paradigm, expanding toward biological proteolysis-targeting chimeras (bioPROTACs) to eliminate historically undruggable targets lacking small-molecule binding pockets. By recruiting the ubiquitin–proteasome system, these macromolecular degraders achieve catalytic, sub-stoichiometric clearance across folded and disordered targets. However, clinical translation remains constrained by empirical design, membrane impermeability, and systemic immunogenicity liabilities. This review systematically evaluates the bioPROTAC engineering landscape across three structural pillars: target-binding scaffolds (linear motifs versus folded architectures), E3-recruiting modules (catalytic domains, multi-subunit adaptors, and minimal peptide degrons), and multi-dimensional linker calibration. We further examine translational strategies contrasting recombinant protein administration with gene-based expression formats aligned with sub-organelle target localization. Finally, we highlight how the convergence of structural AI, delivery engineering, and synthetic genetic circuits enables predictable sequence-to-function mapping and spatiotemporal expression control. Integrating these cross-disciplinary innovations transitions bioPROTAC development from empirical modular assembly into a predictable, programmable, and cell-autonomous engineering workflow for next-generation precision biotherapeutics.",
+      "oa_url": "https://doi.org/10.1186/s13036-026-00799-7",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13036-026-00799-7",
+      "openalex_id": "https://openalex.org/W7239426215",
+      "primary_topic": {
+        "id": "https://openalex.org/T12534",
+        "display_name": "Protein Degradation and Inhibitors",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Correction to “Antimicrobial Agent Trimethoprim Influences Chemical Interactions in Cystic Fibrosis Pathogens via ham Gene Cluster”",
+      "authors": [
+        "J.‐I. Jin",
+        "Atharva S. Kulkarni",
+        "Andrew C. McAvoy",
+        "Neha Garg"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1021/acschembio.6c00796",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1021/acschembio.6c00796",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00796",
+      "openalex_id": "https://openalex.org/W7239385579",
+      "primary_topic": {
+        "id": "https://openalex.org/T10593",
+        "display_name": "Bacterial biofilms and quorum sensing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Development of Mutagenic Plasmids to Expedite Adaptive Evolution of Pseudomonas putida",
       "authors": [
@@ -69,13 +450,49 @@
       "date": "2026-11-23",
       "doi": "https://doi.org/10.1021/acssynbio.6c00908",
       "abstract": "Bottom-up synthetic biology thrives at the intersection of biotechnology, chemistry, physics, and engineering. Bringing together researchers from these diverse fields is essential not only for understanding how living systems work but also for building molecular systems with functions and capabilities that go beyond them. The Special Issue “Cell-free systems” aims to showcase advances in the design and construction of cell-free systems, constructed only from defined components, and to explore methodologies and strategies for integrating biomolecules, synthetic chemicals, polymers, and nano-/micro-scale devices that exhibit valuable functions for practical application. Most cell-free systems consist of a large number of components, and their functions depend on how those components are combined. Although most of the components are well defined, creating such multi-component molecular systems and optimizing them to express the desired function remains challenging.",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1021/acssynbio.6c00908",
       "license": null,
       "journal_url": "https://doi.org/10.1021/acssynbio.6c00908",
       "openalex_id": "https://openalex.org/W7238861292",
       "primary_topic": {
         "id": "https://openalex.org/T10521",
         "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Metabolic engineering of Escherichia coli for the de novo production of 1,6-hexamethylenediamine from glucose",
+      "authors": [
+        "Nan Qin",
+        "Rongsheng Gao",
+        "Yilei Han",
+        "Rui Cao",
+        "Youmeng Liu",
+        "Kunyu Liu",
+        "Zhen Chen"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102594",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102594",
+      "openalex_id": "https://openalex.org/W7238833972",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -701,7 +1118,7 @@
       "journal": "Molecular Systems Biology",
       "date": "2026-11-19",
       "doi": "https://doi.org/10.1038/s44320-026-00254-1",
-      "abstract": "Dosage compensation (DC) restores the expression balance between the X chromosome and autosomes in males. How this chromosome-wide regulation is precisely regulated to accommodate the heterogeneous functions and dosage-sensitivity among X-linked genes is unclear. To address this, we analyse the epigenomic and 3D genome data of mostly sexed samples from embryos to adults of Drosophila melanogaster , whose DC is known to be mediated by three classes of X-enriched sequence elements of HAS/CES, PionX and 1.688 3F satellites. We find that about 30% of the X-linked genes are compensated specifically in one or a few male stages or tissues, indicated by their significant bindings of the DC-associated protein or H4K16ac histone modification. These specifically (SDC) or facultatively (FDC) compensated genes are more likely to have a developmentally regulated expression and a highly relevant function with the stage or tissue where they are compensated. They show a higher level of co-binding of facultative heterochromatin hallmark H3K27me3 than the constitutively (CDC) compensated housekeeping genes. CDC genes preferentially harbor constitutive long-range (>1Mb) contacts (LRCs) with other CDC genes and the HAS elements, which form by the onset of DC in embryos. While SDC and FDC genes show developmentally increased LRCs with the respective type of genes and the PionX elements and 1.688 3F satellites. The CDC genes and their interacting partners more often coincide with the constitutive boundaries of topologically associated domains, while the other DC genes tend to coincide with the developmentally regulated boundaries. Our results uncover that the Drosophila DC is regulated through separate chromatin modules between housekeeping vs. developmental genes involving different combinations of regulatory sequence elements and 3D genome contacts. This provides broad implications for the hierarchical regulation of DC against different developmental and gene backgrounds among other organisms.",
+      "abstract": "Dosage compensation (DC) restores the expression balance between the X chromosome and autosomes in males. How this chromosome-wide regulation is precisely regulated to accommodate the heterogeneous functions and dosage-sensitivity among X-linked genes is unclear. To address this, we analyse the epigenomic and 3D genome data of mostly sexed samples from embryos to adults of Drosophila melanogaster, whose DC is known to be mediated by three classes of X-enriched sequence elements of HAS/CES, PionX and 1.6883F satellites. We find that about 30% of the X-linked genes are compensated specifically in one or a few male stages or tissues, indicated by their significant bindings of the DC-associated protein or H4K16ac histone modification. These specifically (SDC) or facultatively (FDC) compensated genes are more likely to have a developmentally regulated expression and a highly relevant function with the stage or tissue where they are compensated. They show a higher level of co-binding of facultative heterochromatin hallmark H3K27me3 than the constitutively (CDC) compensated housekeeping genes. CDC genes preferentially harbor constitutive long-range (>1Mb) contacts (LRCs) with other CDC genes and the HAS elements, which form by the onset of DC in embryos. While SDC and FDC genes show developmentally increased LRCs with the respective type of genes and the PionX elements and 1.6883F satellites. The CDC genes and their interacting partners more often coincide with the constitutive boundaries of topologically associated domains, while the other DC genes tend to coincide with the developmentally regulated boundaries. Our results uncover that the Drosophila DC is regulated through separate chromatin modules between housekeeping vs. developmental genes involving different combinations of regulatory sequence elements and 3D genome contacts. This provides broad implications for the hierarchical regulation of DC against different developmental and gene backgrounds among other organisms.",
       "oa_url": "https://doi.org/10.1038/s44320-026-00254-1",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s44320-026-00254-1",
@@ -1550,7 +1967,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-14",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.012",
-      "abstract": "Existing synthetic biology toolkits have expanded part libraries and assembly capabilities. However, new users may still encounter ambiguity in construct definitions, hierarchical transitions, genomic integration routes, and quantitative testing procedures. Here, we present Polaris, a Golden Gate toolkit for Escherichia coli and Saccharomyces cerevisiae . Polaris uses a MoClo-derived three-level hierarchy. Level 1 stores reusable parts, Level 2 generates transcription units and other intermediate constructs, and Level 3 supports multigene assembly and switching between testing and integration backbones. The toolkit distinguishes part interfaces from transcription unit interfaces, uses Bpi I and Bsa I in successive assembly stages, and provides parallel ccdB and mScarletI3 screening options. Integration modules and quantitative characterization frameworks were implemented in both hosts and demonstrated using representative genetic parts and activation and repression systems. A companion digital platform further encodes the Level 1 to Level 3 rules for assembly planning. Polaris connects hierarchical construction, stable genetic implementation, and quantitative testing within a common execution framework, providing a practical basis for data accumulation, part standardization, and future automation.",
+      "abstract": "Existing synthetic biology toolkits have expanded part libraries and assembly capabilities. However, new users may still encounter ambiguity in construct definitions, hierarchical transitions, genomic integration routes, and quantitative testing procedures. Here, we present Polaris, a Golden Gate toolkit for Escherichia coli and Saccharomyces cerevisiae. Polaris uses a MoClo-derived three-level hierarchy. Level 1 stores reusable parts, Level 2 generates transcription units and other intermediate constructs, and Level 3 supports multigene assembly and switching between testing and integration backbones. The toolkit distinguishes part interfaces from transcription unit interfaces, uses BpiI and BsaI in successive assembly stages, and provides parallel ccdB and mScarletI3 screening options. Integration modules and quantitative characterization frameworks were implemented in both hosts and demonstrated using representative genetic parts and activation and repression systems. A companion digital platform further encodes the Level 1 to Level 3 rules for assembly planning. Polaris connects hierarchical construction, stable genetic implementation, and quantitative testing within a common execution framework, providing a practical basis for data accumulation, part standardization, and future automation.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.012",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.012",
@@ -1587,7 +2004,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-14",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.008",
-      "abstract": "(−)-Germacrene D is a bioactive sesquiterpene with demonstrated insect-repellent and behavioral regulatory activities. Here we report an integrated three-pronged strategy combining distal enzyme engineering, intrinsically disordered peptide (IDP) fusion, and pathway-level regulation to boost (−)-germacrene D production in the terpene-tolerant chassis Serratia marcescens HBQA7. A semi-rational distal mutagenesis pipeline—integrating spatial shell stratification, ConSurf conservation filtering, and Pythia folding ΔΔG screening—identified 58 candidate sites from 411 distal residues and yielded the double mutant XsGDS V52E/C183V with 2.5 g L −1 of (−)-germacrene D. N-terminal fusion of the NEXT IDP tag, selected from eight candidates, increased (−)-germacrene D production to 5.3 g L −1 without increasing the intrinsic catalytic efficiency of GDS. Promoter-based regulation of mvk using a stationary-phase promoter library further increased the titer to 6.3 g L −1 . Fed-batch fermentation at the 5 L scale ultimately delivered 46.1 g L −1 of (−)-germacrene D with a glucose conversion yield of 16.2% (w/w)—the highest germacrene-type sesquiterpene titer reported to date.",
+      "abstract": "(-)-Germacrene D is a bioactive sesquiterpene with demonstrated insect-repellent and behavioral regulatory activities. Here we report an integrated three-pronged strategy combining distal enzyme engineering, intrinsically disordered peptide (IDP) fusion, and pathway-level regulation to boost (-)-germacrene D production in the terpene-tolerant chassis Serratia marcescens HBQA7. A semi-rational distal mutagenesis pipeline-integrating spatial shell stratification, ConSurf conservation filtering, and Pythia folding ΔΔG screening-identified 58 candidate sites from 411 distal residues and yielded the double mutant XsGDSV52E/C183V with 2.5 g L-1 of (-)-germacrene D. N-terminal fusion of the NEXT IDP tag, selected from eight candidates, increased (-)-germacrene D production to 5.3 g L-1 without increasing the intrinsic catalytic efficiency of GDS. Promoter-based regulation of mvk using a stationary-phase promoter library further increased the titer to 6.3 g L-1. Fed-batch fermentation at the 5 L scale ultimately delivered 46.1 g L-1 of (-)-germacrene D with a glucose conversion yield of 16.2% (w/w)-the highest germacrene-type sesquiterpene titer reported to date.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.008",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.008",
@@ -1822,7 +2239,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-13",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.014",
-      "abstract": "Succinic acid, a bio-derived C 4 platform chemical, has found widespread utility across multiple industrial domains, most notably in polymers, pharmaceuticals, and food processing, and its sustainable production via microbial fermentation has attracted increasing interest as an alternative to petrochemical synthesis. However, in aerobic Yarrowia lipolytica , succinic acid formation proceeding through the oxidative tricarboxylic acid (oTCA) pathway is constrained by substantial carbon loss. In this study, a heterologous phosphoribulokinase (Prk) -ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCo) CO 2 -fixation pathway was engineered in Y. lipolytica to enhance CO 2 recycling and improve succinic acid biosynthesis from glycerol. The metabolic impacts of individual expression of Prk and RuBisCo genes were first assessed, followed by functional assembly of the complete Prk-RuBisCo pathway. Co-expression of Escherichia coli -derived GroEL/S chaperonins facilitated RuBisCo folding and further improved pathway efficiency. Moreover, increasing the copy numbers of RuBisCo and chaperone genes significantly enhanced CO 2 recycling, which translated to an 8% improvement in succinic acid titer and a 32% gain in yield over the parental strain in shake flasks. Reduced glycerol consumption and decreased total by-product formation were also observed, indicating improved redox balancing through CO 2 fixation. In a 5-L bioreactor operated under pH-unregulated conditions, strain ST-206 produced succinic acid at a final titer of 124.61 g/L, achieving a glycerol-to-product conversion of 0.46 g/g and a productivity of 0.88 g/(L·h). Collectively, this study reports the first successful establishment of a functional Prk-RuBisCo CO 2 -fixation pathway in Y. lipolytica , laying a metabolic and conceptual foundation for the future development of autotrophic Y. lipolytica strains.",
+      "abstract": "Succinic acid, a bio-derived C4 platform chemical, has found widespread utility across multiple industrial domains, most notably in polymers, pharmaceuticals, and food processing, and its sustainable production via microbial fermentation has attracted increasing interest as an alternative to petrochemical synthesis. However, in aerobic Yarrowia lipolytica, succinic acid formation proceeding through the oxidative tricarboxylic acid (oTCA) pathway is constrained by substantial carbon loss. In this study, a heterologous phosphoribulokinase (Prk) -ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCo) CO2-fixation pathway was engineered in Y. lipolytica to enhance CO2 recycling and improve succinic acid biosynthesis from glycerol. The metabolic impacts of individual expression of Prk and RuBisCo genes were first assessed, followed by functional assembly of the complete Prk-RuBisCo pathway. Co-expression of Escherichia coli-derived GroEL/S chaperonins facilitated RuBisCo folding and further improved pathway efficiency. Moreover, increasing the copy numbers of RuBisCo and chaperone genes significantly enhanced CO2 recycling, which translated to an 8% improvement in succinic acid titer and a 32% gain in yield over the parental strain in shake flasks. Reduced glycerol consumption and decreased total by-product formation were also observed, indicating improved redox balancing through CO2 fixation. In a 5-L bioreactor operated under pH-unregulated conditions, strain ST-206 produced succinic acid at a final titer of 124.61 g/L, achieving a glycerol-to-product conversion of 0.46 g/g and a productivity of 0.88 g/(L·h). Collectively, this study reports the first successful establishment of a functional Prk-RuBisCo CO2-fixation pathway in Y. lipolytica, laying a metabolic and conceptual foundation for the future development of autotrophic Y. lipolytica strains.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.014",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.014",
@@ -2211,7 +2628,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-12",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.015",
-      "abstract": "Grifolic acid, a potent bioactive meroterpenoid derived from fungi, shows great antitumor and antimicrobial properties. Nevertheless, the difficulty of large-scale chemical production and its minimal presence in natural environments hinder its path toward clinical translation. We developed a de novo grifolic acid biosynthetic route by leveraging the robust metabolic capabilities of the oleaginous yeast Yarrowia lipolytica . By improving the precursor malonyl-CoA supply through ACC1 overexpression and spatially targeting the fungal polyketide synthase ArmB to the vacuolar compartment, we enhanced orsellinic acid accumulation to 8.50 mg/L. We next leveraged AI-guided molecular docking and deep learning kinetic predictions (CataPro and UniKP) to screen candidate enzymes for coupling orsellinic acid with farnesyl pyrophosphate (FPP), identifying StbC from Stachybotrys bisbyi as the optimal prenyltransferase for coupling the polyketide with the terpenoid moieties. Integrating the heterologous module with efflux pump engineering (overexpressing native Pleiotropic Drug Resistance ABC transporters) and blocking the competing β-oxidation pathway (through HBD1 deletion) relieved intracellular toxicity and minimized carbon loss. Under optimized conditions using a two-stage glucose-growth and glycerol-supplementation fed-batch regime, the engineered strain produced grifolic acid at 30.5 mg/L in a shaker flask. This work represents the first successful de novo production of grifolic acid in Y. lipolytica , validating a holistic metabolic engineering strategy for the sustainable synthesis of complex meroterpenoids.",
+      "abstract": "Grifolic acid, a potent bioactive meroterpenoid derived from fungi, shows great antitumor and antimicrobial properties. Nevertheless, the difficulty of large-scale chemical production and its minimal presence in natural environments hinder its path toward clinical translation. We developed a de novo grifolic acid biosynthetic route by leveraging the robust metabolic capabilities of the oleaginous yeast Yarrowia lipolytica. By improving the precursor malonyl-CoA supply through ACC1 overexpression and spatially targeting the fungal polyketide synthase ArmB to the vacuolar compartment, we enhanced orsellinic acid accumulation to 8.50 mg/L. We next leveraged AI-guided molecular docking and deep learning kinetic predictions (CataPro and UniKP) to screen candidate enzymes for coupling orsellinic acid with farnesyl pyrophosphate (FPP), identifying StbC from Stachybotrys bisbyi as the optimal prenyltransferase for coupling the polyketide with the terpenoid moieties. Integrating the heterologous module with efflux pump engineering (overexpressing native Pleiotropic Drug Resistance ABC transporters) and blocking the competing β-oxidation pathway (through HBD1 deletion) relieved intracellular toxicity and minimized carbon loss. Under optimized conditions using a two-stage glucose-growth and glycerol-supplementation fed-batch regime, the engineered strain produced grifolic acid at 30.5 mg/L in a shaker flask. This work represents the first successful de novo production of grifolic acid in Y. lipolytica, validating a holistic metabolic engineering strategy for the sustainable synthesis of complex meroterpenoids.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.015",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.015",
@@ -2720,7 +3137,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-10",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.013",
-      "abstract": "Saccharomyces boulardii ( S. boulardii ) is the only yeast probiotic widely used in clinical practice and consumer products. It combines gastrointestinal robustness, intrinsic antibiotic tolerance and eukaryotic protein-processing capacity, making it an attractive chassis for engineered probiotics, in situ biomanufacturing and live biotherapeutic delivery. However, host-specific characterization of regulatory elements, candidate genomic integration sites, and multicopy integration strategies remains limited in the clinically used S. boulardii CNCM I-745 background. Here, using S. boulardii CNCM I-745 as the host, we developed and characterized a genetic engineering toolkit that integrates transcriptional control elements with genome-integration strategies. We first quantified the activities of 20 endogenous constitutive promoters, two inducible promoters and six terminators. We then established a markerless CRISPR-Cas9 workflow and evaluated 10 chromosomal integration loci; six of which showed Editing efficiency above 80% while supporting comparable transgene expression without detectable growth penalties. Finally, we constructed an rDNA-repeat-based multicopy integration system that increased transgene expression by 9.8- to 22.6-fold relative to single-copy integration and revealed a significant positive but non-proportional association between estimated copy number and reporter output. Together, this toolkit provides S. boulardii with a set of tunable promoters and terminators, candidate chromosomal integration sites compatible with a markerless CRISPR-Cas9 workflow. These resources expand the genetic accessibility of this probiotic yeast and provide a foundation for developing engineered S. boulardii strains with enhanced probiotic, therapeutic and biomanufacturing functions.",
+      "abstract": "Saccharomyces boulardii (S. boulardii) is the only yeast probiotic widely used in clinical practice and consumer products. It combines gastrointestinal robustness, intrinsic antibiotic tolerance and eukaryotic protein-processing capacity, making it an attractive chassis for engineered probiotics, in situ biomanufacturing and live biotherapeutic delivery. However, host-specific characterization of regulatory elements, candidate genomic integration sites, and multicopy integration strategies remains limited in the clinically used S. boulardii CNCM I-745 background. Here, using S. boulardii CNCM I-745 as the host, we developed and characterized a genetic engineering toolkit that integrates transcriptional control elements with genome-integration strategies. We first quantified the activities of 20 endogenous constitutive promoters, two inducible promoters and six terminators. We then established a markerless CRISPR-Cas9 workflow and evaluated 10 chromosomal integration loci; six of which showed Editing efficiency above 80% while supporting comparable transgene expression without detectable growth penalties. Finally, we constructed an rDNA-repeat-based multicopy integration system that increased transgene expression by 9.8- to 22.6-fold relative to single-copy integration and revealed a significant positive but non-proportional association between estimated copy number and reporter output. Together, this toolkit provides S. boulardii with a set of tunable promoters and terminators, candidate chromosomal integration sites compatible with a markerless CRISPR-Cas9 workflow. These resources expand the genetic accessibility of this probiotic yeast and provide a foundation for developing engineered S. boulardii strains with enhanced probiotic, therapeutic and biomanufacturing functions.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.013",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.013",
@@ -2834,7 +3251,7 @@
       "journal": "Nature Chemical Biology",
       "date": "2026-11-09",
       "doi": "https://doi.org/10.1038/s41589-026-02357-0",
-      "abstract": "Chlorophyll synthase (ChlG) is a transmembrane enzyme that attaches the tetraprenyl tail to chlorophyllide to produce chlorophyll a , the key pigment of oxygenic photosynthesis. In the cyanobacterium Synechocystis sp. PCC 6803, ChlG forms a complex with the light-harvesting complex (LHC)-like high-light-inducible protein (Hlip) HliD. Here, to understand the catalytic mechanism of ChlG and the role of HliD, we used cryogenic electron microscopy to determine the structure of a ChlG 2 HliD 2 complex in substrate-free and geranylgeranyl-pyrophosphate-bound states and AlphaFold to model binding of chlorophyllide at the active site of ChlG. In combination with site-directed mutagenesis and molecular dynamics simulations, our structural data allow us to propose the mechanisms of substrate specificity and catalysis by ChlG. Our structures also reveal how a central HliD homodimer binds two ChlG monomers, as well as the arrangement of the four chlorophyll and two carotenoid pigments bound by the Hlips, and shed light on the evolution of eukaryotic LHC antennae.",
+      "abstract": "Chlorophyll synthase (ChlG) is a transmembrane enzyme that attaches the tetraprenyl tail to chlorophyllide to produce chlorophyll a, the key pigment of oxygenic photosynthesis. In the cyanobacterium Synechocystis sp. PCC 6803, ChlG forms a complex with the light-harvesting complex (LHC)-like high-light-inducible protein (Hlip) HliD. Here, to understand the catalytic mechanism of ChlG and the role of HliD, we used cryogenic electron microscopy to determine the structure of a ChlG 2 HliD 2 complex in substrate-free and geranylgeranyl-pyrophosphate-bound states and AlphaFold to model binding of chlorophyllide at the active site of ChlG. In combination with site-directed mutagenesis and molecular dynamics simulations, our structural data allow us to propose the mechanisms of substrate specificity and catalysis by ChlG. Our structures also reveal how a central HliD homodimer binds two ChlG monomers, as well as the arrangement of the four chlorophyll and two carotenoid pigments bound by the Hlips, and shed light on the evolution of eukaryotic LHC antennae.",
       "oa_url": "https://doi.org/10.1038/s41589-026-02357-0",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41589-026-02357-0",
@@ -3307,7 +3724,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-05",
       "doi": "https://doi.org/10.1016/j.synbio.2026.09.005",
-      "abstract": "Traditional metabolic engineering often treats lipid droplets (LDs) as inert storage sinks and assumes shortening enzyme-substrate distance inherently enhances pathway efficiency. Harnessing Yarrowia lipolytica for zeaxanthin production, we uncovered a pivotal “spatial paradox” challenging this conventional dogma. A selective shielding strategy first identified the hydroxylase Pa CrtZ as the primary biosynthetic bottleneck. Subcellular localization trials revealed that directly targeting Pa CrtZ to the β-carotene-rich LD surface unexpectedly yielded the lowest zeaxanthin relative fraction (9.87%), significantly underperforming compared to cytosolic (27.15%) or peroxisomal targeting (43.16%). To investigate this counterintuitive phenomenon, multidimensional engineering strategies were implemented to boost zeaxanthin accumulation. Subsequently, in situ , label-free stimulated Raman scattering (SRS) microscopy unequivocally demonstrated the co-localization of β-carotene and zeaxanthin within LDs, confirming that substrate inaccessibility was not the limiting factor. Guided by principles of LD biogenesis, these findings led us to conceptualize a dynamic endoplasmic reticulum (ER)–LD interface functional microenvironment model. We propose that robust Pa CrtZ-catalyzed hydroxylation is sustained predominantly at transient ER–LD junctions, where hydrophobic β-carotene \"skimming\" is dynamically synchronized with efficient O 2 and NADPH cofactor exchange. This model redefines lipid organelles as active, organized metabolic hubs beyond mere storage, offering a novel transformative framework for future organelle-targeted metabolic interface design.",
+      "abstract": "Traditional metabolic engineering often treats lipid droplets (LDs) as inert storage sinks and assumes shortening enzyme-substrate distance inherently enhances pathway efficiency. Harnessing Yarrowia lipolytica for zeaxanthin production, we uncovered a pivotal \"spatial paradox\" challenging this conventional dogma. A selective shielding strategy first identified the hydroxylase PaCrtZ as the primary biosynthetic bottleneck. Subcellular localization trials revealed that directly targeting PaCrtZ to the β-carotene-rich LD surface unexpectedly yielded the lowest zeaxanthin relative fraction (9.87%), significantly underperforming compared to cytosolic (27.15%) or peroxisomal targeting (43.16%). To investigate this counterintuitive phenomenon, multidimensional engineering strategies were implemented to boost zeaxanthin accumulation. Subsequently, in situ, label-free stimulated Raman scattering (SRS) microscopy unequivocally demonstrated the co-localization of β-carotene and zeaxanthin within LDs, confirming that substrate inaccessibility was not the limiting factor. Guided by principles of LD biogenesis, these findings led us to conceptualize a dynamic endoplasmic reticulum (ER)-LD interface functional microenvironment model. We propose that robust PaCrtZ-catalyzed hydroxylation is sustained predominantly at transient ER-LD junctions, where hydrophobic β-carotene \"skimming\" is dynamically synchronized with efficient O2 and NADPH cofactor exchange. This model redefines lipid organelles as active, organized metabolic hubs beyond mere storage, offering a novel transformative framework for future organelle-targeted metabolic interface design.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.09.005",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.09.005",
@@ -3479,7 +3896,7 @@
       "journal": "Journal of Biological Engineering",
       "date": "2026-11-04",
       "doi": "https://doi.org/10.1186/s13036-026-00795-x",
-      "abstract": "Background Pathogenic PRPF8 variants cause severe retinal degeneration, but their biomechanical correlates in the retinal pigment epithelium (RPE) remain poorly characterized. We developed and applied a reconfigured double resonant piezoelectric cytometry (DRPC) platform for label-free mechanophenotyping of patient-derived induced pluripotent stem cell-derived RPE monolayers (iPSC-RPE, iRPE). Results The DRPC platform enabled real-time estimation of traction-associated surface lateral stress, storage modulus, loss modulus, and loss tangent during monolayer adhesion and maturation. Compared with control iRPE, the patient-derived line carrying the PRPF8 c.5792 C > T variant showed impaired barrier function, downregulation of selected cytoskeletal and contractility-associated genes, a descriptively delayed transition from negative protrusive to positive contractile surface stress, less stable maintenance of positive contractile loading, and different group-mean elastic and dissipative trajectories. These mechanical patterns co-occurred with qualitative differences in F-actin and vinculin organization and reduced integrin α5β1 fluorescence intensity. Conclusions These findings identify exploratory, variant-associated differences in dynamic mechanical response patterns in the studied patient-derived iRPE line ( PRPF8 c.5792 C > T) and support DRPC as a complementary label-free approach for monolayer-scale mechanophenotyping in inherited retinal disease models.",
+      "abstract": "Background Pathogenic PRPF8 variants cause severe retinal degeneration, but their biomechanical correlates in the retinal pigment epithelium (RPE) remain poorly characterized. We developed and applied a reconfigured double resonant piezoelectric cytometry (DRPC) platform for label-free mechanophenotyping of patient-derived induced pluripotent stem cell-derived RPE monolayers (iPSC-RPE, iRPE). Results The DRPC platform enabled real-time estimation of traction-associated surface lateral stress, storage modulus, loss modulus, and loss tangent during monolayer adhesion and maturation. Compared with control iRPE, the patient-derived line carrying the PRPF8 c.5792 C > T variant showed impaired barrier function, downregulation of selected cytoskeletal and contractility-associated genes, a descriptively delayed transition from negative protrusive to positive contractile surface stress, less stable maintenance of positive contractile loading, and different group-mean elastic and dissipative trajectories. These mechanical patterns co-occurred with qualitative differences in F-actin and vinculin organization and reduced integrin α5β1 fluorescence intensity. Conclusions These findings identify exploratory, variant-associated differences in dynamic mechanical response patterns in the studied patient-derived iRPE line (PRPF8 c.5792 C > T) and support DRPC as a complementary label-free approach for monolayer-scale mechanophenotyping in inherited retinal disease models.",
       "oa_url": "https://doi.org/10.1186/s13036-026-00795-x",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1186/s13036-026-00795-x",
@@ -3514,7 +3931,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-04",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.011",
-      "abstract": "DNA holds great potential as a next-generation information storage material due to its high density, stability and low energy consumption. However, high synthesis errors severely limit its practical implementation. Enzymatic error correction based on Thermus aquaticus MutS ( Taq MutS) is efficient and straightforward, whereas its severe non-specific binding to perfectly matched DNA drastically decreases the correction performance. In this work, we systematically analyzed the mechanism of mismatched DNA recognition by Taq MutS through alanine scanning mutagenesis, homologous substitution mutations and molecular dynamics simulations. The results revealed that Taq MutS recognized mismatched sites by sensing the local conformational strain of DNA. Specifically, a cooperative push-pull mechanism mediated by residues S57 and D472 modulated the π-stacking interactions between the key recognition residue F39 and DNA. Meanwhile, the electrostatic synergistic effects of residues K61 and R473 effectively regulated the non-specific DNA binding of Taq MutS. Based on these findings, two mutants (V57S and K61H) were constructed, which exhibited enhanced binding efficiency for mismatched DNA and reduced affinity for perfectly matched DNA. Collectively, this study provided useful error-correction tools for high-efficiency DNA synthesis and laid an important theoretical foundation for the rational design of mismatched DNA recognition proteins.",
+      "abstract": "DNA holds great potential as a next-generation information storage material due to its high density, stability and low energy consumption. However, high synthesis errors severely limit its practical implementation. Enzymatic error correction based on Thermus aquaticus MutS (TaqMutS) is efficient and straightforward, whereas its severe non-specific binding to perfectly matched DNA drastically decreases the correction performance. In this work, we systematically analyzed the mechanism of mismatched DNA recognition by TaqMutS through alanine scanning mutagenesis, homologous substitution mutations and molecular dynamics simulations. The results revealed that TaqMutS recognized mismatched sites by sensing the local conformational strain of DNA. Specifically, a cooperative push-pull mechanism mediated by residues S57 and D472 modulated the π-stacking interactions between the key recognition residue F39 and DNA. Meanwhile, the electrostatic synergistic effects of residues K61 and R473 effectively regulated the non-specific DNA binding of TaqMutS. Based on these findings, two mutants (V57S and K61H) were constructed, which exhibited enhanced binding efficiency for mismatched DNA and reduced affinity for perfectly matched DNA. Collectively, this study provided useful error-correction tools for high-efficiency DNA synthesis and laid an important theoretical foundation for the rational design of mismatched DNA recognition proteins.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.011",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.011",
@@ -3547,7 +3964,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-04",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.009",
-      "abstract": "Halomonas bluephagenesis has emerged as a promising chassis for industrial biotechnology distinguished by its halophilic robustness and capacity for open and continuous fermentation. However, its poor transformability has substantially limited rapid, iterative, and automatable strain engineering. Here, we develop a “restriction release” strategy that increases transformation efficiency from approximately 10 2 to 10 7 cfu/μg DNA, rivaling the efficiency of standard laboratory Escherichia coli . A spontaneous IS30 insertion disrupting the type II restriction endonuclease gene notI increased plasmid transformation efficiency by about 2000-fold. Targeted deletion of notI reproduced this phenotype, confirming its role as a major barrier. Further deletion of the DNA phosphorothioation restriction locus dptFGH yielded an additional 10 to 37-fold improvement, generating the highly transformable ΔEPSΔFlgΔNotIΔPTRes chassis. Notably, the enhanced chassis further facilitated two linear-DNA-based editing strategies: direct RecET-mediated pyrF deletion using a linear donor coupled with phenotypic selection, achieving a recombination efficiency of 16.7%, and CRISPR/Cas9-assisted ribDHBA promoter replacement via co-delivery of a gRNA plasmid and a linear donor, achieving an efficiency of 11.1%. Together, these results identify endogenous restriction systems as primary barriers to genetic manipulation in H. bluephagenesis . Stepwise restriction release markedly improves plasmid transformation and enables linear DNA-mediated genome editing, providing an improved genetic platform for the iterative engineering of this industrial halophile. More broadly, this study suggests a practical strategy for overcoming the genetic inaccessibility of other non-model microorganisms and accelerating iterative strain engineering.",
+      "abstract": "Halomonas bluephagenesis has emerged as a promising chassis for industrial biotechnology distinguished by its halophilic robustness and capacity for open and continuous fermentation. However, its poor transformability has substantially limited rapid, iterative, and automatable strain engineering. Here, we develop a \"restriction release\" strategy that increases transformation efficiency from approximately 102 to 107 cfu/μg DNA, rivaling the efficiency of standard laboratory Escherichia coli. A spontaneous IS30 insertion disrupting the type II restriction endonuclease gene notI increased plasmid transformation efficiency by about 2000-fold. Targeted deletion of notI reproduced this phenotype, confirming its role as a major barrier. Further deletion of the DNA phosphorothioation restriction locus dptFGH yielded an additional 10 to 37-fold improvement, generating the highly transformable ΔEPSΔFlgΔNotIΔPTRes chassis. Notably, the enhanced chassis further facilitated two linear-DNA-based editing strategies: direct RecET-mediated pyrF deletion using a linear donor coupled with phenotypic selection, achieving a recombination efficiency of 16.7%, and CRISPR/Cas9-assisted ribDHBA promoter replacement via co-delivery of a gRNA plasmid and a linear donor, achieving an efficiency of 11.1%. Together, these results identify endogenous restriction systems as primary barriers to genetic manipulation in H. bluephagenesis. Stepwise restriction release markedly improves plasmid transformation and enables linear DNA-mediated genome editing, providing an improved genetic platform for the iterative engineering of this industrial halophile. More broadly, this study suggests a practical strategy for overcoming the genetic inaccessibility of other non-model microorganisms and accelerating iterative strain engineering.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.009",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.009",
@@ -3829,7 +4246,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-03",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.006",
-      "abstract": "Long-chain hydrocarbons are bulky chemicals traditionally produced via petroleum refining. Microbial production of these hydrocarbons from renewable resources has attracted much attention, but is limited by precursor accessibility and catalysis efficiency. Here, we combined genetic engineering and photobioprocess optimization for blue-light-driven hydrocarbon production by the oleaginous yeast Rhodotorula toruloides . Cytosolic expression of the Chlorella variabilis fatty acid photodecarboxylase ( Cv FAP) in R . toruloides conferred cells producing 15.0 mg/L hydrocarbons, while targeting Cv FAP to lipid droplets (LDs) via fusion with the LD-associated protein Ldp1 enhanced titer by more than 3-fold. Systematic optimization of blue-light fermentation further doubled hydrocarbon titers. Metabolic rewiring of the pathways related to fatty acid activation, lipid turnover, and carotenoid biosynthesis showed that CRT1 deletion had the most pronounced effect, increasing hydrocarbon titer by 2.5-fold. Additional improvements were achieved by reinforcing free fatty acid supply and increasing CvFAP copy number. The final strain R. toruloides NF72D produced 557.7 mg/L hydrocarbons in flask culture, over 37-fold higher than that by the initial cytosolic expression strain. Collectively, this study demonstrates the importance of proper localization of key enzymes for improved biosynthesis of fatty acid-derived metabolites and a great potential for light-driven production of renewable hydrocarbons by oleaginous yeasts.",
+      "abstract": "Long-chain hydrocarbons are bulky chemicals traditionally produced via petroleum refining. Microbial production of these hydrocarbons from renewable resources has attracted much attention, but is limited by precursor accessibility and catalysis efficiency. Here, we combined genetic engineering and photobioprocess optimization for blue-light-driven hydrocarbon production by the oleaginous yeast Rhodotorula toruloides. Cytosolic expression of the Chlorella variabilis fatty acid photodecarboxylase (CvFAP) in R. toruloides conferred cells producing 15.0 mg/L hydrocarbons, while targeting CvFAP to lipid droplets (LDs) via fusion with the LD-associated protein Ldp1 enhanced titer by more than 3-fold. Systematic optimization of blue-light fermentation further doubled hydrocarbon titers. Metabolic rewiring of the pathways related to fatty acid activation, lipid turnover, and carotenoid biosynthesis showed that CRT1 deletion had the most pronounced effect, increasing hydrocarbon titer by 2.5-fold. Additional improvements were achieved by reinforcing free fatty acid supply and increasing CvFAP copy number. The final strain R. toruloides NF72D produced 557.7 mg/L hydrocarbons in flask culture, over 37-fold higher than that by the initial cytosolic expression strain. Collectively, this study demonstrates the importance of proper localization of key enzymes for improved biosynthesis of fatty acid-derived metabolites and a great potential for light-driven production of renewable hydrocarbons by oleaginous yeasts.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.006",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.006",
@@ -4191,7 +4608,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-02",
       "doi": "https://doi.org/10.1016/j.synbio.2026.10.007",
-      "abstract": "for efficient TAA biosynthesis. Heterologous AexA enabled extracellular aconitate export. However, overexpressing aconitases from various sources, targeted to the cytoplasm or mitochondria, failed to increase titers. Although mitochondria proved the optimal site for cis-aconitate accumulation, the bottleneck likely persisted due to thermodynamic constraints. To overcome this, we designed a push-pull strategy: a pull module using mitochondrial MttA to export cis-aconitate to the cytosol, where TbrA isomerizes it to TAA, coupled with a push module enhancing cytosolic acetyl-CoA via the phosphoketolase pathway. Multicopy tbrA expression was critical. The final strain produced 34.30 g/L total aconitate (>90% TAA) in a 5-L bioreactor within 6 days. This work highlights a compartmentalized push-pull strategy exploiting mitochondrial-cytosolic organization to convert a citrate chassis into a high-yield TAA cell factory.",
+      "abstract": "Trans-aconitate (TAA) is a valuable bio-based chemical for nematicides and polymer synthesis. We repurposed the industrial citrate producer Aspergillus niger for efficient TAA biosynthesis. Heterologous AexA enabled extracellular aconitate export. However, overexpressing aconitases from various sources, targeted to the cytoplasm or mitochondria, failed to increase titers. Although mitochondria proved the optimal site for cis-aconitate accumulation, the bottleneck likely persisted due to thermodynamic constraints. To overcome this, we designed a push-pull strategy: a pull module using mitochondrial MttA to export cis-aconitate to the cytosol, where TbrA isomerizes it to TAA, coupled with a push module enhancing cytosolic acetyl-CoA via the phosphoketolase pathway. Multicopy tbrA expression was critical. The final strain produced 34.30 g/L total aconitate (>90% TAA) in a 5-L bioreactor within 6 days. This work highlights a compartmentalized push-pull strategy exploiting mitochondrial-cytosolic organization to convert a citrate chassis into a high-yield TAA cell factory.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.10.007",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.007",
@@ -4324,24 +4741,63 @@
       }
     },
     {
-      "title": "Metabolic engineering of Escherichia coli for the de novo production of 1,6-hexamethylenediamine from glucose",
+      "title": "RECODE-guided chromosomal engineering redirects triterpenoid biosynthesis and enhances multi-stress tolerance in yeast",
       "authors": [
-        "Nan Qin",
-        "Rongsheng Gao",
-        "Yilei Han",
-        "Rui Cao",
-        "Youmeng Liu",
-        "Kunyu Liu",
-        "Zhen Chen"
+        "Shuai Wang",
+        "Yaozhu Jiang",
+        "Dong Meng",
+        "Xuemei Na",
+        "Meilin Feng",
+        "Jiaqi Li",
+        "Ying Wang",
+        "Chun Li"
       ],
       "journal": "Metabolic Engineering",
       "date": "2026-11-01",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102594",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102596",
       "abstract": "",
       "oa_url": null,
       "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102594",
-      "openalex_id": "https://openalex.org/W7238833972",
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102596",
+      "openalex_id": "https://openalex.org/W7239349101",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Proteomics-guided identification of mntA as a target for improving growth under diverse monoterpene stresses in Pseudomonas putida KT2440",
+      "authors": [
+        "Xueni Fu",
+        "Siqing Fan",
+        "Hao Ren",
+        "Xiangyu Kong",
+        "Hongyu Chen",
+        "Zongxin Tao",
+        "Xinjie Yu",
+        "Lidan Ye",
+        "Zhenmei Lu"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102597",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102597",
+      "openalex_id": "https://openalex.org/W7239429049",
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
@@ -5452,7 +5908,7 @@
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1002/biot.70339",
       "abstract": "Filamentous fungi are core functional microorganisms in industrial fermentation, environmental remediation, and synthetic biology, and their mycelial morphology is a critical determinant of metabolic efficiency, product biosynthesis capacity, and environmental application performance. Because the optimal morphology is strain-, product-, and condition-dependent, these strategies are evaluated in relation to hyphal growth, aggregation, and process performance rather than a single ideal morphology. This review summarizes the structural features and growth characteristics of fungal hyphae and the major strategies for morphology regulation, including physical, nutritional, environmental, chemical, genetic, and artificial intelligence (AI) assisted approaches. Mycelial pellet formation is discussed from the perspectives of coagulative and non-coagulative pelletization, surface charge, hydrophobic interactions, spore-wall components, and multilayered pellet architecture. Recent advances in fungal pellet applications are reviewed, covering organic acid, enzyme, medicine, and pigment production, removal of heavy metals, dyes, antibiotics, and organic pollutants, and immobilization of functional microorganisms or algae. Current challenges include scalable precision control of fungal morphology, clarification of regulatory mechanisms through multi-omics tools, integration of real-time monitoring with process regulation, and design of function-oriented pellets. This review provides comprehensive research framework for advancing filamentous fungal morphology engineering and broadening the practical applications of mycelial pellets.",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1002/biot.70339",
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70339",
       "openalex_id": "https://openalex.org/W7238802078",
@@ -5527,8 +5983,8 @@
       "journal": "Biotechnology Journal",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1002/biot.70340",
-      "abstract": "Escherichia coli O157:H7 is an important foodborne pathogen, and its rapid onsite detection remains challenged by complex operational procedures and limited automation. In this study, targeting the rfbE gene, we developed a centrifugal microfluidic platform integrating sample processing, magnetic bead‐assisted nucleic acid handling, automated liquid dispensing, recombinase polymerase amplification (RPA), and real‐time fluorescence detection, enabling integrated automated nucleic acid processing, isothermal amplification, and real‐time fluorescence analysis. After optimization of the primer–probe combination and reaction conditions, the optimal assay conditions were determined to be 40°C with a 25 µL reaction volume. Under these conditions, the platform achieved a limit of detection of 5.08 × 10 2 copies/µL for the rfbE standard plasmid, corresponding to 508 copies per reaction, with no cross‐amplification of non‐target genes. The coefficient of variation for repeated measurements ranged from 2.93% to 4.03%, and the RPA amplification and real‐time fluorescence detection were completed within 20 min. Evaluation using 93 environmental water samples showed complete agreement with quantitative real‐time PCR (qPCR), with both methods identifying 21 positive and 72 negative samples. This platform provides an efficient approach for the rapid screening and point‐of‐need detection of E. coli O157 in aquatic environments.",
-      "oa_url": null,
+      "abstract": "Escherichia coli O157:H7 is an important foodborne pathogen, and its rapid onsite detection remains challenged by complex operational procedures and limited automation. In this study, targeting the rfbE gene, we developed a centrifugal microfluidic platform integrating sample processing, magnetic bead-assisted nucleic acid handling, automated liquid dispensing, recombinase polymerase amplification (RPA), and real-time fluorescence detection, enabling integrated automated nucleic acid processing, isothermal amplification, and real-time fluorescence analysis. After optimization of the primer-probe combination and reaction conditions, the optimal assay conditions were determined to be 40°C with a 25 µL reaction volume. Under these conditions, the platform achieved a limit of detection of 5.08 × 102 copies/µL for the rfbE standard plasmid, corresponding to 508 copies per reaction, with no cross-amplification of non-target genes. The coefficient of variation for repeated measurements ranged from 2.93% to 4.03%, and the RPA amplification and real-time fluorescence detection were completed within 20 min. Evaluation using 93 environmental water samples showed complete agreement with quantitative real-time PCR (qPCR), with both methods identifying 21 positive and 72 negative samples. This platform provides an efficient approach for the rapid screening and point-of-need detection of E. coli O157 in aquatic environments.",
+      "oa_url": "https://doi.org/10.1002/biot.70340",
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70340",
       "openalex_id": "https://openalex.org/W7238846495",
@@ -5566,7 +6022,7 @@
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1002/biot.70342",
       "abstract": "Oral ulcers are common inflammatory lesions of the oral mucosa that cause significant pain and impair daily functions. Conventional therapies are often limited by poor local retention, rapid salivary clearance, and low bioavailability. Hydrogels have emerged as promising therapeutic platforms owing to their potential for wet-tissue adhesion, sustained drug release, and stimuli-responsive behavior. This review systematically summarizes recent advances in hydrogel-based strategies for oral ulcer treatment, focusing on four major categories of materials: polysaccharides, polyphenols, proteins, and synthetic polymers. Their structural characteristics, crosslinking mechanisms, and functional properties are discussed, with particular emphasis on strategies such as nanoparticle incorporation, exosome loading, and Janus asymmetric architectures to achieve antibacterial, antioxidant, anti-inflammatory, and tissue-regenerative effects. Furthermore, quantitative comparisons of representative hydrogel systems are presented to evaluate their functional performance. Emerging research directions, including electrospun films, conductive hydrogels, and small-molecule self-assembly, are also highlighted. This review aims to provide a comprehensive reference for oral soft tissue repair and the development of advanced biomaterials.",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1002/biot.70342",
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70342",
       "openalex_id": "https://openalex.org/W7238857222",
@@ -6237,7 +6693,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70468",
-      "abstract": "Extremophilic red microalgae are promising platforms for sustainable biotechnology, combining robust growth under selective thermoacidophilic conditions with production of thermostable phycobiliproteins and carbon‐rich biomass. However, reactor‐dependent effects on growth, product formation, and biomass composition remain insufficiently resolved. Here, we systematically evaluated the extremophilic red microalga Cyanidioschyzon merolae across cultivation scales and reactor formats and benchmarked its performance against the well‐established Galdieria javensis and Limnospira platensis . In small‐scale multi‐cultivator photobioreactors and microfluidic growth chambers, C. merolae showed superior growth, reaching a maximum growth rate of 0.034 ± 0.001 h −1 and 8.3 ± 0.3 g L −1 cell dry weight. Microfluidic cultivation enabled growth analysis at single‐cell resolution and matched growth rates obtained in photobioreactors. To identify scalable production strategies, C. merolae was further cultivated in a flat‐panel photobioreactor (FPR) and a custom‐designed internally illuminated photobioreactor (IIPBR). The custom‐designed photobioreactor delivered the highest biomass concentration and productivity, yielding 11.5 ± 0.6 g L −1 cell dry weight and 1.07 ± 0.06 g L −1 d −1 , and comparable yields with regard to R‐phycocyanin and R‐allophycocyanin (R‐APC). Biomass analysis revealed substantial carbon and nitrogen contents, starch accumulation up to > 20% of cell dry weight, and fatty acids dominated by palmitic, linoleic, and oleic acids. Despite its reduced cell wall fraction, C. merolae contained structurally diverse, cultivation‐dependent polysaccharides. These results establish C. merolae as a versatile chassis for thermostable pigment production and renewable feedstock generation, highlighting photobioreactor design as a key determinant of productivity and biomass quality.",
+      "abstract": "Extremophilic red microalgae are promising platforms for sustainable biotechnology, combining robust growth under selective thermoacidophilic conditions with production of thermostable phycobiliproteins and carbon-rich biomass. However, reactor-dependent effects on growth, product formation, and biomass composition remain insufficiently resolved. Here, we systematically evaluated the extremophilic red microalga Cyanidioschyzon merolae across cultivation scales and reactor formats and benchmarked its performance against the well-established Galdieria javensis and Limnospira platensis. In small-scale multi-cultivator photobioreactors and microfluidic growth chambers, C. merolae showed superior growth, reaching a maximum growth rate of 0.034 ± 0.001 h-1 and 8.3 ± 0.3 g L-1 cell dry weight. Microfluidic cultivation enabled growth analysis at single-cell resolution and matched growth rates obtained in photobioreactors. To identify scalable production strategies, C. merolae was further cultivated in a flat-panel photobioreactor (FPR) and a custom-designed internally illuminated photobioreactor (IIPBR). The custom-designed photobioreactor delivered the highest biomass concentration and productivity, yielding 11.5 ± 0.6 g L-1 cell dry weight and 1.07 ± 0.06 g L-1 d-1, and comparable yields with regard to R-phycocyanin and R-allophycocyanin (R-APC). Biomass analysis revealed substantial carbon and nitrogen contents, starch accumulation up to > 20% of cell dry weight, and fatty acids dominated by palmitic, linoleic, and oleic acids. Despite its reduced cell wall fraction, C. merolae contained structurally diverse, cultivation-dependent polysaccharides. These results establish C. merolae as a versatile chassis for thermostable pigment production and renewable feedstock generation, highlighting photobioreactor design as a key determinant of productivity and biomass quality.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70468",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1111/1751-7915.70468",
@@ -6278,7 +6734,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70446",
-      "abstract": "Photofermentative hydrogen (H 2 ) production by purple non‐sulphur bacteria (PNSB) is a promising route for sustainable energy generation, although large‐scale application remains limited by substrate costs and process stability. Here, we demonstrate sustained H 2 production using an H 2 ‐overproducing Rhodobacter capsulatus Δ hupAB mutant cultivated on process water (PW) derived from the hydrothermal carbonization of food waste. Batch assays showed that buffered PW supports phototrophic growth, soluble chemical oxygen demand (COD) removal, and H 2 production without requiring defined carbon sources. Based on these results, continuous photofermentation was operated at a hydraulic retention time of 3.5 days using diluted PW supplemented only with phosphate buffer, operating for more than 600 h, with sustained COD removal and H 2 production. Average H 2 yields reached 178 mL H 2 g −1 COD during the stable operational period (100–350 h), comparing favourably with literature values. Carbon partitioning analyses revealed lower inorganic carbon formation under PW feeding, consistent with a redistribution of reducing equivalents towards nitrogenase activity. This behaviour was associated with lower biomass yields and enhanced H 2 production. Minimal CO 2 formation resulted in an almost pure H 2 stream. These results demonstrate the feasibility of continuous photofermentative valorization of PW for coupling waste valorization with high‐purity biohydrogen production.",
+      "abstract": "Photofermentative hydrogen (H2) production by purple non-sulphur bacteria (PNSB) is a promising route for sustainable energy generation, although large-scale application remains limited by substrate costs and process stability. Here, we demonstrate sustained H2 production using an H2-overproducing Rhodobacter capsulatus ΔhupAB mutant cultivated on process water (PW) derived from the hydrothermal carbonization of food waste. Batch assays showed that buffered PW supports phototrophic growth, soluble chemical oxygen demand (COD) removal, and H2 production without requiring defined carbon sources. Based on these results, continuous photofermentation was operated at a hydraulic retention time of 3.5 days using diluted PW supplemented only with phosphate buffer, operating for more than 600 h, with sustained COD removal and H2 production. Average H2 yields reached 178 mL H2 g-1 COD during the stable operational period (100-350 h), comparing favourably with literature values. Carbon partitioning analyses revealed lower inorganic carbon formation under PW feeding, consistent with a redistribution of reducing equivalents towards nitrogenase activity. This behaviour was associated with lower biomass yields and enhanced H2 production. Minimal CO2 formation resulted in an almost pure H2 stream. These results demonstrate the feasibility of continuous photofermentative valorization of PW for coupling waste valorization with high-purity biohydrogen production.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70446",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1111/1751-7915.70446",
@@ -6316,7 +6772,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70452",
-      "abstract": "The sustainable production of chemicals is critical to reducing greenhouse gas emissions and environmental pollution. Gaseous feedstocks from industrial waste streams and waste gasification, including CO, CO 2 and H 2 , represent abundant and underutilized resources for biotechnology. Syngas fermentation has been predominantly studied under anaerobic conditions, whereas aerobic processes may offer advantages for the biosynthesis of energy‐intensive products. One promising organism is the aerobic carboxydotroph Hydrogenophaga pseudoflava DSM 1084, whose chemolithoautotrophic metabolism remains poorly understood. To address this, we performed proteome analysis under different growth conditions and characterized deletion mutants of key enzymes involved in CO and H 2 oxidation. Deletion mutants showed that only CO dehydrogenase I and the membrane‐bound hydrogenase are essential for CO and H 2 oxidation, respectively. The role of the putative second CO dehydrogenase remains to be elucidated, and the soluble hydrogenase may contribute to redox balancing under microaerobic or anaerobic conditions. In addition, the H 2 ‐sensing regulatory system appears to be nonfunctional, and the transhydrogenase PntAB supports redox homeostasis during chemolithoautotrophic growth. Electrons from CO or H 2 are transferred via the reduced quinone pool to NADH through proton‐motive force‐driven reverse electron transfer. Nevertheless, growth on CO remains slower than on CO 2 /H 2 . In contrast to CO 2 /H 2 , an unphysiologically high CO concentration (80%) led to a major proteome rearrangement, with 1879 of 3640 reliably quantified proteins showing altered abundance compared to fructose‐grown cells, including a pronounced stress response. Under such conditions, cells are likely to invest additional energy to maintain redox balance. Together with the less energy‐conserving autotrophic branch of the respiratory chain and cytoplasmic CO oxidation, this results in inefficient CO conversion and reduced growth.",
+      "abstract": "The sustainable production of chemicals is critical to reducing greenhouse gas emissions and environmental pollution. Gaseous feedstocks from industrial waste streams and waste gasification, including CO, CO2 and H2, represent abundant and underutilized resources for biotechnology. Syngas fermentation has been predominantly studied under anaerobic conditions, whereas aerobic processes may offer advantages for the biosynthesis of energy-intensive products. One promising organism is the aerobic carboxydotroph Hydrogenophaga pseudoflava DSM 1084, whose chemolithoautotrophic metabolism remains poorly understood. To address this, we performed proteome analysis under different growth conditions and characterized deletion mutants of key enzymes involved in CO and H2 oxidation. Deletion mutants showed that only CO dehydrogenase I and the membrane-bound hydrogenase are essential for CO and H2 oxidation, respectively. The role of the putative second CO dehydrogenase remains to be elucidated, and the soluble hydrogenase may contribute to redox balancing under microaerobic or anaerobic conditions. In addition, the H2-sensing regulatory system appears to be nonfunctional, and the transhydrogenase PntAB supports redox homeostasis during chemolithoautotrophic growth. Electrons from CO or H2 are transferred via the reduced quinone pool to NADH through proton-motive force-driven reverse electron transfer. Nevertheless, growth on CO remains slower than on CO2/H2. In contrast to CO2/H2, an unphysiologically high CO concentration (80%) led to a major proteome rearrangement, with 1879 of 3640 reliably quantified proteins showing altered abundance compared to fructose-grown cells, including a pronounced stress response. Under such conditions, cells are likely to invest additional energy to maintain redox balance. Together with the less energy-conserving autotrophic branch of the respiratory chain and cytoplasmic CO oxidation, this results in inefficient CO conversion and reduced growth.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70452",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1111/1751-7915.70452",
@@ -6346,7 +6802,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70462",
-      "abstract": "In this editorial, I summarize recent progress on phage‐encoded anti‐defence against bacterial anti‐phage systems (APS). Computational approaches based on structural predictions of co‐folding bacterial and phage proteins identified many new PAD sponge proteins. New anti‐CRISPR‐Cas systems were characterized that destroy cas12a mRNA, inactivate Cas12a by acetylation, engage the seed region of the crRNA, or prevent Cas3 from cleaving DNA. The phage defence protein Gad1 forms an octamer web that wraps around the complex of the Gabija APS. Tad1 and 2 are phage sponge proteins that sequester signalling nucleotides of the Thoeris APS. Tad3 to 7 interact directly with the ThsB sensor and Tad8 with the ThsA effector of the Thoeris APS. Phage sponge proteins were also described inactivating the CBASS and Pycsar APS. Still other phages use phosphodiesterases that cleave cyclic nucleotide signals to inactivate APS. Many bacterial APS effectors are NADase, destroying the essential metabolite NAD + . Phages evolved enzymes that resynthesize NAD + from its cleavage products or proteins directly inactivating the NADase. Many phages degrade the bacterial genome which creates signals activating the Metis or the Kongming APS. Phages counteracted these APS by suppressing pathways leading to the creation of particular mononucleotides degradation products detected by these APS. Several APS cleave specific tRNA, phages responded by mutating cleavage sites in tRNA (anti‐PARIS) or increasing tRNA expression to compensate for their destruction (anti‐Septu). Phages counteract toxin‐antitoxin APS by evolving their own antitoxin or by blocking the toxin protein. Researchers described cases where phages escaped detection by mutating phage proteins detected by bacterial sensors. Against the stringent response phages responded by destroying alarmones or inactivating enzymes producing these stress signals. The arms race between bacteria and phages can involve complicated layers of defence and anti‐defences and both bacteria and phages encode multiple defence systems.",
+      "abstract": "In this editorial, I summarize recent progress on phage-encoded anti-defence against bacterial anti-phage systems (APS). Computational approaches based on structural predictions of co-folding bacterial and phage proteins identified many new PAD sponge proteins. New anti-CRISPR-Cas systems were characterized that destroy cas12a mRNA, inactivate Cas12a by acetylation, engage the seed region of the crRNA, or prevent Cas3 from cleaving DNA. The phage defence protein Gad1 forms an octamer web that wraps around the complex of the Gabija APS. Tad1 and 2 are phage sponge proteins that sequester signalling nucleotides of the Thoeris APS. Tad3 to 7 interact directly with the ThsB sensor and Tad8 with the ThsA effector of the Thoeris APS. Phage sponge proteins were also described inactivating the CBASS and Pycsar APS. Still other phages use phosphodiesterases that cleave cyclic nucleotide signals to inactivate APS. Many bacterial APS effectors are NADase, destroying the essential metabolite NAD+. Phages evolved enzymes that resynthesize NAD+ from its cleavage products or proteins directly inactivating the NADase. Many phages degrade the bacterial genome which creates signals activating the Metis or the Kongming APS. Phages counteracted these APS by suppressing pathways leading to the creation of particular mononucleotides degradation products detected by these APS. Several APS cleave specific tRNA, phages responded by mutating cleavage sites in tRNA (anti-PARIS) or increasing tRNA expression to compensate for their destruction (anti-Septu). Phages counteract toxin-antitoxin APS by evolving their own antitoxin or by blocking the toxin protein. Researchers described cases where phages escaped detection by mutating phage proteins detected by bacterial sensors. Against the stringent response phages responded by destroying alarmones or inactivating enzymes producing these stress signals. The arms race between bacteria and phages can involve complicated layers of defence and anti-defences and both bacteria and phages encode multiple defence systems.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70462",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1111/1751-7915.70462",
@@ -6587,7 +7043,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70461",
-      "abstract": "Biofilm formation and phenotypic drug tolerance contribute to the persistence and treatment challenges associated with Mycobacterium tuberculosis ( M. tb ). Although M. tb lacks canonical quorum‐sensing systems, it exhibits coordinated metabolic and cell‐envelope adaptations during biofilm development, suggesting the existence of alternative mechanisms linking cellular metabolism to multicellular behaviour. Here, using a combination of functional genomics, metabolic perturbation and systems‐level analyses, we identify riboflavin metabolism as a regulatory axis influencing biofilm development and antimicrobial susceptibility in M. tb . CRISPRi‐mediated knockdown and targeted overexpression of riboflavin biosynthetic genes markedly altered biofilm architecture, cell morphology, envelope ultrastructure, membrane permeability and lipid composition, with ribA2 and ribF emerging as potential metabolic vulnerabilities. Exogenous riboflavin enhanced biofilm formation, whereas the riboflavin antimetabolite roseoflavin suppressed this phenotype. Notably, cell‐free supernatants from late‐stage cultures, accumulated higher levels of riboflavin and restored biofilm formation in a riboflavin‐biosynthesis‐deficient strain, supporting a diffusible regulatory function beyond the established metabolic roles of riboflavin‐derived FMN and FAD. Integrated transcriptomic and lipidomic analyses revealed coordinated reprogramming of biofilm‐associated regulatory pathways, cell‐envelope lipid metabolism and the F 420 biosynthetic network, accompanied by increased susceptibility to anti‐tuberculosis drugs. Molecular docking further identified potential interactions of riboflavin with regulatory proteins associated with biofilm and stress‐response pathways. Together, these findings establish riboflavin metabolism as a previously underappreciated regulatory layer connecting microbial metabolism, biofilm development, cell‐envelope homeostasis and drug tolerance. This metabolic axis provides a potential framework for developing microbial biotechnology‐based strategies to interfere with biofilm‐associated persistence and improve the efficacy of anti‐tuberculosis therapeutics.",
+      "abstract": "Biofilm formation and phenotypic drug tolerance contribute to the persistence and treatment challenges associated with Mycobacterium tuberculosis (M. tb). Although M. tb lacks canonical quorum-sensing systems, it exhibits coordinated metabolic and cell-envelope adaptations during biofilm development, suggesting the existence of alternative mechanisms linking cellular metabolism to multicellular behaviour. Here, using a combination of functional genomics, metabolic perturbation and systems-level analyses, we identify riboflavin metabolism as a regulatory axis influencing biofilm development and antimicrobial susceptibility in M. tb. CRISPRi-mediated knockdown and targeted overexpression of riboflavin biosynthetic genes markedly altered biofilm architecture, cell morphology, envelope ultrastructure, membrane permeability and lipid composition, with ribA2 and ribF emerging as potential metabolic vulnerabilities. Exogenous riboflavin enhanced biofilm formation, whereas the riboflavin antimetabolite roseoflavin suppressed this phenotype. Notably, cell-free supernatants from late-stage cultures, accumulated higher levels of riboflavin and restored biofilm formation in a riboflavin-biosynthesis-deficient strain, supporting a diffusible regulatory function beyond the established metabolic roles of riboflavin-derived FMN and FAD. Integrated transcriptomic and lipidomic analyses revealed coordinated reprogramming of biofilm-associated regulatory pathways, cell-envelope lipid metabolism and the F420 biosynthetic network, accompanied by increased susceptibility to anti-tuberculosis drugs. Molecular docking further identified potential interactions of riboflavin with regulatory proteins associated with biofilm and stress-response pathways. Together, these findings establish riboflavin metabolism as a previously underappreciated regulatory layer connecting microbial metabolism, biofilm development, cell-envelope homeostasis and drug tolerance. This metabolic axis provides a potential framework for developing microbial biotechnology-based strategies to interfere with biofilm-associated persistence and improve the efficacy of anti-tuberculosis therapeutics.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70461",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1111/1751-7915.70461",
@@ -6697,7 +7153,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70488",
-      "abstract": "Cytochrome P450 enzymes of the CYP124 family, as exemplified by the CYP124A enzymes from mycobacterial species, catalyse the oxidation of methyl‐branched lipids and steroids. Their function in other actinobacteria remains largely unexplored. We report the isolation and characterisation of a new CYP124 enzyme, CYP124B23, from the thermophilic bacterium Thermomonospora catenispora . The absorbance maximum of the Soret band in the as‐purified enzyme was 392 nm, indicative of a ferric high‐spin state. Site‐directed mutagenesis of the conserved I‐helix glutamic acid‐threonine (ET) pair to glutamine‐glutamic acid (QE) conferred peroxygenase activity on the enzyme. Substrate‐binding assays with the mutant enzyme revealed that fatty acids and farnesol bound with the latter having high affinity (K d = 1.4 ± 0.1 μM). The enzyme catalysed terminal (ω) and ω‐1 hydroxylation of saturated and methyl‐branched fatty acids including phytanic acid. The oxidation of farnesol was selective for the terminal methyl group, generating 12‐hydroxyfarnesol and an aldehyde further oxidation product, with total turnover numbers in excess of 2,000. The enzyme retained catalytic activity following incubation at 60°C for 30 min, highlighting its thermostability. We demonstrate that CYP124B23 is a resilient biocatalyst for the regioselective terminal hydroxylation of farnesol, with considerable promise for application in synthetic reactions.",
+      "abstract": "Cytochrome P450 enzymes of the CYP124 family, as exemplified by the CYP124A enzymes from mycobacterial species, catalyse the oxidation of methyl-branched lipids and steroids. Their function in other actinobacteria remains largely unexplored. We report the isolation and characterisation of a new CYP124 enzyme, CYP124B23, from the thermophilic bacterium Thermomonospora catenispora. The absorbance maximum of the Soret band in the as-purified enzyme was 392 nm, indicative of a ferric high-spin state. Site-directed mutagenesis of the conserved I-helix glutamic acid-threonine (ET) pair to glutamine-glutamic acid (QE) conferred peroxygenase activity on the enzyme. Substrate-binding assays with the mutant enzyme revealed that fatty acids and farnesol bound with the latter having high affinity (Kd = 1.4 ± 0.1 μM). The enzyme catalysed terminal (ω) and ω-1 hydroxylation of saturated and methyl-branched fatty acids including phytanic acid. The oxidation of farnesol was selective for the terminal methyl group, generating 12-hydroxyfarnesol and an aldehyde further oxidation product, with total turnover numbers in excess of 2,000. The enzyme retained catalytic activity following incubation at 60°C for 30 min, highlighting its thermostability. We demonstrate that CYP124B23 is a resilient biocatalyst for the regioselective terminal hydroxylation of farnesol, with considerable promise for application in synthetic reactions.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70488",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1111/1751-7915.70488",
@@ -6731,7 +7187,7 @@
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
       "doi": "https://doi.org/10.1111/1751-7915.70489",
-      "abstract": ") nanoparticles, termed magnetosomes. Their highly controlled formation requires the coordinated regulation of cellular physiology, magnetosome biogenesis, and mineral chemistry. Although magnetite formation is thermodynamically favoured under alkaline conditions, magnetosome production in M. gryphiswaldense is commonly performed at near-neutral culture pH. This raises the question of how extracellular pH affects the balance between biomass formation and magnetite nanoparticle biosynthesis. Here, we cultivated MSR-1 in controlled bioreactor systems across a defined range of extracellular pH values and quantified growth, substrate uptake, and magnetosome formation. While optimal biomass formation occurred close to neutral pH, slightly alkaline growth conditions at pH 7.5 increased the number of magnetite crystals per cell. Western immunoblot analyses further revealed pH-dependent changes in the abundance of several magnetosome-associated proteins, whereas fluorescence microscopy showed no corresponding increase in magnetosome chain length at pH 7.5. These findings indicate that slightly alkaline growth conditions primarily enhance magnetite nucleation rather than increasing the number of magnetosome vesicles. Our results reveal a clear trade-off between biomass production and magnetosome biomineralization and show that extracellular pH influences magnetosome formation at both physicochemical and biological levels. From a biotechnological perspective, this highlights extracellular pH as a critical process parameter for optimizing magnetosome yield and tailoring bacterial magnetic nanoparticle production in controlled cultivation systems.",
+      "abstract": "The magnetotactic bacterium Magnetospirillum gryphiswaldense MSR-1 is a promising microbial platform for the biosynthesis of membrane-enclosed magnetite (Fe3O4) nanoparticles, termed magnetosomes. Their highly controlled formation requires the coordinated regulation of cellular physiology, magnetosome biogenesis, and mineral chemistry. Although magnetite formation is thermodynamically favoured under alkaline conditions, magnetosome production in M. gryphiswaldense is commonly performed at near-neutral culture pH. This raises the question of how extracellular pH affects the balance between biomass formation and magnetite nanoparticle biosynthesis. Here, we cultivated MSR-1 in controlled bioreactor systems across a defined range of extracellular pH values and quantified growth, substrate uptake, and magnetosome formation. While optimal biomass formation occurred close to neutral pH, slightly alkaline growth conditions at pH 7.5 increased the number of magnetite crystals per cell. Western immunoblot analyses further revealed pH-dependent changes in the abundance of several magnetosome-associated proteins, whereas fluorescence microscopy showed no corresponding increase in magnetosome chain length at pH 7.5. These findings indicate that slightly alkaline growth conditions primarily enhance magnetite nucleation rather than increasing the number of magnetosome vesicles. Our results reveal a clear trade-off between biomass production and magnetosome biomineralization and show that extracellular pH influences magnetosome formation at both physicochemical and biological levels. From a biotechnological perspective, this highlights extracellular pH as a critical process parameter for optimizing magnetosome yield and tailoring bacterial magnetic nanoparticle production in controlled cultivation systems.",
       "oa_url": "https://doi.org/10.1111/1751-7915.70489",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1111/1751-7915.70489",
@@ -6862,7 +7318,7 @@
       }
     },
     {
-      "title": "Targeting Quorum Sensing With SD8 : An Anti‐Virulence Strategy That Attenuates Pseudomonas aeruginosa Pathogenesis and Potentiates Antibiotics",
+      "title": "Targeting Quorum Sensing With SD8: An Anti‐Virulence Strategy That Attenuates Pseudomonas aeruginosa Pathogenesis and Potentiates Antibiotics",
       "authors": [
         "Wei Liu",
         "Dalin Sun",
@@ -7031,7 +7487,7 @@
       "journal": "Nature Chemical Biology",
       "date": "2026-10-30",
       "doi": "https://doi.org/10.1038/s41589-026-02359-y",
-      "abstract": "Heterotrimeric G proteins, activated by G-protein-coupled receptors (GPCRs), are central mediators of cellular signaling. Activation requires GDP release from the Gα subunit, a step attributed largely to the C-terminal α5 helix, the primary GPCR-interacting region. Contributions from other Gα regions have remained unclear. Here we show that the N-terminal helix (αN) of Gα s promotes GDP release through a rotational conformational change. Diffracted X-ray tracking revealed that engagement with an active GPCR increases αN conformational displacement. Biochemical assays and molecular dynamics simulations showed that counterclockwise rotation of αN, viewed from the extracellular side, facilitates GDP release, whereas clockwise rotation does not. Mechanistically, this αN-mediated pathway acts synergistically with α5 conformational changes and propagates through the β-sheet network within the Ras homology domain to the P-loop and the αG helix. These findings identify an αN-driven activation pathway and extend the mechanistic framework for GPCR-triggered G protein activation.",
+      "abstract": "Heterotrimeric G proteins, activated by G-protein-coupled receptors (GPCRs), are central mediators of cellular signaling. Activation requires GDP release from the Gα subunit, a step attributed largely to the C-terminal α5 helix, the primary GPCR-interacting region. Contributions from other Gα regions have remained unclear. Here we show that the N-terminal helix (αN) of Gαs promotes GDP release through a rotational conformational change. Diffracted X-ray tracking revealed that engagement with an active GPCR increases αN conformational displacement. Biochemical assays and molecular dynamics simulations showed that counterclockwise rotation of αN, viewed from the extracellular side, facilitates GDP release, whereas clockwise rotation does not. Mechanistically, this αN-mediated pathway acts synergistically with α5 conformational changes and propagates through the β-sheet network within the Ras homology domain to the P-loop and the αG helix. These findings identify an αN-driven activation pathway and extend the mechanistic framework for GPCR-triggered G protein activation.",
       "oa_url": "https://doi.org/10.1038/s41589-026-02359-y",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41589-026-02359-y",
@@ -7107,7 +7563,7 @@
       "journal": "Biotechnology Journal",
       "date": "2026-10-30",
       "doi": "https://doi.org/10.1002/biot.70332",
-      "abstract": "The unique hydroxylation pattern confers dihydroflavonols with multiple beneficial functions to human health. The bioproduction of dihydroflavonols is strictly driven by flavanone 3‐hydroxylase (F3H. This study focused on producing taxifolin, a typical high‐value dihydroflavonol. We established taxifolin synthesis route by substituting the plant‐derived flavonoid 3’‐hydroxylase (F3’H) with prokaryote‐derived two‐component 4HPA3H system (HpaB and HpaC). Kinetics of the production indicated that F3H is the rate‐limiting node. A directed library evolution (DLE) method was proposed to debottleneck this route. The tricarboxylic acid (TCA) cycle was rebuilt in Escherichia coli to couple DLE with cell growth. Very high transformation efficiency was achieved after medium optimization, thus facilitating the mutant library building. A library, theoretically containing 42360 mutants, was built and underwent a 4‐day DLE. Among the randomly picked out mutants, SlF3H v01 showed significantly accelerated catalytic rate. The whole‐cell containing SlF3H v01 produced 301.28% more taxifolin (93.82 mg/L) at 22 h and 29.73% more taxifolin (119.87 mg/L) at 46 h than that containing the wild type. This study built an E. coli chassis and developed an easy‐to‐manipulate DLE method to improve the taxifolin production. It can also be expanded to improve the performance of whole‐cell catalyst or microbial cell factory containing other α‐ketoglutarate‐dependent dioxygenase.",
+      "abstract": "The unique hydroxylation pattern confers dihydroflavonols with multiple beneficial functions to human health. The bioproduction of dihydroflavonols is strictly driven by flavanone 3-hydroxylase (F3H. This study focused on producing taxifolin, a typical high-value dihydroflavonol. We established taxifolin synthesis route by substituting the plant-derived flavonoid 3'-hydroxylase (F3'H) with prokaryote-derived two-component 4HPA3H system (HpaB and HpaC). Kinetics of the production indicated that F3H is the rate-limiting node. A directed library evolution (DLE) method was proposed to debottleneck this route. The tricarboxylic acid (TCA) cycle was rebuilt in Escherichia coli to couple DLE with cell growth. Very high transformation efficiency was achieved after medium optimization, thus facilitating the mutant library building. A library, theoretically containing 42360 mutants, was built and underwent a 4-day DLE. Among the randomly picked out mutants, SlF3Hv01 showed significantly accelerated catalytic rate. The whole-cell containing SlF3Hv01 produced 301.28% more taxifolin (93.82 mg/L) at 22 h and 29.73% more taxifolin (119.87 mg/L) at 46 h than that containing the wild type. This study built an E. coli chassis and developed an easy-to-manipulate DLE method to improve the taxifolin production. It can also be expanded to improve the performance of whole-cell catalyst or microbial cell factory containing other α-ketoglutarate-dependent dioxygenase.",
       "oa_url": "https://doi.org/10.1002/biot.70332",
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70332",
@@ -7166,7 +7622,7 @@
       "journal": "Biotechnology Journal",
       "date": "2026-10-30",
       "doi": "https://doi.org/10.1002/biot.70331",
-      "abstract": "Recombinant adeno‐associated virus is a leading viral vector for gene therapy. However, recombinant adeno‐associated virus production systems have low titer and content ratio (ratio of genome‐containing to total adeno‐associated virus capsids), making it difficult to generate the large number of vector genomes required for clinical or commercial use. In contrast, wildtype adeno‐associated virus achieves over ten‐fold higher titer compared to recombinant adeno‐associated virus and a content ratio of over 95% full. Despite the higher productivity of wildtype adeno‐associated virus, the mechanisms behind its productivity remain poorly understood. In this study, we developed and characterized a novel wildtype adeno‐associated virus production platform in suspension human embryonic kidney cells across varying multiplicities of infection of adeno‐associated virus to adenovirus. The impact of cellular viral genome delivery mechanisms and the interplay between adeno‐associated virus and its adenoviral helper were investigated by comparing infection‐based systems with transfection‐based and infection–transfection hybrid systems. Wildtype and hybrid infection systems had remarkably different host cell growth profiles and viral gene expression patterns, and achieved over a log‐fold higher titers and 45% higher content ratios, reaching 8.1 × 10 12 vector genomes/mL culture and 72.2% full, compared to recombinant transfection systems (1.63 × 10 11 vector genomes/mL and 26.9% full).",
+      "abstract": "Recombinant adeno-associated virus is a leading viral vector for gene therapy. However, recombinant adeno-associated virus production systems have low titer and content ratio (ratio of genome-containing to total adeno-associated virus capsids), making it difficult to generate the large number of vector genomes required for clinical or commercial use. In contrast, wildtype adeno-associated virus achieves over ten-fold higher titer compared to recombinant adeno-associated virus and a content ratio of over 95% full. Despite the higher productivity of wildtype adeno-associated virus, the mechanisms behind its productivity remain poorly understood. In this study, we developed and characterized a novel wildtype adeno-associated virus production platform in suspension human embryonic kidney cells across varying multiplicities of infection of adeno-associated virus to adenovirus. The impact of cellular viral genome delivery mechanisms and the interplay between adeno-associated virus and its adenoviral helper were investigated by comparing infection-based systems with transfection-based and infection-transfection hybrid systems. Wildtype and hybrid infection systems had remarkably different host cell growth profiles and viral gene expression patterns, and achieved over a log-fold higher titers and 45% higher content ratios, reaching 8.1 × 1012 vector genomes/mL culture and 72.2% full, compared to recombinant transfection systems (1.63 × 1011 vector genomes/mL and 26.9% full).",
       "oa_url": "https://doi.org/10.1002/biot.70331",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1002/biot.70331",
@@ -7632,7 +8088,7 @@
       "journal": "Metabolic Engineering",
       "date": "2026-10-28",
       "doi": "https://doi.org/10.1016/j.ymben.2026.102572",
-      "abstract": "The pulp and paper industry produces large volumes of condensed kraft lignin, which is challenging to convert to single chemical products. For this purpose, tandem chemical depolymerization and bioconversion to a single atom-efficient product is a potentially promising strategy. In this study, we conducted copper-catalyzed oxidative depolymerization using pine-derived kraft lignin to generate multiple bioavailable aromatic monomers at a yield of 4.5 weight% (wt%; g monomers per g lignin) from both C–O and C–C bond cleavage, followed by counter-current extraction with a 52 wt% monomer recovery. This resulted in an oxidized lignin product containing vanillin, vanillate, 4-hydroxybenzaldehyde, 4-hydroxybenzoate, 5-formylvanillin, 5-carboxyvanillin, 5-carboxyvanillate, acetovanillone, and vanillyl glyoxylate. Based on this stream composition, we engineered the industrially relevant soil bacterium Pseudomonas putida KT2440 to catabolize the latter five compounds via overexpression of ten heterologous genes ( acvABCDEF SYK-6 , vceAB SYK-6 , ligW2 SYK-6 , and mdlC PP ). We combined these engineered pathways with previously reported strategies for muconate production from G- and H-type monomers to generate P. putida KMM428, which utilized 93.6 ± 0.2 mol% of the quantified aromatic monomers in a depolymerized kraft lignin mixture, and produced muconate at a yield of 99 ± 3 mol%, on a quantified monomer basis. Together, this work increases the theoretical carbon conversion efficiency of this process by 37.6 ± 0.1 mol% through incorporation of three β-5 cleavage products, in addition to traditional G-type monomers.",
+      "abstract": "The pulp and paper industry produces large volumes of condensed kraft lignin, which is challenging to convert to single chemical products. For this purpose, tandem chemical depolymerization and bioconversion to a single atom-efficient product is a potentially promising strategy. In this study, we conducted copper-catalyzed oxidative depolymerization using pine-derived kraft lignin to generate multiple bioavailable aromatic monomers at a yield of 4.5 wt% (g monomers per g lignin) from both C-O and C-C bond cleavage, followed by counter-current extraction with a 52 wt% monomer recovery. This resulted in an oxidized lignin product containing vanillin, vanillate, 4-hydroxybenzaldehyde, 4-hydroxybenzoate, 5-formylvanillin, 5-carboxyvanillin, 5-carboxyvanillate, acetovanillone, and vanillyl glyoxylate. Based on this stream composition, we engineered the industrially relevant soil bacterium Pseudomonas putida KT2440 to catabolize the latter five compounds via overexpression of ten heterologous genes (acvABCDEFSYK-6, vceABSYK-6, ligW2SYK-6, and mdlCPP). We combined these engineered pathways with previously reported strategies for muconate production from G- and H-type monomers to generate P. putida KMM428, which utilized 93.6 ± 0.2 mol% of the quantified aromatic monomers in a depolymerized kraft lignin mixture, and produced muconate at a yield of 99 ± 3 mol%, on a quantified monomer basis. Together, this work increases the theoretical carbon conversion efficiency of this process by 37.6 ± 0.1 mol% through incorporation of three β-5 cleavage products, in addition to traditional G-type monomers.",
       "oa_url": "https://doi.org/10.1016/j.ymben.2026.102572",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.ymben.2026.102572",
@@ -7990,7 +8446,7 @@
       "journal": "Biotechnology Journal",
       "date": "2026-10-28",
       "doi": "https://doi.org/10.1002/biot.70329",
-      "abstract": "We engineered Escherichia coli for improved ethylene glycol (EG) biosynthesis using two‐stage dynamic metabolic control coupled with pathway optimization. An engineered Dahms pathway ( xylB, xylC, xylD, yqhD ) was induced upon phosphate depletion to enable EG biosynthesis during stationary phase. The performance of our initial strain, expressing a baseline pathway, was improved by the addition of “stoichiometric” valves enabling proteolytic degradation of xylose isomerase and soluble transhydrogenase, upon phosphate depletion. Reduction of these enzymes, which compete for substrates with EG biosynthesis, led to a 3‐fold increase in specific productivity. In contrast, enabling “regulatory” dynamic metabolic valves targeting enoyl‐ACP reductase and glucose‐6‐phosphate dehydrogenase, designed to enhance NADPH flux, did not improve production in this control. Following pathway optimization, regulatory strains exhibited enhanced production rates exceeding 0.5 g gCDW − 1 h − 1 , a 14‐fold improvement over the control, while stoichiometric valves conferred no benefit. Scale‐up in fed‐batch bioreactors achieved 140 g L − 1 EG in 70 h with a yield of 0.38 g g − 1 xylose (92% of theoretical), representing one of the highest reported titers in E. coli . These results demonstrate that optimal engineering strategies shift with pathway capacity. While elimination of competing fluxes benefits low‐flux systems, high‐flux pathways require enhanced cofactor regeneration.",
+      "abstract": "We engineered Escherichia coli for improved ethylene glycol (EG) biosynthesis using two-stage dynamic metabolic control coupled with pathway optimization. An engineered Dahms pathway (xylB, xylC, xylD, yqhD) was induced upon phosphate depletion to enable EG biosynthesis during stationary phase. The performance of our initial strain, expressing a baseline pathway, was improved by the addition of \"stoichiometric\" valves enabling proteolytic degradation of xylose isomerase and soluble transhydrogenase, upon phosphate depletion. Reduction of these enzymes, which compete for substrates with EG biosynthesis, led to a 3-fold increase in specific productivity. In contrast, enabling \"regulatory\" dynamic metabolic valves targeting enoyl-ACP reductase and glucose-6-phosphate dehydrogenase, designed to enhance NADPH flux, did not improve production in this control. Following pathway optimization, regulatory strains exhibited enhanced production rates exceeding 0.5 g gCDW- 1 h- 1, a 14-fold improvement over the control, while stoichiometric valves conferred no benefit. Scale-up in fed-batch bioreactors achieved 140 g L- 1 EG in 70 h with a yield of 0.38 g g- 1 xylose (92% of theoretical), representing one of the highest reported titers in E. coli. These results demonstrate that optimal engineering strategies shift with pathway capacity. While elimination of competing fluxes benefits low-flux systems, high-flux pathways require enhanced cofactor regeneration.",
       "oa_url": "https://doi.org/10.64898/2026.03.24.713905",
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70329",
@@ -8479,7 +8935,7 @@
       "journal": "Metabolic Engineering",
       "date": "2026-10-26",
       "doi": "https://doi.org/10.1016/j.ymben.2026.102573",
-      "abstract": "Muconic acid is a versatile platform chemical that can be biologically produced from lignocellulosic substrates, including from lignin-related aromatic compounds. Pseudomonas putida has been previously engineered to convert lignin-related aromatic compounds to muconate at quantitative molar yields. This high atom efficiency requires a supplemental carbon and energy source to support bacterial growth, and central carbon metabolic efficiency and its interaction with aromatic catabolism are underexplored. Here, we applied proteomics, metabolomics, and 13 C-fluxomics to quantitatively compare central carbon and energy metabolism in wild-type P. putida KT2440 and a muconate-producing strain, P. putida CJ781. During cultivation on glucose and 4-hydroxybenzoate, CJ781 showed increased glucose uptake, reconfigured central fluxes, and increased extracellular leakage of aliphatic acids relative to wild type. These altered fluxes supported a 3-fold higher intracellular ATP concentration and a model-predicted 2.5-fold increase in apparent ATP excess over anabolic demand. Pyruvate and acetate secretion in CJ781 was mitigated by debottlenecking TCA-cycle entry via citrate synthase overexpression. Furthermore, tuned expression of the catechol dioxygenase and protocatechuate decarboxylase enabled the production of 36.3 g L -1 muconate at 1.1 g L -1 h -1 . Overall, this work reveals how P. putida redirects carbon and energy fluxes to support aromatic bioconversion for improved bioproduction from renewable feedstocks.",
+      "abstract": "Muconic acid is a versatile platform chemical that can be biologically produced from lignocellulosic substrates, including lignin-related aromatic compounds. Pseudomonas putida has been previously engineered to convert lignin-related aromatic compounds to muconate at quantitative molar yields. This high atom efficiency requires a supplemental carbon and energy source to support bacterial growth, and central carbon metabolic efficiency and its interaction with aromatic catabolism are underexplored. Here, we applied proteomics, metabolomics, and 13C-fluxomics to quantitatively compare central carbon and energy metabolism in wild-type P. putida KT2440 and a muconate-producing strain, P. putida CJ781. During cultivation on glucose and 4-hydroxybenzoate, CJ781 showed increased glucose uptake, reconfigured central fluxes, and increased extracellular leakage of aliphatic acids relative to wild type. These altered fluxes supported a 3-fold higher intracellular ATP concentration and a model-predicted 2.5-fold increase in apparent ATP excess over anabolic demand. Pyruvate and acetate secretion by CJ781 was mitigated by debottlenecking TCA-cycle entry via citrate synthase overexpression. Furthermore, tuned expression of the catechol dioxygenase and protocatechuate decarboxylase enabled the production of 36.3 g L-1 muconate at 1.1 g L-1 h-1. Overall, this work reveals how P. putida redirects carbon and energy fluxes to support aromatic bioconversion for improved bioproduction from renewable feedstocks.",
       "oa_url": "https://doi.org/10.1016/j.ymben.2026.102573",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.ymben.2026.102573",
