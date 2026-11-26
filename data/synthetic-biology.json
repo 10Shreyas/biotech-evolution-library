@@ -1,29 +1,162 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-11-25T14:02:09.420391+00:00",
+  "fetched_at": "2026-11-26T13:43:10.006793+00:00",
   "period": {
-    "from": "2026-10-26",
-    "to": "2026-11-25"
+    "from": "2026-10-27",
+    "to": "2026-11-26"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 37,
-    "Metabolic Engineering": 18,
+    "ACS Synthetic Biology": 38,
+    "Metabolic Engineering": 17,
     "Nature Chemical Biology": 31,
-    "Nature Biotechnology": 35,
+    "Nature Biotechnology": 34,
     "Synthetic Biology": 2,
-    "Cell Systems": 9,
+    "Cell Systems": 10,
     "Molecular Systems Biology": 6,
     "Journal of Biological Engineering": 10,
     "Synthetic and Systems Biotechnology": 14,
-    "Current Opinion in Biotechnology": 1,
-    "Biotechnology Journal": 16,
-    "Trends in biotechnology": 19,
+    "Current Opinion in Biotechnology": 2,
+    "Biotechnology Journal": 19,
+    "Trends in biotechnology": 20,
     "ACS Chemical Biology": 29,
-    "Nature Reviews Bioengineering": 7,
-    "Microbial Biotechnology": 25
+    "Nature Reviews Bioengineering": 6,
+    "Microbial Biotechnology": 27
   },
   "works": [
+    {
+      "title": "Engineering Expression of Functional [FeFe] Hydrogenases in Unicellular Cyanobacteria via HydEFG Pathway Overexpression: Challenges and Success",
+      "authors": [
+        "Jorge Fernández Méndez",
+        "Peter C. Lindblad"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00792",
+      "abstract": "Photobiological H2 production in cyanobacteria is hindered by the limitations of the native [NiFe]-hydrogenases. Their deep integration within the electron transport chain, multimeric nature, and H2 oxidation bias of uptake hydrogenases collectively limits sustained H2 production and pose a significant engineering challenge. Monomeric [FeFe] hydrogenases are, by contrast, far more tractable engineering targets. Their monomeric structure greatly simplify protein engineering and often they exhibit higher turnover rates and H2 evolution bias. Yet [FeFe] hydrogenases require the HydE, HydF and HydG maturases to assemble their catalytic H-cluster, and none of them are native to cyanobacteria. Here we implement the HydEFG maturation pathway in Synechocystis PCC 6803 and report the first fully biological [FeFe] hydrogenase activation in this host, using H2 evolution in a hydrogenase-deficient ΔhoxYH background as a functional reporter of H-cluster assembly. Activation proved rare: among more than 600 genotype-verified isolates only a small fraction became active, and whole-genome sequencing of stable producers revealed no distinguishing mutations, identifying a host-dependent constraint operating beyond the primary genomic sequence. Based on these findings, we developed a phenotypic screening framework and showed that the implemented HydEFG pathway supports in vivo activation of structurally and phylogenetically diverse [FeFe] hydrogenases. Eventually we validated the portability of the pathway to Synechococcus elongatus PCC 7942 as an alternative cyanobacterial host exhibiting lower recalcitrancy for heterologous [FeFe] hydrogenase expression.",
+      "oa_url": "https://doi.org/10.1021/acssynbio.6c00792",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00792",
+      "openalex_id": "https://openalex.org/W7239771302",
+      "primary_topic": {
+        "id": "https://openalex.org/T11626",
+        "display_name": "Metalloenzymes and iron-sulfur proteins",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1303",
+          "display_name": "Biochemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Editorial overview: Fermentation biotechnology for sustainable foods and nutrition",
+      "authors": [
+        "Soo Rin Kim",
+        "Yong-Su Jin"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103592",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103592",
+      "openalex_id": "https://openalex.org/W7239782920",
+      "primary_topic": {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1106",
+          "display_name": "Food Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Development of Catalytically Inactive APOBEC3A Variants with Enhanced Thermal Stability and Expression Yield",
+      "authors": [
+        "Farzana Kabir",
+        "Mohamed Shehata",
+        "Clare K. Morris",
+        "Mackenzie K. Wyllie",
+        "Lorenzo Casalino",
+        "Vytautas Gapsys",
+        "Reuben S. Harris",
+        "Rommie E. Amaro",
+        "Daniel A. Harki"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.1021/acschembio.6c00780",
+      "abstract": "APOBEC3A (A3A) is a single-stranded (ss) DNA cytidine deaminase implicated in cancer mutagenesis and therapy resistance, making it a compelling cancer target. However, wildtype A3A is toxic to bacteria complicating recombinant protein production. To enable structural and deamination-independent analyses, catalytically inactive variants are often used, most commonly A3A-E72A and A3A-E72Q. We previously showed that the E72Q substitution destabilizes the enzyme, reducing thermal stability and ssDNA binding compared to an alanine substitution. Here, we applied nonequilibrium alchemical free energy calculations to identify stabilizing substitutions at the catalytic residue, which predicted hydrophobic substitutions such as E72V. Based on this analysis, E72V, E72G, and E72M were selected for experimental validation and evaluated for thermal stability, ssDNA binding affinity, secondary structure percentage, and propensity to unfold and aggregate. Consistent with alchemical predictions, E72V maintained thermal stability, ssDNA binding, and folding properties comparable to E72A. Notably, E72V also provided an approximately 2-fold increase in bacterial expression yield while avoiding the substantial batch-to-batch yield variability observed with E72A. The equivalent E255V substitution in the closely related APOBEC3B catalytic domain (A3Bctd) yielded higher thermal stability, comparable ssDNA binding, and an approximately 3-fold improvement in expression yield relative to its alanine counterpart. These results identify A3A-E72V and A3Bctd-E255V as improved catalytically inactive scaffolds and establish a foundation for APOBEC3 protein engineering for crystallographic studies and structure-guided drug development.",
+      "oa_url": "https://doi.org/10.1021/acschembio.6c00780",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00780",
+      "openalex_id": "https://openalex.org/W7239854691",
+      "primary_topic": {
+        "id": "https://openalex.org/T10044",
+        "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Utilization of an Activity-Based Probe to Explore Interactomes of DXP Synthase",
+      "authors": [
+        "Charles R. Nosal",
+        "Aidan A. Kendra",
+        "Jun O. Liu",
+        "Caren L. Freel Meyers"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.1021/acschembio.6c00429",
+      "abstract": "During infection, bacteria rapidly adapt to evade the host immune response, enduring nutrient limitation and other harsh conditions. To aid adaptation, bacteria have evolved multifunctional proteins capable of sensing environmental changes and modulating signaling and enzyme activity in response to host-derived stresses. We hypothesize that the bacterial central metabolic enzyme 1-deoxy-d-xylulose 5-phosphate synthase (DXPS) is multifunctional: in its canonical role, DXPS catalyzes the synthesis of DXP via a ThDP-dependent ligand-gated mechanism using pyruvate and d-glyceraldehyde-3-phosphate (d-GAP); additionally, it exhibits species-specific alternative activities and structural/mechanistic features, suggesting bacteria exploit DXPS in distinct ways to survive in different infection contexts. Here, we demonstrate ABP 1, an acetyl phosphonate activity-based probe, as a tool to interrogate species-specific DXPS inhibition and function. We found that DXPS homologs with low sequence similarity are comparably inhibited/labeled by ABP 1, and competitive activity-based protein profiling using ABP 1 allows detection of species-specific inhibitor potencies. Crosslinking of ABP 1 to DXPS maintains the enzyme as the dimer in a closed conformation. Intriguingly, pulldown experiments using immobilized E. coli or P. aeruginosa PAO1 DXPS-ABP 1 adducts with matching lysates (E. coli MG1655 or PAO1) suggest a broader role for DXPS in metabolism/cellular regulation in bacteria and the potential for pathogen-specific DXPS functions. These findings establish ABP 1-enabled pulldowns as a platform to explore DXPS multifunctionality and identify pathogen-specific DXPS-protein complexes, opening avenues to explore DXPS biology and for the development of antibacterial strategies targeting pathogen-specific DXPS functions.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00429",
+      "openalex_id": "https://openalex.org/W7239894990",
+      "primary_topic": {
+        "id": "https://openalex.org/T10120",
+        "display_name": "Bacterial Genetics and Biotechnology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Structure-Guided Engineering of Cas12a Activators for Uracil-DNA Glycosylase Activity Detection",
       "authors": [
@@ -208,7 +341,7 @@
       "journal": "Nature Chemical Biology",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1038/s41589-026-02387-8",
-      "abstract": "Compartmentalization shapes cAMP signaling, but tools to dissect effector function at specific subcellular locations are limited. EPAC1, a dynamic cAMP-activated guanine nucleotide exchange factor, regulates diverse cellular processes, yet its close similarity to EPAC2 and the lack of conformationally selective probes have hindered mechanistic studies. Here we developed a recombinant single-chain variable fragment (scFv-C11) that selectively binds EPAC1 with nanomolar affinity via solution-phase phage display, using full-length EPAC1 as bait and EPAC2 for counterselection. scFv-C11 shows no EPAC2 binding and robustly detects endogenous EPAC1. Cross-linking, hydrogen–deuterium exchange mass spectrometry and molecular modeling analyses reveal that scFv-C11 locks EPAC1 in an autoinhibited conformation and prevents cAMP binding. Targeting scFv-C11 to specific subcellular compartments reveals distinct roles of EPAC1 in membrane-associated Akt signaling, cytoplasmic mTOR signaling and nuclear condensate formation. This paralog- and conformation-selective intrabody serves as a programmable tool for dissecting spatial EPAC1 signaling and as a promising therapeutic lead.",
+      "abstract": "Compartmentalization shapes cAMP signaling, but tools to dissect effector function at specific subcellular locations are limited. EPAC1, a dynamic cAMP-activated guanine nucleotide exchange factor, regulates diverse cellular processes, yet its close similarity to EPAC2 and the lack of conformationally selective probes have hindered mechanistic studies. Here we developed a recombinant single-chain variable fragment (scFv-C11) that selectively binds EPAC1 with nanomolar affinity via solution-phase phage display, using full-length EPAC1 as bait and EPAC2 for counterselection. scFv-C11 shows no EPAC2 binding and robustly detects endogenous EPAC1. Cross-linking, hydrogen-deuterium exchange mass spectrometry and molecular modeling analyses reveal that scFv-C11 locks EPAC1 in an autoinhibited conformation and prevents cAMP binding. Targeting scFv-C11 to specific subcellular compartments reveals distinct roles of EPAC1 in membrane-associated Akt signaling, cytoplasmic mTOR signaling and nuclear condensate formation. This paralog- and conformation-selective intrabody serves as a programmable tool for dissecting spatial EPAC1 signaling and as a promising therapeutic lead.",
       "oa_url": "https://doi.org/10.1038/s41589-026-02387-8",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41589-026-02387-8",
@@ -268,7 +401,7 @@
         "Nicolas Marzolini",
         "Conor Dickson",
         "Sarah O’Neill",
-        "Saw Yunn Nwe",
+        "Saw Y. Nwe",
         "Hsiang-Yung Wang",
         "Shanay H. Desai",
         "Taylor V. Brysgel",
@@ -281,7 +414,7 @@
       "journal": "Nature Biotechnology",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1038/s41587-026-03351-6",
-      "abstract": "DNA delivery is limited by inefficient nuclear translocation and restrictive intracellular environments. Here we present mRNA-enhanced DNA delivery (MEND), a system that codelivers mRNA-encoded helper proteins to actively prime cells for enhanced DNA processing. We demonstrate three classes of MEND proteins: DNA translocators, host modulators and immune dampeners. MEND’s modular framework boosts transgene expression across various delivery vehicles and DNA formats in vitro and in vivo with LNP delivery.",
+      "abstract": "DNA delivery is limited by inefficient nuclear translocation and restrictive intracellular environments. Here we present mRNA-enhanced DNA delivery (MEND), a system that codelivers mRNA-encoded helper proteins to actively prime cells for enhanced DNA processing. We demonstrate three classes of MEND proteins: DNA translocators, host modulators and immune dampeners. MEND's modular framework boosts transgene expression across various delivery vehicles and DNA formats in vitro and in vivo with LNP delivery.",
       "oa_url": "https://doi.org/10.1038/s41587-026-03351-6",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41587-026-03351-6",
@@ -318,7 +451,7 @@
       "journal": "Molecular Systems Biology",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1038/s44320-026-00245-2",
-      "abstract": "Bacteria use gene regulation to dynamically adapt to changes in their environment, including resistance to stress and the occupation of new niches. Gene expression is known to vary within a species pangenome, but the extent to which these changes could be explained by genetic variants in cis regulatory regions has so far been poorly investigated. Statistical genetics offers a hypothesis-free approach to this problem, as opposed to mechanistic models, which can be used only for reference isolates that are not representative of the whole species. In this study, we assembled two genomic and transcriptomic datasets for Escherichia coli (N = 117) and Pseudomonas aeruginosa (N = 413) and identified associations between genetic variants in cis regulatory regions and recorded gene expression variation. We identified at least one associated variant in up to 39% of the tested genes in both species. We partly validated the associations in-silico and in-vitro for E. coli, reinforcing the difficulty of identifying a single mechanism generating gene expression diversity. We then investigated the relevance of regulatory variants in explaining the variability in antimicrobial resistance in both species using two additional publicly available datasets, identifying a large number of these variants across antimicrobial compounds. This work, which is the first cis -eQTL study for bacterial species, confirms the role of genetic variation in often overlooked regions of bacterial genomes in influencing molecular and clinically relevant phenotypes.",
+      "abstract": "Bacteria use gene regulation to dynamically adapt to changes in their environment, including resistance to stress and the occupation of new niches. Gene expression is known to vary within a species pangenome, but the extent to which these changes could be explained by genetic variants in cis regulatory regions has so far been poorly investigated. Statistical genetics offers a hypothesis-free approach to this problem, as opposed to mechanistic models, which can be used only for reference isolates that are not representative of the whole species. In this study, we assembled two genomic and transcriptomic datasets for Escherichia coli (N = 117) and Pseudomonas aeruginosa (N = 413) and identified associations between genetic variants in cis regulatory regions and recorded gene expression variation. We identified at least one associated variant in up to 39% of the tested genes in both species. We partly validated the associations in-silico and in-vitro for E. coli, reinforcing the difficulty of identifying a single mechanism generating gene expression diversity. We then investigated the relevance of regulatory variants in explaining the variability in antimicrobial resistance in both species using two additional publicly available datasets, identifying a large number of these variants across antimicrobial compounds. This work, which is the first cis-eQTL study for bacterial species, confirms the role of genetic variation in often overlooked regions of bacterial genomes in influencing molecular and clinically relevant phenotypes.",
       "oa_url": "https://doi.org/10.1038/s44320-026-00245-2",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s44320-026-00245-2",
@@ -630,7 +763,7 @@
       "doi": "https://doi.org/10.1038/s44320-026-00257-y",
       "abstract": "IL-10 is a key anti-inflammatory cytokine whose activity is impaired in autoimmune diseases. However, IL-10 also promotes inflammation under certain conditions, limiting the efficacy of IL-10-based therapies. Because the principles underlying these opposing effects remain unclear, we developed a mathematical model of the IL-10 signaling pathway to understand how such pleiotropic responses arise. Considering that STAT3 signaling is buffered against changes in IL-10RB receptor affinity, we provide a minimal mechanistic explanation for IL-10 variants with anti-inflammatory or pro-inflammatory biased responses produced by an altered receptor affinity. By linking model-predicted pSTAT1 and pSTAT3 abundances with transcriptomic changes, we identified IL-10-responsive genes regulated at distinct pSTAT thresholds. This could explain how IL-10 elicits distinct downstream responses at different signaling strengths, and suggests that, depending on the required response, the affinity of IL10 for its receptors should not always be enhanced. Overall, our study highlights how modeling can help disentangle IL-10 pleiotropy to support the rational development of more effective IL-10-based therapies.",
       "oa_url": "https://doi.org/10.1038/s44320-026-00257-y",
-      "license": "public-domain",
+      "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s44320-026-00257-y",
       "openalex_id": "https://openalex.org/W7163945294",
       "primary_topic": {
@@ -1332,7 +1465,7 @@
         "Jennifer E. Davoren",
         "John I. Trujillo",
         "Stephen W. Wright",
-        "Mihir Dineshkumar Parikh",
+        "Mihir D. Parikh",
         "Frank Lovering",
         "Kentaro Futatsugi",
         "Rubben Torella",
@@ -3251,7 +3384,7 @@
       "journal": "Nature Chemical Biology",
       "date": "2026-11-09",
       "doi": "https://doi.org/10.1038/s41589-026-02357-0",
-      "abstract": "Chlorophyll synthase (ChlG) is a transmembrane enzyme that attaches the tetraprenyl tail to chlorophyllide to produce chlorophyll a, the key pigment of oxygenic photosynthesis. In the cyanobacterium Synechocystis sp. PCC 6803, ChlG forms a complex with the light-harvesting complex (LHC)-like high-light-inducible protein (Hlip) HliD. Here, to understand the catalytic mechanism of ChlG and the role of HliD, we used cryogenic electron microscopy to determine the structure of a ChlG 2 HliD 2 complex in substrate-free and geranylgeranyl-pyrophosphate-bound states and AlphaFold to model binding of chlorophyllide at the active site of ChlG. In combination with site-directed mutagenesis and molecular dynamics simulations, our structural data allow us to propose the mechanisms of substrate specificity and catalysis by ChlG. Our structures also reveal how a central HliD homodimer binds two ChlG monomers, as well as the arrangement of the four chlorophyll and two carotenoid pigments bound by the Hlips, and shed light on the evolution of eukaryotic LHC antennae.",
+      "abstract": "Chlorophyll synthase (ChlG) is a transmembrane enzyme that attaches the tetraprenyl tail to chlorophyllide to produce chlorophyll a, the key pigment of oxygenic photosynthesis. In the cyanobacterium Synechocystis sp. PCC 6803, ChlG forms a complex with the light-harvesting complex (LHC)-like high-light-inducible protein (Hlip) HliD. Here, to understand the catalytic mechanism of ChlG and the role of HliD, we used cryogenic electron microscopy to determine the structure of a ChlG2HliD2 complex in substrate-free and geranylgeranyl-pyrophosphate-bound states and AlphaFold to model binding of chlorophyllide at the active site of ChlG. In combination with site-directed mutagenesis and molecular dynamics simulations, our structural data allow us to propose the mechanisms of substrate specificity and catalysis by ChlG. Our structures also reveal how a central HliD homodimer binds two ChlG monomers, as well as the arrangement of the four chlorophyll and two carotenoid pigments bound by the Hlips, and shed light on the evolution of eukaryotic LHC antennae.",
       "oa_url": "https://doi.org/10.1038/s41589-026-02357-0",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41589-026-02357-0",
@@ -4462,10 +4595,10 @@
         "Florencia P. Madorsky Rowdo",
         "Sukanya Goswami",
         "Alyna Katti",
-        "Benjamin Leach",
-        "Heather Alcorn",
+        "Benjamin I. Leach",
+        "Heather L. Alcorn",
         "Tuomas Tammela",
-        "Benjamin Hopkins",
+        "Benjamin David Hopkins",
         "Yoshiyuki Fukase",
         "Tanweer Khan",
         "David J. Huggins",
@@ -5008,7 +5141,7 @@
       "title": "Scientific team structures behind FDA-approved drugs",
       "authors": [
         "Alex J. Yang",
-        "Richard B. Freeman",
+        "Richard Barry Freeman",
         "Sanhong Deng"
       ],
       "journal": "Nature Biotechnology",
@@ -5492,6 +5625,39 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1110",
           "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Single-sequence, structure-free allosteric residue prediction with protein language models",
+      "authors": [
+        "Gokul R. Kannan",
+        "Chu Zheng",
+        "Brian Hie",
+        "Peter S. Kim"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101784",
+      "abstract": "Large language models trained on protein sequences learn general coevolutionary relationships at scale, which contain useful structural and functional information. We show that attention maps, matrices of learned pairwise relationships between residues, include information about allostery. This enables prediction of allosteric relationships with no task-specific training, requiring a single input sequence and specified active-site residues, without structural information. Attention maps outperform established structure-based and sequence coevolution-based models across a benchmark of 109 allosteric proteins. In the beta-2 adrenergic receptor, a G-protein coupled receptor, attention maps correlate more strongly with experimental alanine-scanning measurements of allosteric effects on signaling than these comparators. Language model attention also guides efficient, low-throughput experimental discovery of putative allosteric residues in the protease DPP4 and residues coupled to the known allosteric pathway in ACE2. These results enable and demonstrate allosteric relationship prediction in a zero-shot, single-sequence, structure-free manner. We provide this method in the AlloGator web interface.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101784",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101784",
+      "openalex_id": "https://openalex.org/W4403141342",
+      "primary_topic": {
+        "id": "https://openalex.org/T10044",
+        "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -6044,6 +6210,104 @@
       }
     },
     {
+      "title": "Programmable Cyclic Hypoxia‐on‐Chip",
+      "authors": [
+        "Samin Nooranian",
+        "Jonatan Mac Intyre",
+        "Micaela Tavares Oliveira",
+        "Veli‐Pekka Ronkainen",
+        "Aki Manninen",
+        "Seppo Juhani Vainio",
+        "Çağlar Elbüken"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1002/biot.70338",
+      "abstract": "Cyclic hypoxia is a physiological phenomenon in which tissues undergo alternating periods of low oxygen (hypoxia) followed by reoxygenation. Despite having significant implications for both health and disease, the topic is underexplored due to lack of physiologically relevant in vitro models. Here, we have developed a new microfluidic system, mimicking the non-homogenous delivery of oxygen to the tissue to study cyclic hypoxia at varying frequencies. Our model is a stand-alone system that is independent of additional components such as bulky and stationary incubator chambers, gas tanks, and regulators that are typically used to generate hypoxic cycles. We use MDCK cells and a real-time oxygen microsensor to monitor fluctuating oxygen concentration generated in the model. We observe that oscillating hypoxic and oxygenate conditions lead to the increased cytoplasmic calcium levels, ROS production, and HIF-1α stabilization. The results suggest that our model can represent the in vivo cyclic hypoxia and allow detailed studies of real-time oxygen-dependent cellular response at various frequencies of hypoxic cycles.",
+      "oa_url": "https://doi.org/10.1002/biot.70338",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/biot.70338",
+      "openalex_id": "https://openalex.org/W7239724097",
+      "primary_topic": {
+        "id": "https://openalex.org/T10412",
+        "display_name": "Microfluidic and Capillary Electrophoresis Applications",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Correction to “A 3D Bioprinted PDA/CSCA/PAM Hybrid Hydrogel Patch for Myocardial Infarction Healing”",
+      "authors": [],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1002/biot.70336",
+      "abstract": "Y. Tang, J. Xu, W. Liu, et al., “A 3D Bioprinted PDA/CSCA/PAM Hybrid Hydrogel Patch for Myocardial Infarction Healing,” Biotechnology Journal 20, no. 12 (2025): e70169, https://doi.org/10.1002/biot.70169. In Figure 9 (1 and 3 days), the images of the NCPAM group were incorrect. The PAM group images were left in place as a layout reference instead of being replaced with the corresponding NCPAM group images for day 1 and day 3. The corrected Figure 9 is shown below. We apologize for this error.",
+      "oa_url": "https://doi.org/10.1002/biot.70336",
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70336",
+      "openalex_id": "https://openalex.org/W7239771663",
+      "primary_topic": {
+        "id": "https://openalex.org/T11190",
+        "display_name": "3D Printing in Biomedical Research",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Systematic Discovery of Synthetic 5′UTR Introns That Enhance Therapeutic Protein Production in Recombinant Chinese Hamster Ovary Cells",
+      "authors": [
+        "So‐Hui Ryu",
+        "Soomin Park",
+        "Tae‐Ho Kim",
+        "Jungmok You",
+        "Yeon‐Gu Kim"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1002/biot.70344",
+      "abstract": "Systematic discovery of functional 5' untranslated region (5'UTR) introns is limited in Chinese hamster ovary (CHO) cells, despite their importance in optimizing recombinant protein production. Here, we established a CHO cell-based in vitro screening platform using a semi-rational synthetic 5'UTR intron library to identify variants enhancing therapeutic protein production. A 100-nucleotide synthetic 5'UTR intron library was designed by preserving essential splicing motifs while diversifying internal intronic regions and was inserted upstream of the etanercept (ETN) coding sequence. Following site-specific integration into Flp-In CHO cells, high-producing variants were enriched using a fluorescence-activated cell sorting (FACS)-based antibody detection assay. Correct splicing of the inserted 5'UTR introns was confirmed, and the selected variants ETN-5UI-4 and ETN-5UI-6 increased specific ETN productivity by 1.70- and 2.06-fold, respectively, relative to the intron-free control in stable gene expression system. Importantly, N-terminal processing, N- and O-linked glycan profiles, size heterogeneity, and binding activity remained comparable to the control. Collectively, this study establishes a scalable screening framework for systematic discovery of functional synthetic 5'UTR introns and expands the repertoire of regulatory elements that can be leveraged to improve recombinant therapeutic protein production in CHO cells.",
+      "oa_url": "https://doi.org/10.1002/biot.70344",
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70344",
+      "openalex_id": "https://openalex.org/W7239838625",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Toward industrial microalgae-based monoclonal antibody production",
       "authors": [
         "Maximilian M. Garwood",
@@ -6123,7 +6387,7 @@
     {
       "title": "Subscription and Copyright information",
       "authors": [
-        "Geoffrey Alan Ozin"
+        "Geoffrey A. Ozin"
       ],
       "journal": "Trends in biotechnology",
       "date": "2026-11-01",
@@ -6676,6 +6940,82 @@
       }
     },
     {
+      "title": "Precision fermentation at scale: engineering economically resilient hosts",
+      "authors": [
+        "Yosephine Gumulya",
+        "Yuwei Xiang",
+        "Qiaoyun Deng",
+        "Galey Tenzin",
+        "Mark S. Turner",
+        "Esteban Marcellin"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.10.022",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.10.022",
+      "openalex_id": "https://openalex.org/W7239846450",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Functionally Dark Genes and the Transcriptomic Landscape of Sporulation in a Model Mushroom‐Forming Fungus",
+      "authors": [
+        "Csenge Földi",
+        "Zsolt Merényi",
+        "Árpád Csernetics",
+        "Botond Hegedüs",
+        "Edit Ábrahám",
+        "Zhihao Hou",
+        "Xiaobin Liu",
+        "Bálint Balázs",
+        "DOROTTYA ANNA SZAFIÁN",
+        "Zoltán Lipinszki",
+        "László Galgóczy",
+        "László G. Nagy"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1111/1751-7915.70493",
+      "abstract": "Spores are the primary means of fungal reproduction, contributing to genetic diversity, colonization, and adaptation. Although spore formation is a pivotal part of the fungal life cycle, its genetic underpinnings remain poorly known. In this study, we characterize transcriptomic changes from late meiosis to early basidiospore formation in the mushroom-forming fungus Coprinopsis cinerea, decipher several cellular processes, and identify novel genes involved in this process. We identify distinct trajectories of gene expression, each of which displays different functional signals, corresponding to meiotic and morphogenetic processes and transitions between these. Our analyses identify diverse arrays of fungal cell wall modifying carbohydrate-active enzymes, ferritins, a putative catechol-melanin synthesis pathway, as well as components of the mitotic/meiotic apparatus. We present 12 highly conserved genes with roles specific to sexual sporulation in both budding yeast and C. cinerea, indicating deep conservation of the gene networks driving sexual spore formation. Reverse genetics identified three conserved but functionally poorly characterized genes conferring sporeless and spore-poor phenotypes that result from postmeiotic developmental arrests stemming from spore inflation and nuclear migration problems. Overall, this study provides novel insight into basidiomycete spore formation and highlights the cornucopia of novel functions encoded by functionally dark genes.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70493",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70493",
+      "openalex_id": "https://openalex.org/W7164912663",
+      "primary_topic": {
+        "id": "https://openalex.org/T10497",
+        "display_name": "Fungal and yeast genetics research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Systematic Evaluation of Cyanidioschyzon merolae Across Photobioreactor Systems: Linking Reactor Design to Biomass Production and Biochemical Composition",
       "authors": [
         "Philipp Ernst",
@@ -6726,8 +7066,8 @@
         "Viktor Cicimov",
         "Amanda Prado de Nicolás",
         "Juan Antonio Melero Hernández",
-        "M. Ángeles De la Rubia",
-        "Ángel Fernández Mohedano",
+        "M. Angeles De la Rubia",
+        "A.F. Mohedano",
         "Elena Díaz",
         "Daniel Puyol Santos"
       ],
@@ -7431,6 +7771,39 @@
       }
     },
     {
+      "title": "An Excess‐Sludge‐Derived Enterococcus faecium With Low‐Molecular‐Weight Organic Acid‐Producing Potential: Functional Evaluation and Metabolic Characterisation",
+      "authors": [
+        "Wenbo Li",
+        "Yang Liu",
+        "Jingshen Zhang",
+        "Qiyan Feng"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1111/1751-7915.70495",
+      "abstract": "Low-molecular-weight organic acids (LMWOAs) are widely applied as carbon sources and electron donors in environmental biotechnology; however, their external supplementation increases operational costs. In this study, the LMWOA-producing strain WN-18 was isolated from excess sludge and identified as Enterococcus faecium. WN-18 produced lactic acid, acetic acid, propionic acid and formic acid under both aerobic and anaerobic conditions. After 28 h, total net LMWOA accumulation reached 17.36 ± 1.24 and 18.13 ± 0.59 g/L under aerobic and anaerobic conditions, respectively (mean ± SD, n = 3). The corresponding apparent total LMWOA yields were 0.87 ± 0.06 and 0.91 ± 0.03 g/g measured glucose depletion, respectively. Acetic and propionic acid accumulation was higher under aerobic cultivation, whereas lactic acid accumulation was higher under anaerobic cultivation. Genome annotation revealed a complete glycolytic pathway and genes associated with lactate, formate and acetate production. Among the nine Enterococcus genomes examined, glycolysis and the major gene groups related to formate and acetate production were conserved, whereas sugar uptake and putative propionate-associated components varied among strains. At 10 h, anaerobic cultures showed higher expression of ldhA and pflD and lower expression of pta, pdhB and aceF than in aerobic cultures. These expression patterns corresponded to greater mean lactate and formate accumulation and lower acetate accumulation in anaerobic cultures at 28 h. WN-18 produced an acetate- and propionate-enriched fermentate under aerobic cultivation and a lactate-rich fermentate under anaerobic cultivation, a distinction that highlights the potential of this sludge-derived strain for bioprocesses with different organic acid requirements.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70495",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70495",
+      "openalex_id": "https://openalex.org/W7239733369",
+      "primary_topic": {
+        "id": "https://openalex.org/T10284",
+        "display_name": "Anaerobic Digestion and Biogas Production",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "CKAN-SDBPI: Single-Stranded and Double-Stranded DNA-Binding Protein Identifier Using Convolutional Kolmogorov-Arnold Network with Local and Global-Features Fusion",
       "authors": [
         "Kamran Arshad",
@@ -7880,7 +8253,7 @@
       "journal": "Molecular Systems Biology",
       "date": "2026-10-29",
       "doi": "https://doi.org/10.1038/s44320-026-00252-3",
-      "abstract": "Predicting the functional effects of missense variants is limited both by predictor performance and by the lack of principled strategies to integrate heterogeneous multiplexed assays of variant effect (MAVEs), including deep mutational scanning, into transferable sequence-function models. Here, we show that redundancy among partially overlapping deep mutational scanning experiments, often treated as noise, yields a consensus landscape of mutational constraint. We introduce “variant soundness”, an overlap-aware rank-fusion score that uses cross-experiment consistency to derive an assay-agnostic ordering of mutational tolerance within proteins. Applied to ~1100 MAVEs spanning over two million missense variants, this approach reveals a mutational landscape enriched for structural stability constraints. Guided by this integrated signal, we develop ESMRank, a sequence-based learning-to-rank predictor combining ESM2 representations with physicochemical descriptors. Under strict protein-level partitioning, ESMRank outperforms widely used predictors across abundance-, folding-, and stability-related assays in ProteinGym and Domainome. Predicted deleterious variants are enriched for ClinVar pathogenicity and, in CFTR, correlate with folding efficiency, channel activity, and pharmacological responsiveness. Together, these results turn assay redundancy into a scalable resource for interpretable missense variant prediction.",
+      "abstract": "Predicting the functional effects of missense variants is limited both by predictor performance and by the lack of principled strategies to integrate heterogeneous multiplexed assays of variant effect (MAVEs), including deep mutational scanning, into transferable sequence-function models. Here, we show that redundancy among partially overlapping deep mutational scanning experiments, often treated as noise, yields a consensus landscape of mutational constraint. We introduce \"variant soundness\", an overlap-aware rank-fusion score that uses cross-experiment consistency to derive an assay-agnostic ordering of mutational tolerance within proteins. Applied to ~1100 MAVEs spanning over two million missense variants, this approach reveals a mutational landscape enriched for structural stability constraints. Guided by this integrated signal, we develop ESMRank, a sequence-based learning-to-rank predictor combining ESM2 representations with physicochemical descriptors. Under strict protein-level partitioning, ESMRank outperforms widely used predictors across abundance-, folding-, and stability-related assays in ProteinGym and Domainome. Predicted deleterious variants are enriched for ClinVar pathogenicity and, in CFTR, correlate with folding efficiency, channel activity, and pharmacological responsiveness. Together, these results turn assay redundancy into a scalable resource for interpretable missense variant prediction.",
       "oa_url": "https://doi.org/10.1038/s44320-026-00252-3",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s44320-026-00252-3",
@@ -8162,7 +8535,7 @@
         "Huiyan Lei",
         "Qian Wang",
         "Feng Wang",
-        "Qichuan ZhuGe",
+        "Qichuan Zhuge",
         "Baodong Chen",
         "Ling Liang",
         "Yong Zhang",
@@ -8909,192 +9282,6 @@
       "journal_url": "https://doi.org/10.1111/1751-7915.70383",
       "openalex_id": "https://openalex.org/W7224104645",
       "primary_topic": {}
-    },
-    {
-      "title": "Engineered Pseudomonas putida reconfigures metabolic fluxes during muconate bioproduction from lignin-related aromatics",
-      "authors": [
-        "Rebecca A. Wilkes",
-        "Patrick F. Suthers",
-        "Andrew J. Borchert",
-        "Melanie M. Callaghan",
-        "Eashant Thusoo",
-        "Richard J. Giannone",
-        "Dana L. Carper",
-        "John I. Hendry",
-        "Alexander F. Benson",
-        "Michael A. Gapuz",
-        "Ashley N. Merrill",
-        "Kelsey J. Ramirez",
-        "Davinia Salvachúa",
-        "Robert L. Hettich",
-        "Costas D. Maranas",
-        "Daniel Amador‐Noguez",
-        "Gregg T. Beckham",
-        "Allison Z. Werner"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-10-26",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102573",
-      "abstract": "Muconic acid is a versatile platform chemical that can be biologically produced from lignocellulosic substrates, including lignin-related aromatic compounds. Pseudomonas putida has been previously engineered to convert lignin-related aromatic compounds to muconate at quantitative molar yields. This high atom efficiency requires a supplemental carbon and energy source to support bacterial growth, and central carbon metabolic efficiency and its interaction with aromatic catabolism are underexplored. Here, we applied proteomics, metabolomics, and 13C-fluxomics to quantitatively compare central carbon and energy metabolism in wild-type P. putida KT2440 and a muconate-producing strain, P. putida CJ781. During cultivation on glucose and 4-hydroxybenzoate, CJ781 showed increased glucose uptake, reconfigured central fluxes, and increased extracellular leakage of aliphatic acids relative to wild type. These altered fluxes supported a 3-fold higher intracellular ATP concentration and a model-predicted 2.5-fold increase in apparent ATP excess over anabolic demand. Pyruvate and acetate secretion by CJ781 was mitigated by debottlenecking TCA-cycle entry via citrate synthase overexpression. Furthermore, tuned expression of the catechol dioxygenase and protocatechuate decarboxylase enabled the production of 36.3 g L-1 muconate at 1.1 g L-1 h-1. Overall, this work reveals how P. putida redirects carbon and energy fluxes to support aromatic bioconversion for improved bioproduction from renewable feedstocks.",
-      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102573",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102573",
-      "openalex_id": "https://openalex.org/W7168363347",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Giving AI a seat at the peer review table",
-      "authors": [
-        "Konstantinos Drosatos",
-        "Aristotelis Tsirigos"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-10-26",
-      "doi": "https://doi.org/10.1038/s41587-026-03369-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03369-w",
-      "openalex_id": "https://openalex.org/W7223710768",
-      "primary_topic": {
-        "id": "https://openalex.org/T13607",
-        "display_name": "Academic Publishing and Open Access",
-        "field": {
-          "id": "https://openalex.org/fields/33",
-          "display_name": "Social Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3309",
-          "display_name": "Library and Information Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "Conjugation of a Cell-Penetrating Peptide to the Lasso Peptides Citrocin and Microcin J25 Enhances Antimicrobial Activity",
-      "authors": [
-        "Alina Thokkadam",
-        "Dean M. Miller",
-        "Tiziana Svenningsen",
-        "Si Jia Pan",
-        "Thomas Tørring",
-        "A. James Link"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-10-26",
-      "doi": "https://doi.org/10.1021/acschembio.6c00723",
-      "abstract": "A subset of lasso peptides function as antibiotics against Gram-negative bacteria by inhibition of the bacterial RNA polymerase (RNAP), including microcin J25 (MccJ25) and citrocin. These peptides interact with specific transporters in the inner and outer membranes of bacteria to gain access to the cytoplasm. The reliance on transporters limits the breadth of spectrum of these lasso peptide antibiotics and opens up paths to drug resistance. Here, we detail a strategy to overcome the transport limitations of lasso peptides: covalent conjugation of the lasso peptide to a cell penetrating peptide (CPP). Citrocin-CPP and MccJ25-CPP conjugates were synthesized by attaching the CPP to the loop of the lasso peptide and tested for antimicrobial activity against the ESKAPE pathogens. Citrocin-CPP and MccJ25-CPP have antimicrobial activity against all four Gram-negative ESKAPE pathogens, a broader spectrum of activity than the parent lasso peptides. Citrocin-CPP and MccJ25-CPP also exhibit more potent activity than the parent lasso peptides, with minimum inhibitory concentrations in the high nanomolar to single micromolar range. The uptake of citrocin-CPP and MccJ25-CPP was also studied in Escherichia coli revealing that the conjugates are internalized via both transporter-dependent and transporter-independent pathways.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00723",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00723",
-      "openalex_id": "https://openalex.org/W7223665389",
-      "primary_topic": {
-        "id": "https://openalex.org/T11103",
-        "display_name": "Antimicrobial Peptides and Activities",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2404",
-          "display_name": "Microbiology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "G-Tract Length Shapes the Fate of G-Quadruplexes",
-      "authors": [
-        "Jiahang Zhou",
-        "Jianjun Xia",
-        "Petr Stadlbauer",
-        "Mingpan Cheng",
-        "Shijiong Wei",
-        "Xinrong Yan",
-        "Xinzhe Zhuang",
-        "Huangxian Ju",
-        "Jiří Šponer",
-        "Jean‐Louis Mergny",
-        "David Monchaud",
-        "Jun Zhou"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-10-26",
-      "doi": "https://doi.org/10.1021/acschembio.6c00664",
-      "abstract": "Guanine (G)-rich DNA sequences can form unusual secondary structures known as G-quadruplexes (or G4s). The stability of these structures, whose folding is mainly driven by the formation and stacking of G-quartets, is influenced by several factors, foremost among them the nature of the sequence itself, particularly the nucleobases flanking the G-tracts, and the loops connecting them. A considerable effort has been devoted to understanding how the size, position, and composition of each loop and flanking sequences affect the stability of the resulting G4 fold. However, most of these studies have been restricted to sequences forming a three G-quartet G4 core. To better understand how the length of the G-tracts (from three to five Gs) and loops (from one to seven nucleotides) act in concert, we studied a set of 261 different sequences covering different possible combinations. A systematic biophysical analysis suggests that sequences with longer G-tracts tend to form more stable G4s, but also a mixture of species; it further shows that loop composition and position also influence the topology and stability of the resulting G4s. Collectively, this work provides an unprecedented view on how G4-forming sequences fold upon themselves and of the structural features that govern the stability of the resulting G4s.",
-      "oa_url": "https://hal.science/hal-05844101",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00664",
-      "openalex_id": "https://openalex.org/W7224001726",
-      "primary_topic": {
-        "id": "https://openalex.org/T10432",
-        "display_name": "DNA and Nucleic Acid Chemistry",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Bioengineering strategies for prenatal therapy",
-      "authors": [
-        "Elizabeth Reynolds",
-        "Diana Lee Farmer",
-        "Aijun Wang"
-      ],
-      "journal": "Nature Reviews Bioengineering",
-      "date": "2026-10-26",
-      "doi": "https://doi.org/10.1038/s44222-026-00501-y",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s44222-026-00501-y",
-      "openalex_id": "https://openalex.org/W7223653907",
-      "primary_topic": {
-        "id": "https://openalex.org/T12264",
-        "display_name": "Tissue Engineering and Regenerative Medicine",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2746",
-          "display_name": "Surgery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
     }
   ],
   "feeds": [],
