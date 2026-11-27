@@ -1,29 +1,247 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-11-26T13:43:10.006793+00:00",
+  "fetched_at": "2026-11-27T13:37:45.748384+00:00",
   "period": {
-    "from": "2026-10-27",
-    "to": "2026-11-26"
+    "from": "2026-10-28",
+    "to": "2026-11-27"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 38,
-    "Metabolic Engineering": 17,
-    "Nature Chemical Biology": 31,
+    "ACS Synthetic Biology": 39,
+    "Metabolic Engineering": 19,
+    "Nature Chemical Biology": 33,
     "Nature Biotechnology": 34,
     "Synthetic Biology": 2,
     "Cell Systems": 10,
     "Molecular Systems Biology": 6,
-    "Journal of Biological Engineering": 10,
+    "Journal of Biological Engineering": 9,
     "Synthetic and Systems Biotechnology": 14,
     "Current Opinion in Biotechnology": 2,
-    "Biotechnology Journal": 19,
-    "Trends in biotechnology": 20,
-    "ACS Chemical Biology": 29,
-    "Nature Reviews Bioengineering": 6,
-    "Microbial Biotechnology": 27
+    "Biotechnology Journal": 21,
+    "Trends in biotechnology": 21,
+    "ACS Chemical Biology": 26,
+    "Nature Reviews Bioengineering": 8,
+    "Microbial Biotechnology": 25
   },
   "works": [
+    {
+      "title": "Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of Corynebacterium glutamicum",
+      "authors": [
+        "Xinyu Zhang",
+        "Mengjiao Mi",
+        "Zhilin Ouyang",
+        "Ying Lin",
+        "Suiping Zheng"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00531",
+      "abstract": "Corynebacterium glutamicum serves as a workhorse for industrial amino acid production and possesses an open pan-genome, with several non-model strains demonstrating considerable industrial potential. However, most genome-scale metabolic models (GEMs) are constructed based on the model strain ATCC 13032, limiting their cross-strain applicability due to genomic variations and metabolic heterogeneity across strains. Here, we reconstructed a high-quality GEM for the industrially relevant non-model strain ATCC 14067, termed iCZ870, based on the ModelSEED platform and supplemented with machine-learning-assisted enzyme function annotation and gap-filling. iCZ870 contains 870 genes, 1753 reactions, and 1660 metabolites, achieving superior MEMOTE performance and improved growth phenotype prediction compared with existing C. glutamicum GEMs. Furthermore, enzyme constraints were incorporated via the ECMpy 2.0 workflow to construct an enzyme-constrained model, ecCZ870, whose predicted intracellular carbon flux distributions were highly consistent with 13C metabolic flux analysis data (R2 = 0.896). Based on ecCZ870, we developed ecFB, a computational workflow integrating metabolite- and reaction-level target identification to guide rational metabolic engineering design. Using l-isoleucine production as an application case, five effective overexpression targets and three effective knockdown targets were identified. Collectively, ecCZ870 and the ecFB workflow provide an efficient platform for rational strain design in C. glutamicum.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00531",
+      "openalex_id": "https://openalex.org/W7240050501",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering Transcription Factor-Based Biosensors across Prokaryotic and Eukaryotic Systems for Functional Genetic Circuitry",
+      "authors": [
+        "Lanxin Rong",
+        "Qingeng Huang",
+        "Yuyang Wang",
+        "Xiaojie Li",
+        "Cuiying Zhang",
+        "Jee Loon Foo",
+        "Adison Wong",
+        "Aiqun Yu"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00261",
+      "abstract": "Transcription factor (TF)-based biosensors are foundational tools in synthetic biology, enabling cells to sense molecular cues, process information, and execute programmable responses. Yet, their engineering behavior is not determined by ligand recognition alone; it emerges from the interplay between TF architecture, regulatory mechanism, evolutionary origin, host context, and circuit design. Prokaryotic TFs typically employ compact regulatory architectures that directly couple ligand sensing to transcriptional control, facilitating modular and streamlined biosensor construction. In contrast, eukaryotic TFs function within chromatin-, cofactor-, and signaling-dependent regulatory environments that support richer signal integration but introduce greater context dependence and engineering complexity. In this review, we present a comparative framework for understanding TF-based biosensors across prokaryotic and eukaryotic systems. We examine how differences in regulatory architecture shape signal processing, portability, orthogonality, and host compatibility and highlight emerging cross-domain strategies that combine regulatory components from distinct biological systems. We further discuss how TF engineering, adaptive regulatory circuits, cybergenetics, and artificial intelligence-assisted design are expanding biosensor functionality and design space. By linking evolutionary origin and regulatory architecture to engineering performance, this review establishes a framework for rational TF selection and circuit design and outlines opportunities for developing more predictable, portable, and programmable biosensing systems.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00261",
+      "openalex_id": "https://openalex.org/W7240104160",
+      "primary_topic": {
+        "id": "https://openalex.org/T10621",
+        "display_name": "Gene Regulatory Network Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "HER2 µMap proximity labeling reveals functional interactors and resistance mechanisms",
+      "authors": [
+        "Steve D. Knutson",
+        "Jacob A. Boyer",
+        "Danielle C. Morgan",
+        "Johannes J. Großkopf",
+        "Joshua D. Rabinowitz",
+        "David W. C. MacMillan"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1038/s41589-026-02386-9",
+      "abstract": "Interactions among receptor tyrosine kinases (RTKs), particularly HER2, drive the growth of subsets of breast cancer, yet the mechanisms of HER2 dependency and resistance to targeted therapies remain unclear. Here, using high-resolution photocatalytic microenvironment mapping (µMap) proximity labeling, we defined the HER2 interactome across a panel of human breast cancer models. We identified protein tyrosine phosphatase F as a broadly upregulated, pan-cancer HER2 interactor whose depletion suppresses proliferation even in HER2-low contexts. Temporal µMap profiling of trastuzumab internalization revealed WWP2 as the E3 ubiquitin ligase responsible for HER2 degradation. In trastuzumab-resistant models, galectin family proteins were selectively enriched, and genetic or pharmacologic galectin inhibition restored drug sensitivity. Galectin blockade destabilized HER2 and other RTKs and enhanced antibody-mediated receptor degradation. These findings provide an extensive HER2 interactomic resource and demonstrate the utility of µMap proximity labeling for charting oncogenic protein networks and uncovering actionable vulnerabilities in breast cancer.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02386-9",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02386-9",
+      "openalex_id": "https://openalex.org/W4411303014",
+      "primary_topic": {
+        "id": "https://openalex.org/T10755",
+        "display_name": "HER2/EGFR in Cancer Research",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Cas12m nuclease activation governed by intact RuvC active site and bipartite ssDNA kink",
+      "authors": [
+        "Hayato Morinaga",
+        "Satoshi N. Omura",
+        "Lauren E. Alfonse",
+        "Alexa Ornstein",
+        "Takaaki A. Kobayashi",
+        "Kosuke Onishi",
+        "Kira S. Makarova",
+        "Sergey Shmakov",
+        "Gabrielle Munoz",
+        "Anthony J. Garrity",
+        "Tia DiTommaso",
+        "Eugene V. Koonin",
+        "Zachary Maben",
+        "Osamu Nureki"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1038/s41589-026-02377-w",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41589-026-02377-w",
+      "openalex_id": "https://openalex.org/W7240068549",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Injectable bioelectronics",
+      "authors": [
+        "Hanchuan Tang",
+        "Na Li",
+        "Zhangqi Pan",
+        "Lejie Qin",
+        "Yueying Yang",
+        "Ye Tian",
+        "Jianfeng Zang"
+      ],
+      "journal": "Nature Reviews Bioengineering",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1038/s44222-026-00513-8",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s44222-026-00513-8",
+      "openalex_id": "https://openalex.org/W7240034879",
+      "primary_topic": {
+        "id": "https://openalex.org/T11601",
+        "display_name": "Neuroscience and Neural Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Expert consensus on CAR T cell manufacturing practices",
+      "authors": [
+        "Amaia Cadiñanos-Garai",
+        "Anson Cheung",
+        "Alix Vaissié",
+        "Mohamed Abou‐El‐Enein"
+      ],
+      "journal": "Nature Reviews Bioengineering",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1038/s44222-026-00511-w",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s44222-026-00511-w",
+      "openalex_id": "https://openalex.org/W7240080015",
+      "primary_topic": {
+        "id": "https://openalex.org/T11491",
+        "display_name": "CAR-T cell therapy research",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
     {
       "title": "Engineering Expression of Functional [FeFe] Hydrogenases in Unicellular Cyanobacteria via HydEFG Pathway Overexpression: Challenges and Success",
       "authors": [
@@ -1719,7 +1937,7 @@
         "Anthony J W Hall",
         "Carolina Grandellis",
         "José Antonio Carrasco",
-        "David J. Lea‐Smith",
+        "David John Lea-Smith",
         "Alistair J. McCormick"
       ],
       "journal": "Synthetic Biology",
@@ -4831,6 +5049,51 @@
       }
     },
     {
+      "title": "Engineering methylotrophy in Pseudomonas putida through the synthetic serine-threonine cycle",
+      "authors": [
+        "Òscar Puiggené",
+        "Martina Fricano",
+        "Riccardo Rossi",
+        "Luc F. M. Jansen",
+        "Emre Özdemir",
+        "Se Hyeuk Kim",
+        "Christina Lenhard",
+        "Elsayed T. Mohamed",
+        "Stefano Donati",
+        "Sweta Singh",
+        "Linda Ahonen",
+        "Jochen Förster",
+        "Vijayalakshmi Kandasamy",
+        "Adam M. Feist",
+        "Enrico Orsi",
+        "Pablo I. Nikel"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102598",
+      "abstract": "Methanol is a reduced, soluble one-carbon (C 1 ) feedstock for sustainable bioproduction, but converting this potential into robust microbial growth remains difficult. Several synthetic C 1 assimilation routes depend on autocatalytic cycles, whose operation requires coordinated control of redox balance, toxic intermediates, substrate regeneration, and host regulation. Here, we implemented the serine-threonine cycle (STC) in the soil bacterium Pseudomonas putida and used growth-coupled selection with adaptive laboratory evolution (ALE) to transition from mixotrophic C 1 incorporation to strict methylotrophy. The evolved strain grew with methanol as the sole carbon and energy source under atmospheric CO 2 with a doubling time of ca. 40 h. Whole-genome sequencing, reverse genetics, dedicated biosensors, high-resolution isotope labelling, and comparative RNA sequencing showed that evolution repeatedly targeted native pyrroloquinoline quinone (PQQ)-dependent methanol oxidation, membrane-bound transhydrogenase activity, glycine regeneration, STC enzyme balance, and global regulatory nodes. Additional ALE under glycine-methanol co-feeding increased growth rates and exposed further targets for improving cycle flux. These results establish P . putida as a chassis for strict synthetic methylotrophy and define actionable engineering routes toward C 1 biomanufacturing.",
+      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102598",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102598",
+      "openalex_id": "https://openalex.org/W7170082483",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Microliter to liter scale engineering of cell-free 1,2,4-butanetriol biosynthesis",
       "authors": [
         "Blake J. Rasor",
@@ -4931,6 +5194,84 @@
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.ymben.2026.102597",
       "openalex_id": "https://openalex.org/W7239429049",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Anaerobic fermentation by engineered Escherichia coli: engineering principles, representative cases and industrial applications",
+      "authors": [
+        "Pingping Liu",
+        "Xinna Zhu",
+        "Zhe Sun",
+        "Yong Yu",
+        "Feiyu Fan",
+        "Changhao Bi",
+        "Dongdong Zhao",
+        "Hongtao Xu",
+        "Jinlei Tang",
+        "Xueli Zhang"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102599",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102599",
+      "openalex_id": "https://openalex.org/W7240030410",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli",
+      "authors": [
+        "Yan Wang",
+        "Jong-Wook Son",
+        "Min‐Kyoung Kang",
+        "Chonglong Wang",
+        "Hogyun Seo",
+        "Jiyoung Park",
+        "Eui‐Sung Choi",
+        "Kyung-Jin Kim",
+        "Moonhyuk Kwon",
+        "Seon-Won Kim"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "openalex_id": "https://openalex.org/W7240031645",
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
@@ -6308,6 +6649,77 @@
       }
     },
     {
+      "title": "Tandem Multimerization Enables Efficient Expression of Antimicrobial Peptide IM‐1 in Chlamydomonas reinhardtii With Broad‐Spectrum Antimicrobial Activity",
+      "authors": [
+        "Bin Xue",
+        "Zhenyu Liao",
+        "Chen‐Chen Wu",
+        "Wen Zhang",
+        "Lu-Ying Gu",
+        "Ai‐Wen Pu",
+        "Yajun Wang",
+        "Zhen‐Chuan Fan"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1002/biot.70345",
+      "abstract": "Broad-spectrum antimicrobial peptides are promising options for combating bacterial diseases. Im-1, an insect toxin originally extracted from the venom of the scorpion Isometrus maculatus, shows antimicrobial effects on both Gram-positive and Gram-negative bacteria. However, its antibacterial mechanism of action and biochemical properties remain poorly understood. In this study, we performed tandem multimerization to achieve functional expression of Im-1 in Chlamydomonas reinhardtii (C.reinhardtii). We successfully expressed and purified a triple tandem repeat construct (3 × Im-1) fused with 6 × His and HA tags. This recombinant 3 × Im-1 showed strong antibacterial effects on Gram-positive and Gram-negative bacteria, and the minimum inhibitory concentrations were 20-50 µg/mL. Notably, 3 × Im-1 exhibited remarkable stability across diverse temperatures (4°C-90°C) and pH ranges (2.0-10.0), alongside excellent resistance to proteolytic enzymes. Mechanistic investigations revealed that 3 × Im-1 disrupted the integrity of the bacterial cell membrane, as determined by scanning electron microscopy images and propidium iodide uptake assays. Additionally, 3 × Im-1 showed negligible hemolytic effects on rabbit erythrocytes and low cytotoxic effects on HEK293T cells. These results demonstrate that tandem multimerization facilitates efficient production of a functional antimicrobial peptide in C. reinhardtii, indicating that it may be a suitable system for producing bioactive peptides with applications in antimicrobial therapy and food preservation.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70345",
+      "openalex_id": "https://openalex.org/W7240034358",
+      "primary_topic": {
+        "id": "https://openalex.org/T11103",
+        "display_name": "Antimicrobial Peptides and Activities",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2404",
+          "display_name": "Microbiology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Biobased 1,3‐Propanediol: Microbial Pathways, Enzyme Kinetics, and the Determinants of Production Efficiency",
+      "authors": [
+        "Suman Lama",
+        "Bassey Friday Bassey",
+        "Ivar de Jong",
+        "Roland J Politan",
+        "Georg Fritz"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1002/biot.70335",
+      "abstract": "1,3‐Propanediol (1,3‐PDO) is a platform chemical, the monomer of polytrimethylene terephthalate and a component of cosmetic and pharmaceutical formulations. Fermentation of glycerol remains the most developed process, but engineered pathways now start from glucose, CO 2, homoserine, malate, 3‐hydroxypropionic acid (3‐HP), methanol, and ethanol. These are usually reviewed feedstock by feedstock; we compare them on published enzyme kinetics and pathway stoichiometries. All converge on the same reactive intermediate, 3‐hydroxypropionaldehyde, for which competent reductases are available, so differences in performance originate upstream, although 3‐HPA accumulates to inhibitory concentrations when glycerol is supplied in excess. We assess each route against three determinants: committed‐reaction efficiency, metabolic economy, and the coupling of precursor supply to conversion. The glycerol‐dependent module benefits from highly evolved enzymes and efficient integration with host metabolism, though it remains sensitive to 3‐HPA toxicity, cofactor availability, and pathway balance. Weak committed chemistry limits the homoserine‐, malate‐, methanol‐, and ethanol‐derived pathways, causing precursor to accumulate instead of converting, while the efficient 3‐HP route is limited by the cost of supplying its precursor. The comparison therefore gives metabolic engineering a defined optimization strategy for each route: improving the committed enzyme, balancing cofactor and carbon costs, and matching precursor supply to conversion.",
+      "oa_url": "https://doi.org/10.1002/biot.70335",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/biot.70335",
+      "openalex_id": "https://openalex.org/W7240042129",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Toward industrial microalgae-based monoclonal antibody production",
       "authors": [
         "Maximilian M. Garwood",
@@ -6975,6 +7387,39 @@
       }
     },
     {
+      "title": "From pipette to pitch deck: the many careers for biotech PhDs",
+      "authors": [
+        "Anna Weldy",
+        "Rowan Chapman",
+        "Widya Mulyasasmita",
+        "Risa Stack"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-11-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.11.003",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.003",
+      "openalex_id": "https://openalex.org/W7240028897",
+      "primary_topic": {
+        "id": "https://openalex.org/T11832",
+        "display_name": "Doctoral Education Challenges and Solutions",
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3304",
+          "display_name": "Education"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
       "title": "Functionally Dark Genes and the Transcriptomic Landscape of Sporulation in a Model Mushroom‐Forming Fungus",
       "authors": [
         "Csenge Földi",
@@ -6985,7 +7430,7 @@
         "Zhihao Hou",
         "Xiaobin Liu",
         "Bálint Balázs",
-        "DOROTTYA ANNA SZAFIÁN",
+        "Dorottya Anna Szafián",
         "Zoltán Lipinszki",
         "László Galgóczy",
         "László G. Nagy"
@@ -9019,269 +9464,6 @@
           "display_name": "Life Sciences"
         }
       }
-    },
-    {
-      "title": "Gut Delivery of Pentameric GLP-1 Using Genetically Engineered Bacillus subtilis",
-      "authors": [
-        "Ningyuan Ye",
-        "Francesco Di Pierro",
-        "Nicola Zerbinati",
-        "Alexander Bertuccioli",
-        "Chaorui Duan",
-        "Jingchen Xu",
-        "Ivan Paul Thaddeus Anterola",
-        "Collins Chimezie",
-        "Jure Zupet",
-        "Jiahe Li"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00494",
-      "abstract": "Glucagon-like peptide-1 (GLP-1) receptor agonists and GLP-1 analogs are widely used for type 2 diabetes (T2D) and weight management, but current approaches can be limited by manufacturing complexity, cost, formulation requirements, and the need for repeated administration. Living microbial delivery systems offer a potential strategy for sustained gastrointestinal production of therapeutic peptides, but achieving stable expression, intestinal survival, and biologically relevant systemic exposure remains challenging. Here, we developed an engineered Bacillus subtilis (B. subtilis) spore-based platform for the gastrointestinal delivery of pentameric GLP-1. By leveraging the stress resistance, storage stability, and genetic tractability of B. subtilis, we generated a chromosomally integrated strain that secretes a multimeric GLP-1 construct designed to be processed in the intestine into monomeric GLP-1 peptides. Oral administration of engineered spores resulted in a mean serum GLP-1-related peptide concentration of 20.61 and 23.96 nM on days 3 and 5, respectively, in the first trial and 18.72 and 29.27 nM on days 3 and 7, respectively, in an independent second trial, with minimal detectable signal in green fluorescent protein (GFP) spore-treated controls. Treatment was also associated with preliminary glucose-lowering activity in a fasting-refeeding test. In a longer-term study, engineered spore administration was associated with reduced body weight and adiposity in mice with pre-existing diet-induced obesity, with semaglutide included as a positive pharmacologic benchmark. To improve its translational application, we further generated a marker-free strain that retained probiotic-relevant features of the parental strain, including gastrointestinal stress tolerance, epithelial cell adhesion, and antibiotic susceptibility. These findings provide proof of concept that engineered spore-forming bacteria may serve as a gastrointestinal peptide delivery platform and support further evaluation of this approach in disease-relevant models of metabolic dysfunction.",
-      "oa_url": "https://doi.org/10.1101/2025.10.07.680898",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00494",
-      "openalex_id": "https://openalex.org/W4414925117",
-      "primary_topic": {
-        "id": "https://openalex.org/T12996",
-        "display_name": "Bacterial Cancer Therapy",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1305",
-          "display_name": "Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Dynamic populations control of Escherichia coli and Saccharomyces cerevisiae consortia improves chemical production",
-      "authors": [
-        "Haotian Zhai",
-        "Xinyue Liu",
-        "Huangwei Xu",
-        "kundi zhang",
-        "Qingsheng Qi",
-        "Jin Hou"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102575",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102575",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102575",
-      "openalex_id": "https://openalex.org/W7224021485",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Multifunctional conductive biomimetic scaffolds combined with electrical stimulation promote neural regeneration and functional recovery after spinal cord injury",
-      "authors": [
-        "Chuan Fu",
-        "Yi Feng",
-        "Chaojian Xu",
-        "Feng Zhao",
-        "Feng Wang",
-        "Weijian Kong"
-      ],
-      "journal": "Journal of Biological Engineering",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1186/s13036-026-00793-z",
-      "abstract": "Electrical stimulation (ES) is an established therapeutic strategy for nerve injury that regulates neural cell behavior and promotes tissue regeneration. Furthermore, the bio-scaffolds that are sensitive to external stimuli not only influence cell behavior through their inherent properties, but also act as a medium to receive external signals and regulate cell activity. Therefore, using scaffold materials with good electroactivity combined with exogenous ES is a potentially beneficial approach for repairing spinal cord injuries (SCI). In this research, we developed a multifunctional conductive biomimetic scaffold suitable for combined electrical stimulation therapy. Firstly, a biomimetic scaffold material (GelMA) was prepared by combining patterned nanofiber with hydrogel. Then, the stromal cell-derived factor 1 labeled with 3,4-dihydroxyphenylalanine (DOPA) (SDF-1), donepezil (DPL) and two-dimensional titanium carbide-magnesium oxide composite material (MXene-MgO) were loaded onto the surface of the scaffold. MXene-MgO, DOPA modified SDF-1 and DPL endow the scaffold material with excellent electrical conductivity, anti-inflammatory and antibacterial properties, long-term stem cell recruitment function, and the ability to prevent glial scar formation during spinal cord tissue regeneration. Cell and animal experiments showed that under ES, the MXene-MgO/SDF-1/DPL scaffold can effectively enhance the activity of neural stem cells (NSCs), promote the recovery of motor function in rats, and increase the regeneration rate of new neurons. We suggest that this multi-functional bionic scaffold can provide a new treatment strategy for spinal cord injuries, and at the same time expand the application scope of auxiliary therapies such as ES.",
-      "oa_url": "https://doi.org/10.1186/s13036-026-00793-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13036-026-00793-z",
-      "openalex_id": "https://openalex.org/W7224012857",
-      "primary_topic": {
-        "id": "https://openalex.org/T10925",
-        "display_name": "Spinal Cord Injury Research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2728",
-          "display_name": "Clinical Neurology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Pharmacological ON/OFF Regulation of CAR T Cells through Estrogen Receptor-Based Stabilization and Targeted Degradation",
-      "authors": [
-        "Erik Rihtar",
-        "Tina Fink",
-        "Monika Belak",
-        "Rebeka Udvanc",
-        "Roman Jerala"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1021/acschembio.6c00722",
-      "abstract": "Regulation of therapeutic cell response is important for safe and effective therapy, particularly for immunotherapy. Ideally, the regulators should be based on human proteins using compounds that have already been approved for human use. Regulation of protein degradation by small molecules enables fast cellular response and a small genetic footprint of genetic constructs. Here, we present a clinically compatible strategy for reversible pharmacological control of chimeric antigen receptor (CAR) T cell function using human estrogen receptor (ER)-based degron domains and FDA-approved small molecules. By fusing tamoxifen-responsive ER ligand-binding domains to CARs, we generate ligand-inducible ON-switch CARs whose stability, signaling, and effector functions are precisely controlled by 4-hydroxytamoxifen. Furthermore, we demonstrate that ER-tagged CARs can be selectively degraded using the FDA-approved ER-targeting PROTAC ARV-471, establishing a complementary OFF-switch mechanism that suppresses CAR expression and effector function. Notably, these results expand the ON-OFF switch platform for post-translational control of therapeutic proteins, offering new opportunities to improve the safety and precision of cellular immunotherapies.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00722",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00722",
-      "openalex_id": "https://openalex.org/W7168685945",
-      "primary_topic": {
-        "id": "https://openalex.org/T11491",
-        "display_name": "CAR-T cell therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Site-Selective Bioconjugations of Distinct Methionine Residues in a Protein via Reactivity-Based Reagent Control",
-      "authors": [
-        "Elizabeth J. Sisko",
-        "Kaan S. Kumru",
-        "James A. Wells",
-        "Jason K. Sello"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1021/acschembio.6c00636",
-      "abstract": "The reaction of thioethers in biological macromolecules with oxaziridines enables their functionalization with moieties having utility in both basic and applied science. Exploitation of that reaction has advantages over common bioconjugations due to the relatively low abundance and weak reactivity of thioethers. Herein, we report a novel and improved route to 1-ureal piperidine,3-aryl oxaziridines that enables the preparation of bioconjugation reagents that are either electronically activated or deactivated. We leveraged the differential reactivities of the oxaziridine reagents and engineered methionine residues in distinct environments within a therapeutically relevant antibody fragment (Fab) to effect site-selective bioconjugations. We capitalized on this novel means of kinetic resolution to effect dual functionalization of a HER2-targeted Fab with distinct fluorophores for imaging receptor internalization. This work broadens the scope of what is possible in bioconjugations of thioethers and demonstrates that site-selective bioconjugations of the same residue at more than one site in a protein can be realized via reactivity-based reagent control.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00636",
-      "openalex_id": "https://openalex.org/W7223933919",
-      "primary_topic": {
-        "id": "https://openalex.org/T11440",
-        "display_name": "Click Chemistry and Applications",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Small-Molecule Inhibitors of Cholesterol Sulfotransferase as Immunomodulatory Agents",
-      "authors": [
-        "Lindsay E. Boudreau",
-        "Amanda J. Smith",
-        "Hyang Yeon Lee",
-        "Bidisha Chakraborty",
-        "Kyle R. Abo",
-        "Kenneth Chen",
-        "Satish K. Nair",
-        "Paul J. Hergenrother"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1021/acschembio.6c00658",
-      "abstract": "Though immune checkpoint blockade (ICB) therapy has been a promising advance in cancer treatment, response rates to ICB are low owing to other mechanisms that cancers employ to evade the immune system. SULT2B1b is an enzyme known to produce cholesterol sulfate (CS), an immunosuppressive metabolite that inhibits T-cell migration. Cancers expressing high levels of SULT2B1b thus generate a tumor microenvironment that excludes T cells, which leads to increased tumor growth and renders ICB therapy ineffective. Here, we identify a novel class of azasteroid SULT2B1b inhibitors with greater potency and selectivity than previously identified compounds. X-ray co-crystal structures indicate that these inhibitors bind in a conformation different from that of native substrates, enabling inhibition without acting as a substrate. Additionally, these new compounds effectively reduce CS levels in tumors in mice and, as such, have potential as cancer therapeutics in combination with ICB therapy.",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784433/",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00658",
-      "openalex_id": "https://openalex.org/W7224019169",
-      "primary_topic": {
-        "id": "https://openalex.org/T10158",
-        "display_name": "Cancer Immunotherapy and Biomarkers",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Functional Characterization and Application of Yarrowia lipolytica YlYxc1 for Enhanced Production of Sphingoid Bases",
-      "authors": [
-        "Seo Hyeon Shin",
-        "Eun Joo Jeon",
-        "Hye Yun Moon",
-        "Ga Yeong Go",
-        "Young Seo Yoo",
-        "Jae Kyeong Lee",
-        "Che Ok Jeon",
-        "Hyun Ah Kang"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1111/1751-7915.70460",
-      "abstract": "Long-chain bases (LCBs; sphingoid bases), derived from ceramide metabolism, are valuable sphingolipid intermediates for industrial applications. Here, we functionally characterized a putative ceramidase from Yarrowia lipolytica (YlYxc1) and evaluated its potential to enhance LCB production. YlYxc1 contains a conserved alkaline ceramidase motif with seven transmembrane helices and shares ~42% amino acid identity with Saccharomyces cerevisiae alkaline ceramidases ScYpc1 and ScYdc1. Despite lacking a canonical ER retention motif, YlYxc1 localized to the ER membrane. Deletion of YlYXC1 caused no major growth or lipid profile changes. Heterologous overexpression of YlYXC1 in S. cerevisiae wild-type and Scypc1Δydc1Δ strains increased phytosphingosine (PHS) production over dihydrosphingosine (DHS), mimicking ScYPC1 overexpression. In vitro activity assays using microsomal fractions from Scypc1Δydc1Δ cells expressing YlYXC1 revealed preferential hydrolysis of phytoceramide with an alkaline pH optimum. Furthermore, YlYXC1 expression in an engineered Y. lipolytica strain expressing heterologous acetyltransferases WcSLI1 and WcATF2 remarkably enhanced acetylated LCB production. Multi-copy integration of YlYXC1 into the Ylsur2Δsld1Δ strain also increased the secretory production of non-acetylated DHS. These findings establish YlYxc1 as a promising metabolic engineering target for producing value-added LCBs for pharmaceutical and cosmeceutical applications.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70460",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70460",
-      "openalex_id": "https://openalex.org/W7224098224",
-      "primary_topic": {
-        "id": "https://openalex.org/T11308",
-        "display_name": "Sphingolipid Metabolism and Signaling",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Issue Information",
-      "authors": [],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-10-27",
-      "doi": "https://doi.org/10.1111/1751-7915.70383",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70383",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70383",
-      "openalex_id": "https://openalex.org/W7224104645",
-      "primary_topic": {}
     }
   ],
   "feeds": [],
