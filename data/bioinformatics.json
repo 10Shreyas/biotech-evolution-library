@@ -1,27 +1,27 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-11-28T11:25:54.781763+00:00",
+  "fetched_at": "2026-11-29T10:13:13.584556+00:00",
   "period": {
-    "from": "2026-10-29",
-    "to": "2026-11-28"
+    "from": "2026-10-30",
+    "to": "2026-11-29"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 50,
-    "Nature Methods": 46,
-    "Genome biology": 43,
+    "Nature Methods": 43,
+    "Genome biology": 42,
     "Genome Research": 14,
     "Nucleic Acids Research": 50,
     "PLoS Computational Biology": 50,
     "BMC Bioinformatics": 50,
-    "Molecular Systems Biology": 8,
+    "Molecular Systems Biology": 7,
     "Cell Systems": 8,
     "GigaScience": 4,
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 24,
     "Nature Computational Science": 12,
-    "Bioinformatics Advances": 18,
+    "Bioinformatics Advances": 17,
     "Nature Genetics": 37,
     "Nature Reviews Genetics": 4,
     "Cell Genomics": 13,
@@ -29,7 +29,7 @@
     "Genome Medicine": 22,
     "The American Journal of Human Genetics": 7,
     "Genomics Proteomics & Bioinformatics": 4,
-    "PLoS Genetics": 31
+    "PLoS Genetics": 29
   },
   "works": [
     {
@@ -20438,365 +20438,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1311",
           "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Population-scale ancestral recombination graphs with tskit 1.0",
-      "authors": [
-        "Ben Jeffery",
-        "Yan Wong",
-        "Kevin Thornton",
-        "Georgia Tsambos",
-        "Gertjan Bisschop",
-        "Yun Deng",
-        "E. Castedo Ellerman",
-        "Thomas B. Forest",
-        "Halley Fritze",
-        "Daniel R. Goldstein",
-        "Gregor Gorjanc",
-        "Graham Gower",
-        "Simon Gravel",
-        "Jérémy Guez",
-        "Benjamin C. Haller",
-        "Andrew D. Kern",
-        "Lloyd Kirk",
-        "Ivan Krukov",
-        "Hanbin Lee",
-        "Brieuc Lehmann",
-        "Hossameldin Loay",
-        "Matthew Miles Osmond",
-        "Duncan S. Palmer",
-        "Nathaniel S. Pope",
-        "Aaron P. Ragsdale",
-        "Duncan Mbuli-Robertson",
-        "Murillo F. Rodrigues",
-        "Hugo van Kemenade",
-        "Clemens Weiß",
-        "Anthony Wilder Wohns",
-        "Shing H. Zhan",
-        "Brian C. Zhang",
-        "Marianne Aspbury",
-        "Nikolas A. Baya",
-        "Saurabh Belsare",
-        "Arjun Biddanda",
-        "Francisco Campuzano Jiménez",
-        "Ariella L. Gladstein",
-        "Bing Guo",
-        "Savita Karthikeyan",
-        "Warren W. Kretzschmar",
-        "Inés Rebollo",
-        "Kumar Saunack",
-        "Ruhollah Shemirani",
-        "Alexis Simon",
-        "Chris Smith",
-        "Jeet Sukumaran",
-        "Jonathan Terhorst",
-        "Per Unneberg",
-        "Ao Zhang",
-        "Peter L. Ralph",
-        "Jerome Kelleher"
-      ],
-      "journal": "Nature Methods",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1038/s41592-026-03325-1",
-      "abstract": "",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13622864/",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41592-026-03325-1",
-      "openalex_id": "https://openalex.org/W7128607052",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Advancing morphological profiling with self-supervised learning through comparative insights into representation learning of cellular perturbations",
-      "authors": [
-        "Walid M. Abdelmoula",
-        "Tomé Albuquerque",
-        "Steffen Jaensch",
-        "Pushpak Pati",
-        "Michiel Van Dyck",
-        "Samantha J. Allen",
-        "Litao Zhang",
-        "Tommaso Mansi",
-        "Rui Liao"
-      ],
-      "journal": "Nature Methods",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1038/s41592-026-03270-z",
-      "abstract": "Self-supervised learning (SSL) enables scalable, label-free foundation models (FMs) that learn task-agnostic representations directly from images, bypassing cell segmentation and feature engineering inherent to classical morphological profiling. We present a large-scale evaluation of SSL FMs for image-based phenotypic profiling, covering contrastive (DINO), masked-based generative (MAE, iTPN) and hybrid (DINOv2) learning mechanisms, pretrained on all unannotated chemical perturbations from the Joint Undertaking for Morphological Profiling-Cell Painting (JUMP-CP) dataset (119,876 compounds, ~1.77 million images, 7 laboratories). Here we show that top-performing SSL models outperformed CellProfiler in compound-replicate retrieval on the held-out JUMP-Target2 set (302 annotated compounds, P ≤ 0.001). DINO and DINOv2 generalized across diverse perturbations and cell types, outperforming CellProfiler with 31-37% gains in site-averaged mean average precision for mechanism-of-action retrieval on EU-OPENSCREEN Bioactives (2,464 compounds), and consistently surpassing masked-based models across all benchmarks. This study provides a systematic assessment of SSL approaches for advancing morphological profiling and offers pretrained FMs to accelerate drug discovery.",
-      "oa_url": "https://doi.org/10.1038/s41592-026-03270-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41592-026-03270-z",
-      "openalex_id": "https://openalex.org/W7224307277",
-      "primary_topic": {
-        "id": "https://openalex.org/T12859",
-        "display_name": "Cell Image Analysis Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1304",
-          "display_name": "Biophysics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Enhanced cfDNA methylation profiling by detection and correction of jagged ends",
-      "authors": [
-        "Rui Wang",
-        "Emily G. Hamilton",
-        "Diego Almanza",
-        "Rene F. Bonilla",
-        "Takeshi Sugio",
-        "Angela Bik‐Yu Hui",
-        "Feng Tian",
-        "Nick A. Phillips",
-        "Chih Long Liu",
-        "Christopher H. Yoo",
-        "Stefan Alig",
-        "Cédric Rossi",
-        "Nicholas H. Juul",
-        "Emily Chen",
-        "Kevin J. Liu",
-        "Emily C. Shen",
-        "William T. Shi",
-        "Mari N. Olsen",
-        "Xiaoman Kang",
-        "Viswam S. Nair",
-        "Heather A. Wakelee",
-        "Joseph B. Shrager",
-        "Shuyu Shi",
-        "Tushar Desai",
-        "Mohammad Shahrokh Esfahani",
-        "Maximilian Diehn",
-        "Ash A. Alizadeh"
-      ],
-      "journal": "Nature Methods",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1038/s41592-026-03278-5",
-      "abstract": "Analysis of cell-free DNA (cfDNA) methylation can enable noninvasive disease detection by leveraging tissue-specific epigenetic differences between malignant and nonmalignant cells. However, such analyses can be confounded by the repair of jagged DNA fragment ends during double-stranded sequencing library preparation, which introduces spurious methylation signals into cfDNA molecules. Here we present JEEPERS, a framework to detect and correct jagged-end-induced methylation errors while preserving duplex integrity and native methylation patterns. We showed high fidelity for measuring tumor burden and demonstrated allele-specific methylation differences at recurrent somatic mutations, revealing a link between adjacent CpG methylation and EGFR/TP53 driver and resistance mutations. We further demonstrated enhanced diagnostic performance across liquid biopsy applications, including tumor-type-specific methylation profiles, hemimethylation profiling, epigenetic-clock-based age estimation and cell type deconvolution. By faithfully correcting end-repair errors, JEEPERS provides a versatile framework for integrating mutations and methylation features in cfDNA at high resolution, enabling more precise molecular profiling and disease monitoring.",
-      "oa_url": "https://doi.org/10.1038/s41592-026-03278-5",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41592-026-03278-5",
-      "openalex_id": "https://openalex.org/W7224586852",
-      "primary_topic": {
-        "id": "https://openalex.org/T11287",
-        "display_name": "Cancer Genomics and Diagnostics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1306",
-          "display_name": "Cancer Research"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Telomere-to-telomere genome of a dodecaploid desert shrub Prunus pedunculata reveals polyploidy-driven arid adaptation",
-      "authors": [
-        "Qian Yang",
-        "Junpeng Ma",
-        "Junru Wang",
-        "Xia Yang",
-        "Siyu Xie",
-        "Long Wang",
-        "Wenqun Fei",
-        "Wandong Yang",
-        "Mengxi Huang",
-        "Liang Zhao"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1186/s13059-026-04317-2",
-      "abstract": "Background Geographical imbalance in extremophile plant genomics has left the Mongolian Plateau underexplored. Prunus pedunculata, a desert shrub endemic to this arid region, provides an ideal system for understanding woody plant adaptation to extreme drought, yet its genomic architecture remains unknown. Results Here we present a telomere-to-telomere genome assembly for P. pedunculata, a dodecaploid (2n = 12 × = 96) with the highest ploidy level among sequenced woody perennials. Its 1.38 Gb genome is resolved into 48 chromosomes, and telomeric repeats are detected in each. Evolutionary analysis confirms an autopolyploid origin with > 80% subgenome consistency and no evidence of hybridization. The most recent whole-genome duplication dates to approximately 3.49 million years ago, coinciding with the uplift of the Tibetan Plateau and the intensification of Asian interior aridity. Ancestral karyotype reconstruction using six Prunus species spanning diploid to dodecaploid genomes and three inflorescence types reveals an eight chromosome ancestor and post polyploidization chromosomal rearrangements. Organ specific transcriptomics under progressive drought uncovers a coordinated division of labor that integrates ABA, CLE25, BES1 / BIN2, and auxin signaling modules to orchestrate growth cessation and stress survival. Drought induced genes significantly overlap with expanded gene families, demonstrating functional recruitment of polyploidy derived redundancy. Conclusions This work confirms an autopolyploid origin for P. pedunculata and links this polyploidization event to the aridification of the Asian interior. Duplicated genes have been repurposed for drought stress, and a multi-component signaling network coordinates organ responses and enhances survival under water scarcity, offering leads for crop improvement.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04317-2",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04317-2",
-      "openalex_id": "https://openalex.org/W7224177997",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "ESMRank: learning-to-rank prediction of missense variant effects from deep mutational scanning data",
-      "authors": [
-        "Riccardo Arnese",
-        "Gennaro Gambardella"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1038/s44320-026-00252-3",
-      "abstract": "Predicting the functional effects of missense variants is limited both by predictor performance and by the lack of principled strategies to integrate heterogeneous multiplexed assays of variant effect (MAVEs), including deep mutational scanning, into transferable sequence-function models. Here, we show that redundancy among partially overlapping deep mutational scanning experiments, often treated as noise, yields a consensus landscape of mutational constraint. We introduce \"variant soundness\", an overlap-aware rank-fusion score that uses cross-experiment consistency to derive an assay-agnostic ordering of mutational tolerance within proteins. Applied to ~1100 MAVEs spanning over two million missense variants, this approach reveals a mutational landscape enriched for structural stability constraints. Guided by this integrated signal, we develop ESMRank, a sequence-based learning-to-rank predictor combining ESM2 representations with physicochemical descriptors. Under strict protein-level partitioning, ESMRank outperforms widely used predictors across abundance-, folding-, and stability-related assays in ProteinGym and Domainome. Predicted deleterious variants are enriched for ClinVar pathogenicity and, in CFTR, correlate with folding efficiency, channel activity, and pharmacological responsiveness. Together, these results turn assay redundancy into a scalable resource for interpretable missense variant prediction.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00252-3",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00252-3",
-      "openalex_id": "https://openalex.org/W7132823005",
-      "primary_topic": {
-        "id": "https://openalex.org/T11642",
-        "display_name": "Genomics and Rare Diseases",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "PlasmidNL: an interactive R/Shiny application for comparative plasmid epidemiology and surveillance-based data exploration",
-      "authors": [
-        "Gijs Teunis",
-        "Fabian Landman",
-        "Angela de Haan",
-        "Sandra Witteveen",
-        "Jeroen Bos",
-        "Simon Lansu",
-        "Noa van Daatselaar",
-        "Doğukan Bayraktar",
-        "Lapo Mughini‐Gras",
-        "Anita C. Schürch",
-        "Antoni P. A. Hendrickx"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1093/bioadv/vbag328",
-      "abstract": "Summary: Plasmids are key drivers of antimicrobial resistance (AMR) dissemination via horizontal gene transfer, yet their epidemiological analysis remains challenging due to fragmented analytical workflows and limited integration of genomic and contextual metadata. We present PlasmidNL, an interactive R/Shiny-based application for comparative plasmid epidemiology. PlasmidNL integrates precomputed plasmid clustering results with plasmid typing outputs (PlasmidFinder and MOB-suite), antimicrobial resistance gene profiles, and epidemiological metadata within a unified analytical environment. The platform enables interactive exploration of plasmid population structure, distribution of resistance determinants, and associated metadata across large datasets. A key feature is the ability to contextualize user-provided datasets against a curated Dutch national surveillance collection comprising 4596 plasmids from carbapenemase-producing organisms collected between 2012 and 2022. We additionally provide a reproducible preprocessing pipeline that generates standardized input files compatible with the application. PlasmidNL is freely available as both a web-based service and a locally deployable application. Availability and implementation: PlasmidNL is implemented in R using the Shiny framework and is accessible online at https://apps.rivm.nl/bsr-ids-ienv/plasmidnl/. Source code is available at https://github.com/gidjes/PlasmidNL under an MIT license.",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag328",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag328",
-      "openalex_id": "https://openalex.org/W7224955345",
-      "primary_topic": {
-        "id": "https://openalex.org/T10147",
-        "display_name": "Antibiotic Resistance in Bacteria",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2726",
-          "display_name": "Microbiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "The lipid raft marker flotillin FloA drives relocalization of the plasma membrane H+-ATPase PmaA as a protective response to calcium stress",
-      "authors": [
-        "Moemi Kawashima",
-        "Thomas Krüger",
-        "Maira Rosin",
-        "Sophie Tröger-Görler",
-        "Thorsten Heinekamp",
-        "Axel A. Brakhage"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012147",
-      "abstract": "Biological membranes are laterally heterogeneous and contain specialized microdomains called lipid rafts. Lipid rafts serve as organizational platforms that cluster signaling molecules or modulate membrane protein conformation through their unique lipid environment. There are specific lipid raft marker proteins whose functions remain obscure. One of these proteins is flotillin which has been linked to endocytosis. Here, we investigated the regulation and function of FloA, the sole flotillin homolog in the model fungus Aspergillus nidulans. FloA expression is specifically upregulated in response to calcium stress, which is a regulatory pattern also conserved in Aspergillus fumigatus. BioID proximity labeling revealed that A. nidulans FloA physically interacts with proteins in the endocytic pathway as well as another lipid raft marker, the plasma membrane H+-ATPase PmaA. Under calcium stress, PmaA undergoes internalization from the cytoplasmic membrane. However, when floA is deleted, PmaA internalization is prevented, resulting in cell death. This phenotype of the ΔfloA strain could be mimicked by treating the cells with an endocytosis inhibitor during calcium stress. Together, we demonstrate that FloA is essential for the internalization of PmaA during calcium stress, a process that prevents intracellular calcium overload and promotes cell viability. Our results also provide further evidence for flotillin-assisted endocytosis.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012147",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012147",
-      "openalex_id": "https://openalex.org/W7160259853",
-      "primary_topic": {
-        "id": "https://openalex.org/T10497",
-        "display_name": "Fungal and yeast genetics research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Nicotinic receptor in dopamine neurons mediates learned odor choice",
-      "authors": [
-        "Nobuhiro Yamagata",
-        "Nobuhiro Takahashi",
-        "Rino Ichikawa",
-        "Eru Wada",
-        "Momo Murakami",
-        "Ayako Abe",
-        "Mai Kanno",
-        "Toshiharu Ichinose",
-        "N. Katayama",
-        "Hiromu Tanimoto"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-10-29",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012356",
-      "abstract": "Nicotinic acetylcholine signaling modulates dopaminergic output in mammalian midbrain circuits and can thereby influence decision-making. In Drosophila, dopamine neurons (DANs) in the protocerebral anterior medial (PAM) cluster convey sugar reward signals and promote approach toward a rewarded odor after associative learning. Although nicotinic acetylcholine receptors (nAChRs) have been implicated in regulating PAM DAN excitability and transmitter release, how this modulation supports specific cognitive operations during learning and memory remains unclear. Here, we tested the role of nAChRs in PAM DANs in odor-sugar associative learning and memory. Among nine nAChR genes examined, loss of the nicotinic acetylcholine receptor α1 subunit (Dα1) in PAM neurons impaired appetitive memory. Consistent with this requirement, Dα1 was detected in these DANs at both the transcript and protein levels, with Dα1 puncta observed in PAM axon-terminal and putative dendritic regions. Importantly, live imaging showed that Dα1 knockdown in PAM DANs attenuated odor-evoked synaptic Ca2+ signals, whereas sugar-evoked Ca2+ responses were largely preserved. Behaviorally, Dα1 knockdown in PAM DANs reduced performance in a two-odor forced-choice discrimination task, whereas no performance deficit was detected across the single-odor pursuit conditions or innate odor choice. Together, these results identify a nicotinic mechanism in PAM DANs that supports odor-evoked synaptic activity and contributes to learned odor-choice performance when competing odor cues are present.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012356",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012356",
-      "openalex_id": "https://openalex.org/W7224633580",
-      "primary_topic": {
-        "id": "https://openalex.org/T10423",
-        "display_name": "Neurobiology and Insect Physiology Research",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
