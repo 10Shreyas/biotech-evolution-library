@@ -1,15 +1,15 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-11-29T11:46:31.503331+00:00",
+  "fetched_at": "2026-11-30T14:22:12.133840+00:00",
   "period": {
-    "from": "2026-10-30",
-    "to": "2026-11-29"
+    "from": "2026-10-31",
+    "to": "2026-11-30"
   },
   "counts_by_journal": {
     "ACS Synthetic Biology": 35,
     "Metabolic Engineering": 17,
-    "Nature Chemical Biology": 36,
+    "Nature Chemical Biology": 35,
     "Nature Biotechnology": 32,
     "Synthetic Biology": 2,
     "Cell Systems": 8,
@@ -17,13 +17,77 @@
     "Journal of Biological Engineering": 9,
     "Synthetic and Systems Biotechnology": 15,
     "Current Opinion in Biotechnology": 2,
-    "Biotechnology Journal": 16,
+    "Biotechnology Journal": 13,
     "Trends in biotechnology": 23,
-    "ACS Chemical Biology": 22,
+    "ACS Chemical Biology": 21,
     "Nature Reviews Bioengineering": 8,
-    "Microbial Biotechnology": 27
+    "Microbial Biotechnology": 26
   },
   "works": [
+    {
+      "title": "Employing CRISPR/Cas12a and Modular Cloning (MoClo) for Standardized, Multiple Genomic Integrations in Corynebacterium glutamicum",
+      "authors": [
+        "Dominic Kösters",
+        "Marie Laufens",
+        "Jan Marienhagen"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00230",
+      "abstract": "The limited availability of experimentally validated genomic integration sites constrains genome engineering in Corynebacterium glutamicum. Additionally, a standardized, modular approach that enables rapid genomic modifications for multiple genomic insertions is currently lacking. Here, we combined Modular Cloning (MoClo) with an all-in-one CRISPR/Cas12a system to identify and validate genomic integration loci for standardized genome editing in C. glutamicum. Seven intergenic regions were confirmed as reliable sites, exhibiting editing efficiencies of up to 45% for insertion of a 1.1 kb transcriptional unit enabling functional mNeonGreen expression. MoClo-based vector design enabled rapid assembly of genetic modules for targeted genomic integration. This framework facilitated the integration of three copies of a 2.5 kb biosynthetic cassette and five copies of a 1.5 kb biosynthetic cassette for plasmid-free production of raspberry ketone and noreugenin, respectively. This work establishes an easy-to-use, standardized, and modular system for genomic integration in C. glutamicum to accelerate strain development for biotechnological applications.",
+      "oa_url": "https://doi.org/10.1021/acssynbio.6c00230",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00230",
+      "openalex_id": "https://openalex.org/W7240529798",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Fitness-profiling-guided genome editing accelerates evolution of Pseudomonas putida KT2440 for improved coumarate conversion",
+      "authors": [
+        "Su Bin Jin",
+        "Seungjin Kim",
+        "Hyun Gyu Lim"
+      ],
+      "journal": "Journal of Biological Engineering",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1186/s13036-026-00800-3",
+      "abstract": "Pseudomonas putida KT2440 is a promising chassis for lignin-derived aromatic valorization, but its p -coumarate ( p -CA) utilization efficiency remains insufficient for high-performance bioprocessing. Here, an integrated engineering workflow was developed to accelerate strain improvement for p -CA conversion by combining a published genome-wide fitness compendium with multiplex base editing. Analysis of a random barcode transposon sequencing fitness compendium identified ten candidate genes whose disruption was predicted to improve fitness under p -CA-utilizing conditions. A dCas9-based base editor was then used to introduce premature stop codons in P. putida . Multiplex editing of the targets, coupled with iterative enrichment under p -CA selection, rapidly generated strains with up to a 51% increase in growth rate (from 0.45 h − 1 to 0.68 h − 1 ) on p -CA as the sole carbon source. To the best of our knowledge, this is among the highest specific growth rates reported for P. putida on p -CA. Whole-genome sequencing revealed recurrent stop-codon mutations in PP_1113 and fleQ across all independent lineages, with additional lineage-specific inactivation events (PP_2387 and PP_4171). Finally, the engineered PA3PHA strain improved downstream bioproduction performance when harboring a polyhydroxyalkanoates (PHA) production plasmid, reaching 89% PHA content, reported here as the highest value for p -CA-based PHA production. Overall, this study provides a potentially generalizable, fitness-guided genome engineering framework for rapid chassis optimization, enabling the development of high-performance P. putida strains for bioproduction purposes.",
+      "oa_url": "https://doi.org/10.1186/s13036-026-00800-3",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13036-026-00800-3",
+      "openalex_id": "https://openalex.org/W7240541949",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "ProSpect-Stab: Task-Specific Modeling of OGT-Associated Thermal Adaptation and Mutation-Level ΔΔ G Effects",
       "authors": [
@@ -114,7 +178,7 @@
       "journal": "Nature Chemical Biology",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1038/s41589-026-02402-y",
-      "abstract": "Membrane lipids are central regulators of G-protein-coupled receptor (GPCR) function. Defining receptor-specific lipid interactions in native, fully modified mammalian systems remains challenging. Extensive post-translational modifications generate heterogeneous proteoforms that confound conventional mass spectrometry approaches. Here we introduce REVEAL (receptor environment elucidation by activated ligand release), an automated native top-down mass spectrometry strategy that discriminates specifically bound lipids from background. Applied here to intact, heterogeneous mammalian membrane protein complexes, incubated with a brain polar lipid extract (>1,000 components), we define receptor-specific lipid binding for two neuronal class C GPCRs. We show that agonism remodels lipid occupancy, selectively enriching a reduced repertoire of bound lipids. Plasmalogen lipids emerge as persistent binders across all conformational states of the metabotropic glycine receptor and are preferentially depleted under oxidative stress, implying a protective role at the receptor surface. These findings position lipids as dynamic regulators of both function and response to the cellular redox environment.",
+      "abstract": "Membrane lipids are central regulators of G-protein-coupled receptor (GPCR) function. Defining receptor-specific lipid interactions in native, fully modified mammalian systems remains challenging. Extensive post-translational modifications generate heterogeneous proteoforms that confound conventional mass spectrometry approaches. Here we introduce REVEAL (receptor environment elucidation by activated ligand release), an automated native top-down mass spectrometry strategy that discriminates specifically bound lipids from background. Applied here to intact, heterogeneous mammalian membrane protein complexes, incubated with a brain polar lipid extract (>1,000 components), we define receptor-specific lipid binding for two neuronal class C GPCRs. We show that agonism remodels lipid occupancy, selectively enriching a reduced repertoire of bound lipids. Plasmalogen lipids emerge as persistent binders across all conformational states of the metabotropic glycine receptor and are preferentially depleted under oxidative stress, implying a protective role at the receptor surface. These findings position lipids as dynamic regulators of both function and response to the cellular redox environment. A workflow identifies state-specific lipid binding by sequentially selecting mass-to-charge ratios from 7,000 to 8,000, then releasing and identifying lipids. The resulting lipid mass spectrum is used to distinguish specific binding, where the lipid signal follows the selected mass distribution, from no binding, where the signal remains low.",
       "oa_url": "https://doi.org/10.1038/s41589-026-02402-y",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41589-026-02402-y",
@@ -143,7 +207,7 @@
         "Elliot Fellows",
         "Karolina Narbutt",
         "Benjamin J. Mortishire-Smith",
-        "Ioannis Riziotis",
+        "Ioannis G. Riziotis",
         "Scott G. Wilcockson",
         "Irene Rodríguez‐Hernández",
         "Joseph Tuersley",
@@ -296,7 +360,7 @@
       "journal": "Molecular Systems Biology",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1038/s44320-026-00258-x",
-      "abstract": "Current frameworks for spatial omics analysis provide limited support for researchers to design analyses that leverage prior knowledge, such as tissue morphology or visually defined regions with marker overexpression. Here, we present SENNA (Spatial Expression aNalysis with spliNe Axes), a framework that mathematically projects spots onto their closest point on a user-defined curve axis and models continuous spatial variation along the mapped coordinates. Given a curve axis that represents a specific path or a region boundary, SENNA transforms the original spatial coordinates into a new system defined by position along and distance from the axis. This transformation relies on mathematical projection rather than heuristic approximation, enabling precise spot positioning. Researchers can leverage this new system in their tailored downstream analysis, including spatial variable gene (SVG) identification along spatial trajectory and cell-type trends visualization from tumor periphery to core. We also demonstrate SENNA’s versatility across spatial multi-omics platforms beyond SRT.",
+      "abstract": "Current frameworks for spatial omics analysis provide limited support for researchers to design analyses that leverage prior knowledge, such as tissue morphology or visually defined regions with marker overexpression. Here, we present SENNA (Spatial Expression aNalysis with spliNe Axes), a framework that mathematically projects spots onto their closest point on a user-defined curve axis and models continuous spatial variation along the mapped coordinates. Given a curve axis that represents a specific path or a region boundary, SENNA transforms the original spatial coordinates into a new system defined by position along and distance from the axis. This transformation relies on mathematical projection rather than heuristic approximation, enabling precise spot positioning. Researchers can leverage this new system in their tailored downstream analysis, including spatial variable gene (SVG) identification along spatial trajectory and cell-type trends visualization from tumor periphery to core. We also demonstrate SENNA's versatility across spatial multi-omics platforms beyond SRT.",
       "oa_url": "https://doi.org/10.1038/s44320-026-00258-x",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s44320-026-00258-x",
@@ -368,7 +432,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1016/j.synbio.2026.11.004",
-      "abstract": "",
+      "abstract": "Simvastatin is an important cholesterol-lowering drug, but its current manufacturing relies on semi-synthetic routes involving multiple chemical transformations and environmentally unfavorable processes. Microbial biosynthesis offers a sustainable alternative, yet efficient production of simvastatin remains challenging. Here, we engineered the yeast host Komagataella phaffii for efficient simvastatin synthesis by integrating pathway partitioning, metabolic engineering and bioprocess optimization. Systematic evaluation of pathway partitioning strategies identified a single-host configuration as the most effective architecture under the tested conditions. A combined “block-push” engineering strategy was then employed by alleviating degradation of the acyl donor and activating pathway expression using a blue-light induction system. Further optimization of carbon sources and cultivation conditions enabled simvastatin titres of 93.1 mg L −1 . This work establishes K. phaffii as a promising microbial platform for simvastatin biosynthesis and offers a reference for constructing microbial cell factories capable of simvastatin production.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.004",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.004",
@@ -475,6 +539,45 @@
       "primary_topic": {
         "id": "https://openalex.org/T10621",
         "display_name": "Gene Regulatory Network Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli",
+      "authors": [
+        "Yan Wang",
+        "Jong-Wook Son",
+        "Min‐Kyoung Kang",
+        "Chonglong Wang",
+        "Hogyun Seo",
+        "Jiyoung Park",
+        "Eui‐Sung Choi",
+        "Kyung-Jin Kim",
+        "Moonhyuk Kwon",
+        "Seon-Won Kim"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102580",
+      "openalex_id": "https://openalex.org/W7240031645",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -1724,7 +1827,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-20",
       "doi": "https://doi.org/10.1016/j.synbio.2026.11.001",
-      "abstract": "Zymomonas mobilis is a non-model microbial chassis with industrial potential, distinguished by its anaerobic Entner-Doudoroff (ED) pathway and high ethanol yield. Building on our previously developed enzyme-constrained genome-scale metabolic model (GEM) ec i ZM547, the metabolic network was refined through analysis of the previously reported Biolog phenotype microarray data, GraphEC machine-learning-based gene-function prediction coupled with experimental validation, metabolomics-guided reaction supplementation, and literature-based pathway correction, yielding the updated base model i ZM564 comprising 564 genes, 1670 reactions, and 1641 metabolites. Enzyme-protein allocation constraints and thermodynamic feasibility constraints were further integrated using the ECMpy 2.0 and ETGEMs frameworks to construct the enzyme- and thermodynamics-constrained model et i ZM564. Comparison with previously published 13 C-metabolic flux analysis ( 13 C-MFA) data showed that et i ZM564 reproduced the predominant Entner-Doudoroff-centered flux distribution, although discrepancies remained in some metabolic branches. Comparative analyses demonstrated that et i ZM564 predictions agree more closely with experimental data than previous model i ZM516 and the enzyme-constrained model ec i ZM547. Assessment of C2–C5 alcohol and organic acid synthesis potentials revealed native advantages of this strain in the anaerobic production of lactate, l -alanine, 2,3-butanediol (2,3-BDO), and xylitol. In addition, metabolic engineering strategies for succinate production were proposed and eight gene targets predicted by FSEOF through their overexpression in the 2,3-BDO-producing chassis ZMB3 were experimentally validated. The result demonstrated that all predicted genes enhanced 2,3-BDO production with ZMO0368 exhibiting the best performance. This study thus demonstrates that genome-scale models integrating systematic multi-omics data with multi-constraint modeling can guide the metabolic engineering of Z. mobilis and provides guidance on building GEMs for other industrial strains.",
+      "abstract": "Zymomonas mobilis is a non-model microbial chassis with industrial potential, distinguished by its anaerobic Entner-Doudoroff (ED) pathway and high ethanol yield. Building on our previously developed enzyme-constrained genome-scale metabolic model (GEM) eciZM547, the metabolic network was refined through analysis of the previously reported Biolog phenotype microarray data, GraphEC machine-learning-based gene-function prediction coupled with experimental validation, metabolomics-guided reaction supplementation, and literature-based pathway correction, yielding the updated base model iZM564 comprising 564 genes, 1670 reactions, and 1641 metabolites. Enzyme-protein allocation constraints and thermodynamic feasibility constraints were further integrated using the ECMpy 2.0 and ETGEMs frameworks to construct the enzyme- and thermodynamics-constrained model etiZM564. Comparison with previously published 13C-metabolic flux analysis (13C-MFA) data showed that etiZM564 reproduced the predominant Entner-Doudoroff-centered flux distribution, although discrepancies remained in some metabolic branches. Comparative analyses demonstrated that etiZM564 predictions agree more closely with experimental data than previous model iZM516 and the enzyme-constrained model eciZM547. Assessment of C2-C5 alcohol and organic acid synthesis potentials revealed native advantages of this strain in the anaerobic production of lactate, l-alanine, 2,3-butanediol (2,3-BDO), and xylitol. In addition, metabolic engineering strategies for succinate production were proposed and eight gene targets predicted by FSEOF through their overexpression in the 2,3-BDO-producing chassis ZMB3 were experimentally validated. The result demonstrated that all predicted genes enhanced 2,3-BDO production with ZMO0368 exhibiting the best performance. This study thus demonstrates that genome-scale models integrating systematic multi-omics data with multi-constraint modeling can guide the metabolic engineering of Z. mobilis and provides guidance on building GEMs for other industrial strains.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.001",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.001",
@@ -4839,8 +4942,8 @@
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.10.009",
       "openalex_id": "https://openalex.org/W7213343938",
       "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -5336,7 +5439,7 @@
         "Tuomas Tammela",
         "Benjamin David Hopkins",
         "Yoshiyuki Fukase",
-        "Tanweer Khan",
+        "Tanweer A. Khan",
         "David J. Huggins",
         "John D. Ginn",
         "Nigel J. Liverton",
@@ -5579,7 +5682,7 @@
         "Elsayed T. Mohamed",
         "Stefano Donati",
         "Sweta Singh",
-        "Linda Ahonen",
+        "Linda L. Ahonen",
         "Jochen Förster",
         "Vijayalakshmi Kandasamy",
         "Adam M. Feist",
@@ -5676,45 +5779,6 @@
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.ymben.2026.102599",
       "openalex_id": "https://openalex.org/W7240030410",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli",
-      "authors": [
-        "Yan Wang",
-        "Jong-Wook Son",
-        "Min‐Kyoung Kang",
-        "Chonglong Wang",
-        "Hogyun Seo",
-        "Jiyoung Park",
-        "Eui‐Sung Choi",
-        "Kyung-Jin Kim",
-        "Moonhyuk Kwon",
-        "Seon-Won Kim"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-01",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "openalex_id": "https://openalex.org/W7240031645",
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
@@ -6458,7 +6522,7 @@
         "Juliane Ulrich",
         "Désirée Forstner",
         "Sandra Haider",
-        "Miriam Ernhoefer-Reßler",
+        "Miriam Ressler",
         "Marc Pignitter",
         "Barbara Obermayer-Pietsch",
         "Dominik N. Müller",
@@ -7103,7 +7167,7 @@
     {
       "title": "Systematic Discovery of Synthetic 5′UTR Introns That Enhance Therapeutic Protein Production in Recombinant Chinese Hamster Ovary Cells",
       "authors": [
-        "So‐Hui Ryu",
+        "So-Hui Ryu",
         "Soomin Park",
         "Tae‐Ho Kim",
         "Jungmok You",
@@ -7957,19 +8021,19 @@
       "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.004",
       "openalex_id": "https://openalex.org/W7240216577",
       "primary_topic": {
-        "id": "https://openalex.org/T10476",
-        "display_name": "Algal biology and biofuel production",
+        "id": "https://openalex.org/T12856",
+        "display_name": "Transgenic Plants and Applications",
         "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
+          "id": "https://openalex.org/subfields/1305",
+          "display_name": "Biotechnology"
         },
         "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -8057,18 +8121,18 @@
     {
       "title": "High Hydrogen Yields During Continuous Photofermentative Valorization of Hydrothermal Carbonization Process Water by Engineered Rhodobacter capsulatus",
       "authors": [
-        "Emma Barahona Martín",
+        "Emma Barahona",
         "Mario P. Díez",
         "Ángel Valverde",
         "Daniel Cuesta",
         "Martina G. Vilaró",
         "Viktor Cicimov",
         "Amanda Prado de Nicolás",
-        "Juan Antonio Melero Hernández",
+        "Juan  Antonio Melero",
         "M. Angeles De la Rubia",
         "A.F. Mohedano",
         "Elena Díaz",
-        "Daniel Puyol Santos"
+        "Daniel Puyol"
       ],
       "journal": "Microbial Biotechnology",
       "date": "2026-11-01",
@@ -8799,295 +8863,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "CKAN-SDBPI: Single-Stranded and Double-Stranded DNA-Binding Protein Identifier Using Convolutional Kolmogorov-Arnold Network with Local and Global-Features Fusion",
-      "authors": [
-        "Kamran Arshad",
-        "Muhammad Arif",
-        "Dong‐Jun Yu"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00837",
-      "abstract": "Single-stranded and double-stranded DNA-binding proteins play essential roles in DNA metabolism, regulation, and genome maintenance; however, accurate computational identification of these proteins remains challenging due to limited feature representation, complex sequence function relationships, and imbalanced classification distributions. Here, we propose CKAN-SDBPI, a multimodal deep learning framework that integrates global contextual protein representations with local structural-frequency descriptors for SSB/DSB protein identification. The proposed CKAN-SDBPI employs Ankh protein language model embeddings to capture global sequence information and RECM-DWT descriptors to characterize local structural-frequency patterns. These complementary representations are fused through a Convolutional Kolmogorov-Arnold Network (CKAN) to learn nonlinear interactions between heterogeneous feature spaces, while the SMOTETomek strategy is incorporated to improve balanced learning under class imbalance. CKAN-SDBPI was comprehensively evaluated using 5-fold cross-validation, an independent PDB401 test dataset, comparison with existing state-of-the-art predictors, and extensive ablation analyses. CKAN-SDBPI achieved robust predictive performance across validation experiments and demonstrated improved generalization capability on the independent test dataset. The independent evaluation showed that the proposed framework achieved an accuracy of 86.06%, MCC of 0.6238, AUC of 0.8911, and AUPRC of 0.9623. Moreover, ablation studies confirmed the contributions of SMOTETomek-based imbalance handling and CKAN-driven nonlinear feature fusion to the overall performance. Overall, these findings support CKAN-SDBPI as a promising computational method for sequence-based discrimination between SSBs and DSBs.",
-      "oa_url": "https://doi.org/10.5281/zenodo.22753800",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00837",
-      "openalex_id": "https://openalex.org/W7212727396",
-      "primary_topic": {
-        "id": "https://openalex.org/T12254",
-        "display_name": "Machine Learning in Bioinformatics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Rotation of the N-terminal helix triggers Gα activation",
-      "authors": [
-        "Hiroki Arai",
-        "Tatsuya Ikuta",
-        "Ryoji Kise",
-        "Manae Tatsumi",
-        "Yotaro Koizumi",
-        "Masataka Yanagawa",
-        "Daisuke Sasaki",
-        "Caesar Tawfeeq",
-        "Hidetaka S. Oshima",
-        "Wing-In Yau",
-        "Wataru Shihoya",
-        "Adnan Sljoka",
-        "Keizaburo Taninaka",
-        "Osamu Nureki",
-        "Roger K. Sunahara",
-        "Kazuhiro Mio",
-        "Yuji C. Sasaki",
-        "Asuka Inoue"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1038/s41589-026-02359-y",
-      "abstract": "Heterotrimeric G proteins, activated by G-protein-coupled receptors (GPCRs), are central mediators of cellular signaling. Activation requires GDP release from the Gα subunit, a step attributed largely to the C-terminal α5 helix, the primary GPCR-interacting region. Contributions from other Gα regions have remained unclear. Here we show that the N-terminal helix (αN) of Gαs promotes GDP release through a rotational conformational change. Diffracted X-ray tracking revealed that engagement with an active GPCR increases αN conformational displacement. Biochemical assays and molecular dynamics simulations showed that counterclockwise rotation of αN, viewed from the extracellular side, facilitates GDP release, whereas clockwise rotation does not. Mechanistically, this αN-mediated pathway acts synergistically with α5 conformational changes and propagates through the β-sheet network within the Ras homology domain to the P-loop and the αG helix. These findings identify an αN-driven activation pathway and extend the mechanistic framework for GPCR-triggered G protein activation.",
-      "oa_url": "https://doi.org/10.1038/s41589-026-02359-y",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41589-026-02359-y",
-      "openalex_id": "https://openalex.org/W7171815762",
-      "primary_topic": {
-        "id": "https://openalex.org/T11178",
-        "display_name": "Receptor Mechanisms and Signaling",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Staged heavy-chain preselection reallocates Fab library capacity from heavy-chain breadth to light-chain sampling depth: a single-target, same-repertoire comparison with direct Fab screening",
-      "authors": [
-        "Youngju Kim",
-        "Hayoung Kwon",
-        "Jisu Hong",
-        "Chang Kyung Kang",
-        "Wan Beom Park",
-        "Hang‐Rae Kim",
-        "Chang-Han Lee"
-      ],
-      "journal": "Journal of Biological Engineering",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1186/s13036-026-00794-y",
-      "abstract": "Combinatorial fragment antigen-binding (Fab) libraries encode a heavy–light chain pairing space that can exceed 10 14 combinations, far beyond the 10 7 –10 9 diversity eukaryotic display systems can construct and screen. Direct Fab screening commits both chain dimensions at once, so how finite library capacity is distributed between them is a design choice. We implemented a sequential heavy-chain (HC) preselection–remating workflow in yeast surface display: antigen-compatible HC variants are enriched as haploids, then remated with a light-chain (LC) repertoire. Using 18,023 sorted cells as an upper bound on staged HC variants, nominal LC pairing opportunities per HC were approximately 16 for conventional screening and at least 7.8 × 10 3 for staging, an estimated 500-fold difference. HC-first filtering acts only on HC variants that remain displayable and antigen-competent without a partner LC; in a five-antibody reference panel, four display-competent HCs showed no detectable cognate-antigen binding in the HC-only format at 100 nM cognate antigen (CD40, 500 nM). In a SARS-CoV-2 spike-targeted campaign, observed HC clonotypes among sampled clones declined from 15 to 4 across the staged workflow, the dominant CLR201 clonotype accounting for 60.9% with 12 distinct LC complementarity-determining region patterns among its 14 clones; direct Fab screening from the same repertoires returned 8 clonotypes with a dominant frequency of 30% (23 and 10 clones sampled, respectively). CLR201 bound the receptor-binding domain (RBD) with an apparent on-yeast half-maximal effective concentration (EC 50 ) of 2.75 nM, versus 3.70–9.73 nM for directly screened clones. As full-length IgG1, CLR201 bound wild-type and five variant RBDs with sub-nanomolar apparent EC 50 values and neutralized D614G spike-pseudotyped virus. Staged HC preselection reallocated finite diploid library capacity from HC breadth toward LC sampling depth, an estimated 500-fold increase per retained HC, without expanding the number of HC–LC pairings constructed and screened. That reallocation follows from library architecture and is not antigen-specific. Whether deeper LC sampling improves the binders recovered is antigen-dependent, and is addressed here as a single-target proof of principle in which the two campaigns were not stringency-matched: direct screening retained broader observed HC representation, whereas staging yielded the clone with the lowest apparent on-yeast EC 50 tested.",
-      "oa_url": "https://doi.org/10.1186/s13036-026-00794-y",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13036-026-00794-y",
-      "openalex_id": "https://openalex.org/W7161036792",
-      "primary_topic": {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Improving Whole‐Cell Taxifolin Production Performance Through Growth‐coupled Directed Laboratory Evolution of Flavanone 3‐hydroxylase in Escherichia coli",
-      "authors": [
-        "Jingliang Xu",
-        "Yuxin Fan",
-        "Jinmian Chang",
-        "Zhouyan Guo",
-        "Wenmiao Dou",
-        "Yameng Xu",
-        "Shilei Wang",
-        "Weiping Zhang",
-        "Weigao Wang",
-        "Yongkun Lv",
-        "Peng Xu"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1002/biot.70332",
-      "abstract": "The unique hydroxylation pattern confers dihydroflavonols with multiple beneficial functions to human health. The bioproduction of dihydroflavonols is strictly driven by flavanone 3-hydroxylase (F3H. This study focused on producing taxifolin, a typical high-value dihydroflavonol. We established taxifolin synthesis route by substituting the plant-derived flavonoid 3'-hydroxylase (F3'H) with prokaryote-derived two-component 4HPA3H system (HpaB and HpaC). Kinetics of the production indicated that F3H is the rate-limiting node. A directed library evolution (DLE) method was proposed to debottleneck this route. The tricarboxylic acid (TCA) cycle was rebuilt in Escherichia coli to couple DLE with cell growth. Very high transformation efficiency was achieved after medium optimization, thus facilitating the mutant library building. A library, theoretically containing 42360 mutants, was built and underwent a 4-day DLE. Among the randomly picked out mutants, SlF3Hv01 showed significantly accelerated catalytic rate. The whole-cell containing SlF3Hv01 produced 301.28% more taxifolin (93.82 mg/L) at 22 h and 29.73% more taxifolin (119.87 mg/L) at 46 h than that containing the wild type. This study built an E. coli chassis and developed an easy-to-manipulate DLE method to improve the taxifolin production. It can also be expanded to improve the performance of whole-cell catalyst or microbial cell factory containing other α-ketoglutarate-dependent dioxygenase.",
-      "oa_url": "https://doi.org/10.1002/biot.70332",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70332",
-      "openalex_id": "https://openalex.org/W7224750232",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction to “Expanding Transposase Technology to Regulatory Noncoding RNAs for Stable Expression in CHO Cells”",
-      "authors": [],
-      "journal": "Biotechnology Journal",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1002/biot.70317",
-      "abstract": "S. Lochmueller, L. Weiss, and K. Otte, “Expanding Transposase Technology to Regulatory Noncoding RNAs for Stable Expression in CHO Cells,” Biotechnology Journal 21, no. 8 (2026): e70299, https://doi.org/10.1002/biot.70299. FIGURE 3: Effects of stable miRNA integration on CHO bioprocess parameters. (A) Viable cell density and (B) viability over a 5 day batch cultivation of CHO-monoclonal antibody (mAb)-producing cell pools stably expressing miR-3096b-5p via random and transposase-based integration. (C) Total antibody titers relative to mock and (D) specific productivity (Qp) after batch cultivation, assayed via analytical protein A chromatography. Significance was tested by ordinary one-way ANOVA (ns: p > 0.05) n = 3 technical triplicates, mean ± standard deviation. We apologize for this error.",
-      "oa_url": "https://doi.org/10.1002/biot.70317",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70317",
-      "openalex_id": "https://openalex.org/W7224759722",
-      "primary_topic": {
-        "id": "https://openalex.org/T11663",
-        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Comparison of Wildtype and Recombinant Adeno‐Associated Virus (AAV) Production Reveals Distinct Productivity and Content Ratio Profiles",
-      "authors": [
-        "Sofia Alfieri",
-        "Kelvin H. Lee"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1002/biot.70331",
-      "abstract": "Recombinant adeno-associated virus is a leading viral vector for gene therapy. However, recombinant adeno-associated virus production systems have low titer and content ratio (ratio of genome-containing to total adeno-associated virus capsids), making it difficult to generate the large number of vector genomes required for clinical or commercial use. In contrast, wildtype adeno-associated virus achieves over ten-fold higher titer compared to recombinant adeno-associated virus and a content ratio of over 95% full. Despite the higher productivity of wildtype adeno-associated virus, the mechanisms behind its productivity remain poorly understood. In this study, we developed and characterized a novel wildtype adeno-associated virus production platform in suspension human embryonic kidney cells across varying multiplicities of infection of adeno-associated virus to adenovirus. The impact of cellular viral genome delivery mechanisms and the interplay between adeno-associated virus and its adenoviral helper were investigated by comparing infection-based systems with transfection-based and infection-transfection hybrid systems. Wildtype and hybrid infection systems had remarkably different host cell growth profiles and viral gene expression patterns, and achieved over a log-fold higher titers and 45% higher content ratios, reaching 8.1 × 1012 vector genomes/mL culture and 72.2% full, compared to recombinant transfection systems (1.63 × 1011 vector genomes/mL and 26.9% full).",
-      "oa_url": "https://doi.org/10.1002/biot.70331",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1002/biot.70331",
-      "openalex_id": "https://openalex.org/W7224819168",
-      "primary_topic": {
-        "id": "https://openalex.org/T10613",
-        "display_name": "Virus-based gene therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mapping the Sequence Preference of the Generalist Class II Lanthipeptide Synthetase ProcM by mRNA Display",
-      "authors": [
-        "Yao Ouyang",
-        "Hassan Nadeem",
-        "Yuki Goto",
-        "Diwakar Shukla",
-        "Wilfred A. van der Donk"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1021/acschembio.6c00753",
-      "abstract": "The biosynthetic machineries of ribosomally synthesized and post-translationally modified peptides (RiPPs) are often substrate tolerant. A remarkable example is the class II lanthipeptide synthetase ProcM, which naturally functions as a generalist enzyme that has not evolved to use a specific substrate during its evolutionary history. Although ProcM has been studied extensively, the sequence features associated with productive modification remain underexplored. In this study, we use the ultrahigh-throughput mRNA display technique to map the sequence compatibility of ProcM across a focused library. This approach expands the landscape of ProcM reactivity beyond native substrates and individually characterized variants. Machine learning (ML) analysis revealed that the dataset contains sequence patterns associated with ProcM reactivity, with models achieving a balanced accuracy of 0.73. This moderate predictive performance contrasts with the near-perfect accuracy reported for specialized enzymes. This finding suggests that predicting substrate compatibility for generalist enzymes is more challenging due to uneven representation of reactive and nonreactive sequences and limitations of the available data. Our results provide a high-throughput view of ProcM reactivity and highlight differences with previous high-throughput studies on substrate selectivity of RiPP modification enzymes. Future studies will need to assess whether these differences are common when comparing generalist with specialist enzymes.",
-      "oa_url": "https://doi.org/10.64898/2026.08.19.745792",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00753",
-      "openalex_id": "https://openalex.org/W7203821545",
-      "primary_topic": {
-        "id": "https://openalex.org/T10252",
-        "display_name": "Microbial Natural Products and Biosynthesis",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Nuclear Functional Divergence and Genetic Basis of Cap Colour Variation Revealed by T2T Genomes of Two Compatible Monokaryons in Pholiota adiposa",
-      "authors": [
-        "TianYu Liu",
-        "Yangyang Fan",
-        "Yuanyuan Liu",
-        "Dong Yan",
-        "Yu Liu",
-        "Shuang Song",
-        "Caige Lu",
-        "Yuan Guo",
-        "Dianpeng Zhang",
-        "Shujing Sun",
-        "Shouxian Wang",
-        "Qi Gao"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1111/1751-7915.70463",
-      "abstract": "Basidiomycete fungi maintain a dikaryotic state throughout their life cycle, in which two genetically distinct haploid nuclei coexist within the same cytoplasm. However, the extent and functional significance of inter-nuclear genomic divergence remain poorly understood. Here, we present the first telomere-to-telomere assemblies of two compatible monokaryons (D1 and D11) from a wild isolate of Pholiota adiposa, achieving 13 complete chromosomes with zero gaps and Benchmarking Universal Single-Copy Orthologs completeness of 98.6% and 98.3%, substantially outperforming the previous fragmented assembly. The two nuclei exhibit only 75% collinear genes, with 570 (D1) and 668 (D11) strain-specific genes. D1-specific genes are enriched in energy metabolism, consistent with faster mycelial growth, while D11-specific genes are enriched in genetic information processing and mitogen-activated protein kinase signalling, revealing functional complementarity between the two haploid nuclei. Resequencing of 18 wild accessions identified two candidate regions associated with red pileus colour on chromosomes 6 and 12, the former as a major-effect locus and the latter harbouring multiple pigment-associated genes. Kyoto Encyclopedia of Genes and Genomes enrichment implicated phenylalanine metabolism, tyrosine metabolism, and terpenoid biosynthesis in colour formation, suggesting coordinated regulation across metabolic networks. This framework facilitates dissection of nuclear functional divergence and provides candidate targets for understanding fungal phenotypic variation.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70463",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70463",
-      "openalex_id": "https://openalex.org/W7224888447",
-      "primary_topic": {
-        "id": "https://openalex.org/T10497",
-        "display_name": "Fungal and yeast genetics research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }

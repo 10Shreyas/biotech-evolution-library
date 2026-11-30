@@ -1,10 +1,10 @@
 {
   "subject": "Multidisciplinary science",
   "subject_slug": "multidisciplinary-science",
-  "fetched_at": "2026-11-29T07:59:27.494270+00:00",
+  "fetched_at": "2026-11-30T08:59:35.553866+00:00",
   "period": {
-    "from": "2026-10-30",
-    "to": "2026-11-29"
+    "from": "2026-10-31",
+    "to": "2026-11-30"
   },
   "counts_by_journal": {
     "Nature": 50,
@@ -13,10 +13,532 @@
     "Proceedings of the National Academy of Sciences": 50,
     "Nature Communications": 50,
     "Science Advances": 50,
-    "PLoS Biology": 45,
+    "PLoS Biology": 43,
     "eLife": 50
   },
   "works": [
+    {
+      "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+      "authors": [
+        "Jianche Liu",
+        "Xinlu Zhu",
+        "Yao An",
+        "Yin Yang",
+        "Zefeng Xu",
+        "Aowen Wang",
+        "Zexiang Zhou",
+        "Jialin He",
+        "Lei Xiong",
+        "Xiaoyu Li",
+        "Xushen Xiong"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79776-z",
+      "abstract": "RNA binding proteins (RBPs) and N 6 -methyladenosine (m 6 A) are key post-transcriptional regulators in RNA fate decisions. Although extensively studied separately, their interaction remains underexplored, limiting a full mechanistic understanding of RNA and disease regulation. Here we present TransRBP, a multimodal deep learning framework that integrates m 6 A and RNA sequence to model RBP binding at base resolution. We show that incorporating m 6 A information significantly improves model performance, suggesting that TransRBP effectively captures m 6 A-dependent RBP binding regulation. TransRBP achieves a median accuracy of 0.69 across 32 m 6 A-related RBPs, representing a ~50% improvement over the state-of-the-art model. To dissect m 6 A-RBP interactions, we develop an in silico demethylation strategy that mimics experimental m 6 A disruption and quantitatively predicts its impact on RBP binding. Notably, we experimentally validate all 36 selected m 6 A-RBP interaction loci, which show strong concordance in effect size between experiment and prediction. Further, we uncover 1,806 variant–RBP combinations where disease-associated variants strongly perturb RBP binding, including m 6 A cis- acting variants that disrupt UPF1 binding in Alzheimer’s disease and DDX3X binding in cardiomyopathy and muscular dystrophy. Together, TransRBP accurately models m 6 A-RBP interaction and provides multi-layer mechanistic insights into genetic diseases.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79776-z",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79776-z",
+      "openalex_id": "https://openalex.org/W4404685791",
+      "primary_topic": {
+        "id": "https://openalex.org/T11482",
+        "display_name": "RNA modifications and cancer",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Genomic surveillance tracks the disappearance and reintroduction of seasonal influenza virus in Aotearoa New Zealand",
+      "authors": [
+        "Lauren Jelley",
+        "Jordan Douglas",
+        "M. Allais",
+        "Jing Wang",
+        "Meaghan P O’Neill",
+        "Srushti Utekar",
+        "Tim Wood",
+        "Ruth Seeds",
+        "Chor Ee Tan",
+        "Nayyereh Aminisani",
+        "Tineke Jennings",
+        "Andrea McNeil",
+        "Sarah Jefferies",
+        "Nikki M. Turner",
+        "Peter McIntyre",
+        "Anthony Dowell",
+        "Adrian A. Trenholme",
+        "Cass Brynes",
+        "The SHIVERS investigation team NA",
+        "Judy Bocacao",
+        "Wendy Gunn",
+        "Bryden Bird",
+        "Tegan Slater",
+        "Farjana Ahmed",
+        "Mai Anh Sam",
+        "Elaisa Glampe",
+        "Gabriella Davey",
+        "Mary Ryan",
+        "Megan Rensburg",
+        "Jort Cueto",
+        "Ernest Caballero",
+        "Joshma John",
+        "Sasha Aizupuru",
+        "Andrea Bowers",
+        "James Hadfield",
+        "Andrew A. Sporle",
+        "Michael George Baker",
+        "Paul Glyndwr Thomas",
+        "Joep de Ligt",
+        "Richard J. Webby",
+        "Nigel Peter French",
+        "David J. Winter",
+        "Q. Sue Huang",
+        "Jemma L. Geoghegan"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79716-x",
+      "abstract": "Seasonal influenza virus circulation was eliminated in Aotearoa (New Zealand) from 2020 to 2022, following the nation’s stringent public health response to the COVID-19 pandemic. Here, we generate nearly 4,000 influenza virus genomes captured over a decade of national surveillance (2013 – 2022), encompassing influenza A(H3N2) and A(H1N1)pdm09 subtypes and B/Victoria and B/Yamagata lineages, to explore the temporal and spatial patterns of influenza virus pre- and post-COVID-19 restrictions to better understand influenza virus transmission and migration in a New Zealand context. We show that the reintroduction of influenza virus in 2022 was marked by an early epidemic dominated by the A(H3N2) clade 3 C.2a1b.2a.2a.1. Bayesian phylodynamic inference reveal a collapse in influenza virus diversity during border closures, with the diversity of A(H3N2) partially recovering in 2022. Spatial diffusion modelling of a large A(H3N2) subclade in 2022 indicated source-sink dynamics, with the three healthcare regions in the North Island likely seeding transmission into the South Island. B/Yamagata lineages remain absent from our surveillance post-pandemic, supporting global evidence of its extinction. These findings highlight how prolonged interruption of viral transmission can reshape epidemic dynamics and reduce viral diversity, underscoring the importance of genomic surveillance in understanding the evolution and re-emergence of seasonal pathogens.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79716-x",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79716-x",
+      "openalex_id": "https://openalex.org/W4413941094",
+      "primary_topic": {
+        "id": "https://openalex.org/T10167",
+        "display_name": "Influenza Virus Research Studies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2713",
+          "display_name": "Epidemiology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+      "authors": [
+        "Seunghee Han",
+        "Yeonghun Kang",
+        "Taeun Bae",
+        "Junho Kim",
+        "Younghun Kim",
+        "Varinia Bernales",
+        "Alán Aspuru‐Guzik",
+        "Jihan Kim"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79640-0",
+      "abstract": "Designing materials with targeted properties remains challenging due to the vast chemical space and scarce property-labeled data. While generative models offer a promising approach to inverse design, most approaches require large datasets and retraining for each target property. Here, we introduce EGMOF, a hybrid diffusion-transformer framework based on a modular, descriptor-mediated workflow. EGMOF decomposes inverse design into two steps: (1) a one-dimensional diffusion model (Prop2Desc) that maps desired properties to chemically meaningful descriptors, followed by (2) a transformer model (Desc2MOF) that generates structures from them. This modular design reduces retraining and maintains high accuracy under small-data conditions. On a hydrogen uptake dataset, EGMOF achieved over 94% structure validity and 90% hit rate, while remaining effective with only 1,000 training samples. EGMOF further performed conditional generation across 29 diverse property datasets, including CoREMOF, QMOF, and text-mined experimental datasets. This work presents a data-efficient approach and highlights the potential for broader materials discovery.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79640-0",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79640-0",
+      "openalex_id": "https://openalex.org/W4416018563",
+      "primary_topic": {
+        "id": "https://openalex.org/T11948",
+        "display_name": "Machine Learning in Materials Science",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Higher-achieving Norwegian schools show smaller gender gaps and weaker non-cognitive genetic associations with grades",
+      "authors": [
+        "Sverre Berg Ofstad",
+        "Perline Demange",
+        "Qi Qin",
+        "Rosa Cheesman",
+        "Fartein Ask Torvik",
+        "Eivind Ystrøm"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79919-2",
+      "abstract": "Across many educational contexts, boys have, on average, received lower grades than girls. Grades also vary within gender groups and are associated with cognitive performance and behavioral, motivational and personality-related characteristics often referred to as non-cognitive skills. Here, we examine how grade point average gaps vary across lower-secondary schools in Norway, using a within-family genetic design to test interactions between gender, schools and polygenic indexes for cognitive and non-cognitive aspects of educational attainment in 36,800 students aged 16. Random-effects models reveal school-level variation in achievement gaps: a one standard deviation higher school-average in grades is associated with a 0.07 standard deviation smaller gender gap, and weaker associations between the polygenic index for non-cognitive skills and grades, especially among boys. Analyses using population-representative data show that school environments considered beneficial are positively associated with grades for both genders, with stronger associations for boys. In schools serving students with higher mean parental income and higher average teacher educational attainment, associations between the non-cognitive polygenic index and grades are weaker, with similar reductions for boys and girls. These findings identify school contexts in which achievement differences associated with gender and polygenic indexes for non-cognitive skills are smaller.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79919-2",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79919-2",
+      "openalex_id": "https://openalex.org/W7140105600",
+      "primary_topic": {
+        "id": "https://openalex.org/T10674",
+        "display_name": "School Choice and Performance",
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3304",
+          "display_name": "Education"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "Z-TAC enables custom and combinatorial degradation of cell surface proteins",
+      "authors": [
+        "Dingjingyu Zhou",
+        "Lawrence Shue",
+        "Aoxing Cheng",
+        "Sean H Gao",
+        "Rebecca J. Metivier",
+        "Dinah M. Abeja",
+        "Katherine A. Donovan",
+        "Eric S. Fischer",
+        "Ryan A. Flynn",
+        "Xin X. Zhou"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79448-y",
+      "abstract": "Cell-surface degrader platforms typically require target-specific engineering and have therefore been applied to a relatively small set of protein targets. Here we report Z-TAC, a strategy that enables plug-and-play conversion of existing IgG antibodies into cell-surface protein degraders. Across multiple single-span and multi-span targets from distinct protein families, Z-TAC induces efficient and sustained degradation of both individual receptors and receptor combinations. For a multi-span membrane receptor lacking selective antagonists, Z-TAC mediates complete receptor degradation and functional inhibition, demonstrating the ability of this platform to overcome the limitations of conventional pharmacological approaches. This study introduces a generalizable and scalable strategy for functional perturbation of the cell-surface proteome.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79448-y",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79448-y",
+      "openalex_id": "https://openalex.org/W7151353486",
+      "primary_topic": {
+        "id": "https://openalex.org/T12534",
+        "display_name": "Protein Degradation and Inhibitors",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
+      "authors": [
+        "Jared Cason Head",
+        "Hailee McCulloch",
+        "Isabella Vasquez",
+        "Alyssa Kornegay",
+        "Isak David Matis",
+        "Stefan Nashawati",
+        "Lauren Wolff",
+        "Rabia Haque",
+        "Alexander Mdzinarishvili",
+        "Ulrich Bickel",
+        "Indrajit Srivastava",
+        "Syed Muhammad Usama"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79739-4",
+      "abstract": "Extension of polymethine cyanine dyes offers a direct route to fluorophores for near-infrared fluorescence imaging. Despite favorable, red-shifted absorption (λ max ~850 nm), 9-member enneamethine cyanines remain underdeveloped due to limited synthetic access. Herein, we report a general strategy to synthesize polymethine-functionalized enneamethine cyanines via a 7-carbon merocyanine-like intermediate, generated through enolate-mediated ring opening of pyridinium benzoxazole derivatives. Subsequent condensation with diverse indolenine donors enables rapid synthesis of a structurally diverse library of 21 Cyanine 9 derivatives, the most extensive reported to date. Notably, this approach provides access to previously unattainable substitution patterns along the polymethine chain. A lead Cyanine 9 compound was formulated into nanoliposomes, retaining its optical properties and enhanced near-infrared II (above 1000 nm) imaging relative to heptamethine cyanine counterpart, Indocyanine Green in tissue-mimicking models. Overall, this work establishes a scalable platform for long-wavelength enneamethine systems and provides the foundation for next-generation near-infrared imaging agents.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79739-4",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79739-4",
+      "openalex_id": "https://openalex.org/W7162555923",
+      "primary_topic": {
+        "id": "https://openalex.org/T11240",
+        "display_name": "Luminescence and Fluorescent Materials",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+      "authors": [
+        "Gabriel Soares Guerra",
+        "Hassan Zafar",
+        "Xueliang Ge",
+        "Ritwika S. Basu",
+        "Chenhui Huang",
+        "Ahmed H. Hassan",
+        "Nicollete Valdez",
+        "Sylva Brabencová",
+        "Lucie Slámová",
+        "Chandra Sekhar Mandava",
+        "Howard Gamper",
+        "Ya‐Ming Hou",
+        "Matthieu G. Gagnon",
+        "Suparna Sanyal",
+        "Gabriel Demo"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79699-9",
+      "abstract": "Bacterial translation initiation is a highly regulated process that is essential for accurate start codon selection and the assembly of an elongation-competent ribosome. Two initiation factors, IF1 and IF3 contribute to quality control for the formation of the 30S preinitiation complex (30S PIC), while the GTPase IF2 facilitates stable initiator tRNA binding and promotes subunit association. However, the molecular mechanism of IF1’s action and the regulatory role of IF2-mediated GTP hydrolysis and inorganic phosphate (Pi) release remain poorly understood. Using ensemble cryo-EM integrated with fast-kinetics, we delineate the translation initiation pathway involving IF1 and IF2. We show that IF1 transiently associates with the 30S subunit and interferes with the formation of multiple inter-subunit bridges. In addition, IF2 promotes subunit association by stabilizing the 30S PIC through interactions mediated by its N-terminal domains. IF1 departure happens after or concomitant with GTP hydrolysis, after which the inter-subunit bridges are established. GTP hydrolysis and Pi release also trigger remodeling of IF2 followed by its departure from the 70S initiation complex. These findings reveal how the coordinated interplay of IF1 and IF2 with the ribosome effectively contributes to the formation of an elongation-competent 70S initiation complex.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79699-9",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79699-9",
+      "openalex_id": "https://openalex.org/W7166578653",
+      "primary_topic": {
+        "id": "https://openalex.org/T10521",
+        "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
+      "authors": [
+        "Hongtao Sun"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79910-x",
+      "abstract": "Ion solvation shells govern ion transport, interfacial reactions, and electrolyte stability in batteries. Here, we explore engineering ion solvation structures as a cross-scale design paradigm linking molecular coordination to device performance. This Comment explores unified design principles to enable predictive electrolyte development for fast charging, temperature resilience, and high-voltage operation. Battery performance strongly depends on the solvation structures of mobile ions within electrolytes. Here, the author explores how engineering these structures can guide electrolyte design for fast charging, operation across a wide temperature range and high-voltage stability.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79910-x",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79910-x",
+      "openalex_id": "https://openalex.org/W7240530254",
+      "primary_topic": {
+        "id": "https://openalex.org/T10281",
+        "display_name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2208",
+          "display_name": "Electrical and Electronic Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+      "authors": [
+        "Yansheng Li",
+        "Zheng Li",
+        "David Lewis Skole",
+        "Zhongbin B. Li",
+        "Sergey A. Bartalev",
+        "José Marcato",
+        "С.С. Шинкаренко",
+        "Yongjun Zhang"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79743-8",
+      "abstract": "Natural forests provide ecological values that are difficult to replace, yet face severe losses. A generalized understanding of their loss patterns under multi-risk exposures is essential for sustainable policies but has been lacking. Here, we present a globally harmonized satellite-based assessment, estimating a net natural forest loss of 177 Mha from 2001 to 2020. Loss patterns across risk exposures are regionally and structurally uneven: fire is more pervasive in tropical and boreal regions; ~70% of deforestation occurs in fragmented or edge-proximate forests; human modification occurs mainly through conversion to other tree-covered lands in the tropics and to planted forests in temperate regions. Relative to local stable-forest references, mapped deforestation and degradation correspond to above-ground biomass (AGB) deficits of approximately 17 and 5 Pg, respectively. Even when tree cover is retained, replacing natural forests with plantations or other tree-dominated landscapes in tropical regions leads to a ~ 45–72 Mg/ha reduction in AGB. These findings underscore the urgent need for differentiated sustainable management tailored to specific regional and structural threats.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79743-8",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79743-8",
+      "openalex_id": "https://openalex.org/W7240530625",
+      "primary_topic": {
+        "id": "https://openalex.org/T10319",
+        "display_name": "Conservation, Biodiversity, and Resource Management",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2306",
+          "display_name": "Global and Planetary Change"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
+      "authors": [
+        "Benjamin A. H. Jensen",
+        "Sune K. Yang-Jensen",
+        "Thorben Sauer",
+        "Béatrice S.-Y. Choi",
+        "Ida Larsen",
+        "Marianne Agerholm",
+        "Bandik Foeh",
+        "Nazuk Gupta",
+        "Christina Christoffersen",
+        "Louis Koeninger",
+        "Jens Christian Brings Jacobsen",
+        "Felix Boel Pedersen",
+        "Patricia L. Mitchell",
+        "Mathieu Laplante",
+        "Philip Hallenborg",
+        "Blagoy Blagoev",
+        "Christian Sina",
+        "Timo Gemoll",
+        "André Marette"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79878-8",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent condition that drives global cardiometabolic mortality, yet current murine models lack clinical relevance and often fail to recapitulate advanced steatohepatitis (MASH). Here, we present a novel mouse platform that integrates a human-relevant fast-food-mimicking diet (FFMD) and thermoneutral housing to track diet-induced obesity (DIO) associated liver disease progression in a sex-aware framework across multiple mouse substrains. FFMD feeding rapidly induces high-penetrance MASH and marked hyperinsulinemia, imposing a more pronounced metabolic challenge than current gold-standard dietary models. FFMD-fed wild-type mice develop MASH in >90% of cases versus ~25% in weight-matched db/db mice, thereby uncoupling advanced liver disease from overt diabetes. Longitudinal and crossover studies in similarly fed dyslipidaemic mice show that ambient temperature augments the transition from MASLD to cirrhosis. Lastly, hepatic proteomics reveals diet- and temperature-dependent immune, fibrotic, and tumour-associated programmes that are concordantly enriched in an independent human MASH cohort. This new DIO-MASH model provides a translational platform to interrogate and therapeutically target MASLD and its comorbidities.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79878-8",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79878-8",
+      "openalex_id": "https://openalex.org/W7240540967",
+      "primary_topic": {
+        "id": "https://openalex.org/T10351",
+        "display_name": "Liver Disease Diagnosis and Treatment",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2721",
+          "display_name": "Hepatology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+      "authors": [
+        "Changchao Zhang",
+        "Qingsong Fan",
+        "Qingqing Dai",
+        "Shuai Guo",
+        "Songlin Zhang",
+        "Bo Li",
+        "Jinxing Chen",
+        "Meng Zou",
+        "Xiang Pi",
+        "Shichao Niu",
+        "Junqiu Zhang",
+        "Chaozong Liu",
+        "Zhiwu Han",
+        "Swee Ching Tan",
+        "Luquan Ren"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79666-4",
+      "abstract": "Flexible sensors can conform to complex-shaped surfaces for accurate and reliable strain measurement. However, once the product is built, flexible sensors cannot be re-customized or extended, and still struggle to cope with complex layouts in three-dimensional (3D) deployment. This work reports a transpiration-driven homogeneous interface connection method for flexible sensing modules that are capable of building all-soft and arbitrarily customizable 3D flexible strain sensing systems, which can be further extended on-demand after fabrication. Significantly, this connection method is broadly applicable to homogeneous interface soft welding of flexible sensing modules consisting of styrenic triblock copolymers and carbon-based conductive nanomaterials at room temperature. By introducing toluene at the welding interface and utilizing its transpiration for phase penetration and chain entanglement at the inter-module interface, the original molecular network at the interconnection interface between flexible sensing modules can be restored, thereby breaking through the organic insulation and surface roughness barriers between two sensing modules. In addition, the transpiration method was systematically investigated at the interface through molecular dynamics simulations and macroscopic characterization. Furthermore, the versatility of flexible sensing modules has been demonstrated on a lunar rover model and a robotic hand.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79666-4",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79666-4",
+      "openalex_id": "https://openalex.org/W7240557989",
+      "primary_topic": {
+        "id": "https://openalex.org/T10338",
+        "display_name": "Advanced Sensor and Energy Harvesting Materials",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "A20 critically regulates divergent mouse Kupffer cell responses to LPS and gram-negative bacterial infection",
+      "authors": [
+        "C. Zwicker",
+        "Tinne Thoné",
+        "Anneleen Remmerie",
+        "Bram Verstappe",
+        "Anna Zanotto",
+        "Wouter T’Jonck",
+        "Sylvia Ujwary",
+        "Michiel VerCruysse",
+        "Federico F. De Ponti",
+        "Zhuangzhuang Liu",
+        "Sergio Garcia Sanchez",
+        "Liesbet Martens",
+        "Emma Tuypens",
+        "John G. McKendrick",
+        "Anna Bujko",
+        "Bavo Vanneste",
+        "F Parmentier",
+        "Francesca Biscu",
+        "Mushida Binte Abdul Latib",
+        "Pieter Hertens",
+        "Ursula Smole",
+        "Martin Guilliams",
+        "Geert Loo",
+        "Christopher J. Anderson",
+        "Charlotte L. Scott"
+      ],
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "doi": "https://doi.org/10.1038/s41467-026-79712-1",
+      "abstract": "Kupffer cells (KCs), the resident macrophages of the liver, reside in the hepatic sinusoids where they can efficiently detect and eliminate invading microbes. As such, KCs have been proposed to serve as critical barriers preventing the systemic spread of bacteria, but the responses of KCs in this context remain unclear. Here, we demonstrate that resident KCs are temporally activated post challenge with LPS or live gram-negative bacteria in mice, with this activated state critically regulating context-dependent systemic responses. Mechanistically, specific elimination of A20, a negative regulator of NFκB signalling, from KCs in vivo induces KC activation, leading to an acute, lethal inflammatory response to soluble LPS as mediated by TNF/RIPK3. By contrast, infection with live Salmonella is rapidly controlled through a NOS/ROS-dependent anti-bacterial program in A20-deficient KCs. Our findings thus demonstrate the plasticity of KC responses and may have important implications for the future development of novel therapeutics bolstering macrophage activation.",
+      "oa_url": "https://doi.org/10.1038/s41467-026-79712-1",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41467-026-79712-1",
+      "openalex_id": "https://openalex.org/W7240560765",
+      "primary_topic": {
+        "id": "https://openalex.org/T10371",
+        "display_name": "Immune Response and Inflammation",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Brain area’s mysterious role in speech decoded at last",
       "authors": [],
@@ -296,7 +818,7 @@
       "journal": "Nature Communications",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1038/s41467-026-79364-1",
-      "abstract": "DNA replication often encounters obstacles like the stalled transcription machinery and R-loops. While ribonucleases and DNA-RNA helicases can resolve these structures, the role of chromatin remodelers remains understudied. Through a series of in vitro and in vivo experiments, we show that the chromatin remodeler SMARCAD1, which associates with active replication forks, is crucial for resolving nearby R-loops to maintain fork stability. SMARCAD1 directly binds R-loops via its ATPase domain and associates with the replisome through its N-terminus region. Both interactions are critical for resolving R-loops within cells. Genome-wide assays reveal that cells expressing mutant SMARCAD1 accumulate significantly more R-loops than wild-type cells, particularly in regions distinct from known fork blockage-prone sites. These R-loop-enriched regions in SMARCAD1 mutants also exhibit increased mutagenesis in germline tumors, suggesting they are mutation hotspots in cancer. Therefore, SMARCAD1 acts as an R-loop sensor and resolvase at actively progressing forks, maintaining genome stability and preventing tumorigenesis.",
+      "abstract": "DNA replication encounters obstacles such as stalled transcription complexes and R-loops. Although ribonucleases and RNA:DNA helicases remove these obstacles from genomic DNA, how this occurs in a chromatin context remains understudied. Using in vitro and cellular approaches, we show that the chromatin remodeler SMARCAD1, which associates with active replication forks, resolves R-loops near nascent DNA to maintain fork stability. SMARCAD1 binds RNA:DNA hybrids and R-loop structures in vitro, and its ATPase-dependent catalytic activity promotes R-loop resolution when tethered to an R-loop hotspot locus. SMARCAD1 binds R-loops through its ATPase domain and associates with the replisome through its N-terminal region, with both interactions required for efficient R-loop resolution in cells. Quantitative image-based cytometry, single-molecule chromatin-fiber and proximity-labeling assays show that R-loops significantly accumulate near nascent DNA in SMARCAD1 mutant cells. Genome-wide DRIP analysis further reveals significant R-loop accumulation at highly expressed genes. Together, these findings identify SMARCAD1 as an early responder to R-loop-mediated transcription-replication conflicts (TRCs) that safeguards the integrity of active replication forks.",
       "oa_url": "https://doi.org/10.1038/s41467-026-79364-1",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41467-026-79364-1",
@@ -847,7 +1369,7 @@
       "journal": "Nature Communications",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1038/s41467-026-79288-w",
-      "abstract": "Rapid Arctic warming is disrupting ecosystems and traditional subsistence resources, and simultaneously may release toxic mercury into aquatic ecosystems. Together, these changes threaten food security and public health. In the Yukon River Basin of Alaska, many Indigenous communities that traditionally rely on subsistence fishing are facing precipitous declines in salmon populations. Alternative protein sources can contain up to eight times more mercury, with burbot, northern pike, and beluga being major dietary mercury contributors. More reliance on these proteins could increase mercury exposure, while permafrost thaw is projected to increase mercury concentrations in fish by 21–175% by 2100. Here, we combine diet surveys and subsistence harvest data to develop a hypothetical dietary mercury model. Dietary shifts and permafrost-driven increases in fish mercury could increase mercury intake up to 486%, potentially exceeding public health guidelines and highlighting the vulnerability of Arctic food systems to interacting environmental and ecological change.",
+      "abstract": "Rapid Arctic warming is disrupting ecosystems and traditional subsistence resources, and simultaneously may release toxic mercury into aquatic ecosystems. Together, these changes threaten food security and public health. In the Yukon River Basin of Alaska, many Indigenous communities that traditionally rely on subsistence fishing are facing precipitous declines in salmon populations. Alternative protein sources can contain up to eight times more mercury, with burbot, northern pike, and beluga being major dietary mercury contributors. More reliance on these proteins could increase mercury exposure, while permafrost thaw is projected to increase mercury concentrations in fish by 21-175% by 2100. Here, we combine diet surveys and subsistence harvest data to develop a hypothetical dietary mercury model. Dietary shifts and permafrost-driven increases in fish mercury could increase mercury intake up to 486%, potentially exceeding public health guidelines and highlighting the vulnerability of Arctic food systems to interacting environmental and ecological change.",
       "oa_url": "https://doi.org/10.1038/s41467-026-79288-w",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41467-026-79288-w",
@@ -1133,7 +1655,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aee7475",
-      "abstract": "The melanocortin system is critical for energy homeostasis, yet our understanding of the circuits through which melanocortin signaling regulates thermogenesis remains incomplete. Here, we identify arcuate Kiss1 (Kiss1 ARC) neurons as melanocortin-responsive regulators of brown adipose tissue (BAT) thermogenesis in male mice. Ablation of Kiss1 ARC neurons induced obesity, while their chemogenetic activation increased BAT thermogenesis without affecting food intake. This increase in BAT thermogenesis is mediated by glutamatergic projections to dorsomedial hypothalamus (DMH) CART/Lepr neurons, which engage the raphe pallidus–BAT pathway. CRISPR-mediated Vglut2 deletion from Kiss1 ARC neurons replicated the obesogenic effect. Deletion of the melanocortin 4 receptor (MC4R) gene from Kiss1 neurons caused obesity due to increased energy balance. Optogenetic POMC fiber stimulation evoked MC4R-dependent inward currents in Kiss1 neurons. These findings reveal a melanocortin-responsive Kiss1 ARC → DMH circuit that contributes to BAT thermogenesis, establishing Kiss1 neurons as components of the melanocortin pathway beyond their reproductive functions.",
+      "abstract": "The melanocortin system is critical for energy homeostasis, yet our understanding of the circuits through which melanocortin signaling regulates thermogenesis remains incomplete. Here, we identify arcuate Kiss1 (Kiss1ARC) neurons as melanocortin-responsive regulators of brown adipose tissue (BAT) thermogenesis in male mice. Ablation of Kiss1ARC neurons induced obesity, while their chemogenetic activation increased BAT thermogenesis without affecting food intake. This increase in BAT thermogenesis is mediated by glutamatergic projections to dorsomedial hypothalamus (DMH) CART/Lepr neurons, which engage the raphe pallidus-BAT pathway. CRISPR-mediated Vglut2 deletion from Kiss1ARC neurons replicated the obesogenic effect. Deletion of the melanocortin 4 receptor (MC4R) gene from Kiss1 neurons caused obesity due to increased energy balance. Optogenetic POMC fiber stimulation evoked MC4R-dependent inward currents in Kiss1 neurons. These findings reveal a melanocortin-responsive Kiss1ARC → DMH circuit that contributes to BAT thermogenesis, establishing Kiss1 neurons as components of the melanocortin pathway beyond their reproductive functions.",
       "oa_url": "https://doi.org/10.1126/sciadv.aee7475",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aee7475",
@@ -1177,7 +1699,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aec3205",
-      "abstract": "Major cardiac complications are among the most common and severe extrapulmonary manifestations of influenza virus infection, yet they are rarely recapitulated in mouse models without immunodeficiency. We found that influenza virus A/California/04/2009 (H1N1) carrying a mouse-adaptive amino acid substitution in the PB2 protein (E158A) provides a model of severe cardiac complications in WT C57BL/6 mice, including cardiac inflammation, electrical dysfunction, and fibrotic remodeling. Transcriptomics on influenza virus–infected heart tissue showed significantly altered mitochondrial metabolism, extracellular matrix, and immunity pathways. Particularly striking was activation of gene expression downstream of the mitochondrial biogenesis-promoting AMPK/PGC-1α axis, which occurred late in infection but failed to reverse repression of mitochondria-associated genes, suggesting an insufficient or delayed compensatory response. Accordingly, we administered AMPK activator 5-aminoimidazole-4-carboxamide ribonucleoside (AICAR) early in infection and observed stabilization of mitochondria-associated gene and ATP levels, amelioration of cardiac electrical dysfunction and fibrosis, and improvement in survival without overt effects on lung function. Overall, the development of an immunocompetent model for severe influenza-associated cardiac dysfunction revealed activation of AMPK signaling as a host-targeted metabolic intervention for mitigating virus-induced heart pathologies.",
+      "abstract": "Major cardiac complications are among the most common and severe extrapulmonary manifestations of influenza virus infection, yet they are rarely recapitulated in mouse models without immunodeficiency. We found that influenza virus A/California/04/2009 (H1N1) carrying a mouse-adaptive amino acid substitution in the PB2 protein (E158A) provides a model of severe cardiac complications in WT C57BL/6 mice, including cardiac inflammation, electrical dysfunction, and fibrotic remodeling. Transcriptomics on influenza virus-infected heart tissue showed significantly altered mitochondrial metabolism, extracellular matrix, and immunity pathways. Particularly striking was activation of gene expression downstream of the mitochondrial biogenesis-promoting AMPK/PGC-1α axis, which occurred late in infection but failed to reverse repression of mitochondria-associated genes, suggesting an insufficient or delayed compensatory response. Accordingly, we administered AMPK activator 5-aminoimidazole-4-carboxamide ribonucleoside (AICAR) early in infection and observed stabilization of mitochondria-associated gene and ATP levels, amelioration of cardiac electrical dysfunction and fibrosis, and improvement in survival without overt effects on lung function. Overall, the development of an immunocompetent model for severe influenza-associated cardiac dysfunction revealed activation of AMPK signaling as a host-targeted metabolic intervention for mitigating virus-induced heart pathologies.",
       "oa_url": "https://doi.org/10.1126/sciadv.aec3205",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aec3205",
@@ -1210,7 +1732,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aei3204",
-      "abstract": "Physical reservoir computing (PRC) uses material dynamics to perform non–von Neumann neuromorphic computation, yet how to exploit information in the materials remains critical for advancing real-time practical applications. Although many physical materials intrinsically exhibit nonlinear oscillatory dynamics whose frequency-domain features have been shown to support powerful neuromorphic computation, accessing this information at high processing speeds yields only coarse spectra due to the time-frequency trade-off. Here, we present spectral dynamics reservoir computing (SDRC), a framework based on selective filtering and envelope detection, which leverages coarse spectra of material responses to achieve high-speed, high-performance computation with hardware-efficient implementation. We experimentally demonstrate SDRC applied to spin waves using passive analog filters and diodes. Our system achieves strong benchmark performance and 98.0% accuracy in real-world speech recognition without cochleagram preprocessing, substantially reducing the required number of readout channels while outperforming conventional time-multiplexing approaches. Our work establishes a hardware-efficient framework for harnessing high-speed spectral dynamics in computation, paving the way for real-time neuromorphic processors.",
+      "abstract": "Physical reservoir computing (PRC) uses material dynamics to perform non-von Neumann neuromorphic computation, yet how to exploit information in the materials remains critical for advancing real-time practical applications. Although many physical materials intrinsically exhibit nonlinear oscillatory dynamics whose frequency-domain features have been shown to support powerful neuromorphic computation, accessing this information at high processing speeds yields only coarse spectra due to the time-frequency trade-off. Here, we present spectral dynamics reservoir computing (SDRC), a framework based on selective filtering and envelope detection, which leverages coarse spectra of material responses to achieve high-speed, high-performance computation with hardware-efficient implementation. We experimentally demonstrate SDRC applied to spin waves using passive analog filters and diodes. Our system achieves strong benchmark performance and 98.0% accuracy in real-world speech recognition without cochleagram preprocessing, substantially reducing the required number of readout channels while outperforming conventional time-multiplexing approaches. Our work establishes a hardware-efficient framework for harnessing high-speed spectral dynamics in computation, paving the way for real-time neuromorphic processors.",
       "oa_url": "https://doi.org/10.1126/sciadv.aei3204",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aei3204",
@@ -1276,7 +1798,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeh6538",
-      "abstract": "Africa’s coastal cities face heightened flood risk from the combined effects of sea-level rise (SLR) and localized land subsidence. However, observations of vertical land motion (VLM) remain critically scarce across Africa. Here, we present a comprehensive, high-resolution estimate of VLM for 20 major African coastal cities derived from an analysis of Sentinel-1 radar datasets. We find widespread, spatially variable contemporary subsidence, with median rates reaching 6.0 mm yr. −1 in Alexandria and 5.0 mm yr. −1 in Lagos. These rates substantially exceed the magnitudes represented by natural background processes such as glacial isostatic adjustment, highlighting the potential importance of unresolved local geological and anthropogenic processes for relative sea-level rise. Incorporating spatially resolved, InSAR-derived contemporary VLM into AR6 sea-level projections changes estimated relative sea-level rise and associated first-order flood exposure, particularly in subsiding cities. For instance, in Alexandria, refined SSP2–4.5 projections raise RSL by 35.8% and the flood-exposed area by ∼15% by 2050. Across the 20 cities, an extreme sea-level event could expose >7 million people, >1 million buildings and ∼ USD 180 billion in assets by mid-century. Our results reveal a latent hazard masked by globally averaged models and demonstrate a scalable, transferable framework for risk assessment in data-scarce regions of the Global South, providing decision-ready evidence for adaptation and resilience planning.",
+      "abstract": "Africa's coastal cities face heightened flood risk from the combined effects of sea-level rise (SLR) and localized land subsidence. However, observations of vertical land motion (VLM) remain critically scarce across Africa. Here, we present a comprehensive, high-resolution estimate of VLM for 20 major African coastal cities derived from an analysis of Sentinel-1 radar datasets. We find widespread, spatially variable contemporary subsidence, with median rates reaching 6.0 mm yr.-1 in Alexandria and 5.0 mm yr.-1 in Lagos. These rates substantially exceed the magnitudes represented by natural background processes such as glacial isostatic adjustment, highlighting the potential importance of unresolved local geological and anthropogenic processes for relative sea-level rise. Incorporating spatially resolved, InSAR-derived contemporary VLM into AR6 sea-level projections changes estimated relative sea-level rise and associated first-order flood exposure, particularly in subsiding cities. For instance, in Alexandria, refined SSP2-4.5 projections raise RSL by 35.8% and the flood-exposed area by ∼15% by 2050. Across the 20 cities, an extreme sea-level event could expose >7 million people, >1 million buildings and ∼ USD 180 billion in assets by mid-century. Our results reveal a latent hazard masked by globally averaged models and demonstrate a scalable, transferable framework for risk assessment in data-scarce regions of the Global South, providing decision-ready evidence for adaptation and resilience planning.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeh6538",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aeh6538",
@@ -1309,7 +1831,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeh5474",
-      "abstract": "The retinoblastoma protein Rb is a cell cycle inhibitor that plays a central role in regulating the G 1 -S cell cycle transition. Un-/hypophosphorylated Rb suppresses E2F transcription activity by binding to E2F/DP dimers and recruiting chromatin remodelers to prevent cells from entering S phase. For cells to progress through the G 1 -S transition, Rb is inactivated by two mechanisms: the “classic” pathway of Rb hyperphosphorylation by cyclin–cyclin-dependent kinase complexes, and a recently identified “degradation” mechanism driven by the E3 ubiquitin ligase UBR5. These two pathways are interconnected, as only the un-/hypophosphorylated Rb can be degraded, and the hyperphosphorylated Rb is stabilized to promote its reaccumulation in preparation for the next cell division cycle. However, the molecular basis for how Rb is stabilized upon phosphorylation remains unclear. In this study, we found that UBR5 preferentially targets chromatin-associated proteins for degradation. Since Rb’s chromatin association is modulated by its phosphorylation, we hypothesized that phosphorylation may affect Rb stability by altering its chromatin association. To test this, we constructed a series of unphosphorylatable Rb variants with graded reductions in chromatin association. Consistent with our hypothesis, we observed a strong correlation between an Rb variant’s chromatin association and its half-life. Fusing these Rb variants to histone H1 increased chromatin association to similar levels and equalized their protein half-lives. Together, these findings show how phosphorylation stabilizes Rb by promoting its dissociation from chromatin. This provides a notable example for how suborganellar protein localization may be used to regulate stability.",
+      "abstract": "The retinoblastoma protein Rb is a cell cycle inhibitor that plays a central role in regulating the G1-S cell cycle transition. Un-/hypophosphorylated Rb suppresses E2F transcription activity by binding to E2F/DP dimers and recruiting chromatin remodelers to prevent cells from entering S phase. For cells to progress through the G1-S transition, Rb is inactivated by two mechanisms: the \"classic\" pathway of Rb hyperphosphorylation by cyclin-cyclin-dependent kinase complexes, and a recently identified \"degradation\" mechanism driven by the E3 ubiquitin ligase UBR5. These two pathways are interconnected, as only the un-/hypophosphorylated Rb can be degraded, and the hyperphosphorylated Rb is stabilized to promote its reaccumulation in preparation for the next cell division cycle. However, the molecular basis for how Rb is stabilized upon phosphorylation remains unclear. In this study, we found that UBR5 preferentially targets chromatin-associated proteins for degradation. Since Rb's chromatin association is modulated by its phosphorylation, we hypothesized that phosphorylation may affect Rb stability by altering its chromatin association. To test this, we constructed a series of unphosphorylatable Rb variants with graded reductions in chromatin association. Consistent with our hypothesis, we observed a strong correlation between an Rb variant's chromatin association and its half-life. Fusing these Rb variants to histone H1 increased chromatin association to similar levels and equalized their protein half-lives. Together, these findings show how phosphorylation stabilizes Rb by promoting its dissociation from chromatin. This provides a notable example for how suborganellar protein localization may be used to regulate stability.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeh5474",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aeh5474",
@@ -1348,7 +1870,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aei2118",
-      "abstract": "Agonistic antibodies targeting the costimulatory receptor GITR have shown limited clinical efficacy despite a strong preclinical rationale, revealing fundamental limitations of receptor-targeted approaches to TNF superfamily agonism. Here, we show that pharmacologically stabilizing the trimeric structure of human GITRL offers a mechanistically distinct strategy to overcome these limitations. Small-molecule stabilization of GITRL preserves its membrane residency. It enables bidirectional signaling between antigen-presenting cells and T cells, a physiological context that receptor-targeted antibodies bypass through nonphysiological clustering of GITR. In humanized GITR/GITRL double–knock-in mice bearing syngeneic tumors, GITRL stabilization expands cytotoxic CD8 + T cells, reduces intratumoral regulatory T cell frequency, activates APCs, and restructures the immune spatial architecture. In patient-derived tumor explants, GITRL stabilization reactivates suppressed CD8 + T cells in an APC-dependent manner. Our findings establish ligand stabilization as a mechanistically distinct therapeutic strategy and provide a framework for engaging TNF receptor superfamily costimulatory pathways by modulating their native ligands.",
+      "abstract": "Agonistic antibodies targeting the costimulatory receptor GITR have shown limited clinical efficacy despite a strong preclinical rationale, revealing fundamental limitations of receptor-targeted approaches to TNF superfamily agonism. Here, we show that pharmacologically stabilizing the trimeric structure of human GITRL offers a mechanistically distinct strategy to overcome these limitations. Small-molecule stabilization of GITRL preserves its membrane residency. It enables bidirectional signaling between antigen-presenting cells and T cells, a physiological context that receptor-targeted antibodies bypass through nonphysiological clustering of GITR. In humanized GITR/GITRL double-knock-in mice bearing syngeneic tumors, GITRL stabilization expands cytotoxic CD8+ T cells, reduces intratumoral regulatory T cell frequency, activates APCs, and restructures the immune spatial architecture. In patient-derived tumor explants, GITRL stabilization reactivates suppressed CD8+ T cells in an APC-dependent manner. Our findings establish ligand stabilization as a mechanistically distinct therapeutic strategy and provide a framework for engaging TNF receptor superfamily costimulatory pathways by modulating their native ligands.",
       "oa_url": "https://doi.org/10.1126/sciadv.aei2118",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aei2118",
@@ -1388,7 +1910,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aek0033",
-      "abstract": "The cardiac ryanodine receptor (RyR2) is a Ca 2+ release channel essential for excitation–contraction coupling. RyR2 mutations cause severe arrhythmogenic disorders, including catecholaminergic polymorphic ventricular tachycardia (CPVT), through gain-of-function (GOF) effects leading to aberrant Ca 2+ release. We have recently developed Ryanozole, a potential therapeutic compound for CPVT, which selectively stabilizes RyR2 in a Ca 2+ -dependent manner. Here, we define the mechanism of action of Ryanozole by combining high-resolution cryo–electron microscopy, targeted mutagenesis and functional assays. Ryanozole binds to the interface between the Ca 2+ -binding site and the pore-forming S6 helix, shifting the conformational landscape toward the closed state at low Ca 2+. We identified key residues for Ryanozole binding and structural determinants of isoform selectivity. Notably, Ryanozole-bound RyR2 retains its ability to open at high Ca 2+ via unique conformational changes. These findings reveal the structural basis for modulation by Ryanozole and provide a framework for the development of novel RyR2-targeted therapies for CPVT.",
+      "abstract": "The cardiac ryanodine receptor (RyR2) is a Ca2+ release channel essential for excitation-contraction coupling. RyR2 mutations cause severe arrhythmogenic disorders, including catecholaminergic polymorphic ventricular tachycardia (CPVT), through gain-of-function (GOF) effects leading to aberrant Ca2+ release. We have recently developed Ryanozole, a potential therapeutic compound for CPVT, which selectively stabilizes RyR2 in a Ca2+-dependent manner. Here, we define the mechanism of action of Ryanozole by combining high-resolution cryo-electron microscopy, targeted mutagenesis and functional assays. Ryanozole binds to the interface between the Ca2+-binding site and the pore-forming S6 helix, shifting the conformational landscape toward the closed state at low Ca2+. We identified key residues for Ryanozole binding and structural determinants of isoform selectivity. Notably, Ryanozole-bound RyR2 retains its ability to open at high Ca2+ via unique conformational changes. These findings reveal the structural basis for modulation by Ryanozole and provide a framework for the development of novel RyR2-targeted therapies for CPVT.",
       "oa_url": "https://doi.org/10.1126/sciadv.aek0033",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aek0033",
@@ -1430,7 +1952,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej3973",
-      "abstract": "Hybrid systems consisting of color centers and magnetic materials provide an appealing solid-state platform for advancing the burgeoning quantum technological revolution. Exploring previously unknown coupling mechanisms between optically active spin defects and quantum degrees of freedom is directly relevant in this context. Here, we report observation and control of spontaneous magnon emission from boron-vacancy centers in two-dimensional hexagonal boron nitride (hBN) to a proximal ferrimagnet in the near-zero–temperature limit. The spontaneous magnon emission process is overshadowed by thermal magnon effect as temperature increases, reflecting the crossover from a spontaneous-emission–dominated magnon reservoir to a thermally occupied spin bath where absorption and stimulated processes restore balance. By increasing the spin defect density, we further present that spontaneous magnon emission into a common spin bath could help establish magnon-mediated correlations in dense hBN spin ensembles. Our results are quantitatively captured by theoretical modeling, bringing insights into understanding qubit-magnon coupling, correlated spin dynamics, and many-body physics of color centers in the quantum regime.",
+      "abstract": "Hybrid systems consisting of color centers and magnetic materials provide an appealing solid-state platform for advancing the burgeoning quantum technological revolution. Exploring previously unknown coupling mechanisms between optically active spin defects and quantum degrees of freedom is directly relevant in this context. Here, we report observation and control of spontaneous magnon emission from boron-vacancy centers in two-dimensional hexagonal boron nitride (hBN) to a proximal ferrimagnet in the near-zero-temperature limit. The spontaneous magnon emission process is overshadowed by thermal magnon effect as temperature increases, reflecting the crossover from a spontaneous-emission-dominated magnon reservoir to a thermally occupied spin bath where absorption and stimulated processes restore balance. By increasing the spin defect density, we further present that spontaneous magnon emission into a common spin bath could help establish magnon-mediated correlations in dense hBN spin ensembles. Our results are quantitatively captured by theoretical modeling, bringing insights into understanding qubit-magnon coupling, correlated spin dynamics, and many-body physics of color centers in the quantum regime.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej3973",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aej3973",
@@ -1505,7 +2027,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aek4787",
-      "abstract": "The Mediator complex bridges transcription factors and the basal transcription machinery to precisely regulate gene expression. Here, we identified SLBA1, which encodes the mediator subunit OsMED16, as a pleiotropic regulator of lesion mimic formation, branch development, and grain size in rice. OsMED16 acts as a “Goldilocks” protein with a strict dosage effect: complete loss of function or excessive overexpression causes lethality, while partial dysfunction or high overexpression triggers spontaneous cell death. Only optimal expression ensures normal growth. Natural variation and genetic analyses confirmed its role in grain size control. Mechanistically, OsMED16 physically interacts with the transcription factor OsKNAT7, which differentially modulates two NAC partners, repressing the transcriptional activation activity of OsNAC31 while enhancing that of OsNAC24. Through this interaction, OsMED16 suppresses the OsKNAT7-OsNAC24 module, thereby modulating the expression of key grain-size regulators GW2, GW5, and D11. Intriguingly, the OsMED16 promoter contains adjacent binding motifs for OsKNAT7 and OsNAC31. OsNAC31 serves as the primary activator of OsMED16 transcription, whereas OsKNAT7 plays a dual role by weakly activating it while antagonizing OsNAC31-mediated activation. OsNAC24 further fine-tunes OsMED16 expression via the OsKNAT7-OsNAC31 cascade. This forms an auto-regulatory feedback loop wherein OsMED16 modulates its own expression by repressing OsNAC31 through OsKNAT7-OsNAC31 module. Remarkably, field trials showed that moderate OsMED16 overexpression simultaneously enhances blast resistance and increases grain yield. This study provides insights into the dosage-dependent functions of the mediator complex and offers valuable genetic resources for the synergistic improvement of yield and resistance in rice breeding.",
+      "abstract": "The Mediator complex bridges transcription factors and the basal transcription machinery to precisely regulate gene expression. Here, we identified SLBA1, which encodes the mediator subunit OsMED16, as a pleiotropic regulator of lesion mimic formation, branch development, and grain size in rice. OsMED16 acts as a \"Goldilocks\" protein with a strict dosage effect: complete loss of function or excessive overexpression causes lethality, while partial dysfunction or high overexpression triggers spontaneous cell death. Only optimal expression ensures normal growth. Natural variation and genetic analyses confirmed its role in grain size control. Mechanistically, OsMED16 physically interacts with the transcription factor OsKNAT7, which differentially modulates two NAC partners, repressing the transcriptional activation activity of OsNAC31 while enhancing that of OsNAC24. Through this interaction, OsMED16 suppresses the OsKNAT7-OsNAC24 module, thereby modulating the expression of key grain-size regulators GW2, GW5, and D11. Intriguingly, the OsMED16 promoter contains adjacent binding motifs for OsKNAT7 and OsNAC31. OsNAC31 serves as the primary activator of OsMED16 transcription, whereas OsKNAT7 plays a dual role by weakly activating it while antagonizing OsNAC31-mediated activation. OsNAC24 further fine-tunes OsMED16 expression via the OsKNAT7-OsNAC31 cascade. This forms an auto-regulatory feedback loop wherein OsMED16 modulates its own expression by repressing OsNAC31 through OsKNAT7-OsNAC31 module. Remarkably, field trials showed that moderate OsMED16 overexpression simultaneously enhances blast resistance and increases grain yield. This study provides insights into the dosage-dependent functions of the mediator complex and offers valuable genetic resources for the synergistic improvement of yield and resistance in rice breeding.",
       "oa_url": "https://doi.org/10.1126/sciadv.aek4787",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aek4787",
@@ -1648,7 +2170,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aei3606",
-      "abstract": "The discovery of previously unidentified anti–breast cancer agents with both high efficacy and favorable safety profiles remains an urgent and critical challenge. Recently, repurposing and modifying the anti-Alzheimer drug memantine have drawn growing interest to enhance its pharmacological properties. Here, we synthesized several memantine analogs, among which a honokiol-memantine hybrid named CT7-1 exhibited broad-spectrum and potent antitumor activity, particularly against breast cancer. Notably, CT7-1 suppressed breast cancer patient-derived organoid proliferation across diverse molecular subtypes while showing a superior toxicity profile in normal breast organoids relative to paclitaxel. In vivo, CT7-1 effectively suppressed tumor growth in immunocompromised and immunocompetent mouse models, with enhanced efficacy observed in the presence of an intact immune system. Integrated multiomics analyses revealed that CT7-1 reshaped the tumor microenvironment by increasing CD8 + T cell infiltration and activation, in addition to promoting major histocompatibility complex class I (MHC-I)–mediated antigen presentation. Mechanistically, CT7-1 directly bound to and inhibited SETMAR, leading to DNA damage and subsequent cGAS-STING pathway activation. This cascade resulted in the production of pro-inflammatory interferons and chemokines, ultimately up-regulating MHC-I expression. Clinically, high SETMAR expression correlated with poor prognosis, diminished immune cell infiltration, and inferior response to immunotherapy in patients with triple-negative breast cancer. In conclusion, we identify CT7-1 as a first-in-class honokiol-memantine hybrid that exerts potent antitumor effects by targeting SETMAR to activate the DNA damage-cGAS-STING-MHC-I axis, thereby enhancing T cell–mediated tumor immunity. This study provides convincing grounds for developing CT7-1 as a promising immunotherapeutic drug for breast cancer.",
+      "abstract": "The discovery of previously unidentified anti-breast cancer agents with both high efficacy and favorable safety profiles remains an urgent and critical challenge. Recently, repurposing and modifying the anti-Alzheimer drug memantine have drawn growing interest to enhance its pharmacological properties. Here, we synthesized several memantine analogs, among which a honokiol-memantine hybrid named CT7-1 exhibited broad-spectrum and potent antitumor activity, particularly against breast cancer. Notably, CT7-1 suppressed breast cancer patient-derived organoid proliferation across diverse molecular subtypes while showing a superior toxicity profile in normal breast organoids relative to paclitaxel. In vivo, CT7-1 effectively suppressed tumor growth in immunocompromised and immunocompetent mouse models, with enhanced efficacy observed in the presence of an intact immune system. Integrated multiomics analyses revealed that CT7-1 reshaped the tumor microenvironment by increasing CD8+ T cell infiltration and activation, in addition to promoting major histocompatibility complex class I (MHC-I)-mediated antigen presentation. Mechanistically, CT7-1 directly bound to and inhibited SETMAR, leading to DNA damage and subsequent cGAS-STING pathway activation. This cascade resulted in the production of pro-inflammatory interferons and chemokines, ultimately up-regulating MHC-I expression. Clinically, high SETMAR expression correlated with poor prognosis, diminished immune cell infiltration, and inferior response to immunotherapy in patients with triple-negative breast cancer. In conclusion, we identify CT7-1 as a first-in-class honokiol-memantine hybrid that exerts potent antitumor effects by targeting SETMAR to activate the DNA damage-cGAS-STING-MHC-I axis, thereby enhancing T cell-mediated tumor immunity. This study provides convincing grounds for developing CT7-1 as a promising immunotherapeutic drug for breast cancer.",
       "oa_url": "https://doi.org/10.1126/sciadv.aei3606",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aei3606",
@@ -1681,7 +2203,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aef3864",
-      "abstract": "Inland waters are hotspots of biogenic dinitrogen (N 2) emission, serving as a permanent sink for anthropogenic reactive nitrogen (N). Although N 2 emission is commonly inferred from N 2 supersaturation, the extent to which this supersaturation reflects biological contribution remains poorly understood. Here, we combine dissolved N 2 /Argon ratio (N 2 /Ar) with N 2 clumped isotope composition to quantify the biogenic fraction of supersaturated N 2 in two deep lakes with contrasting redox conditions. Our results show that biogenic N 2 accounts for only 59 ± 30% of the observed N 2 supersaturation, with the remainder coming from physical bubble injection, which elevates N 2 /Ar ratios without contributing to N removal. Bubble-injected N 2 is especially pronounced in inflowing rivers, indicating that riverine bubble input can propagate into lake interiors and bias whole-lake N 2 budgets. These findings demonstrate that N 2 supersaturation is not a reliable proxy for biological N 2 production and imply that previous N 2 saturation–based studies may largely have overestimated N removal capacities of inland aquatic ecosystems.",
+      "abstract": "Inland waters are hotspots of biogenic dinitrogen (N2) emission, serving as a permanent sink for anthropogenic reactive nitrogen (N). Although N2 emission is commonly inferred from N2 supersaturation, the extent to which this supersaturation reflects biological contribution remains poorly understood. Here, we combine dissolved N2/Argon ratio (N2/Ar) with N2 clumped isotope composition to quantify the biogenic fraction of supersaturated N2 in two deep lakes with contrasting redox conditions. Our results show that biogenic N2 accounts for only 59 ± 30% of the observed N2 supersaturation, with the remainder coming from physical bubble injection, which elevates N2/Ar ratios without contributing to N removal. Bubble-injected N2 is especially pronounced in inflowing rivers, indicating that riverine bubble input can propagate into lake interiors and bias whole-lake N2 budgets. These findings demonstrate that N2 supersaturation is not a reliable proxy for biological N2 production and imply that previous N2 saturation-based studies may largely have overestimated N removal capacities of inland aquatic ecosystems.",
       "oa_url": "https://doi.org/10.1126/sciadv.aef3864",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aef3864",
@@ -1724,7 +2246,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeg1405",
-      "abstract": "Mutations in the proline-rich 12 (PRR12) gene cause neurodevelopmental disorders that are mainly characterized by intellectual disability. However, the underlying mechanisms remain unclear. Here, we identified six pathogenic de novo mutations in PRR12 in unrelated patients with intellectual disability, showing significant enrichment in this cohort (false discovery rate = 0.014). Using both mouse models and human induced pluripotent stem cell–derived neural cultures and cortical organoids, we functionally dissected the underlying mechanism. We found that PRR12 haploinsufficiency impairs cortical neuronal differentiation and neurite outgrowth, thereby contributing to cognitive deficits. Furthermore, we demonstrated that PRR12 is enriched at the promoters of key regulatory genes involved in neuronal development and synaptic transmission, including SNCG. Attenuation of SNCG expression rescued the PRR12 haploinsufficiency–associated neuronal structure and dendritic spine defects, suggesting a potential therapeutic avenue in children with PRR12 -related intellectual disability. Collectively, our findings elucidate the mechanism by which PRR12 haploinsufficiency contributes to intellectual disability and provide insights into potential therapeutic strategies.",
+      "abstract": "Mutations in the proline-rich 12 (PRR12) gene cause neurodevelopmental disorders that are mainly characterized by intellectual disability. However, the underlying mechanisms remain unclear. Here, we identified six pathogenic de novo mutations in PRR12 in unrelated patients with intellectual disability, showing significant enrichment in this cohort (false discovery rate = 0.014). Using both mouse models and human induced pluripotent stem cell-derived neural cultures and cortical organoids, we functionally dissected the underlying mechanism. We found that PRR12 haploinsufficiency impairs cortical neuronal differentiation and neurite outgrowth, thereby contributing to cognitive deficits. Furthermore, we demonstrated that PRR12 is enriched at the promoters of key regulatory genes involved in neuronal development and synaptic transmission, including SNCG. Attenuation of SNCG expression rescued the PRR12 haploinsufficiency-associated neuronal structure and dendritic spine defects, suggesting a potential therapeutic avenue in children with PRR12-related intellectual disability. Collectively, our findings elucidate the mechanism by which PRR12 haploinsufficiency contributes to intellectual disability and provide insights into potential therapeutic strategies.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeg1405",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aeg1405",
@@ -1762,7 +2284,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej1916",
-      "abstract": "Marine organisms strongly bioaccumulate iodine, making radioiodine transfer through food webs important for radiological risk assessment. Localized studies have reported higher 129 I/ 127 I atom ratios in marine biota than in seawater, suggesting apparent preferential accumulation of anthropogenic radioiodine over natural stable iodine. However, its broader occurrence and underlying mechanism remain unclear. Combining large-scale biological 129 I/ 127 I signatures with North Pacific seawater speciation data, we show that this enrichment spans multiple regions and is better explained by isotopic disequilibrium among seawater iodine species than by internal biological redistribution or trophic transfer. Major anthropogenic releases introduce radioiodine mainly as iodide, whereas stable iodine in open-ocean waters is dominated by iodate. Biological preference for iodide may link animal signatures more closely to iodide than to total iodine. Under nuclear accident scenarios, a chemical speciation-based calculation indicates that food chain models ignoring iodine speciation may underestimate radioiodine activity concentrations in marine animals by several-fold, up to approximately tenfold.",
+      "abstract": "Marine organisms strongly bioaccumulate iodine, making radioiodine transfer through food webs important for radiological risk assessment. Localized studies have reported higher 129I/127I atom ratios in marine biota than in seawater, suggesting apparent preferential accumulation of anthropogenic radioiodine over natural stable iodine. However, its broader occurrence and underlying mechanism remain unclear. Combining large-scale biological 129I/127I signatures with North Pacific seawater speciation data, we show that this enrichment spans multiple regions and is better explained by isotopic disequilibrium among seawater iodine species than by internal biological redistribution or trophic transfer. Major anthropogenic releases introduce radioiodine mainly as iodide, whereas stable iodine in open-ocean waters is dominated by iodate. Biological preference for iodide may link animal signatures more closely to iodide than to total iodine. Under nuclear accident scenarios, a chemical speciation-based calculation indicates that food chain models ignoring iodine speciation may underestimate radioiodine activity concentrations in marine animals by several-fold, up to approximately tenfold.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej1916",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aej1916",
@@ -1798,7 +2320,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej4653",
-      "abstract": "Direct phase-selective synthesis of both phase-pure 2H and 1T Molybdenum disulfide (MoS 2) remains a long-standing challenge due to a fundamental dilemma: The large intrinsic energy difference favors the 2H phase, while reducing this difference facilitates 1T formation but thermodynamically promotes mixed phases. Here, we circumvent this dilemma by simultaneously reducing the 2H-1T energy difference and controlling the sign of the magnetic susceptibility difference (Δχ), thereby selectively stabilizing either phase through atomic-scale engineering of isolated ferromagnetic dopants. As a result, we develop a direct, bulk, and cost-effective strategy for the phase-selective synthesis of both 2H and 1T MoS 2. Experimental characterizations and first-principles calculations reveal that tuning the spacing between isolated dopants coordinately regulates magnetic susceptibility and phase stability, enabling deterministic phase selection. The generality of this strategy is further demonstrated in representative transition metal dichalcogenides. By establishing atomic spacing–engineered magnetic susceptibility as a design principle for polymorph control, this work provides a scalable route to phase-selective synthesis of transition metal dichalcogenides and opens opportunities for single-atom catalysis, magnetoelectronics, and spintronic devices.",
+      "abstract": "Direct phase-selective synthesis of both phase-pure 2H and 1T Molybdenum disulfide (MoS2) remains a long-standing challenge due to a fundamental dilemma: The large intrinsic energy difference favors the 2H phase, while reducing this difference facilitates 1T formation but thermodynamically promotes mixed phases. Here, we circumvent this dilemma by simultaneously reducing the 2H-1T energy difference and controlling the sign of the magnetic susceptibility difference (Δχ), thereby selectively stabilizing either phase through atomic-scale engineering of isolated ferromagnetic dopants. As a result, we develop a direct, bulk, and cost-effective strategy for the phase-selective synthesis of both 2H and 1T MoS2. Experimental characterizations and first-principles calculations reveal that tuning the spacing between isolated dopants coordinately regulates magnetic susceptibility and phase stability, enabling deterministic phase selection. The generality of this strategy is further demonstrated in representative transition metal dichalcogenides. By establishing atomic spacing-engineered magnetic susceptibility as a design principle for polymorph control, this work provides a scalable route to phase-selective synthesis of transition metal dichalcogenides and opens opportunities for single-atom catalysis, magnetoelectronics, and spintronic devices.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej4653",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aej4653",
@@ -1838,7 +2360,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeh3708",
-      "abstract": "Vascular calcification is a life-threatening complication of chronic kidney disease (CKD), yet the metabolic changes that cause blood vessels to harden remain unclear. We found that the pathologically enhanced relocation of a lipid-producing enzyme, alkylglycerone phosphate synthase (AGPS), into cellular compartments called peroxisomes acts as a critical driver of this disease. This spatial shift, triggered by the protein PKCη (protein kinase C η), causes a surge in specific lipids that promote cell death and mineral buildup in the vessels. To disrupt this destructive process, we used generative artificial intelligence (AI) to design a custom peptide that blocks the interaction between AGPS and PKCη. When delivered systemically using lipid nanoparticles, this AI-designed therapeutic successfully prevented the enzyme’s excessive relocation, stopped toxic lipid accumulation, and profoundly reduced aortic calcification in CKD mice. Our findings uncover a crucial metabolic trigger for vascular calcification and highlight AI-guided nanotherapeutics as a promising strategy for treating vascular diseases.",
+      "abstract": "Vascular calcification is a life-threatening complication of chronic kidney disease (CKD), yet the metabolic changes that cause blood vessels to harden remain unclear. We found that the pathologically enhanced relocation of a lipid-producing enzyme, alkylglycerone phosphate synthase (AGPS), into cellular compartments called peroxisomes acts as a critical driver of this disease. This spatial shift, triggered by the protein PKCη (protein kinase C η), causes a surge in specific lipids that promote cell death and mineral buildup in the vessels. To disrupt this destructive process, we used generative artificial intelligence (AI) to design a custom peptide that blocks the interaction between AGPS and PKCη. When delivered systemically using lipid nanoparticles, this AI-designed therapeutic successfully prevented the enzyme's excessive relocation, stopped toxic lipid accumulation, and profoundly reduced aortic calcification in CKD mice. Our findings uncover a crucial metabolic trigger for vascular calcification and highlight AI-guided nanotherapeutics as a promising strategy for treating vascular diseases.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeh3708",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aeh3708",
@@ -1874,7 +2396,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeh4232",
-      "abstract": "Climate change threatens coral reefs globally, highlighting the need to understand mechanisms underlying coral holobiont resilience. Intertidal corals exhibit superior heat tolerance, yet the role of associated microbiomes remains unclear. By integrating field surveys, heat-stress experiments, and metagenomics, we compared intertidal and subtidal Porites lutea microbiomes. Our results show that intertidal P. lutea host bacterial communities are enriched in generalists with broad niche breadths and exhibit high functional redundancy in stress-response pathways. Under acute thermal stress, intertidal corals showed greater thermotolerance than subtidal corals. Concurrently, intertidal coral-associated bacterial communities maintained relatively stable taxonomic composition and functional integrity. Across habitats, preservation of photosynthetic efficiency (F v / F m) in the coral holobiont under heat stress was associated with higher bacterial generalist richness and functional redundancy. Together, these results suggest that long-term environmental variability may be associated with microbiome features consistent with functional buffering and holobiont stability. These findings may inform the design of synthetic microbial consortia to improve coral resilience under warming oceans.",
+      "abstract": "Climate change threatens coral reefs globally, highlighting the need to understand mechanisms underlying coral holobiont resilience. Intertidal corals exhibit superior heat tolerance, yet the role of associated microbiomes remains unclear. By integrating field surveys, heat-stress experiments, and metagenomics, we compared intertidal and subtidal Porites lutea microbiomes. Our results show that intertidal P. lutea host bacterial communities are enriched in generalists with broad niche breadths and exhibit high functional redundancy in stress-response pathways. Under acute thermal stress, intertidal corals showed greater thermotolerance than subtidal corals. Concurrently, intertidal coral-associated bacterial communities maintained relatively stable taxonomic composition and functional integrity. Across habitats, preservation of photosynthetic efficiency (Fv/Fm) in the coral holobiont under heat stress was associated with higher bacterial generalist richness and functional redundancy. Together, these results suggest that long-term environmental variability may be associated with microbiome features consistent with functional buffering and holobiont stability. These findings may inform the design of synthetic microbial consortia to improve coral resilience under warming oceans.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeh4232",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aeh4232",
@@ -1930,7 +2452,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej3700",
-      "abstract": "Water and dimethyl sulfoxide (DMSO) are the primary solvents used in life sciences; however, DMSO has limitations in terms of solubility for hydrophobic compounds and toxicity, restricting in vivo experimental design and applications such as drug administration. To overcome these limitations, we designed and synthesized low-toxicity zwitterionic solvents: No toxicity was observed following oral administration, and considerably low toxicity was observed following intravenous administration (1 / 70 that of a low-toxicity solvent reported in 2025). The developed zwitterionic solvents enabled administration of drugs that cannot be administered directly by water or DMSO. In addition, unavoidable c-fos expression by DMSO was suppressed by our solvents, enabling precise brain analyses. The established zwitterionic solvent family introduces a paradigm—designing solvents based on the compounds and administration routes. It contributes to unlimited in vivo experiments and applications. More practically, the solvent family has potential to develop 1000 to 5000 new drugs by dissolving previously discarded insoluble drug candidates.",
+      "abstract": "Water and dimethyl sulfoxide (DMSO) are the primary solvents used in life sciences; however, DMSO has limitations in terms of solubility for hydrophobic compounds and toxicity, restricting in vivo experimental design and applications such as drug administration. To overcome these limitations, we designed and synthesized low-toxicity zwitterionic solvents: No toxicity was observed following oral administration, and considerably low toxicity was observed following intravenous administration (1/70 that of a low-toxicity solvent reported in 2025). The developed zwitterionic solvents enabled administration of drugs that cannot be administered directly by water or DMSO. In addition, unavoidable c-fos expression by DMSO was suppressed by our solvents, enabling precise brain analyses. The established zwitterionic solvent family introduces a paradigm-designing solvents based on the compounds and administration routes. It contributes to unlimited in vivo experiments and applications. More practically, the solvent family has potential to develop 1000 to 5000 new drugs by dissolving previously discarded insoluble drug candidates.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej3700",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aej3700",
@@ -1971,7 +2493,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej6470",
-      "abstract": "The stereoselective construction of chiral tertiary α-alkyl cyclopentanones (either monocyclic or fused), key scaffolds in bioactive molecules, remains an important challenge in synthesis. Although the intramolecular Stetter reaction provides a promising retrosynthetic disconnection, N-heterocyclic carbene (NHC) organocatalysis often provides moderate enantioselectivity and narrow substrate generality. Thiamine diphosphate (ThDP)–dependent enzymes, which have an inherent NHC-like carbene catalytic core, have emerged as versatile biocatalysts; however, the intramolecular Stetter reaction leading to enantioenriched cyclopentanones bearing a chiral tertiary α-alkyl center has remained inaccessible via enzymatic catalysis. Here, we used a sequence-similarity network–guided mining strategy to identify a previously uncharacterized ThDP-dependent enzyme (Rs BAL) that has innate intramolecular Stetter activity. Through rational design and directed evolution, we obtained a W161M/A26G variant that allowed access to a range of enantioenriched fused cyclopentanones, especially medicinally relevant heteroaromatic-fused scaffolds, with generally high stereoselectivity (up to >99% enantiomeric excess). The practical utility of this method is demonstrated by gram-scale syntheses (>0.5 gram) that proceed in high yield without erosion of enantioselectivity.",
+      "abstract": "The stereoselective construction of chiral tertiary α-alkyl cyclopentanones (either monocyclic or fused), key scaffolds in bioactive molecules, remains an important challenge in synthesis. Although the intramolecular Stetter reaction provides a promising retrosynthetic disconnection, N-heterocyclic carbene (NHC) organocatalysis often provides moderate enantioselectivity and narrow substrate generality. Thiamine diphosphate (ThDP)-dependent enzymes, which have an inherent NHC-like carbene catalytic core, have emerged as versatile biocatalysts; however, the intramolecular Stetter reaction leading to enantioenriched cyclopentanones bearing a chiral tertiary α-alkyl center has remained inaccessible via enzymatic catalysis. Here, we used a sequence-similarity network-guided mining strategy to identify a previously uncharacterized ThDP-dependent enzyme (RsBAL) that has innate intramolecular Stetter activity. Through rational design and directed evolution, we obtained a W161M/A26G variant that allowed access to a range of enantioenriched fused cyclopentanones, especially medicinally relevant heteroaromatic-fused scaffolds, with generally high stereoselectivity (up to >99% enantiomeric excess). The practical utility of this method is demonstrated by gram-scale syntheses (>0.5 gram) that proceed in high yield without erosion of enantioselectivity.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej6470",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aej6470",
@@ -2031,7 +2553,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aee7920",
-      "abstract": "Aberrant splicing, a hallmark of cancer, emerges as a promising therapeutic target and is driven by dysregulated expression and mutations in splicing machinery components. Despite exhibiting minimal mutations in splicing factors, T cell acute lymphoblastic leukemia (T-ALL) critically relies on splicing perturbations. However, the mechanistic underpinnings remain largely unexplored. Here, we report that T cell malignancies display the most prevalent splicing alterations and heterogeneity across cancer types, leading to a substantial overproduction of splice variants. SAP30BP, frequently overexpressed in T-ALL, actively contributes to this process and aggravates T cell tumorigenesis. Mechanistically, SAP30BP coordinates with the U2 complex to incur an advantageous splicing variant of DDX39B via the suppression of intron retention. Concomitantly, SAP30BP bridges splicing dysregulation and metabolic rewiring by enhancing glycolysis while attenuating mitochondrial oxidative metabolism in T-ALL. Small molecule–mediated targeting of the splicing and metabolic process effectively suppresses aggressive T cell malignancies and confers susceptibility to chemotherapy agents.",
+      "abstract": "Aberrant splicing, a hallmark of cancer, emerges as a promising therapeutic target and is driven by dysregulated expression and mutations in splicing machinery components. Despite exhibiting minimal mutations in splicing factors, T cell acute lymphoblastic leukemia (T-ALL) critically relies on splicing perturbations. However, the mechanistic underpinnings remain largely unexplored. Here, we report that T cell malignancies display the most prevalent splicing alterations and heterogeneity across cancer types, leading to a substantial overproduction of splice variants. SAP30BP, frequently overexpressed in T-ALL, actively contributes to this process and aggravates T cell tumorigenesis. Mechanistically, SAP30BP coordinates with the U2 complex to incur an advantageous splicing variant of DDX39B via the suppression of intron retention. Concomitantly, SAP30BP bridges splicing dysregulation and metabolic rewiring by enhancing glycolysis while attenuating mitochondrial oxidative metabolism in T-ALL. Small molecule-mediated targeting of the splicing and metabolic process effectively suppresses aggressive T cell malignancies and confers susceptibility to chemotherapy agents.",
       "oa_url": "https://doi.org/10.1126/sciadv.aee7920",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aee7920",
@@ -2113,7 +2635,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej9472",
-      "abstract": "Tuning delicate polar domain structures with chirality offers a promising route to exploring emergent states in condensed-matter physics. Here, we report the emergence of counterintuitive dual- q chirality and its tunability in domain structures of chiral ferroelectric fluids with nematic order. The dual- q chiral domains are composed of asymmetric twisting wave numbers (or wavelengths) in neighboring twisted domains, in contrast to the common understanding that a single system with a specific chirality favors only one wavelength of helix. This dual- q chirality arises from the formation of periodic twist polar domains with opposite chiral signs to reduce electrostatic energy, while the different twisting wave numbers of the helices in neighboring domains balance the chiral and electrostatic energies. We observe a crossover with inherent hysteresis from an electrostatics-dominant to a chirality-dominant region, triggering a transition from a dual- q chiral to a homo -chiral state.",
+      "abstract": "Tuning delicate polar domain structures with chirality offers a promising route to exploring emergent states in condensed-matter physics. Here, we report the emergence of counterintuitive dual-q chirality and its tunability in domain structures of chiral ferroelectric fluids with nematic order. The dual-q chiral domains are composed of asymmetric twisting wave numbers (or wavelengths) in neighboring twisted domains, in contrast to the common understanding that a single system with a specific chirality favors only one wavelength of helix. This dual-q chirality arises from the formation of periodic twist polar domains with opposite chiral signs to reduce electrostatic energy, while the different twisting wave numbers of the helices in neighboring domains balance the chiral and electrostatic energies. We observe a crossover with inherent hysteresis from an electrostatics-dominant to a chirality-dominant region, triggering a transition from a dual-q chiral to a homo-chiral state.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej9472",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aej9472",
@@ -2151,7 +2673,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej2249",
-      "abstract": "Biological networks with preferential fiber alignment along a particular direction endow tissues with orientation-dependent mechanical properties. The mechanical response of structurally anisotropic fibrous networks to internally generated, spherically symmetric deformation is relevant to tumor expansion; however, it remains poorly understood. Here, we report the experimental results and theoretical studies of this deformation in a model hydrogel with controlled radial or lateral fiber orientation around an expanding spherical droplet. By integrating cavitation rheology with polarized optical microscopy, we found that the effective Young’s modulus of the hydrogels exhibits a strong dependence on fiber orientation, increasing with a higher degree of lateral fiber alignment and decreasing with stronger radial alignment. These findings agree with the results of the developed affine model accounting for the mechanical asymmetry of fibrous architectures. Our work provides the basis for understanding similar mechanical responses in structurally anisotropic biological matrices.",
+      "abstract": "Biological networks with preferential fiber alignment along a particular direction endow tissues with orientation-dependent mechanical properties. The mechanical response of structurally anisotropic fibrous networks to internally generated, spherically symmetric deformation is relevant to tumor expansion; however, it remains poorly understood. Here, we report the experimental results and theoretical studies of this deformation in a model hydrogel with controlled radial or lateral fiber orientation around an expanding spherical droplet. By integrating cavitation rheology with polarized optical microscopy, we found that the effective Young's modulus of the hydrogels exhibits a strong dependence on fiber orientation, increasing with a higher degree of lateral fiber alignment and decreasing with stronger radial alignment. These findings agree with the results of the developed affine model accounting for the mechanical asymmetry of fibrous architectures. Our work provides the basis for understanding similar mechanical responses in structurally anisotropic biological matrices.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej2249",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aej2249",
@@ -2188,7 +2710,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aef5318",
-      "abstract": "Understanding how integrated genetic elements engage host chromatin is essential for improving gene-therapy safety. Lentiviral vectors (LVs) are widely used, yet how integrated cis-regulatory elements (CREs) interact with the three-dimensional (3D) host genome remains poorly understood. Here, we performed a systematic, locus-resolved analysis of chromatin accessibility, 3D genome organization, and transcriptional output at 329 precisely mapped LV integration sites. LV integration locally remodels chromatin by increasing accessibility, inducing transcriptional read-through, and generating aberrant host-LV fusion transcripts in a strongly site- and orientation-dependent manner, establishing orientation as a key determinant of regulatory impact and a structural basis for locus-specific genotoxic risk. Incorporating chromatin insulator elements stabilizes transgene expression while preserving topologically associating domains and global architecture. We further developed a machine learning framework that prioritizes integration sites by predicted regulatory perturbation across cell-type–specific chromatin contexts. Together, these findings define principles by which ectopic CREs reshape local genome function and inform safer therapeutic genome integration.",
+      "abstract": "Understanding how integrated genetic elements engage host chromatin is essential for improving gene-therapy safety. Lentiviral vectors (LVs) are widely used, yet how integrated cis-regulatory elements (CREs) interact with the three-dimensional (3D) host genome remains poorly understood. Here, we performed a systematic, locus-resolved analysis of chromatin accessibility, 3D genome organization, and transcriptional output at 329 precisely mapped LV integration sites. LV integration locally remodels chromatin by increasing accessibility, inducing transcriptional read-through, and generating aberrant host-LV fusion transcripts in a strongly site- and orientation-dependent manner, establishing orientation as a key determinant of regulatory impact and a structural basis for locus-specific genotoxic risk. Incorporating chromatin insulator elements stabilizes transgene expression while preserving topologically associating domains and global architecture. We further developed a machine learning framework that prioritizes integration sites by predicted regulatory perturbation across cell-type-specific chromatin contexts. Together, these findings define principles by which ectopic CREs reshape local genome function and inform safer therapeutic genome integration.",
       "oa_url": "https://doi.org/10.1126/sciadv.aef5318",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aef5318",
@@ -2223,7 +2745,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej0478",
-      "abstract": "The Hirnantian glaciation (Late Ordovician, 445 million years ago) involved rapid tropical cooling of ∼7°C, difficult to reproduce without invoking a major decline in atmospheric carbon dioxide (CO 2). A previous modeling study provided an appealing explanation by identifying a climatic instability in the Late Ordovician ocean-atmosphere system using the Fast Ocean Atmosphere Model (FOAM), whereby a modest decrease in atmospheric partial pressure of CO 2 (P co 2) triggered abrupt tropical cooling. Here, our simulations with the comprehensive IPSL-CM5A2 model instead show continuous cooling as P co 2 decreases. We attribute this contrasting behavior to the warmer high-latitude climate simulated by FOAM, which predisposes sea ice to an abrupt transition and arises from overly diffusive ocean dynamics and coupled cloud radiative processes. Yet, broader model intercomparison suggests that climate stability is controlled by the equator-to-pole temperature gradient, rather than by model realism or complexity. These findings have major implications for constraining the onset and evolution of the Hirnantian glaciation, by exploiting proxy-constrained meridional temperature gradients and contrasting model parameterizations as physically motivated end-member hypotheses.",
+      "abstract": "The Hirnantian glaciation (Late Ordovician, 445 million years ago) involved rapid tropical cooling of ∼7°C, difficult to reproduce without invoking a major decline in atmospheric carbon dioxide (CO2). A previous modeling study provided an appealing explanation by identifying a climatic instability in the Late Ordovician ocean-atmosphere system using the Fast Ocean Atmosphere Model (FOAM), whereby a modest decrease in atmospheric partial pressure of CO2 (Pco2) triggered abrupt tropical cooling. Here, our simulations with the comprehensive IPSL-CM5A2 model instead show continuous cooling as Pco2 decreases. We attribute this contrasting behavior to the warmer high-latitude climate simulated by FOAM, which predisposes sea ice to an abrupt transition and arises from overly diffusive ocean dynamics and coupled cloud radiative processes. Yet, broader model intercomparison suggests that climate stability is controlled by the equator-to-pole temperature gradient, rather than by model realism or complexity. These findings have major implications for constraining the onset and evolution of the Hirnantian glaciation, by exploiting proxy-constrained meridional temperature gradients and contrasting model parameterizations as physically motivated end-member hypotheses.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej0478",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aej0478",
@@ -2256,7 +2778,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aei3813",
-      "abstract": "Simulating ocean surface waves is essential for understanding Earth’s climate and marine environments, but numerical wave models solving directional wave spectrum remain computationally prohibitive for climate applications. Data-driven deep learning approaches struggle to capture wave physics with high dimensionality, failing to generalize beyond their training domains. To bridge this divide, we present the neural spectral wave model (NeuralSWM), a hybrid physics-AI framework. By embedding a differentiable numerical solver to govern universal wave propagation alongside a neural network that learns complex energy source terms, NeuralSWM efficiently simulates full directional wave spectra. The model demonstrates true zero-shot transferability: Trained exclusively on wind-sea dominated semienclosed South China Sea, it can simulate wave dynamics across the swell-dominated Eastern Tropical Pacific and the high-wind, long-fetch regimes of the Southern Indian Ocean. Validated against satellite altimetry, NeuralSWM maintains high accuracy (∼96% of the performance) at a fraction of traditional computational costs, providing a scalable foundation for integrating explicit wave dynamics into global Earth system models.",
+      "abstract": "Simulating ocean surface waves is essential for understanding Earth's climate and marine environments, but numerical wave models solving directional wave spectrum remain computationally prohibitive for climate applications. Data-driven deep learning approaches struggle to capture wave physics with high dimensionality, failing to generalize beyond their training domains. To bridge this divide, we present the neural spectral wave model (NeuralSWM), a hybrid physics-AI framework. By embedding a differentiable numerical solver to govern universal wave propagation alongside a neural network that learns complex energy source terms, NeuralSWM efficiently simulates full directional wave spectra. The model demonstrates true zero-shot transferability: Trained exclusively on wind-sea dominated semienclosed South China Sea, it can simulate wave dynamics across the swell-dominated Eastern Tropical Pacific and the high-wind, long-fetch regimes of the Southern Indian Ocean. Validated against satellite altimetry, NeuralSWM maintains high accuracy (∼96% of the performance) at a fraction of traditional computational costs, providing a scalable foundation for integrating explicit wave dynamics into global Earth system models.",
       "oa_url": "https://doi.org/10.1126/sciadv.aei3813",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aei3813",
@@ -2375,7 +2897,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aek1703",
-      "abstract": "Direct seawater electrolysis faces critical challenges including high operation voltages and the interference of impurity ions. Here, we construct a CO 2 -enhanced seawater electrolyzer to suppress the precipitation of Ca 2+ /Mg 2+ and reduce the operation voltage through CO 2 induced cathodic pH decrease, while CO 2 mineralization can also be achieved with further treatment of the electrolyte. Na + exchange membrane is introduced to prevent the crossover of Cl − to the anode and TiO 2 -CoMoP with optimized surface hydrogen-bonding network connectivity is designed to facilitate the hydrogen evolution in seawater. The integrated device demonstrates stable response at 200/500 mA cm −2 with low voltages of 1.42/1.57 V at 50°C, corresponding to 3.41/3.77 kWh per m 3 H 2. Considering the enrichment of metal resources with CO 2 mineralization, a net income of $0.82/kg of H 2 would be achieved for this system. This work provides a potential strategy for economical hydrogen production from seawater with negative carbon emission.",
+      "abstract": "Direct seawater electrolysis faces critical challenges including high operation voltages and the interference of impurity ions. Here, we construct a CO2-enhanced seawater electrolyzer to suppress the precipitation of Ca2+/Mg2+ and reduce the operation voltage through CO2 induced cathodic pH decrease, while CO2 mineralization can also be achieved with further treatment of the electrolyte. Na+ exchange membrane is introduced to prevent the crossover of Cl- to the anode and TiO2-CoMoP with optimized surface hydrogen-bonding network connectivity is designed to facilitate the hydrogen evolution in seawater. The integrated device demonstrates stable response at 200/500 mA cm-2 with low voltages of 1.42/1.57 V at 50°C, corresponding to 3.41/3.77 kWh per m3 H2. Considering the enrichment of metal resources with CO2 mineralization, a net income of $0.82/kg of H2 would be achieved for this system. This work provides a potential strategy for economical hydrogen production from seawater with negative carbon emission.",
       "oa_url": "https://doi.org/10.1126/sciadv.aek1703",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aek1703",
@@ -2419,7 +2941,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeh1555",
-      "abstract": "Spatiotemporal mapping of endogenous RNA expression and trafficking in living plants remains challenging. Here, we introduce the plant endogenous RNA reporting system (PERS), an RNA-sensing fluorescent platform for in vivo visualization of unmodified native transcripts. PERS integrates an engineered target-binding allosteric RNA switch that sterically shields a miniature degron on a modular green fluorescent protein reporter, coupled with a SunTag-based signal amplification module. This design enables noninvasive, single molecule–sensitive imaging of plant endogenous RNAs with substantially improved signal-to-background performance, without detectable perturbation to plant growth or tested target-gene expression. Using PERS, we resolved subcellular localization and trafficking of individual RNAs and quantitatively tracked gene expression dynamics from single cells to whole plants across multiple contexts, including constitutive housekeeping genes, tissue-specific expression patterns, circadian rhythm oscillations, and acute stress-responsive programs. By enabling programmable, high-specificity detection of endogenous RNAs across scales, PERS provides a platform to map RNA localization and trafficking in vivo, opening avenues to dissect and engineer systemic signaling networks in plant biology.",
+      "abstract": "Spatiotemporal mapping of endogenous RNA expression and trafficking in living plants remains challenging. Here, we introduce the plant endogenous RNA reporting system (PERS), an RNA-sensing fluorescent platform for in vivo visualization of unmodified native transcripts. PERS integrates an engineered target-binding allosteric RNA switch that sterically shields a miniature degron on a modular green fluorescent protein reporter, coupled with a SunTag-based signal amplification module. This design enables noninvasive, single molecule-sensitive imaging of plant endogenous RNAs with substantially improved signal-to-background performance, without detectable perturbation to plant growth or tested target-gene expression. Using PERS, we resolved subcellular localization and trafficking of individual RNAs and quantitatively tracked gene expression dynamics from single cells to whole plants across multiple contexts, including constitutive housekeeping genes, tissue-specific expression patterns, circadian rhythm oscillations, and acute stress-responsive programs. By enabling programmable, high-specificity detection of endogenous RNAs across scales, PERS provides a platform to map RNA localization and trafficking in vivo, opening avenues to dissect and engineer systemic signaling networks in plant biology.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeh1555",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aeh1555",
@@ -2588,7 +3110,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aei8376",
-      "abstract": "Immune checkpoint blockade (ICB) has revolutionized oncology; however, emerging therapeutic resistance and the pharmacokinetic limitations of monoclonal antibodies necessitate the development of potent, small-molecule alternatives. CMTM6 (CKLF-like MARVEL transmembrane domain-containing protein 6) has recently been identified as a master posttranslational regulator of PD-L1 stability. Here, we characterize GIC-001 and its derivative, GIC-005, as first-in-class small-molecule inhibitors that directly target CMTM6. GIC-001 binds directly to CMTM6, competitively disrupting its association with PD-L1 and the glutamine transporter SLC1A5 (ASCT2) while crucially preserving its interaction with the essential costimulatory ligand CD58. This targeted dissociation facilitates the polyubiquitination and subsequent lysosomal degradation of both PD-L1 and SLC1A5. Consequently, pharmacological inhibition of the CMTM6 axis blunts PD-L1 expression, restricts glutamine uptake in tumor cells, and restores T cell–mediated cytotoxicity. In syngeneic MC38 and Lewis lung carcinoma (LLC) models, GIC-001 significantly suppressed tumor progression and prolonged overall survival. Single-cell transcriptomics revealed that this efficacy is driven by a profound remodeling of the tumor microenvironment (TME), characterized by the notable expansion of effector and memory CD8 + T cells alongside the repolarization of suppressive macrophages toward an activated phenotype. Furthermore, GIC-001 exhibited durable antitumor efficacy as a monotherapy and synergized with anti–PD-L1 antibodies, and GIC-005 demonstrated potent in vivo activity. Our findings establish CMTM6-targeted small molecules as a distinct class of dual-action agents that integrate immune and metabolic checkpoint modulation, providing a transformative strategy for cancer immunotherapy.",
+      "abstract": "Immune checkpoint blockade (ICB) has revolutionized oncology; however, emerging therapeutic resistance and the pharmacokinetic limitations of monoclonal antibodies necessitate the development of potent, small-molecule alternatives. CMTM6 (CKLF-like MARVEL transmembrane domain-containing protein 6) has recently been identified as a master posttranslational regulator of PD-L1 stability. Here, we characterize GIC-001 and its derivative, GIC-005, as first-in-class small-molecule inhibitors that directly target CMTM6. GIC-001 binds directly to CMTM6, competitively disrupting its association with PD-L1 and the glutamine transporter SLC1A5 (ASCT2) while crucially preserving its interaction with the essential costimulatory ligand CD58. This targeted dissociation facilitates the polyubiquitination and subsequent lysosomal degradation of both PD-L1 and SLC1A5. Consequently, pharmacological inhibition of the CMTM6 axis blunts PD-L1 expression, restricts glutamine uptake in tumor cells, and restores T cell-mediated cytotoxicity. In syngeneic MC38 and Lewis lung carcinoma (LLC) models, GIC-001 significantly suppressed tumor progression and prolonged overall survival. Single-cell transcriptomics revealed that this efficacy is driven by a profound remodeling of the tumor microenvironment (TME), characterized by the notable expansion of effector and memory CD8+ T cells alongside the repolarization of suppressive macrophages toward an activated phenotype. Furthermore, GIC-001 exhibited durable antitumor efficacy as a monotherapy and synergized with anti-PD-L1 antibodies, and GIC-005 demonstrated potent in vivo activity. Our findings establish CMTM6-targeted small molecules as a distinct class of dual-action agents that integrate immune and metabolic checkpoint modulation, providing a transformative strategy for cancer immunotherapy.",
       "oa_url": "https://doi.org/10.1126/sciadv.aei8376",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aei8376",
@@ -2655,7 +3177,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aeh0765",
-      "abstract": "Biomolecular condensates assemble, remodel, and disassemble in response to changing cellular conditions, but the mechanisms that drive these transitions remain poorly understood. Germ granules—RNA-rich condensates essential for germ cell development and fertility—exhibit developmental plasticity, yet how this behavior is controlled is not known. Using in situ proximity labeling, quantitative proteomics, and live super-resolution imaging, we show that Drosophila germ granules are remodeled into multiphasic condensates after primordial germ cell formation. Remodeling is driven by the conserved RNA binding protein Nanos, translated from germ granule–localized nanos messenger RNA (mRNA). As Nanos accumulates above a critical threshold, it condenses to form a coat surrounding the germ granules and recruits the CCR4-Not deadenylase complex and other P-body components. Transition to this hybrid germ granule–P-body–like state alters condensate organization and physical properties. Formation of the Nanos coat coincides with the release of nanos mRNA from germ granules while promoting the retention and relocalization of Cyclin B mRNA from the granule interior to the Nanos phase. These findings identify an autoregulatory developmental timer in which Nanos drives condensate remodeling to control the localization and fate of its own and other mRNAs during germ cell specification.",
+      "abstract": "Biomolecular condensates assemble, remodel, and disassemble in response to changing cellular conditions, but the mechanisms that drive these transitions remain poorly understood. Germ granules-RNA-rich condensates essential for germ cell development and fertility-exhibit developmental plasticity, yet how this behavior is controlled is not known. Using in situ proximity labeling, quantitative proteomics, and live super-resolution imaging, we show that Drosophila germ granules are remodeled into multiphasic condensates after primordial germ cell formation. Remodeling is driven by the conserved RNA binding protein Nanos, translated from germ granule-localized nanos messenger RNA (mRNA). As Nanos accumulates above a critical threshold, it condenses to form a coat surrounding the germ granules and recruits the CCR4-Not deadenylase complex and other P-body components. Transition to this hybrid germ granule-P-body-like state alters condensate organization and physical properties. Formation of the Nanos coat coincides with the release of nanos mRNA from germ granules while promoting the retention and relocalization of Cyclin B mRNA from the granule interior to the Nanos phase. These findings identify an autoregulatory developmental timer in which Nanos drives condensate remodeling to control the localization and fate of its own and other mRNAs during germ cell specification.",
       "oa_url": "https://doi.org/10.1126/sciadv.aeh0765",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aeh0765",
@@ -2697,7 +3219,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aej3404",
-      "abstract": "In tactile sensing, surface texture and material properties jointly govern frictional responses during sliding contact, leading to coupled signals that limit existing systems’ ability to independently resolve surface geometry and material-dependent interfacial properties. Here, we present a fingertip-inspired multidimensional haptic sensor and a quantitative framework to decouple these contributions. The sensor measures normal and tangential forces, enabling multiscale surface morphology reconstruction from normal force responses and material-sensitive information extraction from frictional dynamics. By incorporating texture-induced geometric features into stick-slip friction analysis, we isolate material responses through a friction force gradient metric that correlates with surface energy. This approach enables quantitative separation of texture and material contributions across structured and unstructured surfaces. Integrated with a robotic platform, the system quantitatively assesses surface wear in functional coatings by independently identifying geometric degradation and material-dependent interfacial changes. These results establish a general strategy for disentangling coupled interfacial signals, with potential applications for robotic perception and inspection.",
+      "abstract": "In tactile sensing, surface texture and material properties jointly govern frictional responses during sliding contact, leading to coupled signals that limit existing systems' ability to independently resolve surface geometry and material-dependent interfacial properties. Here, we present a fingertip-inspired multidimensional haptic sensor and a quantitative framework to decouple these contributions. The sensor measures normal and tangential forces, enabling multiscale surface morphology reconstruction from normal force responses and material-sensitive information extraction from frictional dynamics. By incorporating texture-induced geometric features into stick-slip friction analysis, we isolate material responses through a friction force gradient metric that correlates with surface energy. This approach enables quantitative separation of texture and material contributions across structured and unstructured surfaces. Integrated with a robotic platform, the system quantitatively assesses surface wear in functional coatings by independently identifying geometric degradation and material-dependent interfacial changes. These results establish a general strategy for disentangling coupled interfacial signals, with potential applications for robotic perception and inspection.",
       "oa_url": "https://doi.org/10.1126/sciadv.aej3404",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1126/sciadv.aej3404",
@@ -2732,7 +3254,7 @@
       "journal": "Science Advances",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1126/sciadv.aek4295",
-      "abstract": "AMPA receptors (AMPARs) facilitate fast excitatory neurotransmission, while their dysregulation is associated with neurological conditions, including epilepsy, schizophrenia, and Alzheimer’s disease. AMPARs coassemble with auxiliary subunits, proteins at the periphery of the transmembrane domain that modulate receptor trafficking, localization, and kinetics. The most abundant auxiliary subunits are transmembrane AMPAR regulatory proteins (TARPs), which are subdivided into type I (γ2, γ3, γ4, and γ8) and type II (γ5 and γ7). Here, we used cryo–electron microscopy, electrophysiology, and molecular dynamics simulations to uncover the mechanisms of GluA1 AMPAR modulation by TARPs γ4 and γ7. We find that the divergent effects of γ4 and γ7 are associated with distinct interfaces between TARP extracellular domains and GluA1 ligand-binding domains, driven by structurally distinct extracellular helix orientation and β-sheet architecture. By completing the TARP structural library, this study provides a framework for understanding how different TARP architectures reshape distinct transitions within the AMPAR gating cycle.",
+      "abstract": "AMPA receptors (AMPARs) facilitate fast excitatory neurotransmission, while their dysregulation is associated with neurological conditions, including epilepsy, schizophrenia, and Alzheimer's disease. AMPARs coassemble with auxiliary subunits, proteins at the periphery of the transmembrane domain that modulate receptor trafficking, localization, and kinetics. The most abundant auxiliary subunits are transmembrane AMPAR regulatory proteins (TARPs), which are subdivided into type I (γ2, γ3, γ4, and γ8) and type II (γ5 and γ7). Here, we used cryo-electron microscopy, electrophysiology, and molecular dynamics simulations to uncover the mechanisms of GluA1 AMPAR modulation by TARPs γ4 and γ7. We find that the divergent effects of γ4 and γ7 are associated with distinct interfaces between TARP extracellular domains and GluA1 ligand-binding domains, driven by structurally distinct extracellular helix orientation and β-sheet architecture. By completing the TARP structural library, this study provides a framework for understanding how different TARP architectures reshape distinct transitions within the AMPAR gating cycle.",
       "oa_url": "https://doi.org/10.1126/sciadv.aek4295",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1126/sciadv.aek4295",
@@ -3020,39 +3542,6 @@
         "domain": {
           "id": "https://openalex.org/domains/2",
           "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "Geometry shapes cytoplasmic Cdk1 waves that drive cortical dynamics",
-      "authors": [
-        "Daniel Cebrián-Lacasa",
-        "Marcin Leda",
-        "Andrew Boris Goryachev",
-        "Lendert Gelens"
-      ],
-      "journal": "eLife",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.7554/elife.111331.4",
-      "abstract": "Cell division in large embryos is coordinated by spatial waves of Cyclin B–Cdk1 activity that spread through the cytoplasm and drive cortical contractility. However, it remains unclear how cell size and nuclear enrichment of Cyclin B–Cdk1 shape these waves, and how the cytoplasmic signal is transmitted to the cortex. Here we couple established reaction–diffusion models of Cyclin B–Cdk1 signaling and the excitable Rho–actin cortex to ask how cell geometry and elevated nuclear Cyclin B–Cdk1 concentration shape cytoplasmic wave propagation in spherical cells. We find that cytoplasmic waves consist of two distinct parts: an activation front that propagates in a manner consistent with trigger-wave behavior, and a wave back controlled by concentration gradients in the cell cycle oscillator. Because these parts are generated by different mechanisms, they can move at different speeds or even in opposite directions, depending on nuclear size and effective cell size. This yields a simple geometric explanation for why surface contraction waves propagate in opposite directions in starfish oocytes and Xenopus embryos, without invoking system-specific cortical mechanisms. Coupling the Cdk1 signal to the cortex further shows how cytoplasmic waveforms regulate Rho–actin dynamics through inhibition of the Rho GEF Ect2. Together, these results provide a mechanistic framework linking localized nuclear activation, cytoplasmic Cdk1 waves, and cortical responses in large embryonic cells.",
-      "oa_url": "https://doi.org/10.7554/elife.111331.4",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.7554/elife.111331.4",
-      "openalex_id": "https://openalex.org/W7240212111",
-      "primary_topic": {
-        "id": "https://openalex.org/T10492",
-        "display_name": "Microtubule and mitosis dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1307",
-          "display_name": "Cell Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -6015,7 +6504,7 @@
     {
       "title": "Author Correction: Learning reorganizes dendritic and stabilizes axon initial segment inhibitory synapses in CA1 pyramidal neurons",
       "authors": [
-        "H. Klimmt",
+        "Hannah Klimmt",
         "F. E. Kuhn",
         "David Kappel",
         "Bhargavi Murthy",
@@ -6207,44 +6696,6 @@
       }
     },
     {
-      "title": "Disagreements in global urban growth projections amplify uncertainties in deforestation and carbon emissions",
-      "authors": [
-        "Xia Liao",
-        "Jasper van Vliet",
-        "Yuyu Zhou",
-        "Yan Liu",
-        "María Eugenia Correa-Cano",
-        "Robert Mangani",
-        "Sven Anders",
-        "Joseph Awetori Yaro",
-        "Qiming Zheng"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s41467-026-79543-0",
-      "abstract": "Global urbanization is profoundly reshaping 21st-century land systems, yet its future trajectory remains highly uncertain. Existing projections exhibit divergent urban growth patterns even under identical socioeconomic scenarios. Here, by synthesizing six urban growth projections, we reveal substantial disagreements in the extent and location of urban growth by 2100. These disagreements are amplified by land-system feedbacks, driving cross-dataset variation in urban-induced deforestation (1.75–4.91 million km 2) through direct forest conversion and indirect cropland displacement, assuming lost production is compensated by cropland expansion elsewhere. The associated emissions exhibit an absolute range of 29 to 76 GtCO 2 by 2100. Across 100 countries, this range accounts for an average of 3% of unconditional Nationally Determined Contribution emission budgets, reaching 26% in specific countries. Our findings establish cross-dataset disagreement as an important source of uncertainty in land and climate assessments, highlighting the need for robust spatial planning across plausible urban futures.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79543-0",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79543-0",
-      "openalex_id": "https://openalex.org/W7240087013",
-      "primary_topic": {
-        "id": "https://openalex.org/T10226",
-        "display_name": "Land Use and Ecosystem Services",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2306",
-          "display_name": "Global and Planetary Change"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Temperature-based MHC class I multimer peptide exchange for human HLA-A, -B, and -C",
       "authors": [
         "Cilia R. Pothast",
@@ -6395,6 +6846,40 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection",
+      "authors": [
+        "Curdin A. Franziscus",
+        "Alexia Ferrand",
+        "Oliver Biehlmaier",
+        "Alexander Schmidt",
+        "Anne Spang"
+      ],
+      "journal": "eLife",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.7554/elife.111393",
+      "abstract": "Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis. Moreover, organization and communication differ between cell types. However, our knowledge about these changes is still rather scarce. Subcellular spatial proteomics aims to fill this knowledge gap. While proximity labeling techniques represent a great advance, they do not provide precise spatial resolution. To overcome this limitation, we developed SPEx (Subcellular spatial Proteomics coupled to Expansion), in which we first expand cells about tenfold, laser micro-dissect regions of interest, and then perform mass spectrometry-based proteomics on these samples. We demonstrate the effectiveness of SPEx by determining the proteome of the Golgi, the nucleus, and the nucleoli. Importantly, we also identify novel components of these organelles. Combining inexpensive, already existing technologies makes SPEx readily usable by the wider scientific community.",
+      "oa_url": "https://doi.org/10.7554/elife.111393",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.7554/elife.111393",
+      "openalex_id": "https://openalex.org/W7162574737",
+      "primary_topic": {
+        "id": "https://openalex.org/T10519",
+        "display_name": "Advanced Proteomics Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1607",
+          "display_name": "Spectroscopy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
         }
       }
     },
@@ -8268,7 +8753,7 @@
       "journal": "Proceedings of the National Academy of Sciences",
       "date": "2026-11-25",
       "doi": "https://doi.org/10.1073/pnas.2640180123",
-      "abstract": "What makes ultraprocessed food unhealthy?Scientists are starting to get a better idea These foods seem to displace healthy nutrients, pack in more calories per gram of food, and be associated with hyperpalatability.But we still don't know exactly how they worsen health. Lynne Peeples, Science WriterThere's plenty of evidence linking a diet replete in ultraprocessed foods (UPFs) to poor health outcomes (1).And that doesn't just mean obesity.Studies highlight more than 30 health conditions, as well as all-cause mortality (2).One metaanalysis published in September tied UPF consumption to major chronic diseases, based on observational data from nearly 9 million people (3).No single study makes a clear-cut case about the roots of such ailments.And observational studies, which dominate the research to date, face numerous limitations including often imprecise measurements of what people actually eat.But for many scientists, the cumulative research creates a persuasive picture.\"The evidence all points in the same direction: Diets high in UPFs are bad for health,\" says Marion Nestle, an emeritus professor of nutrition at New York University.The issue has drawn national and international attention.Labeling UPFs \"poison,\" US Health and Human Services Secretary Robert F. Kennedy Jr. is targeting them as the main culprit in diet-related chronic disease.For the first time, US dietary guidelines, published in January, explicitly advise Americans to limit certain highly processed foods.And in September, California Governor Gavin Newsom signed legislation to create a standardized label for non-ultraprocessed foods.The World Health Organization, meanwhile, is developing global guidelines.The list of purported health impacts from UPFs continues to grow, with possible links to conditions ranging from depression to cancer.",
+      "abstract": "What makes ultraprocessed food unhealthy? Scientists are starting to get a better idea These foods seem to displace healthy nutrients, pack in more calories per gram of food, and be associated with hyperpalatability. But we still don't know exactly how they worsen health. Lynne Peeples, Science WriterThere's plenty of evidence linking a diet replete in ultraprocessed foods (UPFs) to poor health outcomes (1). And that doesn't just mean obesity. Studies highlight more than 30 health conditions, as well as all-cause mortality (2). One metaanalysis published in September tied UPF consumption to major chronic diseases, based on observational data from nearly 9 million people (3). No single study makes a clear-cut case about the roots of such ailments. And observational studies, which dominate the research to date, face numerous limitations including often imprecise measurements of what people actually eat. But for many scientists, the cumulative research creates a persuasive picture.\" The evidence all points in the same direction: Diets high in UPFs are bad for health,\" says Marion Nestle, an emeritus professor of nutrition at New York University. The issue has drawn national and international attention. Labeling UPFs \"poison,\" US Health and Human Services Secretary Robert F. Kennedy Jr. is targeting them as the main culprit in diet-related chronic disease. For the first time, US dietary guidelines, published in January, explicitly advise Americans to limit certain highly processed foods. And in September, California Governor Gavin Newsom signed legislation to create a standardized label for non-ultraprocessed foods. The World Health Organization, meanwhile, is developing global guidelines. The list of purported health impacts from UPFs continues to grow, with possible links to conditions ranging from depression to cancer.",
       "oa_url": "https://doi.org/10.1073/pnas.2640180123",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1073/pnas.2640180123",
@@ -8681,461 +9166,6 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Exploring enhanced self-esteem reactivity in response to social prediction errors in adolescence",
-      "authors": [
-        "Klara Gregorová",
-        "Geert‐Jan Will",
-        "Pia Burkard",
-        "Marcel Romanos",
-        "Andrea M.F. Reiter"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79292-0",
-      "abstract": "Self-esteem is a cornerstone of mental health across the lifespan. Throughout life, but particularly during adolescence, self-esteem is shaped by social appraisals. Previous work in adults has shown that momentary fluctuations in self-esteem are explained not only by whether we are liked by others but also by whether we are liked more or less than expected (social prediction errors). Here, we examine age-related differences in how social experiences shape self-esteem in 141 participants aged 10-40 years using an experimental social evaluation task and ecological momentary assessment. In the experiment, self-esteem reactivity to unexpected social feedback follows a non-linear age-related pattern, peaking in late adolescence. In daily life, self-esteem reactivity to perceived pleasantness of social interaction and naturalistic social prediction errors is stronger in younger participants. Individual differences in experimental and daily-life self-esteem reactivity are associated, highlighting heightened self-esteem malleability during adolescence.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79292-0",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79292-0",
-      "openalex_id": "https://openalex.org/W4400590963",
-      "primary_topic": {
-        "id": "https://openalex.org/T11040",
-        "display_name": "Personality Traits and Psychology",
-        "field": {
-          "id": "https://openalex.org/fields/32",
-          "display_name": "Psychology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3203",
-          "display_name": "Clinical Psychology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "A small RNA regulates iron homeostasis and host mucus colonization in Bacteroides thetaiotaomicron",
-      "authors": [
-        "Thomas Guest",
-        "Ryan T. Fansler",
-        "Gianluca Prezza",
-        "Gohar Mädler",
-        "Hannah Schlauch",
-        "Wenhan Zhu",
-        "Alexander J. Westermann"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79554-x",
-      "abstract": "Symbiotic bacteria in the human intestinal microbiota provide many pivotal functions to human health and occupy distinct biogeographic niches within the gut. Yet the molecular basis underlying niche-specific colonization remains poorly defined. To address this, we conducted a time-resolved dual RNA-seq experiment to simultaneously monitor the transcriptional co-adaptations of human commensal Bacteroides thetaiotaomicron and human gut epithelial cells in a hypoxic, mucus-producing, epithelial co-culture system. Comparative transcriptomic analysis of mucus-associated versus supernatant Bacteroides populations unveiled small RNAs (sRNAs) that are differentially regulated between spatially segregated subpopulations. Among these, we identified IroR as a key sRNA that facilitates B. thetaiotaomicron adaptation to iron limitation and host glycan availability, partly by modulating expression of capsule-associated surface states. This work provides new insights into the spatiotemporal dynamics of gut colonization and underscores a previously underappreciated role for bacterial sRNAs in shaping mutualistic interactions between the human microbiota and the gut epithelium.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79554-x",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79554-x",
-      "openalex_id": "https://openalex.org/W4414161104",
-      "primary_topic": {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Low-pressure operation of all-solid-state batteries enabled by an organic electrode",
-      "authors": [
-        "Zhaoyang Chen",
-        "Alae Eddine Lakraychi",
-        "Santosh Thapa",
-        "Lihong Zhao",
-        "Liqun Guo",
-        "Jie Zheng",
-        "Yanliang Liang",
-        "Dan Thien Nguyen",
-        "Yang‐Tse Cheng",
-        "Yan Yao"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79379-8",
-      "abstract": "All-solid-state batteries offer enhanced safety and high energy density. However, their practical application is challenged by the need for high external pressures, often tens of MPa, to maintain intimate solid-solid contact and preserve ion/electron percolation pathways during cycling. In this work, we demonstrate that low-modulus, low-hardness, creep-compliant, low-strain organic active materials that readily deform in response to external pressures and microstructural changes enable stable cell operation under low stack pressures. Using bis-tetraaminobenzoquinone (TAQ) as a model compound, we show its low modulus (8.4-15.3 GPa), low hardness (0.33-0.76 GPa), and moderate creep compliance (m = 0.038-0.073), quantified by nanoindentation of both pristine and lithiated TAQ, enable adaptive deformability under low stack pressures. TAQ-based solid-state cells achieve stable cycling and promising rate performance at external pressures as low as 1 MPa, retaining 80.3% capacity after 100 cycles at 0.5C. Operando and post-mortem electron microscopy reveal that TAQ electrodes maintain high structural integrity at pressures as low as 0.2 MPa. These findings establish a materials design strategy centered on mechanically adaptive materials to enable solid-state battery operation under practically relevant pressure conditions.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79379-8",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79379-8",
-      "openalex_id": "https://openalex.org/W4414339225",
-      "primary_topic": {
-        "id": "https://openalex.org/T10281",
-        "display_name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-        "field": {
-          "id": "https://openalex.org/fields/22",
-          "display_name": "Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2208",
-          "display_name": "Electrical and Electronic Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Tomato NLR R1L mediates SlSPL3 degradation to trigger a growth-to-defense switch against Phytophthora infestans",
-      "authors": [
-        "Ziyu Wang",
-        "Xiaofeng Tang",
-        "Feng Zhang",
-        "Yu Xu",
-        "Xue Fang",
-        "Ruoxi Lu",
-        "Hongtao Wang",
-        "Wangmei Ren",
-        "Man Huang",
-        "Zhiping Liu",
-        "Yongsheng Liu",
-        "Min Miao"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79547-w",
-      "abstract": "Intracellular nucleotide-binding leucine-rich repeat (NLR) receptors activate effector-triggered immunity (ETI), a key branch of plant immunity conferring robust resistance. The downstream signaling mechanisms of ETI receptors remain unclear. We characterize tomato NLR protein R1L that specifically recognizes the Phytophthora infestans effector AVR1. R1L is predominantly cytoplasmic and partially relocalizes into the nucleus upon infection. With helper SlNRC1, R1L and AVR1 trigger a hypersensitive response (HR). R1L positively regulates tomato immunity against P. infestans . Yeast two-hybrid screening identified SlSPL3, a positive regulator of growth and development, as a direct R1L interactor. SlSPL3 binds the GTAC-box motif in the SlLTP3 promoter and activates this negative immune regulator. R1L counteracts SlSPL3-mediated immune suppression by promoting the ubiquitin-mediated degradation of SlSPL3. Thus, the AVR1-R1L-SlSPL3-SlLTP3 module mediates a growth-immunity trade-off. In uninfected plants, SlSPL3 promotes growth and suppresses immunity via SlLTP3. Upon infection, R1L-mediated SlSPL3 degradation activates immunity and represses growth. This study elucidates a pathogen perception-transcriptional reprogramming-immunity axis, offering insights into plant defense and growth-immunity balance.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79547-w",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79547-w",
-      "openalex_id": "https://openalex.org/W4416306742",
-      "primary_topic": {
-        "id": "https://openalex.org/T10076",
-        "display_name": "Plant-Microbe Interactions and Immunity",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Directional codes for quantum LDPC error correction on square and hexagonal grid architectures",
-      "authors": [
-        "György Pál Gehér",
-        "David Byfield",
-        "Archibald Ruban"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79572-9",
-      "abstract": "Utility-scale quantum computing requires quantum error correction to protect quantum information against noise. Superconducting hardware is a promising platform for fault-tolerant computation, but its typically two-dimensional nearest-neighbour connectivity restricts the variety of quantum low-density parity-check (qLDPC) codes that can be implemented efficiently. Here we introduce directional codes, a family of qLDPC codes compatible with square-grid and, in some cases, hexagonal-grid architectures. The key idea is to use the iSWAP gate to measure long range stabilisers using only local interactions, without requiring additional connectivity. We evaluate directional codes using a superconducting-inspired circuit-level Pauli noise model and compare them to the rotated toric code and bivariate bicycle codes. The best directional code family considered matches the logical error rate of the rotated toric code at physical error rate p = 10 −3 but requires only a quarter to a third of the number of physical qubits to encode a given number of logical qubits.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79572-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79572-9",
-      "openalex_id": "https://openalex.org/W4416411286",
-      "primary_topic": {
-        "id": "https://openalex.org/T10682",
-        "display_name": "Quantum Computing Algorithms and Architecture",
-        "field": {
-          "id": "https://openalex.org/fields/31",
-          "display_name": "Physics and Astronomy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3107",
-          "display_name": "Atomic and Molecular Physics, and Optics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Atomic-resolution insights into interactions of rifampicin and rifamycin derivatives with orphan CYP143 of M. tuberculosis",
-      "authors": [
-        "Andrei A. Gilep",
-        "Christopher MacCarthy",
-        "Marianna Karpova",
-        "Tatsiana Varaksa",
-        "Irina P. Grabovec",
-        "Veronika S. Karpushenkova",
-        "Leonid Kaluzhskiy",
-        "Evgeniy Yablokov",
-        "Ivan Kapranov",
-        "Sergey S. Bukhdruker",
-        "Elizaveta A. Dronova",
-        "Yuqi Yang",
-        "Tatsiana A. Sushko",
-        "A. I. Karputs",
-        "Kouhei Tsumoto",
-        "Valentin I. Borshchevskiy",
-        "Natallia V. Strushkevich"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79387-8",
-      "abstract": "Analysis of drug-resistant strains of M. tuberculosis identified a Gly334Ala mutation in the orphan CYP143 gene, located within the ESX-5 secretion cluster. Guided by this clinical association, we tested the frontline antitubercular agent rifampicin as a CYP143 ligand. Atomic-resolution structures reveal a closed binding mode of rifampicin above the heme, which we also observed for other natural and synthetic rifamycins. The high quality of crystallographic data for both the wild type and mutant structures allowed us to track ligand-induced changes from the active site to the meander, the binding site for the redox partner. Consistent with this, the structure of a CYP143–ligand–redox partner complex confirms that these conformational changes are directly coupled to ligand binding. The structure of CYP143 with a selective inhibitor provides a template for rational drug design. Together, these results advance the understanding of rifampicin resistance/tolerance and the role of the orphan CYPome of M. tuberculosis .",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79387-8",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79387-8",
-      "openalex_id": "https://openalex.org/W7117139370",
-      "primary_topic": {
-        "id": "https://openalex.org/T11162",
-        "display_name": "Enzyme Structure and Function",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1315",
-          "display_name": "Structural Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Preventing data leakage in neural decoding",
-      "authors": [
-        "Robert Wong",
-        "Michael McCullough",
-        "Tianfeng Lu",
-        "Shuyu Zhu",
-        "Geoffrey J. Goodhill"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79123-2",
-      "abstract": "Neural decoding is a widely-used machine learning technique for investigating how behavior, perception and cognition are represented in neural activity. However without careful application data leakage can occur, where information from the test set contaminates the training set, leading to biased estimates of decoding performance and potentially invalidating biological conclusions. Here we show that leakage can be introduced in neural decoding studies by common supervised and unsupervised preprocessing steps, including dimensionality reduction. We reveal that in some cases leakage can paradoxically decrease decoding performance relative to unbiased estimates, and we provide theoretical analyses explaining how this occurs. We also show that, for autocorrelated neural time series, randomized k-fold cross-validation can dramatically overstate decoding performance. Based on these findings, we provide detailed recommendations for avoiding data leakage in neural decoding.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79123-2",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79123-2",
-      "openalex_id": "https://openalex.org/W7125778910",
-      "primary_topic": {
-        "id": "https://openalex.org/T10581",
-        "display_name": "Neural dynamics and brain function",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2805",
-          "display_name": "Cognitive Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Achieving high-yield and pilot-scale synthesis of nano graphene oxide via photochemical defect engineering and oxidative cleavage",
-      "authors": [
-        "Yuchen Yang",
-        "Chen Ma",
-        "Jiangbin Hong",
-        "Weiming Huang",
-        "Ming Lin",
-        "Jianting Zhang",
-        "Wenhua Chen",
-        "Nanzhi Zheng",
-        "Jingwei Xu",
-        "Zixuan Li",
-        "Qichuan Zhang",
-        "Kailin Huang",
-        "Tao Huang",
-        "Xinyu Liu",
-        "Chongqing Fang",
-        "Liping Zhao",
-        "Guohua Chen"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79521-6",
-      "abstract": "The high-yield synthesis of nanoscale graphene oxide is increasingly critical, yet widespread scalable implementation of top-down methods remains hindered by low efficiency. Here, we report a highly efficient, scaled-up approach coupling photochemical defect engineering and oxidative cleavage to fragment micron-sized graphene oxide into nanoscale flakes. Irradiation induces nanoscale holes on the graphene oxide basal plane, causing rapid fragmentation upon hydrogen peroxide treatment. This yields nanoscale graphene oxide (20 to 60 nanometers) featuring an sp2-hybridized carbon core and carboxylic acid-rich edges. The material exhibits exceptional stability against thermal ripening, prolonged solar irradiation, and chemical reduction. Achieving an 85 ± 5 % conversion yield, the practical scalability of this process is demonstrated using a pilot-scale device with a projected annual capacity of 0.52 tons of powder. This work provides a route for the pilot-scale production of high-performance nanoscale graphene oxide materials.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79521-6",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79521-6",
-      "openalex_id": "https://openalex.org/W7126197109",
-      "primary_topic": {
-        "id": "https://openalex.org/T10083",
-        "display_name": "Graphene research and applications",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2505",
-          "display_name": "Materials Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Excitonic electrically tunable metaatoms for visible light",
-      "authors": [
-        "Janna Wilhelmsen",
-        "Longzhu Liu",
-        "Harry Miyosi Silalahi",
-        "Suraya Kazi",
-        "Giancarlo Cincotti",
-        "Shangzhi Chen",
-        "D. X. Lin",
-        "Yulong Duan",
-        "Magnus P. Jonsson"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79552-z",
-      "abstract": "Phase-gradient metasurfaces shape optical wavefronts through arrays of optical nanoantennas acting as metaatoms. While dynamic tunability forms a major frontier in this area, direct electrical switching of metaatoms operating in the visible has remained challenging. Here, we present an exciton-based metaatom that is electrically tunable and operates in the visible. Its function originates from an excitonic absorption band of a dedoped conjugated polymer, which together with low background permittivity induces optical metallicity in the visible. This allows anisotropic nanostructures to exhibit polarization-dependent optical response through localized surface exciton-polariton resonances, rather than plasmons or dielectric Mie resonances. This function can be fully switched off through reversible doping by small bias potentials, which turns off the exciton-induced metallicity. Our study details the mechanism of these metaatoms and demonstrates their use in electrically tunable phase-gradient metasurfaces for visible light, including erasable and rewritable holograms. This work thereby establishes a class of electrically switchable exciton-based metaatoms and expands the design space of dynamic visible metaoptics.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79552-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79552-z",
-      "openalex_id": "https://openalex.org/W7155357664",
-      "primary_topic": {
-        "id": "https://openalex.org/T10245",
-        "display_name": "Metamaterials and Metasurfaces Applications",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2504",
-          "display_name": "Electronic, Optical and Magnetic Materials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Restoring global forest canopy structure complexity for potential local warming mitigation",
-      "authors": [
-        "Y Wang",
-        "Yongxian Su",
-        "Yundi Zhang",
-        "Ziyin Liao",
-        "Alessandro Cescatti",
-        "Jiali Shang",
-        "Chaoqun Zhang",
-        "Jofre Carnicer",
-        "Kailiang Yu",
-        "Philippe Ciais",
-        "Jing M. Chen",
-        "Jane J. Liu",
-        "Xuhui Lee",
-        "Zaichun Zhu",
-        "Raffaele Lafortezza",
-        "Kai Yan",
-        "Jianping Wu",
-        "Meimei Xue",
-        "Wenping Yuan",
-        "Xiuzhi Chen",
-        "Weiqi Zhou"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79796-9",
-      "abstract": "Forests are natural coolers of Earth’s land surface temperatures. However, the local biophysical cooling provided by forest is often constrained by trade-off between expanding forest areas and competing land uses, which has challenged both policymakers and scientists for decades. Restoring forest canopy structural complexity has long been viewed as a promising nature-based strategy to alleviate this constrain, yet its effectiveness and underlying mechanisms remain poorly understood at the global scale. Using satellite-derived land surface temperature and LiDAR-based measurements of canopy structures, we show that increasing canopy structural complexity enhances local land surface cooling across most global forests (90.0%). The cooling potential of vertical canopy complexity consistently exceeds that of horizontal crown cover density, which has been long overlooked. By aligning canopy structure complexity of managed forests with that of nearby intact forests, we estimate a potential reduction of 0.25 ± 0.001 °C in local land surface temperature globally. Our findings provide insights into strengthening the climate regulation of existing forests through the ecological restoration of forest canopy structure complexity and suggest a space-efficient management strategy that complements, rather than substitutes for, forest conservation and afforestation.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79796-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79796-9",
-      "openalex_id": "https://openalex.org/W7212107144",
-      "primary_topic": {
-        "id": "https://openalex.org/T11164",
-        "display_name": "Remote Sensing and LiDAR Applications",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1107",
-          "display_name": "Forestry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SMYD1 trimethylates myosin K129 to restrain cardiomyocyte hypercontractility",
-      "authors": [
-        "Lichao Liu",
-        "Eric Cordeiro-Spinetti",
-        "Hong Zeng",
-        "Kamilla Børve Nygård",
-        "Neha Nandwani",
-        "Shuo Liu",
-        "Wenshu Zeng",
-        "Hyeon Yu Kim",
-        "Sara Weirich",
-        "Jędrzej Małecki",
-        "Rama Reddy Goluguri",
-        "Erna Davydova",
-        "Aiping Dong",
-        "Ju-Hyung Park",
-        "Rui Dong",
-        "Hanyang Dong",
-        "Emily Zahn",
-        "Xuchao Lyu",
-        "Xu Cao",
-        "Katrin F. Chua",
-        "Michael S. Kapiloff",
-        "Benjamin A. Garcia",
-        "James A. Spudich",
-        "Katherine M. Ruppel",
-        "Albert Jeltsch",
-        "Scott B. Rothbart",
-        "Levon Halabelian",
-        "Pål Ø. Falnes",
-        "Joseph C. Wu",
-        "Or Gozani"
-      ],
-      "journal": "Nature Communications",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1038/s41467-026-79720-1",
-      "abstract": "Mutations in the force-generating motor protein myosin are common etiologic drivers of hypertrophic cardiomyopathy (HCM), a prevalent inherited cardiac disease. However, whether deregulation of myosin post-translational modifications also contributes to HCM remains unknown. Here we show that SMYD1 selectively catalyzes trimethylation of cardiac β-myosin heavy chain at lysine 129 (MyHC-K129me3), and that loss of this activity promotes cardiomyocyte hypercontractility and is linked to HCM pathogenesis. A biochemical-proteomic coupled strategy identifies MyHC-K129 as the principal physiological substrate of SMYD1 in human iPSC-derived cardiomyocytes (iPSC-CMs). The SMYD1-MyHC co-crystal structure reveals extensive interactions underlie K129 substrate specificity and shows that the HCM-associated SMYD1 F272L mutation disrupts S -adenosyl-L-methionine binding, thereby compromising catalytic activity. K129me3 loss alters the myosin motor domain intrinsic mechanical behavior, decreasing maximal ATP turnover rate and motility. Finally, eliminating K129 methylation enhances contractility and force generation in iPSC-CM monolayers and engineered cardiac tissues. Collectively, our results uncover a pivotal role for the SMYD1-MyHC-K129me3 axis in restraining cardiac contractility, providing insight into the pathogenic mechanism of an HCM-associated SMYD1 mutation.",
-      "oa_url": "https://doi.org/10.1038/s41467-026-79720-1",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41467-026-79720-1",
-      "openalex_id": "https://openalex.org/W7239444267",
-      "primary_topic": {
-        "id": "https://openalex.org/T13157",
-        "display_name": "Cancer-related gene regulation",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -9872,19 +9902,19 @@
       "journal_url": "https://doi.org/10.1073/pnas.2536327123",
       "openalex_id": "https://openalex.org/W7221826554",
       "primary_topic": {
-        "id": "https://openalex.org/T14405",
-        "display_name": "Fisheries and Aquaculture Studies",
+        "id": "https://openalex.org/T11454",
+        "display_name": "Cultural Differences and Values",
         "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
+          "id": "https://openalex.org/fields/32",
+          "display_name": "Psychology"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/1100",
-          "display_name": "General Agricultural and Biological Sciences"
+          "id": "https://openalex.org/subfields/3207",
+          "display_name": "Social Psychology"
         },
         "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
         }
       }
     },
@@ -10683,7 +10713,7 @@
       "journal": "PLoS Biology",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1371/journal.pbio.3004125",
-      "abstract": "Fig 5F incorrectly indicates that dorsal cover scales of the marginal region retain a typical melanic scale morphology following Doublesex knock-out.Results in Fig 4 and S4 Fig show that these scales transform into the male-specific spatulate scale type.Please see the correct Fig 5F here.",
+      "abstract": "Fig 5F incorrectly indicates that dorsal cover scales of the marginal region retain a typical melanic scale morphology following Doublesex knock-out. Results in Fig 4 and S4 Fig show that these scales transform into the male-specific spatulate scale type. Please see the correct Fig 5F here.",
       "oa_url": "https://doi.org/10.1371/journal.pbio.3004125",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pbio.3004125",
@@ -15179,7 +15209,7 @@
         "Jason Alexander",
         "Jason M. Knight",
         "Jennie Close",
-        "Jeremy A. Miller",
+        "Jeremy Abraham Miller",
         "Jeremy F. Magland"
       ],
       "journal": "Cell",
@@ -15657,68 +15687,6 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Rethinking neurodegeneration: Placing disease in its physiological context",
-      "authors": [
-        "Joanna Clarke",
-        "Sarah Jäkel"
-      ],
-      "journal": "PLoS Biology",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1371/journal.pbio.3004087",
-      "abstract": "Research into neurodegeneration is often confined to a single disease, cell type or mechanism. A new collection of articles explores neurodegeneration within its physiological context, looking beyond diseased neurons to the surrounding tissue microenvironment.",
-      "oa_url": "https://doi.org/10.1371/journal.pbio.3004087",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pbio.3004087",
-      "openalex_id": "https://openalex.org/W7224757893",
-      "primary_topic": {
-        "id": "https://openalex.org/T11266",
-        "display_name": "Neuroinflammation and Neurodegeneration Mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2808",
-          "display_name": "Neurology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "How early microbial encounters shape adult behavior",
-      "authors": [
-        "Kyu-Chan Cho",
-        "Won‐Jae Lee"
-      ],
-      "journal": "PLoS Biology",
-      "date": "2026-10-30",
-      "doi": "https://doi.org/10.1371/journal.pbio.3004101",
-      "abstract": "Microbes are increasingly recognized as modulators of host behavior, but the underlying mechanisms are poorly understood. A new PLOS Biology study reveals a microbiome-to-gut-to-neuron pathway linking developmental microbial exposure to later food avoidance.",
-      "oa_url": "https://doi.org/10.1371/journal.pbio.3004101",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pbio.3004101",
-      "openalex_id": "https://openalex.org/W7224838377",
-      "primary_topic": {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }
