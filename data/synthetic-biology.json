@@ -1,29 +1,399 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-11-30T14:22:12.133840+00:00",
+  "fetched_at": "2026-12-01T19:53:08.281538+00:00",
   "period": {
-    "from": "2026-10-31",
-    "to": "2026-11-30"
+    "from": "2026-11-01",
+    "to": "2026-12-01"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 35,
+    "ACS Synthetic Biology": 37,
     "Metabolic Engineering": 17,
-    "Nature Chemical Biology": 35,
+    "Nature Chemical Biology": 39,
     "Nature Biotechnology": 32,
     "Synthetic Biology": 2,
     "Cell Systems": 8,
-    "Molecular Systems Biology": 7,
+    "Molecular Systems Biology": 8,
     "Journal of Biological Engineering": 9,
     "Synthetic and Systems Biotechnology": 15,
     "Current Opinion in Biotechnology": 2,
-    "Biotechnology Journal": 13,
+    "Biotechnology Journal": 16,
     "Trends in biotechnology": 23,
     "ACS Chemical Biology": 21,
-    "Nature Reviews Bioengineering": 8,
+    "Nature Reviews Bioengineering": 9,
     "Microbial Biotechnology": 26
   },
   "works": [
+    {
+      "title": "sbol-rs: A Rust SDK and CLI for the Synthetic Biology Open Language (SBOL)",
+      "authors": [
+        "Mike Arpaia",
+        "C.J. Myers"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00675",
+      "abstract": "The Synthetic Biology Open Language (SBOL) is the community standard for exchanging genetic designs across registries, design tools, and laboratory automation pipelines. Two versions remain in active use: SBOL3, the current data model, and SBOL2, still widely exchanged. Established implementations cover Python, JVM, and the web, but none is written in a systems programing language. We present sbol-rs, the first implementation of SBOL in a memory-safe systems language: a typed Rust SDK and a standalone sbol command-line tool. sbol-rs reads, writes, and validates both versions, converts among four RDF serializations, migrates between versions while preserving SBOL2-specific metadata, and imports FASTA and GenBank records. On tested fixtures, its output matches that of libSBOLj, pySBOL, and the reference SBOL-Converter. It validates SBOL3 7.7× to 35.3× faster than libSBOLj3 and uses 59−71% less peak memory than other libraries to rewrite a 50 MB document.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00675",
+      "openalex_id": "https://openalex.org/W7241574319",
+      "primary_topic": {
+        "id": "https://openalex.org/T11986",
+        "display_name": "Scientific Computing and Data Management",
+        "field": {
+          "id": "https://openalex.org/fields/18",
+          "display_name": "Decision Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1802",
+          "display_name": "Information Systems and Management"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "Establish and Enhance Quadruplet Codon Decoding in Saccharomyces cerevisiae",
+      "authors": [
+        "Tianyu Gao",
+        "Sachin C. Tennakoon",
+        "Rojina Pandey",
+        "Yan Chen",
+        "Xinyuan He",
+        "Anni Li",
+        "Jared Shaw",
+        "Wei Niu",
+        "Jiantao Guo"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00273",
+      "abstract": "Quadruplet codons offer an expanded coding capacity for genetic code expansion but remain inefficiently explored in yeast. Here, we establish an efficient platform to enhance quadruplet codon decoding in Saccharomyces cerevisiae by engineering both the decoding tRNA and recoding signals embedded in mRNA. Directed evolution of a UAGA-decoding tRNA resulted in nearly an order-of-magnitude improvement in decoding efficiency. Identification of short recoding signals further enhanced quadruplet codon decoding in a mRNA sequence-dependent manner. Together, these results establish a practical strategy for improving quadruplet codon decoding in yeast and enable expanded genetic code applications in this important eukaryotic system.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00273",
+      "openalex_id": "https://openalex.org/W7241668619",
+      "primary_topic": {
+        "id": "https://openalex.org/T10521",
+        "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
+      "authors": [
+        "Nicole V. DelRosso",
+        "Peter Suzuki",
+        "Daniel Griffith",
+        "Jeffrey M. Lotthammer",
+        "Borna Novak",
+        "Selin Kocalar",
+        "Maya U. Sheth",
+        "Lillian Brixi",
+        "Alex S. Holehouse",
+        "Lacramioara Bintu",
+        "Polly Morrell Fordyce"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1038/s41589-026-02354-3",
+      "abstract": "Activation domains often fall within disordered regions of transcription factors and recruit coactivators that initiate transcription, yet how these regions recognize coactivators and tune gene activation strength remains largely unknown. Here we deploy a high-throughput microfluidic platform to assay >1,500 direct interactions between disordered activation domain (AD)–coactivator pairs and identify 336 detectable direct interactions, >100 of which have not been previously reported. While many ADs share similar molecular properties (for example, enrichment of negative and hydrophobic residues), we find that coactivators bind specific subsets of ADs through distinct mechanisms (for example, helices displaying hydrophobic residues or transient contacts with intrinsically disordered regions). The metazoan-specific coactivator p300 directly binds over 100 ADs through multivalent interactions with affinities that can correlate with cellular activation strengths, providing insight into its widespread genomic recruitment and influence on gene activation in human cells.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02354-3",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02354-3",
+      "openalex_id": "https://openalex.org/W4401898591",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Interdomain competition generates conserved pulsatory activity in BcLOV4",
+      "authors": [
+        "Zikang Dennis Huang",
+        "Malvin Forson",
+        "Darsh Vithlani",
+        "William K. J. Benman",
+        "Kevin H. Gardner",
+        "Lukasz J. Bugaj"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1038/s41589-026-02388-7",
+      "abstract": "Proteins are information processors whose computations are typically considered at steady state. Here we find a conserved mechanism by which proteins can encode information dynamically. The fungal protein BcLOV4 shows a pulsatory response to light and temperature, the molecular underpinnings of which remain unclear. We uncover that pulse generation results from competition between distinct light-dependent or temperature-dependent domains, such that rapid light-dependent uncaging of an activation region is followed by a slower, temperature-dependent recaging. Temperature sensing is encoded by a modular domain and can be tuned by mutations within co-evolved loops. We find similar opto-thermal response pulses in homologs that diverged >300 million years ago, with thermal responsiveness evolutionarily tuned to the ecological niche of the host. These findings determine molecular principles of time-varying protein activation, suggest functional importance for light-conditioned activity and temperature-conditioned activity pulses, and present a wealth of substrates for engineering light-inducible or temperature-inducible probes.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02388-7",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02388-7",
+      "openalex_id": "https://openalex.org/W4409492509",
+      "primary_topic": {
+        "id": "https://openalex.org/T12236",
+        "display_name": "Photoreceptor and optogenetics research",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Sequence-encoded interactions program internal condensate architecture",
+      "authors": [
+        "Sumit Majumder",
+        "Sk Ashif Akram",
+        "Angelina Ning",
+        "Jeremy D. Schmit",
+        "Ankur Jain"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1038/s41589-026-02382-z",
+      "abstract": "Many cellular condensates, including the nucleolus and stress granules, exhibit internal organization with compositionally and materially distinct subregions. Establishing a predictive, sequence-resolved mapping from molecular interactions to internal multiphase architecture remains an open challenge. Here, using a programmable DNA system, we reveal how molecular interactions can encode multiphase architecture. We find that phase separation drives macromolecules into a semi-dilute regime where subtle differences in homotypic interaction energies are amplified into organizational forces. A threshold interaction energy must be exceeded to trigger internal demixing, after which molecular partitioning scales with interaction strength. This relationship is captured by an associative-polymer model, and enables engineering of condensates with up to four coexisting phases exhibiting over 100-fold differences in apparent viscosity within the same droplet. These design principles extend to RNA–peptide systems, establishing a general framework for how sequence can program hierarchical self-assembly and organize biological matter.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02382-z",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02382-z",
+      "openalex_id": "https://openalex.org/W4414776454",
+      "primary_topic": {
+        "id": "https://openalex.org/T10207",
+        "display_name": "Advanced biosensing and bioanalysis techniques",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics",
+      "authors": [
+        "June Liu",
+        "Zonggui Chen",
+        "Yan Wang",
+        "Zhenyu Liu",
+        "Rui Zhou",
+        "Mengyao Li",
+        "Lu Wen",
+        "Fuchou Tang"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1038/s41589-026-02407-7",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41589-026-02407-7",
+      "openalex_id": "https://openalex.org/W7241647076",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Screening spatial metabolic communication of cells from spatial multi-omics with MetaChat",
+      "authors": [
+        "Songhao Luo",
+        "Axel A. Almet",
+        "Wei Zhao",
+        "Changhan He",
+        "Yuan‐Chen Tsai",
+        "Hajime Ozaki",
+        "Bret Kiyoshi Sugita",
+        "Kang Du",
+        "Xiyu Shen",
+        "Yang Cao",
+        "Qin Yang",
+        "Momoko Watanabe",
+        "Qing Hua Nie"
+      ],
+      "journal": "Molecular Systems Biology",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1038/s44320-026-00259-w",
+      "abstract": "Metabolites flow among cells through diffusion in extracellular space or transport along body fluids, leading to metabolic cell–cell communication (MCC) that coordinates multicellular functions. While there are emerging spatial multi-omics data that may contain metabolite information, uncovering MCC is challenging, and computational methods are scarce. By developing Flow Optimal Transport to model both metabolite-driven short- and long-range transport as well as metabolite–sensor competition, we present MetaChat to infer MCC from spatial multi-omics data of transcriptomics and metabolomics. To enable systematic screening, we construct MetaChatDB, a database describing interactions between metabolites and their signaling sensors, and develop multiple downstream analysis tools to visualize MCC, group-level MCC construction, and MCC remodeling in receiver cells. Benchmarking of synthetic data on spatiotemporal models in 2D and 3D shows the effectiveness and robustness of MetaChat. To validate, using perturbed metabolic profiles in both human cortical organoids and aged mouse livers, we generated experimental data to analyze MetaChat predictions. We analyzed seven datasets from different technologies for both human and mouse with disease or non-disease conditions, demonstrating MetaChat’s utility in uncovering MCC and MCC-induced biological functions.",
+      "oa_url": "https://doi.org/10.1038/s44320-026-00259-w",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s44320-026-00259-w",
+      "openalex_id": "https://openalex.org/W7241599958",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Defined Neuro‐Immuno‐Cutaneous Human Skin Equivalent Model: Inclusion of Neural Stem Cell and Immune Cell Lines for In Vitro Irritation Testing",
+      "authors": [
+        "Olivia K. Foster",
+        "Charlotte S. Jacobus",
+        "Yashas Basavarajappa",
+        "Ella Canas",
+        "Archana Nagarajan",
+        "Mynaja Ferguson",
+        "Sawnaz Shaidani",
+        "Michaela Welch",
+        "Liam H. Power",
+        "Jason J. Evans",
+        "David Lee Kaplan"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1002/biot.70347",
+      "abstract": "The need for in vitro human skin equivalent (HSE) models continues to increase due to the critical role this organ plays in human protection, along with the drive to reduce animal use in research. However, most HSE models lack neural and immune components, important for responses to irritation. This study generated a full-thickness in vitro HSE model incorporating the key cell types within each layer of skin to provide a more relevant model for testing applications. This defined neuro-immuno-cutaneous (NIC) HSE model incorporated a hypodermal layer of adipocytes, vasculature, innervation, and immune cells below a silk-collagen epidermal/dermal hydrogel. The hypodermal layer contributed to gene expression related to neural function and inflammatory responses, as well as epidermal development and cell-cell communication. This NIC-HSE model correctly identified irritants through secretion of inflammatory cytokines, providing greater detail about downstream effects of irritation than a more basic HSE tissue model. Transcriptomics and proteomics datasets provide functional analysis for model iterations and responses to treatments, respectively. The NIC-HSE model with a defined hypodermis achieved a more physiologically relevant and reliable platform for in vitro irritation testing than traditional HSE models, with potential future applications extending to biological research, disease modeling, and pharmaceutical studies.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70347",
+      "openalex_id": "https://openalex.org/W7241604409",
+      "primary_topic": {
+        "id": "https://openalex.org/T11033",
+        "display_name": "Contact Dermatitis and Allergies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2708",
+          "display_name": "Dermatology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "",
+      "authors": [],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1002/biot.v21.12",
+      "abstract": "This study generated a full-thickness in vitro neuro-immuno-cutaneous human skin equivalent (NIC-HSE) model incorporating a hypodermal layer of adipocytes, vasculature, innervation, and immune cells below a silk-collagen epidermal/dermal hydrogel. The NIC-HSE model correctly identified irritants through secretion of inflammatory cytokines, providing greater detail about downstream effects of irritation than a more basic HSE tissue model. Transcriptomics and proteomics datasets provide functional analysis for model iterations and responses to treatments, respectively, and the NIC-HSE model with a defined hypodermis achieved a more physiologically relevant and reliable platform for in vitro irritation testing than traditional HSE models.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.v21.12",
+      "openalex_id": "https://openalex.org/W7241647244",
+      "primary_topic": {
+        "id": "https://openalex.org/T11033",
+        "display_name": "Contact Dermatitis and Allergies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2708",
+          "display_name": "Dermatology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Issue Information: Biotechnology Journal 12/2026",
+      "authors": [],
+      "journal": "Biotechnology Journal",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1002/biot.70354",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70354",
+      "openalex_id": "https://openalex.org/W7241673809",
+      "primary_topic": {}
+    },
+    {
+      "title": "Engineering ageing immunity",
+      "authors": [
+        "Rachel Ringquist",
+        "Eshant Bhatia",
+        "Ankur K. Singh"
+      ],
+      "journal": "Nature Reviews Bioengineering",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1038/s44222-026-00504-9",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s44222-026-00504-9",
+      "openalex_id": "https://openalex.org/W7241592592",
+      "primary_topic": {
+        "id": "https://openalex.org/T10031",
+        "display_name": "T-cell and B-cell Immunology",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Employing CRISPR/Cas12a and Modular Cloning (MoClo) for Standardized, Multiple Genomic Integrations in Corynebacterium glutamicum",
       "authors": [
@@ -1020,6 +1390,41 @@
       "license": null,
       "journal_url": "https://doi.org/10.1021/acssynbio.6c00812",
       "openalex_id": "https://openalex.org/W7239425858",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Scalable biophysical constraints link steady-state and kinetic metabolic modeling",
+      "authors": [
+        "Ilias Toumpe",
+        "Daniel Weilandt",
+        "Bharath Narayanan",
+        "Georgios Fengos",
+        "Vassily Hatzimanikatis",
+        "Ljubiša Mišković"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102595",
+      "abstract": "Rational metabolic engineering relies on models that connect molecular mechanisms to cellular behavior. Constraint-based metabolic models integrate stoichiometric, thermodynamic, and omics-derived information, but they do not generally constrain whether flux magnitudes are compatible with the corresponding metabolite pool sizes. Metabolite turnover rates, the ratios of total production or consumption flux to pool size, capture this relationship and quantify how rapidly pools are renewed. Without turnover constraints, such models can admit flux-concentration combinations with implausible pool-renewal timescales despite satisfying mass balance and thermodynamics. We present METEOR-K, a scalable framework that couples steady-state fluxes and metabolite concentrations through turnover-rate constraints and turnover-aware sampling. These constraints encode physiological timescales or experimental turnover estimates, either network-wide or for selected metabolites. We applied METEOR-K to a reduced glycolysis pathway, two Escherichia coli networks, one anaerobic and one aerobic, and near-genome-scale ovarian cancer metabolism. Across these systems, METEOR-K narrowed the admissible steady-state space, reduced flux-concentration uncertainty, and shifted kinetic ensembles toward faster local dynamics and physiologically compatible responses. Nonlinear simulations yielded E. coli growth behavior consistent with experimental observations and supported perturbation recovery in the ovarian cancer model. In the aerobic E. coli core model, literature-derived turnover intervals for 18 metabolites narrowed flux and concentration ranges across the network, increased the fraction of locally stable models from 26.8% to 73.5%, and shortened median relaxation times by over four orders of magnitude relative to the unconstrained reference. METEOR-K provides turnover-consistent steady states for constraint-based analyses and physiologically grounded reference states for kinetic modeling and model-guided metabolic engineering.",
+      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102595",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102595",
+      "openalex_id": "https://openalex.org/W7167257289",
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
@@ -5627,41 +6032,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2804",
           "display_name": "Cellular and Molecular Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Scalable biophysical constraints link steady-state and kinetic metabolic modeling",
-      "authors": [
-        "Ilias Toumpe",
-        "Daniel Weilandt",
-        "Bharath Narayanan",
-        "Georgios Fengos",
-        "Vassily Hatzimanikatis",
-        "Ljubiša Mišković"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-01",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102595",
-      "abstract": "Rational metabolic engineering relies on models that connect molecular mechanisms to cellular behavior. Constraint-based metabolic models integrate stoichiometric, thermodynamic, and omics-derived information, but they do not generally constrain whether flux magnitudes are compatible with the corresponding metabolite pool sizes. Metabolite turnover rates, the ratios of total production or consumption flux to pool size, capture this relationship and quantify how rapidly pools are renewed. Without turnover constraints, such models can admit flux-concentration combinations with implausible pool-renewal timescales despite satisfying mass balance and thermodynamics. We present METEOR-K, a scalable framework that couples steady-state fluxes and metabolite concentrations through turnover-rate constraints and turnover-aware sampling. These constraints encode physiological timescales or experimental turnover estimates, either network-wide or for selected metabolites. We applied METEOR-K to a reduced glycolysis pathway, two Escherichia coli networks, one anaerobic and one aerobic, and near-genome-scale ovarian cancer metabolism. Across these systems, METEOR-K narrowed the admissible steady-state space, reduced flux-concentration uncertainty, and shifted kinetic ensembles toward faster local dynamics and physiologically compatible responses. Nonlinear simulations yielded E. coli growth behavior consistent with experimental observations and supported perturbation recovery in the ovarian cancer model. In the aerobic E. coli core model, literature-derived turnover intervals for 18 metabolites narrowed flux and concentration ranges across the network, increased the fraction of locally stable models from 26.8% to 73.5%, and shortened median relaxation times by over four orders of magnitude relative to the unconstrained reference. METEOR-K provides turnover-consistent steady states for constraint-based analyses and physiologically grounded reference states for kinetic modeling and model-guided metabolic engineering.",
-      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102595",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102595",
-      "openalex_id": "https://openalex.org/W7167257289",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
