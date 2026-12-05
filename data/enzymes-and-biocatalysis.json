@@ -1,29 +1,721 @@
 {
   "subject": "Enzymes and biocatalysis",
   "subject_slug": "enzymes-and-biocatalysis",
-  "fetched_at": "2026-12-04T03:42:51.162101+00:00",
+  "fetched_at": "2026-12-05T10:45:36.470129+00:00",
   "period": {
-    "from": "2026-11-04",
-    "to": "2026-12-04"
+    "from": "2026-11-05",
+    "to": "2026-12-05"
   },
   "counts_by_journal": {
-    "Nature Catalysis": 16,
+    "Nature Catalysis": 17,
     "ACS Catalysis": 50,
-    "Enzyme and Microbial Technology": 14,
-    "Applied Microbiology and Biotechnology": 43,
-    "Catalysis Science & Technology": 4,
-    "Biocatalysis and Agricultural Biotechnology": 30,
+    "Enzyme and Microbial Technology": 13,
+    "Applied Microbiology and Biotechnology": 41,
+    "Catalysis Science & Technology": 5,
+    "Biocatalysis and Agricultural Biotechnology": 29,
     "Process Biochemistry": 24,
-    "Applied Biochemistry and Biotechnology": 46,
+    "Applied Biochemistry and Biotechnology": 50,
     "Protein Engineering Design and Selection": 2,
-    "ChemCatChem": 17,
+    "ChemCatChem": 20,
     "Molecular Catalysis": 50,
     "Advanced Synthesis & Catalysis": 50,
     "ChemBioChem": 40,
-    "Biotechnology Advances": 23,
+    "Biotechnology Advances": 27,
     "Biocatalysis and Biotransformation": 2
   },
   "works": [
+    {
+      "title": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+      "authors": [
+        "Dongping Chen",
+        "Xinyuan Ji",
+        "Xiang Zhang",
+        "Thomas R. Ward"
+      ],
+      "journal": "Nature Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1038/s41929-026-01639-z",
+      "abstract": "Asymmetric alkene hydration provides direct access to enantiopure alcohols and has been extensively developed through ionic mechanisms. Radical pathways remain largely unexplored, despite their potential for late-stage functionalization and functional-group tolerance. In this context, the Drago–Mukaiyama hydration—which proceeds via a metal–hydride hydrogen atom transfer mechanism—has found numerous applications in total synthesis, yet achieving high stereocontrol remains challenging. Here we show that cytochrome P450 BM3 can be repurposed as a Drago–Mukaiyama hydratase that catalyses the asymmetric Drago–Mukaiyama hydration of both terminal and internal alkenes under aerobic conditions, affording various enantioenriched alcohols with up to 99% enantiomeric excess. Mechanistic investigations reveal a pathway initiated by metal–hydride hydrogen atom transfer and asymmetric intermolecular radical addition of dioxygen. A subsequent parallel kinetic resolution of the hydroperoxide intermediate further upgrades the enantioselectivity of the alcohol. This study highlights that Drago–Mukaiyama hydration can be catalysed by haemoproteins, thus expanding the scope of challenging asymmetric reactions accessible to haemoproteins.",
+      "oa_url": "https://doi.org/10.1038/s41929-026-01639-z",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41929-026-01639-z",
+      "openalex_id": "https://openalex.org/W7125975215",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Orange-Light-Driven Skeletal Editing: Low-Energy Photoredox Furan-to-Pyrrole Conversion",
+      "authors": [
+        "Ramandeep Kaur",
+        "Luke D. Fasse",
+        "Md Mubarak Hossain",
+        "Waleed K. Yual",
+        "Thomas L. Gianetti"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c07634",
+      "abstract": "Long-wavelength photoredox catalysis is constrained by the reduced excited-state redox power available at lower photon energies. Here, we report fluorinated azadioxotriangulenium (2FADOTA+) photocatalysts that combine orange-light absorption with strong excited-state oxidizing power (E*red = +1.76 to +1.89 V vs SCE). These catalysts enable furan-to-pyrrole skeletal editing under 595-nm irradiation across diverse furans and nitrogen nucleophiles, including amino acid esters and complex amines. The reaction is scalable to gram quantities, and Stern–Volmer studies support reductive quenching by the furan substrate. These results establish fluorination as a strategy for expanding long-wavelength organic photoredox catalysis.",
+      "oa_url": "https://doi.org/10.26434/chemrxiv-2025-xvctc",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1021/acscatal.6c07634",
+      "openalex_id": "https://openalex.org/W4415780931",
+      "primary_topic": {
+        "id": "https://openalex.org/T10701",
+        "display_name": "Radical Photochemical Reactions",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Restructuring Interfacial Hydrogen-Bond Networks through Dilute Lewis-Acidic Sites Enhances Alkaline Hydrogen Electrocatalysis",
+      "authors": [
+        "Yuhong Chen",
+        "Cuncai Lv",
+        "Pengcheng Zhao",
+        "Lei Wang",
+        "Jie Xu",
+        "Luxuan Jiang",
+        "Wenjing Xu",
+        "Yuchen Yan",
+        "Liang Zhang",
+        "Shangqian Zhu",
+        "Na Han",
+        "Yanguang Li"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c07193",
+      "abstract": "Alkaline hydrogen electrocatalysis including hydrogen oxidation and evolution reactions (HOR/HER) is fundamental to anion-exchange-membrane-based energy conversion technologies. However, its practical performance remains limited by substantially slower reaction kinetics than those in acidic media. While conventional catalyst design has primarily focused on optimizing the adsorption strengths of key reaction intermediates, growing evidence highlights the critical role of interfacial hydrogen-bond networks in regulating proton transfer. Under alkaline conditions, disrupted hydrogen-bond connectivity further impedes reaction kinetics. Here, we demonstrate that incorporating dilute Lewis-acidic metal sites into the catalyst surface strongly polarizes interfacial oxygen species and promotes the restructuring of interfacial water. Guided by this concept, we develop a NiMo@MoCrOx core-shell catalyst, in which a trace amount of Cr3+ is incorporated into the oxide shell surrounding electrochemically active NiMo cores. The optimized catalyst exhibits bifunctional hydrogen electrocatalytic performance, delivering a mass-specific HOR activity of 137.1 A g−1 at 50 mV, approximately 4−6 times the values reported for most Ni-based catalysts, while requiring an overpotential of ∼27 mV to reach 10 mA cm−2 for HER on a glassy carbon electrode. Operando spectroscopic measurements reveal that Cr3+ sites within the oxide overlayer reorganize interfacial water by promoting highly coordinated hydrogen-bonded species, thereby facilitating proton transfer and accelerating alkaline hydrogen electrocatalysis.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c07193",
+      "openalex_id": "https://openalex.org/W7242373351",
+      "primary_topic": {
+        "id": "https://openalex.org/T10030",
+        "display_name": "Electrocatalysts for Energy Conversion",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Asymmetric N4-Cu-Bi-N2 Dual-Atom Sites Enable Selective CO2-to-CH4 Photoreduction over Polymeric Carbon Nitride",
+      "authors": [
+        "Yiduo Wang",
+        "Qingqing Guan",
+        "Chung‐Li Dong",
+        "Ta Thi Thuy Nga",
+        "Kaini Zhang",
+        "Linpeng Xu",
+        "Haotian Zhou",
+        "Ting Peng",
+        "Haoen Tang",
+        "Dan He",
+        "Bo Kou",
+        "Shaohua Shen"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c05287",
+      "abstract": "High selective multi-electron CO2 photoreduction to CH4 remains a formidable challenge due to the intricate proton-coupled electron transfer pathways and the unstable reaction intermediates. Herein, asymmetric N4-Cu-Bi-N2 dual-atom sites (DAs) were strategically anchored on polymeric carbon nitride (DAs-CuBiCN) via a two-step self-assembly and calcination method for photocatalytic CO2 reduction reaction (CO2RR). The obtained DAs-CuBiCN photocatalyst delivers a CH4 production rate of 34.3 µmol g−1 h−1 with a high selectivity of 99.4%. In situ spectroscopy and theoretical calculations reveal that low-coordinate Bi-N2 sites act as electron reservoirs, donating electrons to Cu-N4 sites across the Cu−Bi bonds, which promotes electron delocalization and facilitates photogenerated charge separation; meanwhile, the strong Cu−Bi electronic coupling upshifts the d-band center of Cu sites in asymmetric N4-Cu-Bi-N2 dual-atom configurations, significantly lowering the formation barrier of the *COOH intermediates and then benefiting from the promoted *CO formation. More importantly, the Cu−Bi dual-atom synergy switches the *CO adsorption configuration from a weakly bound atop mode to a robust bridge mode, facilitating subsequent protonation cascades toward CH4. This work highlights the strategic design of asymmetric dual-atom configurations in steering reaction pathways through precise intermediate adsorption engineering, enabling the solar-driven high selectivity CO2 photoreduction.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c05287",
+      "openalex_id": "https://openalex.org/W7242420049",
+      "primary_topic": {
+        "id": "https://openalex.org/T10078",
+        "display_name": "Advanced Photocatalysis Techniques",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "CO2 Hydrogenation to Methanol Using Copper Catalysts Supported on UiO-66 and UiO-66-Derived ZrO2",
+      "authors": [
+        "Zonggao Hu",
+        "Nicholas F. Dummer",
+        "Kieran J. Aggett",
+        "David John Morgan",
+        "Thomas E. Davies",
+        "Layal Halawy",
+        "Bruce C. Gates",
+        "Michael Bowker",
+        "Stuart H. Taylor",
+        "Graham John Hutchings"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c07148",
+      "abstract": "Methanol is a pivotal feedstock for the manufacture of numerous industrially important chemicals, an attractive energy source for fuel cells and internal combustion engines, and a promising hydrogen/energy vector. Decentralized methanol synthesis from CO2 hydrogenation is central to a global energy transition and defossilization. Low-pressure (≤20 bar) methanol production would enable a substantial decrease in energy consumption, carbon emissions, and integration with existing modular renewable H2 generation facilities with a low and fluctuating output pressure (20−32 bar). The benchmark catalyst for direct CO2-to-methanol conversion is a structurally complex porous material represented approximately as Cu/ZnO/Al2O3 that requires a high Cu content (ca. 60 wt %). We now report incorporation of Cu into the defective metal−organic framework UiO-66 and into ZrO2 formed by calcination to remove the organic components, with each serving as a carrier for catalysts with low Cu contents (≤10 wt %). In continuous operation in a flow reactor at 250 °C and 20 bar, a Cu-ZnO/ZrO2 catalyst with ca 10 wt % Cu exhibited significantly higher methanol productivity per mole of Cu (3.14 mol h−1 molCu−1) than a commercial Cu/ZnO/Al2O3 catalyst (0.72 mol h−1 molCu−1) when the feed composition was 20% CO2, 60% H2, 5% Ar, and 15% N2 by volume and the conversion of CO2 was 9%. The results presented here offer guidance for the design of ZrO2-containing catalysts that we suggest have potential value for practical methanol synthesis from CO2 hydrogenation.",
+      "oa_url": "https://doi.org/10.1021/acscatal.6c07148",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acscatal.6c07148",
+      "openalex_id": "https://openalex.org/W7242437845",
+      "primary_topic": {
+        "id": "https://openalex.org/T10495",
+        "display_name": "Catalysts for Methane Reforming",
+        "field": {
+          "id": "https://openalex.org/fields/15",
+          "display_name": "Chemical Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1503",
+          "display_name": "Catalysis"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Selectivity without Lattice Reduction: Occupation of Lattice Oxygen Sustains Partial Oxidation of Light Alkanes on RhO2",
+      "authors": [
+        "Dohyeon Kim",
+        "Jungwon Yun",
+        "Dohyung Kang",
+        "Aravind Asthagiri",
+        "Minkyu Kim"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c06377",
+      "abstract": "Selective oxidation of light alkanes on rutile oxides has been shown to require depletion of the lattice oxygen, a condition that continuous operation removes. The density functional theory (DFT) description of CH4 and C2H6 oxidation on RhO2(110) is extended here to the on-top oxygen channels accessible during turnover, and the resulting network of 100 elementary steps is solved for the steady state between 600 and 800 K. The selectivity is retained. CH2O and C2H4 are formed with selectivities of 99.4% and 99.99% at 700 K and above 99% over most of the mapped range, which identifies RhO2(110) as a candidate for selective partial oxidation under working conditions and not only under the oxygen-limited conditions in which it has so far been characterized. The lattice is not reduced: fewer than 1% of the bridging sites are vacant. The scarce component is chemically available oxygen, held at 3 × 10−5 ML because the reaction occupies both site rows with its own intermediates. On the potential energy surface alone the surface should not be selective at all, the channels consuming the products carrying barriers of 0−36 kJ/mol against 76−142 kJ/mol for desorption; the hierarchy fails because only these channels are bimolecular in lattice oxygen. The rate instead scales linearly with the joint availability of the two sites the reaction consumes. In selective oxidations that draw on lattice oxygen, scarcity of the reactive species obtained by depletion cannot be sustained, since the condition and the turnover oppose one another, whereas the same scarcity obtained by occupation is regenerated by the turnover that depends on it. The objective is therefore not to withhold oxygen but to supply it while keeping its reactive fraction low.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c06377",
+      "openalex_id": "https://openalex.org/W7242447680",
+      "primary_topic": {
+        "id": "https://openalex.org/T11825",
+        "display_name": "Catalysis and Oxidation Reactions",
+        "field": {
+          "id": "https://openalex.org/fields/15",
+          "display_name": "Chemical Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1503",
+          "display_name": "Catalysis"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Pathway Partitioning in a PLP-Dependent Enzyme Enables Deaminative Cγ−C Bond Formation",
+      "authors": [
+        "Weiwei Chai",
+        "Anirudh Lahiri",
+        "Yang Hai"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c07161",
+      "abstract": "Vinylglycine quinonoid (VGQ) intermediates are rarely exploited for Cγ−C bond formation by pyridoxal 5′-phosphate (PLP)-dependent enzymes. Here, we show that engineered PvSphA produces both [3 + 2] annulation and deamination products. The stereochemical and labeling data are consistent with a model in which the two pathways diverge from a shared intermediate after Cγ−C bond formation. Reaction pH, alkene substitution, and active-site mutations tune this partitioning. Coupling the deaminative Cγ−C bond formation with transamination reinstalls the α-amino group, enabling one-pot synthesis of acyclic γ-substituted amino acids. These findings provide experimental support for a stepwise mechanism of previously reported [3 + 2] annulation and demonstrate how controlling catalytic pathway partitioning can be used to unlock previously unreported PLP-dependent transformations.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c07161",
+      "openalex_id": "https://openalex.org/W7242466367",
+      "primary_topic": {
+        "id": "https://openalex.org/T10013",
+        "display_name": "Asymmetric Synthesis and Catalysis",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Structural Reprogramming of a Fatty Acid Hydroxylase into an Enantiocomplementary (R)-α-Hydroxylating Peroxygenase",
+      "authors": [
+        "Panxia Zhao",
+        "Mingming Qin",
+        "Yongchao Wang",
+        "Qian Wang",
+        "Yiping Jiang",
+        "Jie Chen",
+        "Binju Wang",
+        "Zhiqi Cong"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1021/acscatal.6c05606",
+      "abstract": "Hydroxy fatty acids (hFAs) are functionally important lipids with broad applications in biomedicine and materials. The synthesis of (R)-2-hydroxy fatty acids (R-2hFAs) has remained challenging due to the lack of selective biocatalysts. Here, we describe the structure-guided engineering of a bacterial CYP153A ω-hydroxylase into a peroxide-driven highly (R)-selective α-hydroxylase. The engineered variants L354T/V456G and L354T/V456G/L304F peroxygenases catalyze the hydroxylation of free fatty acids with >99% α-regioselectivity and up to >99% enantiomeric excess (ee) toward the (R)-enantiomer. Crystallographic and computational analyses reveal that the T354 mutation establishes a H-bonding network that inverts substrate binding from ω- to α-orientation and reshapes the water channel to facilitate H2O2 activation. Mechanistic studies further indicate that the substrate carboxyl group directly participates in H2O2 activation by facilitating O−O bond cleavage and subsequent proton-coupled electron transfer, ultimately promoting Compound I formation. This work provides a P450-based biocatalyst for the enantioselective synthesis of R-2hFAs and demonstrates a promising strategy for reprogramming selectivity in enzymatic C−H oxidation through active-site redesign.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c05606",
+      "openalex_id": "https://openalex.org/W7242467465",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Development of a homologous recombination based markerless gene knockout system for Paenibacillus larvae",
+      "authors": [
+        "Md. Mubarack Hossain",
+        "Christopher D. A. Rodrigues"
+      ],
+      "journal": "Applied Microbiology and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s00253-026-14127-y",
+      "abstract": "Pae nib aci llus larvae, the etiological agent of American Foulbrood disease (AFB), is one of the most destructive bacterial pathogens of honeybees, posing a serious threat to global food security. Despite its importance, functional genetic analysis in P. larvae has remained limited due to inefficient DNA delivery and the absence of reliable systems for precise allelic exchange. Existing approaches have predominantly relied on mobile group II intron-mediated insertional mutagenesis, which limits the generation of precise gene deletions and consequently constrains comprehensive studies of gene function. Here, we report the development of streamlined and efficient genetic manipulation tools for P. larvae, including optimisation of electroporation conditions for ERIC I and ERIC II genotypes that are mainly responsible for AFB. We developed a modified temperature-sensitive plasmid derived from the pMAD suicide vector to enable homologous recombination-mediated allelic exchange and targeted gene deletion. This vector harbours an antibiotic resistance marker flanked by loxP sites, allowing Cre-mediated marker excision. Using this combined approach, we generated sigF knockout mutants in both ERIC I and ERIC II genotypes of P. larvae. Deletion of sigF, which encodes σF, a protein that plays an important role in regulating sporulation, resulted in the inability of P. larvae mutants to form mature spores, providing functional validation of the mutants. This work demonstrates the successful application of a combined pMAD-based allelic exchange and Cre-mediated marker excision strategy in P. larvae, providing a practical and flexible approach for generating stable, markerless gene deletion mutants. We anticipate that the workflow described here will advance genetic manipulation in P. larvae and open new avenues for precise functional studies of genes involved in the initiation and progression of American Foulbrood disease (AFB). Key points • Electroporation efficiency differs across ERIC I and ERIC II genotypes of P. larvae. • The pMAD vector facilitates homologous recombination-based allelic exchange in P. larvae. • The Cre-mediated marker excision system enables the generation of markerless mutants in P. larvae.",
+      "oa_url": "https://doi.org/10.1007/s00253-026-14127-y",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1007/s00253-026-14127-y",
+      "openalex_id": "https://openalex.org/W7242501175",
+      "primary_topic": {
+        "id": "https://openalex.org/T10120",
+        "display_name": "Bacterial Genetics and Biotechnology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Life cycle checkpoints underlying stability in morel cultivation",
+      "authors": [
+        "Wei Liu",
+        "Fuqiang Yu",
+        "Yingli Cai",
+        "Peixin He"
+      ],
+      "journal": "Applied Microbiology and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s00253-026-14132-1",
+      "abstract": "Morels (Morchella spp.) are economically important edible fungi and a promising system for studying development in large ascomycetes. Although field cultivation has expanded internationally and China has become the leading producer, poor reproducibility, primordium abortion, and yield fluctuations continue to constrain stable production. Here, we propose a life cycle framework comprising five interconnected and partly parallel transitions. DC1 concerns the establishment of a vegetative mycelial system with sustained developmental competence, whereas DC2 encompasses resource acquisition, storage, and remobilization. DC3 concerns nuclear composition compatible with sexual development; DC4, sustained primordium establishment and axial morphogenesis; and DC5, primordium survival through tissue differentiation and ascocarp maturation. The framework integrates advances in cell differentiation, mating systems, spermatial function, sclerotial biology, spawn aging, and multi-omics and considers how environment and microorganisms alter the probability of passage through developmental checkpoints. We further propose a tiered evaluation scheme extending from domestication of wild germplasm to production strains, together with stage-oriented cultivation control, spawn quality management, and life cycle-informed breeding strategies. The central contribution of this framework is to trace cultivation stability back from a yield outcome to a series of detectable developmental transitions, thereby providing a conceptual basis for moving from empirical optimization toward predictable strain and process engineering. Key points • A five-transition developmental checkpoint framework is proposed to explain instability in morel cultivation. • Cell differentiation, mating systems, resource remobilization, mycelial aging, and stage specific environmental responses are integrated into a unified model. • Checkpoint indicators are translated into strategies for monitoring and managing strain degeneration, batch quality control, genetic breeding, and cultivation process engineering.",
+      "oa_url": "https://doi.org/10.1007/s00253-026-14132-1",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1007/s00253-026-14132-1",
+      "openalex_id": "https://openalex.org/W7242528296",
+      "primary_topic": {
+        "id": "https://openalex.org/T11085",
+        "display_name": "Fungal Biology and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2736",
+          "display_name": "Pharmacology (medical)"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Potential role of the m7G-related gene NUDT3 in neuroendocrine differentiation and progression of prostate cancer",
+      "authors": [
+        "Ping Hu",
+        "Rui Zi",
+        "赵艳姣",
+        "Xiaorui Liu",
+        "Meina Lin",
+        "Gao Y"
+      ],
+      "journal": "Applied Biochemistry and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s12010-026-05980-8",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1007/s12010-026-05980-8",
+      "openalex_id": "https://openalex.org/W7242396579",
+      "primary_topic": {
+        "id": "https://openalex.org/T10543",
+        "display_name": "Prostate Cancer Treatment and Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1306",
+          "display_name": "Cancer Research"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Optimization of Laccase-Mediated Azo Dye Degradation Using a Reusable Biocatalyst",
+      "authors": [
+        "Kalyanee Bera",
+        "Mainak Mukhopadhyay"
+      ],
+      "journal": "Applied Biochemistry and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s12010-026-06011-2",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1007/s12010-026-06011-2",
+      "openalex_id": "https://openalex.org/W7242410104",
+      "primary_topic": {
+        "id": "https://openalex.org/T11136",
+        "display_name": "Enzyme-mediated dye degradation",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Network Pharmacology and Molecular Docking Reveal the Multi-Target Anti-Diabetic Potential of Jasminum sambac Against Type 2 Diabetes Mellitus",
+      "authors": [
+        "Qasim Ali Ghauri",
+        "Zainab Saleem",
+        "Imran Ahmad Khan",
+        "Muhammad Usman",
+        "Maliha Khalid Khan",
+        "Abdul Rehman",
+        "Muzammal Sattar",
+        "Muhammad Asif Raza"
+      ],
+      "journal": "Applied Biochemistry and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s12010-026-06006-z",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1007/s12010-026-06006-z",
+      "openalex_id": "https://openalex.org/W7242439156",
+      "primary_topic": {
+        "id": "https://openalex.org/T10211",
+        "display_name": "Computational Drug Discovery Methods",
+        "field": {
+          "id": "https://openalex.org/fields/30",
+          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3002",
+          "display_name": "Drug Discovery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Comparative Study of Electroacupuncture and Acupoint Embedding Therapy for Rats with Chronic Fatigue Syndrome: A Gut-Brain Axis Perspective",
+      "authors": [
+        "Yana Xie",
+        "Yongzheng Wei",
+        "Jili Pang",
+        "唐弘源",
+        "Ling Luo",
+        "Xiaoling Wu",
+        "Xianhua Wei",
+        "Jian Dai"
+      ],
+      "journal": "Applied Biochemistry and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s12010-026-05955-9",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1007/s12010-026-05955-9",
+      "openalex_id": "https://openalex.org/W7242482829",
+      "primary_topic": {
+        "id": "https://openalex.org/T11327",
+        "display_name": "Acupuncture Treatment Research Studies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2707",
+          "display_name": "Complementary and alternative medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Review of Nanotechnology-Based Drug Delivery Systems and Regenerative Medicine Approaches in Cancer Therapy",
+      "authors": [
+        "Parveen Kumar",
+        "Madan M. Gupta",
+        "Benu Chaudhary"
+      ],
+      "journal": "Applied Biochemistry and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s12010-026-05952-y",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1007/s12010-026-05952-y",
+      "openalex_id": "https://openalex.org/W7242495978",
+      "primary_topic": {
+        "id": "https://openalex.org/T10063",
+        "display_name": "Nanoparticle-Based Drug Delivery",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2502",
+          "display_name": "Biomaterials"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "DNMT1/GPX4/PI3K/AKT Signaling Cascade: A Novel Epigenetic Mechanism Underlying Ferroptosis-associated Neuronal Injury in Ischemic Stroke",
+      "authors": [
+        "Lijuan Liu",
+        "Ping Yin",
+        "Jian Li",
+        "Zhe Shi",
+        "Shuangyan Kong",
+        "Hongliang Li",
+        "Chengtian Zhao",
+        "Qiong Yang",
+        "Shun Wang",
+        "Jie Zhang"
+      ],
+      "journal": "Applied Biochemistry and Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1007/s12010-026-06010-3",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1007/s12010-026-06010-3",
+      "openalex_id": "https://openalex.org/W7242515961",
+      "primary_topic": {
+        "id": "https://openalex.org/T11297",
+        "display_name": "Ferroptosis and cancer prognosis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1306",
+          "display_name": "Cancer Research"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Titanium source-regulated CaTiO3 perovskite catalysts for highly efficient low-temperature COS hydrolysis",
+      "authors": [
+        "Zhe Xu",
+        "Xin Song",
+        "Runmei Wang",
+        "Tang Zhicheng"
+      ],
+      "journal": "Molecular Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1016/j.mcat.2026.116539",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.2139/ssrn.7114649",
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.mcat.2026.116539",
+      "openalex_id": "https://openalex.org/W7168121291",
+      "primary_topic": {
+        "id": "https://openalex.org/T12425",
+        "display_name": "Industrial Gas Emission Control",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "An aromatic N2O2–FeIII complex with an axial bromide ligand for UV-thermal CO2 carboxylation: Experimental and computational insights into photoinduced bond cleavage and spin-state changes",
+      "authors": [
+        "Mohammad Bashiri",
+        "Maxim A. Demekhin",
+        "Alexander S. Novikov"
+      ],
+      "journal": "Molecular Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1016/j.mcat.2026.116540",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.mcat.2026.116540",
+      "openalex_id": "https://openalex.org/W7242374947",
+      "primary_topic": {
+        "id": "https://openalex.org/T11593",
+        "display_name": "Carbon dioxide utilization in catalysis",
+        "field": {
+          "id": "https://openalex.org/fields/15",
+          "display_name": "Chemical Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1508",
+          "display_name": "Process Chemistry and Technology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Spatially separated HOMO-LUMO sites and enhanced internal electric field in a C3N4-PDI donor-acceptor structure for visible-light photocatalytic degradation of emerging contaminants",
+      "authors": [
+        "Taotao Mao",
+        "Yuxin Liao",
+        "Xiaosong Zhou",
+        "Yiming Tang"
+      ],
+      "journal": "Molecular Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1016/j.mcat.2026.116535",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.mcat.2026.116535",
+      "openalex_id": "https://openalex.org/W7242435367",
+      "primary_topic": {
+        "id": "https://openalex.org/T10078",
+        "display_name": "Advanced Photocatalysis Techniques",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "",
+      "authors": [],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1002/adsc.v368.24",
+      "abstract": "A Brønsted acid-catalyzed asymmetric [4 + 3] cycloaddition of 2-indolylmethanols with in situ-generated naphthoquinone methides via catalytic asymmetric dearomatization of naphthols was reported, affording chiral polycyclic cyclohepta[b]indoles in high yields and excellent enantioselectivities (up to 99% yield, 99% ee).",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.v368.24",
+      "openalex_id": "https://openalex.org/W7242408785",
+      "primary_topic": {
+        "id": "https://openalex.org/T12973",
+        "display_name": "Synthesis of Indole Derivatives",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
     {
       "title": "Opportunities in heterogeneous catalysis enabled by non-equilibrium states",
       "authors": [
@@ -450,6 +1142,43 @@
       }
     },
     {
+      "title": "From design to function: L-shaped imidazo[1,5- a]pyridin-3-ylidene N-heterocyclic carbenes as a toolbox for aryl halide hydrazination",
+      "authors": [
+        "Yawei Zhu",
+        "Tongliang Zhou",
+        "Elwira Bisz",
+        "Błażej Dziuk",
+        "Siqi Jiang",
+        "Roger A. Lalancette",
+        "Roman Szostak",
+        "Michal Szostak"
+      ],
+      "journal": "Catalysis Science & Technology",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1039/d6cy01460g",
+      "abstract": "N-Heterocyclic carbenes (NHCs) have played a central role as ancillary ligands in the development of transition-metal-catalyzed processes. Recently, sterically-defined biaryl L-shaped imidazo[1,5-a]pyridin-3-ylidenes (ImPy) have become available as a new platform for challenging cross-coupling reactions. These ligands combine a rigid biaryl framework with a flexible N-aryl wingtip that provides a highly effective catalytic pocket facilitating rate-limiting reductive elimination. However, a systematic N-wingtip modification on the steric environment and catalytic performance of this ligand platform remains largely unexplored. Herein, we report the synthesis of a family of new N-wingtip-engineered ImPy ligands through systematic modification of the N-aryl substituents on the benzhydryl wingtip. The corresponding well-defined Pd(ii)-ImPy precatalysts and linear Cu(i)-ImPy complexes were synthesized and fully characterized by single-crystal X-ray diffraction. Structural analysis reveals a tunable steric environment arising from sterically-differentiated N-aryl wingtips. Catalytic evaluation in Pd-catalyzed hydrazination of aryl chlorides demonstrates improved performance relative to the parent ImPy catalyst across a library of representative substrates. Overall, these results establish systematic N-wingtip engineering as an effective strategy for tuning the catalytic pocket of biaryl L-shaped ImPy ligands and provide new insights into the development of well-defined highly-sterically hindered NHC catalysts.",
+      "oa_url": "https://doi.org/10.1039/d6cy01460g",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1039/d6cy01460g",
+      "openalex_id": "https://openalex.org/W7242191732",
+      "primary_topic": {
+        "id": "https://openalex.org/T11790",
+        "display_name": "N-Heterocyclic Carbenes in Organic and Inorganic Chemistry",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Effect of Oligosaccharyl Transglycosylation on the Cytotoxicity of Cardiac Glycoside Proscillaridin A and its Ability to Inhibit Hepatitis B Virus Infection",
       "authors": [
         "Akira Wakamatsu",
@@ -547,7 +1276,7 @@
       "journal": "Applied Biochemistry and Biotechnology",
       "date": "2026-12-02",
       "doi": "https://doi.org/10.1007/s12010-026-05941-1",
-      "abstract": "Portland cement is the most widely used building material but its production accounts for 7% of total global CO₂ emissions. Green cements, which are low CO₂ emission binders, are being developed to replace Portland cement. Geopolymers are extensively studied as low emission binders and one of their main raw materials are fly ashes, activated by alkaline solutions containing Na⁺ and K⁺ ions. In this work, the toxicity of geopolymers produced from fly ashes using sodium hydroxide and sodium silicate as alkaline activators was analyzed through comprehensive ecotoxicological assessment. Leachates of the fly ashes and the geopolymeric compositions (50, 60, and 70 wt% fly ashes) were tested according to six standardized methods targeting different environmental endpoints. The bioindicator models were Artemia sp. (aquatic animal with known halophilic tolerance), Lactuca sativa L. and Allium cepa L. (terrestrial plants), Staphylococcus aureus and Escherichia coli (bacteria), plasmid DNA cleavage (molecular genotoxicity), and cytotoxicity (MTT) test (cellular). Results revealed that geopolymeric compositions were toxic to all biological models tested, whereas fly ash alone did not present toxicity. The toxicity of geopolymeric cements was attributable to high concentrations of Na⁺ (135–180 mg/L), necessary for geopolymerization but harmful to the environment. This study highlights the need for alternative approaches including lower alkaline activator concentrations, post-synthesis sodium removal treatments, or alternative fly ash utilization strategies.",
+      "abstract": "Portland cement is the most widely used building material but its production accounts for 7% of total global CO₂ emissions. Green cements, which are low CO₂ emission binders, are being developed to replace Portland cement. Geopolymers are extensively studied as low emission binders and one of their main raw materials are fly ashes, activated by alkaline solutions containing Na⁺ and K⁺ ions. In this work, the toxicity of geopolymers produced from fly ashes using sodium hydroxide and sodium silicate as alkaline activators was analyzed through comprehensive ecotoxicological assessment. Leachates of the fly ashes and the geopolymeric compositions (50, 60, and 70 wt% fly ashes) were tested according to six standardized methods targeting different environmental endpoints. The bioindicator models were Artemia sp. (aquatic animal with known halophilic tolerance), Lactuca sativa L. and Allium cepa L. (terrestrial plants), Staphylococcus aureus and Escherichia coli (bacteria), plasmid DNA cleavage (molecular genotoxicity), and cytotoxicity (MTT) test (cellular). Results revealed that geopolymeric compositions were toxic to all biological models tested, whereas fly ash alone did not present toxicity. The toxicity of geopolymeric cements was attributable to high concentrations of Na⁺ (135-180 mg/L), necessary for geopolymerization but harmful to the environment. This study highlights the need for alternative approaches including lower alkaline activator concentrations, post-synthesis sodium removal treatments, or alternative fly ash utilization strategies.",
       "oa_url": "https://doi.org/10.1007/s12010-026-05941-1",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1007/s12010-026-05941-1",
@@ -639,7 +1368,7 @@
       "date": "2026-12-02",
       "doi": "https://doi.org/10.1016/s2468-8231(26)00823-0",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/s2468-8231(26)00823-0",
       "license": null,
       "journal_url": "https://doi.org/10.1016/s2468-8231(26)00823-0",
       "openalex_id": "https://openalex.org/W7242179902",
@@ -686,7 +1415,7 @@
       "date": "2026-12-02",
       "doi": "https://doi.org/10.1016/s2468-8231(26)00822-9",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/s2468-8231(26)00822-9",
       "license": null,
       "journal_url": "https://doi.org/10.1016/s2468-8231(26)00822-9",
       "openalex_id": "https://openalex.org/W7242233195",
@@ -699,7 +1428,7 @@
       "date": "2026-12-02",
       "doi": "https://doi.org/10.1016/s2468-8231(26)00821-7",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/s2468-8231(26)00821-7",
       "license": null,
       "journal_url": "https://doi.org/10.1016/s2468-8231(26)00821-7",
       "openalex_id": "https://openalex.org/W7242272766",
@@ -747,11 +1476,439 @@
       "date": "2026-12-02",
       "doi": "https://doi.org/10.1016/j.mcat.2026.116531",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/j.mcat.2026.116531",
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.mcat.2026.116531",
       "openalex_id": "https://openalex.org/W7242315733",
-      "primary_topic": {}
+      "primary_topic": {
+        "id": "https://openalex.org/T10192",
+        "display_name": "Catalytic Processes in Materials Science",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Oxygen‐Mediated Catalytic Halogenation of Aryl or Alkyl C─H Bonds",
+      "authors": [
+        "Lai Xu",
+        "Wenjun Lü"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70888",
+      "abstract": "The halogenation of aryl and alkyl C─H bonds provides an efficient route to synthetically valuable organohalides but traditionally relies on halogens or special halogenating reagents, which can produce hydrogen halides or substantial wastes. The use of molecular oxygen as the terminal oxidant offers a sustainable alternative by enabling the catalytic in situ generation of reactive halogenating species from stoichiometric hydrogen halides or other halogen sources, which may result in water as the sole byproduct. This article summarizes recent advances in oxygen‐mediated catalytic halogenation of aryl and alkyl C─H bonds, covering homogeneous, heterogeneous, photochemical, and biocatalytic systems. Particular emphasis is placed on catalytic mechanisms, catalyst design, oxygen activation, and the generation of electrophilic and radical halogenating species. Representative applications in the late‐stage functionalization of complex molecules and heterogeneous conversion of light alkanes are also discussed. Finally, current challenges and future opportunities are highlighted, with particular attention to catalyst development, mechanistic understanding, and selective C─H halogenation under mild and sustainable conditions.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70888",
+      "openalex_id": "https://openalex.org/W7242388658",
+      "primary_topic": {
+        "id": "https://openalex.org/T11989",
+        "display_name": "Oxidative Organic Chemistry Reactions",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Regioselective Denitrogenative Cycloaddition of 1,2,4‐Triazines With Trifluoromethyl Enynes to Access Fully Substituted 4‐Vinylpyridines",
+      "authors": [
+        "Yong‐Xin Teng",
+        "Xiaoli Huang",
+        "Fa‐Guang Zhang",
+        "Xiaodong Tang",
+        "Jun‐An Ma"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70927",
+      "abstract": "Vinyl pyridines are important structural motifs found in many biologically active molecules. Conventional approaches to their synthesis often rely on transition‐metal‐catalyzed postfunctionalization of preformed pyridine derivatives. In contrast, direct construction of vinyl pyridines through simple cycloaddition of enynes has not been reported to date. Herein, we describe a Barton’s base‐catalyzed formal inverse‐electron‐demand Diels–Alder [4 + 2] cycloaddition of 1,2,4‐triazines with β‐CF 3 ‐1,3‐enynes, directly affording a variety of fully substituted 4‐vinylpyridines in a single step. Mechanistic studies suggest that Barton’s base activates the β‐CF 3 ‐1,3‐enyne substrate and highlight the important role of the CF 3 group in controlling reactivity. This work provides an efficient strategy for the regioselective synthesis of fully substituted 4‐vinylpyridines and expands the chemical space of vinylpyridines.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70927",
+      "openalex_id": "https://openalex.org/W7242395016",
+      "primary_topic": {
+        "id": "https://openalex.org/T12893",
+        "display_name": "Organic Chemistry Cycloaddition Reactions",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Enantioselective Synthesis of Chiral Cyclohepta[b]indoles by Brønsted Acid‐Catalyzed Asymmetric [4 + 3] Cycloaddition of 2‐Indolylmethanols With Naphthoquinone Methides",
+      "authors": [
+        "Qi‐Xiao Li",
+        "Shang‐Bin Yuan",
+        "Wei‐Xian Zhi",
+        "Xin‐Mao Zhang",
+        "Shi‐Mei Zhang",
+        "Xin‐Qi Zhu"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70926",
+      "abstract": "Cyclohepta[b]indole derivatives represent a prominent family of indole‐fused 7‐membered‐ring systems, which are widely found in various bioactive natural products and pharmaceutical scaffolds. Nevertheless, the enantioselective construction of such frameworks remains an inherent synthetic challenge. Herein, we report a Brønsted acid‐catalyzed asymmetric [4 + 3] cycloaddition of 2‐indolylmethanols with in situ‐generated naphthoquinone methides via catalytic asymmetric dearomatization of naphthols, affording chiral polycyclic cyclohepta[b]indoles in high yields and excellent enantioselectivities (up to 99% yield, 99% ee).",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70926",
+      "openalex_id": "https://openalex.org/W7242407892",
+      "primary_topic": {
+        "id": "https://openalex.org/T12973",
+        "display_name": "Synthesis of Indole Derivatives",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Preparation of Catalyst With Coupled Catalytic and Cocatalytic Sites: High Activity in Fenton‐Like Reaction and Synergistic Mechanism Study",
+      "authors": [
+        "Zixin Li",
+        "Heyu Gao",
+        "Yan Li",
+        "Jinqiu Zhuo",
+        "Bingbing Li",
+        "Shuang Feng",
+        "Tongjie Yao",
+        "Jie Wu"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70847",
+      "abstract": "In peroxymonosulfate (PMS)‐based Fenton‐like reaction, the sluggish reduction from Co(III) to Co(II) limits Co‐based catalyst performance. Traditional inorganic cocatalysts are added separately into the reaction solution, restricting synergistic effects. To address this issue, Co x B nanospheres with both catalytic Co(III)/Co(II) sites and cocatalytic B─B bonds were synthesized within a single catalyst. To further suppress the leaching of cobalt ions, the Co x B nanospheres were encapsulated inside a Co 2 SiO 4 capsule to construct a yolk@shell Co x B@Co 2 SiO 4 ‐T nanoreactor (T represents the heating temperature). In the Fenton‐like reaction, Co x B@Co 2 SiO 4 ‐T displayed superior activity to metronidazole (MTZ) degeneration (95.9% within 5 min), much higher than Co 0 @Co 2 SiO 4, Co 3 O 4 @Co 2 SiO 4, and CoS 2 @Co 2 SiO 4. Radical trapping experiment and electron paramagnetic resonance analysis identified that B─B bonds as cocatalytic sites accelerated Co(III)/Co(II) redox and boosted reactive oxygen species (ROSs) yield without changing ROSs, while O─O or S─S bonds showed no such effect. The Co 2 SiO 4 shell suppressed Co leaching, endowing the catalyst with excellent recyclability. Moreover, the function of the Co 2 SiO 4 shell in suppressing cobalt leaching was evaluated, and Co x B@Co 2 SiO 4 ‐T displayed excellent versatility and recyclability. This work provided new insights into the construction of high‐performance catalysts integrating both catalytic and cocatalytic sites, and it is expected to inspire the design of other efficient catalysts for environmental remediation.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70847",
+      "openalex_id": "https://openalex.org/W7242421698",
+      "primary_topic": {
+        "id": "https://openalex.org/T10210",
+        "display_name": "Advanced oxidation water treatment",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2312",
+          "display_name": "Water Science and Technology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Recent Progress in the Design, Regulation, and Performance of Catalysts for Photocatalytic C─N Coupling Toward Urea Synthesis",
+      "authors": [
+        "Bing Li",
+        "Xiang Yu",
+        "Jicheng Chen",
+        "Hongji Liang",
+        "Na Wu",
+        "Cuiying Li",
+        "Wensheng Zhang",
+        "Dongxue Han"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70884",
+      "abstract": "Urea is a pivotal chemical compound, serving as the world’s primary nitrogen fertilizer and a versatile precursor in industrial and pharmaceutical synthesis. The global demand for urea is increasing, and concerns over climate change are growing. The conventional production route, which relies on the energy‐ and emission‐intensive Haber–Bosch and Bosch–Meiser processes, is incompatible with the global requirement of carbon neutrality and sustainable development. Photocatalytic C─N coupling provides a green and sustainable alternative, enabling the direct conversion of low‐cost carbon/nitrogen sources (e.g., CO 2, N 2, NO 3 –, and NH 3) into urea under ambient conditions via solar energy, thereby realizing carbon recycling and nitrogen fixation concurrently. A key challenge in this field lies in the rational design of catalysts capable of efficiently coactivating these substrates and facilitating selective C─N coupling reactions. This review systematically outlines the reaction pathways, key intermediates, and rate‐determining steps involved in photocatalytic urea synthesis using diverse C/N feedstocks. A comprehensive overview is presented of prevailing photocatalyst design strategies, with particular emphasis on underlying design principles, structure–activity relationships, and intrinsic mechanisms governing charge separation, substrate activation, and product selectivity. Critical bottlenecks and prospective research outlooks are further highlighted, seeking to furnish systematic theoretical guidelines for developing high‐efficiency, high‐selectivity, and robust photocatalysts toward sustainable urea fabrication.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70884",
+      "openalex_id": "https://openalex.org/W7242435595",
+      "primary_topic": {
+        "id": "https://openalex.org/T10078",
+        "display_name": "Advanced Photocatalysis Techniques",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Mechanistic Insights and Synthetic Advances in Transition‐Metal‐Catalyzed CH Functionalization of Indolizines",
+      "authors": [
+        "Vani Dhyani",
+        "Tarun Jangir",
+        "Anil Kumar M.S"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70869",
+      "abstract": "Indolizines represent a privileged class of fused N ‐heterocyclic scaffolds exhibiting broad biological activities and remarkable photophysical characteristics that underpin their utility in OLEDs, OFETs, and fluorescent sensing. Transition‐metal‐catalyzed CH bond functionalization has been utilized as an atom‐ and step‐economical strategy to access structurally diverse indolizine derivatives without requiring pre‐functionalized substrates. This review provides a comprehensive account of transition‐metal‐catalyzed CH functionalization of indolizine during the last two decades, discussing various CC and C–heteroatom bond‐forming reactions such as arylation, alkenylation, alkynylation, acylation, cross‐dehydrogenative coupling at C1, C2, and C3 positions of the indolizine ring, and annulation reactions.",
+      "oa_url": "https://doi.org/10.1002/adsc.70869",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/adsc.70869",
+      "openalex_id": "https://openalex.org/W7242452167",
+      "primary_topic": {
+        "id": "https://openalex.org/T10354",
+        "display_name": "Catalytic C–H Functionalization Methods",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Facile Synthesis of 2‐Phosphobenzothiazoles via Temperature‐Controlled Cs 2 CO 3 ‐Promoted Tandem Pudovik‐ c S N Ar Reaction",
+      "authors": [
+        "Wenjie Liu",
+        "Xuehui Zhang",
+        "Qian Wu",
+        "Juncheng Li",
+        "Dao‐Yong Zhu",
+        "Xiaojing Bi",
+        "Enxue Shi"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70871",
+      "abstract": "2‐Phosphobenzothiazoles (BtPs) represent a pivotal class of phosphorus‐substituted heterocycles that play important roles in diverse fields. However, a general and green synthetic method compatible with a variety of P(O)–H substrates remains underdeveloped. In this work, a tandem Pudovik‐ c S N Ar reaction was established between the readily available H ‐phosphonates, H ‐phosphinates, or secondary phosphine oxides and 2‐iodoaryl isothiocyanates, affording structurally diverse BtPs under transition‐metal‐ and ligand‐free conditions. This protocol features high conversion efficiency, mild reaction conditions, and a broad substrate scope, including P‐chiral compounds. Control experiments and theoretical calculations revealed that there exists a critical temperature, facilitating the key intramolecular S─C(sp 2) bond formation in this unique reaction relying solely on the promotion of Cs 2 CO 3.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70871",
+      "openalex_id": "https://openalex.org/W7242461212",
+      "primary_topic": {
+        "id": "https://openalex.org/T11748",
+        "display_name": "Organophosphorus compounds synthesis",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Organocatalytic Desymmetrizations Based on Aminocatalysis",
+      "authors": [
+        "Ján Veselý",
+        "Ramón Rios"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70920",
+      "abstract": "Asymmetric desymmetrization represents a highly efficient and step‐economical strategy for constructing structurally diverse, enantioenriched architectures from readily available symmetric or meso precursors. Over the past two decades, aminocatalysis has emerged as a fundamental pillar of organocatalysis, primarily leveraging enamine and iminium activation modes to achieve exceptional levels of stereocontrol. This review presents a comprehensive overview of organocatalytic enantioselective desymmetrization strategies. We examine intramolecular and intermolecular enamine‐mediated processes, including aldol, Michael, and synergistic dual‐catalytic transformations, alongside dienamine activation for constructing carbon‐centered, silicon‐stereogenic, and remote axially chiral frameworks. Furthermore, domino cascade sequences and iminium‐driven reactions are systematically detailed, highlighting their utility in rapidly building complex carbocyclic, heterocyclic, and atropoisomeric structures. Finally, the synthetic utility, mechanistic developments, and remaining challenges in this rapidly evolving field are summarized to offer key insights for future methodology design.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70920",
+      "openalex_id": "https://openalex.org/W7242464700",
+      "primary_topic": {
+        "id": "https://openalex.org/T10013",
+        "display_name": "Asymmetric Synthesis and Catalysis",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Synthesis of Enantioenriched Spiro‐γ‐Lactams Through Sequential Gold and Palladium Catalysis",
+      "authors": [
+        "Nicolas Al Hajj Aassaf",
+        "Jérôme Marrot",
+        "Alexis Archambeau",
+        "Clément Ghiazza",
+        "Xavier Moreau"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70929",
+      "abstract": "A series of novel spiro‐γ‐lactams containing two quaternary carbon atoms and three contiguous stereocenters was prepared through a sequential Au(I)‐catalyzed cycloisomerisation followed by a Pd‐catalyzed decarboxylative (3 + 2) cycloaddition. This methodology accommodates a wide range of functional handles and provides densely functionalized scarce spiro‐heterocycles in moderate to good yields with good to excellent stereoselectivity. The developed protocol capitalizes on commercially available catalytic systems, making this strategy broadly applicable for a rapid implementation of spiro structures.",
+      "oa_url": "https://doi.org/10.1002/adsc.70929",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/adsc.70929",
+      "openalex_id": "https://openalex.org/W7242471445",
+      "primary_topic": {
+        "id": "https://openalex.org/T10871",
+        "display_name": "Catalytic Alkyne Reactions",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Asymmetric Copper(II)‐Catalyzed Conjugate Addition of Malonates to Aza‐ o ‐ and Aza‐ p ‐Quinone Methides",
+      "authors": [
+        "Sergio Torres‐Oya",
+        "Manuel A. Fernández‐Rodríguez",
+        "Mercedes Zurro"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70931",
+      "abstract": "Chiral anilines are relevant motifs found in pharmaceuticals and agrochemicals. Despite the extensive research reported in recent years for the enantioselective transformation of aza‐ o ‐quinone methides (aza‐ o ‐QM), the conjugate addition of nucleophiles to in situ formed aza‐ o ‐QMs has been scarcely explored. In this work, we report an enantioselective copper‐catalyzed malonate addition to aza‐ o ‐QM to access enantioenriched ortho ‐substituted anilines in high yields and enantioselectivities using mild reaction conditions and low catalyst loading. Besides, we have also extended the methodology for the 1,6‐addition of malonates to aza‐ p ‐quinone methides (aza‐ p ‐QM), obtaining chiral para ‐substituted anilines in moderate enantioselectivities and yields.",
+      "oa_url": "https://doi.org/10.1002/adsc.70931",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1002/adsc.70931",
+      "openalex_id": "https://openalex.org/W7242479498",
+      "primary_topic": {
+        "id": "https://openalex.org/T10013",
+        "display_name": "Asymmetric Synthesis and Catalysis",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Dihydrofuran‐Fused Benzoazepines From Gold‐Catalyzed Domino Reaction of Ynamides",
+      "authors": [
+        "Roméric Galéa",
+        "Célia Schwoerer",
+        "Sébastien Meyer",
+        "Camille Van Wesemael",
+        "Romain Pertschi",
+        "Gaëlle Blond"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70924",
+      "abstract": "A series of dihydrofuran‐fused benzoazepines was synthesized in an atom‐economic and straightforward manner via a gold(I)‐catalyzed domino reaction from functionalized ynamides. The methodology, which was further extended to a benzosultam scaffold, proceeds through a 5‐ exo ‐dig hydroalkoxylation followed by a 7‐ endo ‐dig cyclization of the enol ether intermediate onto a gold‐activated ynamide. X‐ray crystallographic analysis confirmed the (Z)‐configuration of the thermodynamic products. Mechanistic investigations, combining control experiments and DFT calculations, elucidated a unique Curtin–Hammett scenario where the homopropargylic alkyne is preferentially activated over the generally more reactive ynamide moiety, highlighting the subtle competition between gold‐keteniminium formation and alkyne activation.",
+      "oa_url": "https://doi.org/10.1002/adsc.70924",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/adsc.70924",
+      "openalex_id": "https://openalex.org/W7242480806",
+      "primary_topic": {
+        "id": "https://openalex.org/T10871",
+        "display_name": "Catalytic Alkyne Reactions",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Enhanced Oxygen Transfer via Microporous Aeration for Efficient Synthesis of 1,5‐Diamino‐2‐hydroxy‐pentane",
+      "authors": [
+        "Ruiyuan Liang",
+        "Feng Rong",
+        "Mengxue Kang",
+        "Zhichun Xu",
+        "Deqiu Wang",
+        "Weiqing Xia",
+        "张阿磊",
+        "Ganlu Li",
+        "Hui Li",
+        "Kequan Chen"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1002/adsc.70923",
+      "abstract": "1,5‐Diamino‐2‐hydroxy‐pentane (2‐OH‐PDA) is an essential diaminopropanol structural unit and a valuable chemical intermediate with irreplaceable applications in pharmaceuticals, agrochemicals, polymer modification, and functional materials. Currently, 2‐OH‐PDA is synthesized from L‐lysine via a two‐step whole‐cell catalytic process. The first step is catalyzed by lysine hydroxylase, a nonheme iron α‐ketoglutarate‐dependent monooxygenase, in which oxygen mass transfer constitutes the major bottleneck limiting the hydroxylation rate. To address this limitation, this study compared oxygen transfer performance between the microporous aerator and conventional single‐hole aerator in a whole‐cell catalytic system. Results demonstrate that the microporous aerator system effectively overcomes the oxygen supply bottleneck. Under identical aeration rates and agitation power, this method increased the volumetric oxygen mass transfer coefficient by 3.7‐fold. After 5 h of reaction, the yield of the intermediate hydroxylysine reached 174.7 ± 4.0 mM, corresponding to a 2.9‐fold enhancement. Furthermore, the total catalytic time required for synthesizing 2‐OH‐PDA was significantly reduced, and the volumetric productivity was markedly improved. Therefore, the enhanced oxygen supply provided by the microporous aerator fully meets the oxygen demand of lysine hydroxylase, maintaining it in a highly efficient catalytic state. This work establishes a simple, economical, and scalable technological foundation for the large‐scale green synthesis of 2‐OH‐PDA.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/adsc.70923",
+      "openalex_id": "https://openalex.org/W7242509354",
+      "primary_topic": {
+        "id": "https://openalex.org/T10864",
+        "display_name": "Fluid Dynamics and Mixing",
+        "field": {
+          "id": "https://openalex.org/fields/15",
+          "display_name": "Chemical Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1507",
+          "display_name": "Fluid Flow and Transfer Processes"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
     },
     {
       "title": "Enhancing hydrogen production in microbial electrolysis cells: The role of membranes",
@@ -1246,6 +2403,111 @@
       }
     },
     {
+      "title": "Production and purification of pectinase from a novel fungus, Dipodascus sp. and its application in orange juice processing",
+      "authors": [
+        "Siya Singh",
+        "Nisha Bhardwaj",
+        "Virendra K. Rathod"
+      ],
+      "journal": "Biocatalysis and Agricultural Biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.bcab.2026.104336",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104336",
+      "openalex_id": "https://openalex.org/W7242370745",
+      "primary_topic": {
+        "id": "https://openalex.org/T11617",
+        "display_name": "Enzyme Production and Characterization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1305",
+          "display_name": "Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Unravelling the plant growth-promoting characteristics and stress response of endophytic bacteria under saline conditions",
+      "authors": [
+        "Priyanka Dahiya",
+        "Swati Sharma",
+        "Simran Rani",
+        "Chetna Rathi",
+        "Kunika Arora",
+        "Divyadatt Mishra",
+        "Amita Suneja Dang",
+        "Pooja Suneja"
+      ],
+      "journal": "Biocatalysis and Agricultural Biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.bcab.2026.104345",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104345",
+      "openalex_id": "https://openalex.org/W7242415805",
+      "primary_topic": {
+        "id": "https://openalex.org/T10076",
+        "display_name": "Plant-Microbe Interactions and Immunity",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Pullulanase-assisted preparation of tricyclazole-loaded starch nanoparticles for sustained release and enhanced rice blast control",
+      "authors": [
+        "Yunxiao Huang",
+        "Anlong Hu",
+        "Amir Khan",
+        "Tingting Yuan",
+        "Yumei Mou",
+        "Yuan Yuan",
+        "Shijuan Xiong"
+      ],
+      "journal": "Biocatalysis and Agricultural Biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.bcab.2026.104344",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104344",
+      "openalex_id": "https://openalex.org/W7242463698",
+      "primary_topic": {
+        "id": "https://openalex.org/T12642",
+        "display_name": "Polymer-Based Agricultural Enhancements",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1102",
+          "display_name": "Agronomy and Crop Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Data-driven design of biomass-immobilized laccase for polycyclic aromatic hydrocarbon removal",
       "authors": [
         "Yu Mao",
@@ -1376,15 +2638,15 @@
       "journal_url": "https://doi.org/10.1016/j.procbio.2026.12.002",
       "openalex_id": "https://openalex.org/W7242264149",
       "primary_topic": {
-        "id": "https://openalex.org/T14150",
-        "display_name": "Biochemical and biochemical processes",
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/1305",
-          "display_name": "Biotechnology"
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -1405,7 +2667,7 @@
       "journal": "Process Biochemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.procbio.2026.11.025",
-      "abstract": "",
+      "abstract": "The chemo-enzymatic self-epoxidation of hemp seed oil, a renewable feedstock rich in polyunsaturated triglycerides, was performed using immobilized Candida antarctica lipase B under solvent-free conditions and in the presence of toluene. Free fatty acids naturally present in the oil and generated by enzymatic hydrolysis were converted into peracids by hydrogen peroxide (H 2 O 2 /C=C molar ratio of 5.2:1), enabling epoxidation without the addition of external free fatty acids or carboxylic acids. Solvent-free conditions significantly enhanced reaction performance, yielding an oxirane oxygen content ( OOC ) of 7.63 and a relative oxirane conversion ( RCO ) of 85.7% after 24 h at 40 °C, with high selectivity (89%). In comparison, reactions performed in the presence of toluene achieved lower OOC (6.35) and RCO (74.0%), although selectivity was slightly higher (95.2%). ATR-FTIR spectroscopy confirmed epoxidation through the disappearance of the cis =C–H stretching band at 3009 cm -1 and the appearance of the oxirane band at 822 cm -1 . Strong correlations between the A 3006 /A 2925 absorbance ratio and both iodine value and OOC demonstrated that ATR-FTIR provides a rapid, reliable, cost-effective, and quantitative tool for monitoring hemp seed oil epoxidation. The combination of solvent-free biocatalysis and ATR-FTIR analysis offers a sustainable framework to produce epoxidized hemp seed oil efficiently.",
       "oa_url": "https://doi.org/10.1016/j.procbio.2026.11.025",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.procbio.2026.11.025",
@@ -2003,7 +3265,7 @@
         "Anusha Jindal",
         "Disharee Mallick",
         "Chandrasekaran Arrchana",
-        "SANTANU KUILYA",
+        "Santanu Kuilya",
         "Urvashi Yadav",
         "Surekha Verma -",
         "Megha Gupta",
@@ -2198,7 +3460,7 @@
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1002/cctc.71199",
       "abstract": "This study reports functionalized biochar from date seed agricultural waste for photocatalytic removal of xenobiotics from industrial wastewater. The functionalized biochar was prepared through activation using an activating agent and carbonization processes. Moreover, composites of biochar with materials like DSB/Fe/Chitosan (DSB/Fe/CH) were also prepared using chemical activation and impregnation, and furthermore, physicochemical properties of the nanocomposite were assessed using characterization techniques such as FTIR, SEM, EDX, TEM, XRD, and UV–vis spectroscopy. The prepared DSB/Fe/CH nanocomposite exhibited a highly porous structure and showed effective photocatalytic degradation of Rhodamine B (RhB). The degradation was studied under varying dye concentrations (3, 5, 7, and 10 ppm) using 0.1 g of photocatalyst with a maximum irradiation time of 160 min. Conversely, MR degradation was performed with 0.1 g catalyst, varying MR concentrations (30, 40, 50, 70, and 90 ppm), and 40 min irradiation at room temperature. Optimal degradation of 93% for RhB (3 ppm, 80 min irradiation) and 98% for MR (70 ppm, 15 min) was observed, obeying pseudo‐first‐order kinetics. Regeneration of the photocatalyst showed moderate catalytic stability, passing through a series of five reaction cycles with 18.6% and 19.1% loss for RhB and MR, respectively.",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1002/cctc.71199",
       "license": null,
       "journal_url": "https://doi.org/10.1002/cctc.71199",
       "openalex_id": "https://openalex.org/W7241979309",
@@ -2311,6 +3573,112 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1503",
           "display_name": "Catalysis"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Identifying Key Factors for Efficient Deoxydehydration Catalysis by Keggin Polyoxometalates",
+      "authors": [
+        "Alixandre Magerat",
+        "Petru Apostol",
+        "Luiza Buimagă-Iarinca",
+        "Cristian Morari",
+        "Alexandru Vlad",
+        "Sophie Hermans",
+        "Éric M. Gaigneaux"
+      ],
+      "journal": "ChemCatChem",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/cctc.71197",
+      "abstract": "Keggin polyoxometalates (POMs) are anionic metal–oxo clusters with the general formula [XM 12 O 40] n−, where X is typically a p‐block element, and M is most commonly Mo or W. Their composition can be readily tuned through metal substitution, providing a versatile platform for tailoring redox properties. Herein, we exploit this tunability to identify the key catalyst characteristics governing deoxydehydration (DODH), a promising strategy for the conversion of biomass‐derived polyols into value‐added alkenes. Catalytic studies using 1,2‐hexanediol as a model substrate and 3‐octanol as both solvent and reductant were performed with tetrabutylammonium salts of Re‐, V‐, and Mo‐substituted phosphotungstates, PW 11‐x M x O 40 4− (M = Re, Mo, or V). Electrochemical and spectroscopic characterization by cyclic voltammetry, 31 P NMR, and UV–vis spectroscopy, complemented by DFT calculations, revealed three essential features for efficient DODH catalysis: accessible two‐electron redox cycling, high reducibility, and efficient intramolecular electron transfer. These findings establish design principles for developing POM‐based catalysts for polyol deoxydehydration.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/cctc.71197",
+      "openalex_id": "https://openalex.org/W7242447642",
+      "primary_topic": {
+        "id": "https://openalex.org/T11286",
+        "display_name": "Polyoxometalates: Synthesis and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Co(II)‐ and Ni(II)‐Based Binuclear Coordination Compounds as Efficient Electrocatalyst for Oxygen Evolution Reactions",
+      "authors": [
+        "Janak",
+        "Somnath C. Dhawale",
+        "Bhaskar R. Sathe",
+        "Rakesh Kumar",
+        "Sadhika Khullar"
+      ],
+      "journal": "ChemCatChem",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/cctc.71202",
+      "abstract": "The development of efficient and cost‐effective electrocatalysts for the oxygen evolution reaction (OER) is essential for sustainable energy conversion technologies. In this study, we report the synthesis of two earth abundant metals‐based binuclear coordination compounds, [Ni 2 (TPXN)(PDC) 2]·solvent (solvent = 10H 2 O (1) and solvent = 2H 2 O (1a)) and [Co 2 (TPXN)(PDC) 2]·solvent (solvent = 8H 2 O (2) and solvent = 2H 2 O (2a)), via a facile one‐pot self‐assembly approach under ambient conditions (where TPXN = N, N ′, N ″, N ‴‐tetrakis‐(4‐pyridylmethyl)‐1,4‐xylenediamine), PDC = pyridine‐2,6‐dicarboxylate). Both materials were systematically characterized using CHNS, ATR, TGA, PXRD, and SCXRD analyses, confirming their structural integrity. Electrochemical studies revealed that 2 exhibit superior OER performance compared to 1 and bare nickel foam (NF), delivering a low overpotential of 473 mV and a Tafel slope of 205.3 mV dec −1 at a current density of 50 mA cm −2 in alkaline medium, along with good stability. The enhanced catalytic activity of 2 is attributed to efficient electron transfer through the π–π conjugated framework and in situ formation of highly active CoOOH species under alkaline conditions. These findings demonstrate that these coordination compounds are promising, low‐cost alternatives for efficient water‐splitting and sustainable energy applications.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/cctc.71202",
+      "openalex_id": "https://openalex.org/W7242482095",
+      "primary_topic": {
+        "id": "https://openalex.org/T10030",
+        "display_name": "Electrocatalysts for Energy Conversion",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Phosphide‐Engineered NiMo Catalysts for High‐Performance Hydrogen Evolution in Bicarbonate Electrolytes Toward Zn–CO 2 Systems",
+      "authors": [
+        "Sixuan Hu",
+        "Xiaolu Xiong",
+        "Stefano Mazzoni",
+        "Benedetto Nastasi",
+        "Linjuan Zhang",
+        "Jian‐Qiang Wang",
+        "Guntae Kim"
+      ],
+      "journal": "ChemCatChem",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/cctc.71203",
+      "abstract": "The aqueous system of Zn–CO 2 allows for CO 2 conversion along with the production of H 2 in a neutral medium. However, the slow hydrogen evolution reaction (HER) in bicarbonate solutions is one of the key problems. To overcome this issue, an earth‐abundant, amorphous NiMoP 2 electrocatalyst anchored on copper foam nanosheets (NiMoP 2 /CF‐NS) was successfully fabricated through a facile one‐step electrochemical deposition process. It demonstrates exceptionally low overpotentials (58 and 156 mV for currents of 10 and 100 mA cm −2, respectively), which surpass the standard Pt/C electrode. Furthermore, the DFT results show that the phosphorus doping shifts the d‐band center of the Ni sites toward the Fermi level, making the hydrogen adsorption free energy (Δ G H*) closer to thermoneutrality. Moreover, the NiMoP 2 /CF‐NS electrode possesses remarkable stability since it is possible to conduct electrolysis continuously at a current density of 100 mA cm −2 for 100 h without the onset of degradation. Once included in the complete Zn–CO 2 cell, the cell gives rise to maximum power density of 77.3 mW cm −2, which is much higher than that of the Pt/C cell. All these findings provide a good reason to choose NiMo phosphides for hydrogen generation together with CO 2 utilization.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/cctc.71203",
+      "openalex_id": "https://openalex.org/W7242511791",
+      "primary_topic": {
+        "id": "https://openalex.org/T10030",
+        "display_name": "Electrocatalysts for Energy Conversion",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -2526,6 +3894,154 @@
         "domain": {
           "id": "https://openalex.org/domains/2",
           "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "Fungal mycelium-derived functional materials: Programmable biofabrication, hierarchical structure engineering, and sustainable applications",
+      "authors": [
+        "Zhiheng Qiu",
+        "Xiaoyan Zhang",
+        "Jiazhi Zhao",
+        "Jingyi Wang",
+        "Mengling Zhi",
+        "Xiaoying Shen",
+        "Meijuan Zhu",
+        "Bei Jiang",
+        "Kejia Dong",
+        "Bo Bao",
+        "Yongshun An",
+        "Jiayang Hou",
+        "Tianlai Li",
+        "Yu Li",
+        "Lili Shu"
+      ],
+      "journal": "Biotechnology Advances",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.biotechadv.2026.109125",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biotechadv.2026.109125",
+      "openalex_id": "https://openalex.org/W7242389726",
+      "primary_topic": {
+        "id": "https://openalex.org/T11085",
+        "display_name": "Fungal Biology and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2736",
+          "display_name": "Pharmacology (medical)"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Development of Bacillus subtilis chassis strains: addressing challenges and future perspectives",
+      "authors": [
+        "Qi Chen",
+        "Xiaomei Ji",
+        "Guocheng Du",
+        "Jian Chen",
+        "Juan Zhang",
+        "Zheng Peng"
+      ],
+      "journal": "Biotechnology Advances",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.biotechadv.2026.109126",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biotechadv.2026.109126",
+      "openalex_id": "https://openalex.org/W7242408151",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Yeast mitochondrial engineering for biomanufacturing: Pathway compatibility, physiological constraints, and design principles",
+      "authors": [
+        "Cheng Fan",
+        "Haiquan Yang",
+        "Yuanyuan Xia",
+        "Wei Shen",
+        "Li Zhou",
+        "Xianzhong Chen"
+      ],
+      "journal": "Biotechnology Advances",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.biotechadv.2026.109124",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biotechadv.2026.109124",
+      "openalex_id": "https://openalex.org/W7242475661",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Acyl-ACP desaturases: Biological roles, catalysis, and protein engineering",
+      "authors": [
+        "Lucas P. Grobon",
+        "Amanda Sörensen Ristinmaa",
+        "Anne S. Meyer",
+        "Andreas Schirmer",
+        "Birgitte Zeuner"
+      ],
+      "journal": "Biotechnology Advances",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.biotechadv.2026.109122",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biotechadv.2026.109122",
+      "openalex_id": "https://openalex.org/W7242525985",
+      "primary_topic": {
+        "id": "https://openalex.org/T11844",
+        "display_name": "Lipid metabolism and biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1303",
+          "display_name": "Biochemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -5282,182 +6798,6 @@
       }
     },
     {
-      "title": "Unraveling the Location-Dependent Roles of C60 on Cu/SiO2 for Low-Pressure Hydrogenation of CO2-Derived Ethylene Carbonate to Methanol and Ethylene Glycol",
-      "authors": [
-        "Xu‐Feng Liu",
-        "Yawen Mu",
-        "Huimin Wang",
-        "Peng Du",
-        "Qiongyao Chen",
-        "Xuelian Liang",
-        "Su‐Yuan Xie",
-        "Youzhu Yuan",
-        "Jianwei Zheng"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acscatal.6c07154",
-      "abstract": "The indirect conversion of CO2 into methanol via renewable CO2-derived cyclic carbonate hydrogenation offers an attractive alternative to direct CO2 hydrogenation by circumventing thermodynamic limitations. However, the requirement for elevated H2 pressures has hindered practical implementation. Herein, we report a Cu/SiO2 catalyst promoted with multilayer [C60] fullerenes that efficiently hydrogenates CO2-derived ethylene carbonate to methanol and ethylene glycol at merely 0.5 MPa H2 and 180 °C. The optimized 15C60-Cu/SiO2 catalyst delivers near-complete conversion with high methanol productivity and stable operation for over 400 h. Mechanistic investigations reveal three spatially distinct C60 configurations with synergistic yet differentiated roles. Interfacial C60 serves as an electron buffer that stabilizes Cu+ via reversible electron transfer, suppresses Cu sintering, and thereby enhances substrate activation and reaction kinetics. Both interfacial and noninterfacial C60 facilitate methanol desorption and reduce its deep decomposition into CO and CO2, improving methanol selectivity. Free C60, physically separated from Cu, may serve as an auxiliary hydrogen reservoir that improves H2 utilization under low-pressure conditions. The cooperative interplay among these three configurations enables efficient cyclic carbonate hydrogenation under mild conditions and extends to a range of CO2-derived cyclic carbonates. This work establishes multilayer fullerene promotion as a viable strategy for simultaneously tuning metal electronic structure and product diffusion in heterogeneous catalysis.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c07154",
-      "openalex_id": "https://openalex.org/W7240073977",
-      "primary_topic": {
-        "id": "https://openalex.org/T11593",
-        "display_name": "Carbon dioxide utilization in catalysis",
-        "field": {
-          "id": "https://openalex.org/fields/15",
-          "display_name": "Chemical Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1508",
-          "display_name": "Process Chemistry and Technology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mechanistic Explanation of Triplet Energy Transfer Reactions Mediated by Transition-Metal-Based Photosensitizers",
-      "authors": [
-        "Saptarshi Saha",
-        "Matheus M. F. de Moraes",
-        "Lee M. Thompson",
-        "Pawel Michal Kozlowski"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acscatal.6c06175",
-      "abstract": "This study provides a mechanistic explanation of triplet energy transfer processes mediated by transition-metal-based photosensitizers. Transition-metal-based photosensitizers have recently come to prominence for their ability to generate catalytic systems that display an improved array of reactions. However, there remains little understanding of the exact mechanism by which these photosensitizers activate the catalytic center. The mechanistic aspects of E → Z photocatalyzed isomerization of alkenes in the presence of organic photosensitizers were examined in a previous work using kinetic arguments based on a four-state model. In this work, we show that the four-state model is not suitable for transition-metal-based photosensitizers and, instead, two additional states are required, resulting in a six-state model. In addition, we are able to show how the kinetic properties can be modified to control the rates of excited-state single electron transfer and triplet energy transfer pathways. The developed six-state model thus provides design parameters for developing catalysts that are activated selectively by either triplet energy transfer or single electron transfer.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c06175",
-      "openalex_id": "https://openalex.org/W7240076048",
-      "primary_topic": {
-        "id": "https://openalex.org/T11129",
-        "display_name": "Photochemistry and Electron Transfer Studies",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1606",
-          "display_name": "Physical and Theoretical Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Balanced Hydroxyl Binding Enables Productive Oxygen Transfer in Photocatalytic Benzene Hydroxylation",
-      "authors": [
-        "Wang Ziru",
-        "Kai Zheng",
-        "Wenxin Yang",
-        "Hao Xu",
-        "Chao Shen"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acscatal.6c07486",
-      "abstract": "Photocatalytic aerobic hydroxylation of benzene provides an alternative to the cumene process, yet its phenol yield remains limited. Previous efforts have largely focused on hydroxyl radical generation, while interfacial binding and utilization of hydroxyl species have received less attention. Here, we regulate the interfacial binding and turnover of hydroxyl species by constructing distinct Pd site configurations on WO3. Under 420 nm irradiation in water and static air, PdOx clusters (PdOx/WO3) achieve 72.3% benzene conversion, 60.1% phenol yield, and 83.1% selectivity, with a phenol formation rate of 525.9 μmol g–1 h–1, 1.76 times that of isolated atoms (Pd1/WO3). Notably, Pd1/WO3 exhibits substantially stronger spin-trap-accessible ·OH signals, demonstrating that measurable radical abundance does not predict productive oxygen transfer. Mechanistic experiments indicate a greater contribution from water-associated, hole-driven hydroxyl generation over Pd1/WO3, whereas PdOx/WO3 more effectively couples photogenerated electrons to O2 reduction and peroxide utilization. Spectroscopy and density functional theory reveal asymmetric weak Pd–OH and strong W–OH interactions at Pd1–O–W sites, but intermediate and comparable Pd–OH interactions at neighboring Pd sites. Balanced hydroxyl binding therefore promotes peroxide activation, C–O bond formation, phenol release, and active-site regeneration across the complete catalytic reaction sequence.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c07486",
-      "openalex_id": "https://openalex.org/W7240088385",
-      "primary_topic": {
-        "id": "https://openalex.org/T10078",
-        "display_name": "Advanced Photocatalysis Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Merging Pt-Doped TiO2 Photocatalysis with Nickel Catalysis Enables Redox-Reagent-Free Decarboxylative C(sp3)–C(sp2) Cross-Coupling",
-      "authors": [
-        "Aimi Akashi",
-        "Tomoki Kanda",
-        "Tsukasa Shimakawa",
-        "Masanori Nagatomo"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acscatal.6c08150",
-      "abstract": "Merging heterogeneous Pt-doped TiO2 photocatalysis with homogeneous nickel catalysis enables redox-reagent-free decarboxylative C(sp3)–C(sp2) cross-coupling of carboxylic acids with (hetero)aryl halides. The dual catalytic system uses the air-stable Ni(0) precatalyst Ni(COD)(DQ) and 2,6-lutidine without an external reductant or oxidant, enabling nickel turnover despite the mismatch in redox potentials between the Pt-doped TiO2 conduction band and the relevant nickel couples. The system accommodates a range of (hetero)aryl halides, and the photocatalyst retains activity across three consecutive runs, including two reuse cycles.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c08150",
-      "openalex_id": "https://openalex.org/W7240100287",
-      "primary_topic": {
-        "id": "https://openalex.org/T10548",
-        "display_name": "Catalytic Cross-Coupling Reactions",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Lewis Acid-Directed Oxygen-Down Interfacial Water Regulation Stabilizes Local pH for Robust High-Current-Density Propylene Epoxidation",
-      "authors": [
-        "Shaojian Jiang",
-        "Jiabing Geng",
-        "Lan Yao",
-        "Ningxin Xiao",
-        "Zhijia Wang",
-        "Liang Wang",
-        "Jong‐Min Lee",
-        "Hongjie Yu",
-        "Hongjing Wang"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acscatal.6c07626",
-      "abstract": "Propylene oxide (PO) is an important C3 platform chemical, but its industrial production still relies on energy-intensive and environmentally burdensome routes. Electrocatalytic bromine radical-mediated propylene epoxidation provides a promising alternative by coupling renewable electricity with mild reaction conditions; however, its practical implementation is severely limited by the acidification of the anodic microenvironment at industrially relevant current densities. Herein, we report a Cr-doped spinel cobalt oxide catalyst grown on carbon paper (Cr0.5Co2.5O4/CP) for robust bromine radical-mediated PO electrosynthesis. The Lewis acidic Cr sites not only enrich surface hydroxyl species but also induce a highly ordered “O-down” configuration of interfacial water molecules. This specific orientation knits a robust hydrogen-bonded network, which rapidly transfers anodically generated protons via the Grotthuss mechanism, thereby effectively circumventing localized acidification. Benefiting from the stable, locally alkaline microenvironment, the Cr0.5Co2.5O4/CP catalyst achieves an outstanding PO Faradaic efficiency of 83.9% and a production rate of 2.35 mmol h–1 at a high current density of 150 mA cm–2, maintaining exceptional stability over 60 h of cumulative operation in 1 h runs with electrolyte renewal. This work highlights the decisive role of steering interfacial water structures, offering a generalizable framework for high-current anodic organic electrosynthesis.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c07626",
-      "openalex_id": "https://openalex.org/W7240105848",
-      "primary_topic": {
-        "id": "https://openalex.org/T10030",
-        "display_name": "Electrocatalysts for Energy Conversion",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Activity and stability of a mixed preparation of recombinant dextransucrase and dextranase recovered after contact with amino-functionalized carbon nanotubes",
       "authors": [
         "Derya Ömerosmanoğlu",
@@ -5484,6 +6824,44 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Identification and characterization of a polyG-preferring alginate lyase with a stable low-degree product profile",
+      "authors": [
+        "YuChen Li",
+        "Ruiting Chen",
+        "Chengjuan Zou",
+        "Chunli Wang",
+        "Junyan Liu",
+        "Thanapop Soteyome",
+        "Lili Li",
+        "Zhenbo Xu",
+        "Yanrui Ye"
+      ],
+      "journal": "Enzyme and Microbial Technology",
+      "date": "2026-11-26",
+      "doi": "https://doi.org/10.1016/j.enzmictec.2026.111017",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.enzmictec.2026.111017",
+      "openalex_id": "https://openalex.org/W7240049848",
+      "primary_topic": {
+        "id": "https://openalex.org/T11617",
+        "display_name": "Enzyme Production and Characterization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1305",
+          "display_name": "Biotechnology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -6179,84 +7557,6 @@
       }
     },
     {
-      "title": "Moderate Pressures of H2 Enhance the Tandem Upcycling of Polyethylene to Alkylbenzenes",
-      "authors": [
-        "Jiakai Sun",
-        "Jiankai Ge",
-        "Danielle J. Burns",
-        "Olajide H. Bamidele",
-        "Yu-Hsuan Lee",
-        "Mahdi M. Abu‐Omar",
-        "Andreas Heyden",
-        "Baron Peters",
-        "Susannah L. Scott"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1021/acscatal.6c07240",
-      "abstract": "Catalytic conversion of waste polyethylene (PE) to value-added alkylbenzenes has the potential to replace anionic surfactants made from petrochemicals with ones made from recycled carbon. PE depolymerization to surfactant-range alkylaromatics and jet fuel-range alkanes proceeds in the presence of a Pt/SiO2–Al2O3 catalyst at ca. 280 °C. Although the reaction does not require added H2, the rate is enhanced significantly when the reaction is conducted under moderate H2 pressure (1–8 bar). The maximum alkylbenzene yield occurs at ca. 4 bar H2, in agreement with thermodynamic predictions. As P(H2) increases, the rate of C–C bond scission increases initially, then decreases at even higher pressures (>7 bar). While alkane hydrocracking by a bifunctional (metal/acid) catalyst is inhibited by H2 due to reduced olefin formation, aromatics outcompete alkanes and olefins for adsorption onto the active sites. A simple microkinetic model reproduces the observed nonmonotonic kinetic behavior. Thus, moderate H2 pressures enhance both rate and selectivity in PE conversion to surfactant-range alkylaromatics. This strategy expands the potential of polymer upcycling, contributing to a more circular use of carbon.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c07240",
-      "openalex_id": "https://openalex.org/W7239763485",
-      "primary_topic": {
-        "id": "https://openalex.org/T10353",
-        "display_name": "Zeolite Catalysis and Synthesis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1604",
-          "display_name": "Inorganic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Allosteric Remodeling of Conformational Dynamics Enables Engineering of Dual-Mode LanPM1 Proteases",
-      "authors": [
-        "Ying Wang",
-        "Jianping Ying",
-        "Chang Zhao",
-        "Haichuan Ma",
-        "Yinzheng Xia",
-        "Ninglin Zhao",
-        "Lan Wang",
-        "Boning Wang",
-        "Shanqing Huang",
-        "Rui Bao",
-        "Huan Wang"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1021/acscatal.6c06839",
-      "abstract": "LanPM1 zinc metallopeptidases are important RiPP maturation proteases that remove leader peptides through sequential endoproteolytic cleavage and aminopeptidase trimming. Inefficient leader-peptide removal can limit the maturation and engineering of RiPP natural products, yet rational strategies for improving both processing modes remain poorly developed. Here, we identify a conserved loop_II/IV-domain IV interaction network that distinguishes LanPM1 proteases from representative canonical M1 aminopeptidases. Using EryP, a model LanPM1 protease from erythreapeptin biosynthesis, we show that broad disruption of this interface compromises catalysis, whereas selective perturbation of specific interface contacts suppresses aminopeptidase activity while accelerating endoproteolytic processing and altering cleavage-site preference. Structural and molecular dynamics analyses further reveal that these mutations remodel the conformational ensemble of EryP toward open-like states that expose an extended peptide-accommodation groove while preserving local amino-terminal peptide recognition at the catalytic center. Guided by this model, we combined mutations from two interdomain regulatory regions to generate EryP variants with enhanced dual-mode processing and improved tolerance toward motif-disrupted and non-cognate leader substrates. These findings establish a strategy for engineering dual-mode LanPM1 proteases through tunable interdomain dynamics.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c06839",
-      "openalex_id": "https://openalex.org/W7239764086",
-      "primary_topic": {
-        "id": "https://openalex.org/T10252",
-        "display_name": "Microbial Natural Products and Biosynthesis",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Editorial Board",
       "authors": [],
       "journal": "Enzyme and Microbial Technology",
@@ -6337,45 +7637,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "VP3.15 Ameliorates Tramadol Withdrawal-Associated Neurobehavioral and Neurochemical Alterations: Potential Involvement of CREB-Mediated Signaling",
-      "authors": [
-        "Deepak Chaturvedi",
-        "Palak Kalra",
-        "Amarjot Kaur Grewal",
-        "Amit Kumar",
-        "Onkar Bedi",
-        "Varinder Singh",
-        "Thakur Gurjeet Singh",
-        "Tanveer Singh",
-        "Sheikh F Ahmad",
-        "Gamaleldin I. Harisa"
-      ],
-      "journal": "Applied Biochemistry and Biotechnology",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1007/s12010-026-05984-4",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1007/s12010-026-05984-4",
-      "openalex_id": "https://openalex.org/W7239899116",
-      "primary_topic": {
-        "id": "https://openalex.org/T10196",
-        "display_name": "Pain Mechanisms and Treatments",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2737",
-          "display_name": "Physiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     },
@@ -6809,6 +8070,41 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Tailoring melatonin and calcium oxide nanoparticle dosages to enhance salinity stress tolerance in alfalfa",
+      "authors": [
+        "Muhammad Daud",
+        "Zhihui Jia",
+        "Muhammad Adil",
+        "Shouming Xu",
+        "Yan Lu",
+        "Wenrao Li"
+      ],
+      "journal": "Biocatalysis and Agricultural Biotechnology",
+      "date": "2026-11-24",
+      "doi": "https://doi.org/10.1016/j.bcab.2026.104338",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104338",
+      "openalex_id": "https://openalex.org/W7238742935",
+      "primary_topic": {
+        "id": "https://openalex.org/T10014",
+        "display_name": "Plant Stress Responses and Tolerance",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -10596,78 +11892,6 @@
       }
     },
     {
-      "title": "Catalytic hydrogen production from formic acid over Pd–Ag supported on pillared clays",
-      "authors": [
-        "Lorena Gudiño",
-        "Ali Boukhemkhem",
-        "Mohammed Hachemaoui",
-        "Jorge Bedia",
-        "Carolina Belver",
-        "Carmen B. Molina"
-      ],
-      "journal": "Molecular Catalysis",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1016/j.mcat.2026.116487",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.mcat.2026.116487",
-      "openalex_id": "https://openalex.org/W7235011591",
-      "primary_topic": {
-        "id": "https://openalex.org/T10811",
-        "display_name": "Hydrogen Storage and Materials",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2505",
-          "display_name": "Materials Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "0D/2D S-scheme Zn0.5Cd0.5S/Bi12O17Cl2 heterostructures: interfacial charge transfer for photocatalytic hydrogen evolution",
-      "authors": [
-        "Jia Jia",
-        "Lanru Ma",
-        "Liang Dai",
-        "Jie Wang",
-        "Shenglin Wu",
-        "Keke Li",
-        "Meng Chen",
-        "Yating Zhang"
-      ],
-      "journal": "Molecular Catalysis",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1016/j.mcat.2026.116486",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.mcat.2026.116486",
-      "openalex_id": "https://openalex.org/W7235184965",
-      "primary_topic": {
-        "id": "https://openalex.org/T10078",
-        "display_name": "Advanced Photocatalysis Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "A Solvent‐Controlled Chemodivergent Cycloaddition of Quinone Esters With Enaminones",
       "authors": [
         "Shuo Gao",
@@ -11093,41 +12317,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Selective CO2 to CH4 photoreduction by stabilizing the *CHO with CuPt alloy nanoclusters",
-      "authors": [
-        "Fengyu Tian",
-        "Yifan Wang",
-        "Yaohao Li",
-        "Xuemin Yan",
-        "Jiali Wu",
-        "Honglei Zhang"
-      ],
-      "journal": "Molecular Catalysis",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1016/j.mcat.2026.116476",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.mcat.2026.116476",
-      "openalex_id": "https://openalex.org/W7234257774",
-      "primary_topic": {
-        "id": "https://openalex.org/T10078",
-        "display_name": "Advanced Photocatalysis Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     },
@@ -11920,74 +13109,6 @@
       }
     },
     {
-      "title": "Axially Chiral Sulfonic Acids for Atroposelective Synthesis of C–N Axially Chiral 1,2‐Diarylbenzimidazoles",
-      "authors": [
-        "J Pospísilová",
-        "Adam Přibylka",
-        "Monika Tomanová",
-        "Adéla Srovnalová",
-        "Eva Matelová",
-        "Ivan Němec",
-        "Petr Cankař"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-12",
-      "doi": "https://doi.org/10.1002/adsc.70870",
-      "abstract": "Axially chiral sulfonic acids are introduced as a new class of organocatalysts for atroposelective synthesis. Cyclization of structurally diverse o ‐phenylenediamines with aromatic and heteroaromatic aldehydes efficiently afforded 29 C–N axially chiral 1,2‐diarylbenzimidazoles in enantiomeric ratios of up to 16:84 using only 2.5 mol % catalyst. Investigation of substrate effects revealed that substituents located in the immediate vicinity of the developing C–N chiral axis play a key role in stereocontrol. The enantiomeric ratios were readily enhanced by simple recrystallization, exceeding 99:1 in several cases.",
-      "oa_url": "https://doi.org/10.1002/adsc.70870",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/adsc.70870",
-      "openalex_id": "https://openalex.org/W7226030985",
-      "primary_topic": {
-        "id": "https://openalex.org/T13115",
-        "display_name": "Axial and Atropisomeric Chirality Synthesis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Interfacial Engineering of Advanced Electrocatalysts for Efficient Hydrogen Production via Hydrazine‐Assisted Water Electrolysis",
-      "authors": [
-        "Jiamin Ma",
-        "Xinxing Zhang",
-        "Yun Tong"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-12",
-      "doi": "https://doi.org/10.1002/adsc.70872",
-      "abstract": "Electrochemical water splitting for hydrogen production is limited by the slow kinetics and high energy demand of the oxygen evolution reaction (OER). Replacing OER with the hydrazine oxidation reaction (HzOR) significantly reduces the operating voltage and energy consumption. In recent years, interface engineering of electrocatalysts helps optimize electronic structures and reaction kinetics, enhancing bifunctional performance in HzOR‐assisted systems. Nevertheless, the understanding of interfacial structure–activity relationships remains insufficient. In this review, we provide an in‐depth overview of HzOR‐assisted water electrolysis, with a particular emphasis on interface engineering‐regulated electrocatalysts. The fundamental reaction mechanisms and key kinetic features of HER and HzOR are first discussed, followed by a detailed summary of catalyst design strategies. Furthermore, the practical potential of HzOR‐assisted hydrogen production is highlighted from multiple perspectives, including self‐powered hydrogen generation systems and seawater electrolysis. Finally, the remaining challenges are critically analyzed, and future research directions are proposed for sustainable hydrogen production technologies.",
-      "oa_url": "https://doi.org/10.1002/adsc.70872",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70872",
-      "openalex_id": "https://openalex.org/W7226034177",
-      "primary_topic": {
-        "id": "https://openalex.org/T10030",
-        "display_name": "Electrocatalysts for Energy Conversion",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "From diatom lipid accumulation to human signaling: Docking-based insights into PPARα–fatty acid interaction",
       "authors": [
         "Fatma Elleuch",
@@ -12014,112 +13135,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Cyclization Cascade Reaction of Aldehydes and Acyl‐Stabilized Sulfur Ylides for the Access to Multisubstituted 2 H ‐Pyrans",
-      "authors": [
-        "Ying Xu",
-        "Simin Bi",
-        "Ziyi Sun",
-        "Quansheng Zhao",
-        "Hui Wang",
-        "Liang Fu"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1002/adsc.70878",
-      "abstract": "Herein, we report a novel cyclization reaction of aldehydes and acyl‐stabilized sulfur ylides for access to multisubstituted 2 H ‐pyrans rather than the classic epoxide products, in which a key 1‐oxatriene intermediate leading to 2 H ‐pyrans via oxa‐6π‐electrocyclization was generated in situ from one molecular aldehyde and three molecular acyl‐stabilized sulfur ylides through an acid‐ and base‐mediated cascade process. The reaction displays broad substrate scope, good functional group tolerance, and mild reaction conditions. Additionally, the condensation reaction of the multisubstituted 2 H ‐pyran products with hydrazine hydrate led to the easy formation of a wide array of 5 H ‐pyrano[3,4‐ d]pyridazines.",
-      "oa_url": "https://doi.org/10.1002/adsc.70878",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70878",
-      "openalex_id": "https://openalex.org/W7225854070",
-      "primary_topic": {
-        "id": "https://openalex.org/T13859",
-        "display_name": "Organic Chemistry Synthesis Methods",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Photoredox‐Catalyzed Decarboxylation/Transamidation Cascade Toward γ‐Lactams From α,β‐Unsaturated N ‐Acylindoles and α‐Amino Acids",
-      "authors": [
-        "Qin Zhang",
-        "Hong‐Yin Cheng",
-        "Zhu‐Ming Qian",
-        "Zhi Guan",
-        "Yan‐Hong He"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1002/adsc.70879",
-      "abstract": "A visible‐light‐induced redox‐neutral protocol is developed for the synthesis of diverse N ‐aryl γ‐lactams via a decarboxylative radical addition/intramolecular transamidation cascade from α,β‐unsaturated N ‐acylindoles and α‐amino acids. The N ‐acylindole motif serves dual roles as an activated acyl donor and a traceless indole leaving group, driving the key transamidation step thermodynamically. Notably, the released indole can be recovered and reused for substrate synthesis, thus improving the atom economy of the process. The reaction features broad substrate scope and mild conditions. This method provides a practical and green complement to conventional γ‐lactam synthesis.",
-      "oa_url": "https://doi.org/10.1002/adsc.70879",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70879",
-      "openalex_id": "https://openalex.org/W7225897755",
-      "primary_topic": {
-        "id": "https://openalex.org/T10701",
-        "display_name": "Radical Photochemical Reactions",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Access to 3,3‐Difluoroazetidines via Domino Amination of γ,γ‐Difluoro‐δ‐Iodo‐α,β‐Unsaturated Esters",
-      "authors": [
-        "Risa Masuda",
-        "Toshihito Goto",
-        "Masahiro Anada",
-        "Shunsuke Sueki",
-        "Kosho Makino",
-        "Tomoko Kawasaki‐Takasuka",
-        "Takashi Yamazaki",
-        "Keiji Mori"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1002/adsc.70862",
-      "abstract": "Herein, we report the domino amination of γ,γ‐difluoro‐δ‐iodo‐α,β‐unsaturated esters with primary amines, providing synthetically and biologically important 2‐substituted‐3,3‐difluoroazetidines in good to excellent yields. Although there are two possibilities, like an aza ‐Michael reaction or an S N 2 reaction for the first amination reaction, aza ‐Michael reaction proceeds exclusively due to the low S N 2 reactivity of the C─I bond adjacent to the gem ‐difluoromethylene unit. The subsequent S N 2‐type amination by the already incorporated amine proceeds without difficulty because of its intramolecular nature, enabling cyclization under mild conditions at 30 °C.",
-      "oa_url": "https://doi.org/10.1002/adsc.70862",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70862",
-      "openalex_id": "https://openalex.org/W7225905671",
-      "primary_topic": {
-        "id": "https://openalex.org/T10947",
-        "display_name": "Fluorine in Organic Chemistry",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -12368,70 +13383,6 @@
       }
     },
     {
-      "title": "Engineering a C─N Lyase for Enantioselective Hydroaminations With Secondary Amines",
-      "authors": [
-        "Xiaofang Gong",
-        "Mohammad Faizan Bhat",
-        "Gerrit J. Poelarends"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-10",
-      "doi": "https://doi.org/10.1002/adsc.70867",
-      "abstract": "C─N lyases from the aspartase/fumarase superfamily are attractive biocatalysts for the production of noncanonical amino acids via selective hydroamination of α, β ‐unsaturated carboxylic acids. However, the substrate scope of these enzymes remains largely restricted to primary amines, as secondary amines are usually poorly accepted. Here, we report the engineering of ethylenediamine‐ N, N’ ‐disuccinic acid (EDDS) lyase for enantioselective hydroaminations with secondary amines as non‐native substrates. This engineered C─N lyase variant (Y26A/Q159V/R294E) not only displays a 20‐fold increase in activity for dimethylamine addition to fumarate, but also processes secondary amines that show no reactivity with the wild‐type enzyme. Expanding the substrate scope of this C─N lyase to include secondary amines establishes a viable enzymatic platform for the enantioselective synthesis of structurally diverse tertiary amines.",
-      "oa_url": "https://doi.org/10.1002/adsc.70867",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/adsc.70867",
-      "openalex_id": "https://openalex.org/W7225780557",
-      "primary_topic": {
-        "id": "https://openalex.org/T10404",
-        "display_name": "Enzyme Catalysis and Immobilization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Electro‐Biocatalytic Dearomative Oxidation–Asymmetric Aldol Cascade Enables Direct Synthesis of Chiral 3‐Hydroxyindolin‐2‐Ones From Indoles",
-      "authors": [
-        "Kirti Singh",
-        "Abinash Mohapatra",
-        "Vikas Tyagi"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-10",
-      "doi": "https://doi.org/10.1002/adsc.70868",
-      "abstract": "We present a sustainable electro‐biocatalytic cascade for the highly diastereo‐ and enantioselective synthesis of pharmaceutically relevant 3‐hydroxyindolin‐2‐ones by combining electrochemical dearomative oxidation of indole followed by an abiotic CALB‐catalyzed asymmetric aldol reaction in the same reaction vessel. The versatility of the electro‐biocatalytic cascade was well explored with a wide range of substrates, including indole‐bearing electron‐donating, ‐withdrawing, and halide substituents, along with two representative cyclic ketones, which were successfully transformed into the desired products in moderate to excellent yields (up to 91%) with outstanding stereocontrol, providing up to 99% ee and 99% de. Furthermore, mechanistic investigations, including control experiments and cyclic voltammetry studies, revealed distinct roles for electricity and enzyme catalysis and provided evidence for the involvement of iodinated intermediates in dearomative electrochemical oxidation of indole. The synthetic utility of the cascade protocol was further demonstrated through gram‐scale synthesis. This work establishes a versatile electro‐biocatalytic cascade platform that integrates the sustainability of electrosynthesis with the exceptional selectivity of enzyme catalysis, providing a sustainable and efficient process for the stereoselective synthesis of chiral 3‐hydroxyindoline‐2‐ones.",
-      "oa_url": "https://doi.org/10.1002/adsc.70868",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70868",
-      "openalex_id": "https://openalex.org/W7225809252",
-      "primary_topic": {
-        "id": "https://openalex.org/T10404",
-        "display_name": "Enzyme Catalysis and Immobilization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Engineered CRISPR for nucleic acid imaging at the single-molecule level",
       "authors": [
         "Jiaying Xu",
@@ -12640,145 +13591,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "N‐Heterocyclic Carbene‐Catalyzed Atroposelective Monoacylation of Prochiral Diols to Access Axially Chiral Tetraarylethenes",
-      "authors": [
-        "Hui Zhu",
-        "Yuanlin Sun",
-        "Yao‐Yao Shu",
-        "Tao‐Yan Lin"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-09",
-      "doi": "https://doi.org/10.1002/adsc.70866",
-      "abstract": "Tetraarylethene is a valuable structural motif, which is widely used in biological probes and imaging, advanced bio‐ and chemosensing platforms, and multifunctional theranostic agents. Therefore, the development of straightforward and efficient methods for the synthesis of axially chiral tetraarylethenes is of great significance. Herein, we report an NHC‐catalyzed atroposelective desymmetrization strategy that enables efficient access to axially chiral tetraarylethenes. The methodology is distinguished by its reliance on readily available starting materials, mild reaction conditions, high functional‐group tolerance, and excellent stereoselectivity. Furthermore, the approach facilitates late‐stage modification of complex natural products, highlighting its utility for synthetic innovation and drug discovery.",
-      "oa_url": "https://doi.org/10.1002/adsc.70866",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70866",
-      "openalex_id": "https://openalex.org/W7225628310",
-      "primary_topic": {
-        "id": "https://openalex.org/T13115",
-        "display_name": "Axial and Atropisomeric Chirality Synthesis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Electrochemical and Photochemical Transformations of Tertiary Formamides",
-      "authors": [
-        "Ma‐Chao Li",
-        "Yi-Li You",
-        "Lin‐Yi Chen",
-        "Jia Song",
-        "Renhao Li"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-09",
-      "doi": "https://doi.org/10.1002/adsc.70873",
-      "abstract": "Compared with primary and secondary formamides, tertiary formamides are particularly difficult to activate due to the absence of N─H protons and increased steric hindrance around the nitrogen center. Traditionally, their transformation has relied heavily on stoichiometric oxidants or strong nucleophilic/electrophilic reagents. Over the past decade, the flourishing development of electrochemistry and photochemistry has provided entirely new paradigms for tertiary formamides transformation. This review systematically summarizes recent advances in electrochemical and photochemical‐promoted transformations of tertiary formamides. Based on the types of key intermediates generated and the roles they play, we classify these reactions into six categories: formation of acyl radicals; formation of aminyl radicals; formation of N ‐alkyl carbon‐centered radicals; formation of N ‐acyliminium ions; acting as nucleophiles; and acting as electrophiles. This framework elucidates the intrinsic connections among different reaction pathways and provides a clear trajectory for understanding the activation modes of tertiary formamides under electrochemical and photochemical conditions.",
-      "oa_url": "https://doi.org/10.1002/adsc.70873",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70873",
-      "openalex_id": "https://openalex.org/W7225633514",
-      "primary_topic": {
-        "id": "https://openalex.org/T10701",
-        "display_name": "Radical Photochemical Reactions",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Recent Advances in Ni‐Catalyzed Asymmetric Dicarbofunctionalization of Alkenes",
-      "authors": [
-        "Baoxu Wang",
-        "Honglin Long",
-        "Zhaoqiang Li",
-        "Xin Ren",
-        "Haina Zhang",
-        "Mengting Sun",
-        "Rong Chi",
-        "Xinyu Xu",
-        "Dingyi Wang"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-09",
-      "doi": "https://doi.org/10.1002/adsc.70841",
-      "abstract": "The asymmetric dicarbofunctionalization of alkenes via nickel catalysis represents a robust platform for the rapid synthesis of enantioenriched compounds from inexpensive and readily obtainable precursors. This approach enables the one‐step addition of two carbon fragments to an alkene, thus providing rapid access to intricate chiral structures that would be difficult to construct using conventional multistep sequences. The unique redox flexibility of nickel, together with its ability to engage radical intermediates and suppress competitive β‐hydride elimination, has enabled diverse enantioselective transformations under reductive, photoredox, and directing‐group‐assisted manifolds. Recent advances have delivered a broad range of asymmetric carboarylation, carboalkenylation, carboacylation, carboalkylation, carbocyanation, and cyclization‐type dicarbofunctionalization reactions. These developments not only expand the synthetic utility of nickel catalysis but also provide valuable opportunities for stereocontrolled C─C bond formation. Recent progress in the nickel‐catalyzed asymmetric dicarbofunctionalization of alkenes, focusing on reaction design, substrate generality, stereochemical control, and mechanistic insights. Current challenges and future opportunities are also discussed, including broader substrate generality, greener reductive systems, electrochemical variants, and more predictive models for enantioselective nickel catalysis.",
-      "oa_url": "https://doi.org/10.1002/adsc.70841",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70841",
-      "openalex_id": "https://openalex.org/W7225647802",
-      "primary_topic": {
-        "id": "https://openalex.org/T10013",
-        "display_name": "Asymmetric Synthesis and Catalysis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Ru‐Doped ZrO 2 as Efficient Electrocatalyst for Hydrogen Evolution Reaction in Acid Electrolyte",
-      "authors": [
-        "Hang Jiang",
-        "Tianxing Wu",
-        "Xiufang Zhu",
-        "Wei Xiong",
-        "Hui Li"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-09",
-      "doi": "https://doi.org/10.1002/adsc.70876",
-      "abstract": "The development of efficient and durable electrocatalysts for the hydrogen evolution reaction (HER) in acidic media is crucial for proton exchange membrane water electrolysis (PEMWE). While zirconium oxide (ZrO 2) is chemically stable in sulfuric acid, its poor intrinsic conductivity and sluggish reaction kinetics limit its practical application. Herein, we report a series of ruthenium‐doped zirconium oxide (ZrO 2 /Ru‐x) catalysts synthesized via a facile one‐step hydrothermal method and systematically investigate the effect of ruthenium (Ru) doping content on their HER performance in 0.5 M H 2 SO 4. The characterization results confirm that Ru atoms are successfully incorporated into the ZrO 2 lattice. Electrochemical measurements reveal that the HER activity exhibits an inverted volcano‐shaped dependence on Ru doping level, while the electrochemical capacitance surface area (ECSA) values display a volcano‐shaped dependence on Ru doping level. Among the prepared catalysts, the optimal ZrO 2 /Ru‐0.75 composition demonstrates the most outstanding performance, with a low overpotential of only 302 mV to achieve 10 mA cm −2 and a small Tafel slope of 119 mV dec −1, significantly outperforming pristine ZrO 2 and other doped counterparts. This enhanced activity is attributed to the synergistic effect of optimized Ru‐O‐Zr coordination, which promotes water dissociation and facilitates favorable hydrogen adsorption/desorption energetics, as further supported by electrochemical impedance spectroscopy (EIS). Moreover, the optimized catalyst exhibits excellent long‐term stability over 24 h of continuous electrolysis, underscoring its potential as a cost‐effective alternative to noble‐metal–based HER catalysts. This work provides a comprehensive understanding of the structure‐activity relationship in Ru‐doped ZrO 2 systems and offers a viable strategy for designing high‐performance acidic HER electrocatalysts.",
-      "oa_url": "https://doi.org/10.1002/adsc.70876",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70876",
-      "openalex_id": "https://openalex.org/W7225747507",
-      "primary_topic": {
-        "id": "https://openalex.org/T10030",
-        "display_name": "Electrocatalysts for Energy Conversion",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     },
@@ -13337,111 +14149,6 @@
       }
     },
     {
-      "title": "A Rational Computational Pipeline for the Discovery of a Potent EGF-Mimetic Ligand with In vitro Enhanced Proliferative Activity in Cancer Stem Cells",
-      "authors": [
-        "Ghazaleh Ghavami",
-        "Ramin Ebrahimi Kiasari",
-        "Mohsen Mesbahi-Nowrouzi",
-        "Soroush Sardari"
-      ],
-      "journal": "Applied Biochemistry and Biotechnology",
-      "date": "2026-11-05",
-      "doi": "https://doi.org/10.1007/s12010-026-05903-7",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1007/s12010-026-05903-7",
-      "openalex_id": "https://openalex.org/W7225227670",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Electrochemical Benzylic C─F Carboxylation With CO 2",
-      "authors": [
-        "Cheng Zhong",
-        "Yiming Gao",
-        "Zhaoliang Yang",
-        "Peng Li",
-        "Yi Eve Sun",
-        "Jianguo Hu",
-        "Jianye Zhang",
-        "Aiwen Lei"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-05",
-      "doi": "https://doi.org/10.1002/adsc.70863",
-      "abstract": "Carbon dioxide represents an ideal C1 feedstock. Nevertheless, its intrinsic chemical inertness and thermodynamic stability render its efficient conversion under mild conditions a formidable challenge. Meanwhile, defluorinative carboxylation of monofluorobenzylic substrates remains an underexplored research area. To tackle these two bottlenecks, herein we report a novel electrochemically driven defluorinative carboxylation strategy. Employing CO 2 as the carboxyl source, this approach enables selective activation and cleavage of benzylic C─F bonds through electrochemical manipulation, allowing efficient access to benzyl carboxylic acid derivatives. This protocol eliminates the requirement for external redox mediators and features broad functional‐group compatibility. Moreover, a flow‐electrochemistry scale‐up experiment with a 100‐fold increase in substrate loading was carried out to demonstrate the scalability of this transformation. This work provides a promising route for the simultaneous activation and valorization of inert C─F bonds and CO 2 under mild reaction conditions.",
-      "oa_url": "https://doi.org/10.1002/adsc.70863",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70863",
-      "openalex_id": "https://openalex.org/W7225383270",
-      "primary_topic": {
-        "id": "https://openalex.org/T11593",
-        "display_name": "Carbon dioxide utilization in catalysis",
-        "field": {
-          "id": "https://openalex.org/fields/15",
-          "display_name": "Chemical Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1508",
-          "display_name": "Process Chemistry and Technology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "External Electrolyte‐Free Electrochemical Chloroalkyloxylation of 1,3‐Enynes to Access Chloroalkoxy‐Propargyl Derivatives",
-      "authors": [
-        "Yiqun Ma",
-        "Deshi Mao",
-        "Chenlei Ji",
-        "Zhenguo Guo",
-        "Longji Li",
-        "Yang’en You"
-      ],
-      "journal": "Advanced Synthesis & Catalysis",
-      "date": "2026-11-05",
-      "doi": "https://doi.org/10.1002/adsc.70860",
-      "abstract": "A highly efficient electrochemical 1‐chloro‐2‐ethoxylation of 1,3‐enynes using organic chloride salts as chloride sources has been developed under mild conditions without an additional supporting electrolyte. This protocol provides an efficient approach to a series of chloroalkoxy‐propargyl derivatives bearing various functional groups in moderate to high yields. Mechanistic studies revealed that the electro‐oxidative radical addition to the double bond is responsible for the high chemo‐ and regioselectivity observed in this transformation.",
-      "oa_url": "https://doi.org/10.1002/adsc.70860",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/adsc.70860",
-      "openalex_id": "https://openalex.org/W7225391944",
-      "primary_topic": {
-        "id": "https://openalex.org/T10701",
-        "display_name": "Radical Photochemical Reactions",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Coiled Coils as a Programmable Platform for Computational Biosensor Design",
       "authors": [
         "Paul Kluge",
@@ -13867,389 +14574,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1305",
           "display_name": "Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Optimized preparation of composite bran qu for improved re-fermentation efficiency of strong-aroma Baijiu distiller's grains",
-      "authors": [
-        "Weiran Shen",
-        "Li Li",
-        "Hongyu Liu",
-        "李志成",
-        "Fengqing Wang",
-        "Zhongxuan Li",
-        "Jun Liu",
-        "Yuan Gui",
-        "Yuting Liao"
-      ],
-      "journal": "Enzyme and Microbial Technology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.enzmictec.2026.110997",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.enzmictec.2026.110997",
-      "openalex_id": "https://openalex.org/W7225246661",
-      "primary_topic": {
-        "id": "https://openalex.org/T10750",
-        "display_name": "Fermentation and Sensory Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1106",
-          "display_name": "Food Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Paper-based colourimetric biosensor for simultaneous detection of UTI-associated nitrite and β-lactamase-mediated resistance using an iodometric method",
-      "authors": [
-        "Alia Parveen",
-        "Sant Kumar Verma"
-      ],
-      "journal": "Enzyme and Microbial Technology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.enzmictec.2026.110995",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.enzmictec.2026.110995",
-      "openalex_id": "https://openalex.org/W7225249117",
-      "primary_topic": {
-        "id": "https://openalex.org/T11393",
-        "display_name": "Biosensors and Analytical Detection",
-        "field": {
-          "id": "https://openalex.org/fields/22",
-          "display_name": "Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2204",
-          "display_name": "Biomedical Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "L-Lysine production from glucose and chitin monomers using engineered Vibrio natriegens",
-      "authors": [
-        "Elly Straube",
-        "Trần Thị Vân Anh",
-        "Anna Faber",
-        "Nadine Ihle",
-        "Rubén Crespo Blanco",
-        "Ha Thanh Le",
-        "Georg Fritz",
-        "Cláudio J. R. Frazão",
-        "Thomas Walther"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1007/s00253-026-14090-8",
-      "abstract": "Despite its industrial importance, microbial L-lysine production has largely been confined to classical producer strains, leaving the fast-growing, non-pathogenic marine bacterium V. natriegens mostly unexplored as an emerging biosynthetic platform. In this work, we established an L-lysine-overproducing V. natriegens DSM759 strain through a stepwise rational engineering strategy targeting the native biosynthetic pathway. Building on our prior systems-level analysis of the strain's genetic and regulatory architecture, we identified key metabolic bottlenecks and targeted interventions to relieve them. The central intervention was relief of feedback inhibition on the two key regulatory enzymes, aspartate kinase (AK, lysC) and dihydrodipicolinate synthase (DHDPS, dapA). Transferring feedback resistance substitutions previously characterized in E. coli to conserved positions in the V. natriegens DSM759 enzymes produced L-lysine-insensitive variants with kinetic parameters comparable to the corresponding wild-type enzymes. Among the tested configurations, the strain co-expressing Vn.lysC2 and Vn.dapA1:E84T reached the highest L-lysine titer (9.0 ± 0.6 mM) and yield (0.11 ± 0.01 molLys molGlc-1), whereas overexpression of additional L-lysine pathway genes provided no further benefit. Exploiting the host's substrate range, we further demonstrated L-lysine synthesis from the chitin-derived amino sugar N-acetylglucosamine (0.09 ± 0.00 molLys molGlcNAc-1), highlighting the potential to valorize chitin-rich waste streams from the seafood industry. This work establishes a minimal rational strategy for L-lysine biosynthesis in V. natriegens DSM759 and positions it as a candidate platform for sustainable amino acid production. KEY POINTS: • E. coli-derived rational engineering strategies were transferable to V. natriegens • Native pathway deregulation was sufficient to enable L-lysine production • Chitin-derived N-acetylglucosamine supports L-lysine synthesis.",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14090-8",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14090-8",
-      "openalex_id": "https://openalex.org/W7153860451",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Comprehensive analysis of zearalenone exposure and molecular effects in Rhodococcus pyridinivorans K404",
-      "authors": [
-        "Renáta Ábrahám",
-        "Matyas F. Cserhati",
-        "András Táncsics",
-        "Csilla Sörös",
-        "Judit Háhn",
-        "Zsolt Csenki",
-        "Cintia Bartucz",
-        "Dániel Péter",
-        "Péter Urbán",
-        "József Kun",
-        "Bence Gálik",
-        "Balázs Kriszt",
-        "Erzsébet Baka"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1007/s00253-026-14071-x",
-      "abstract": "Zearalenone (ZEA) is a Fusarium-derived mycotoxin that contaminates cereal crops and persists in soils and aquatic environments. Microbial biodegradation is increasingly proposed as a sustainable remediation strategy; however, a critical but often overlooked question is whether chemical disappearance of a toxin reflects actual detoxification. Here, we investigated the biotransformation of ZEA by Rhodococcus pyridinivorans K404 using an integrated analytical, toxicological, and molecular framework using time-resolved chemical profiling, bioluminescent yeast estrogen screening (BLYES/BLYR), zebrafish embryo toxicity assays, and transcriptome-wide RNA-sequencing. Although strain K404 reduced the ZEA concentration in the culture supernatant by up to 90.3% within 72 h, substantial amounts of ZEA and its metabolites were associated with the bacterial pellet, indicating that extracellular depletion reflected both biotransformation and redistribution into a cell-associated fraction. This decrease in supernatant ZEA concentration did not translate into a proportional decrease in biological hazard. In microinjection experiments, treated samples showed significantly higher developmental toxicity; embryo mortality peaked at 72% after 48-h treatments before falling to 53% at 120 h. This transient increase in toxicity aligned with accumulation of hydroxylated metabolites, mainly β-zearalenol and α-zearalenol, implicating biotransformation intermediates as key causes of acute toxicity. The bacterial strain showed a stress-associated transcriptional profile, dominated by genes of iron acquisition and oxidative stress defense. These results demonstrate that microbial ZEA degradation can transiently heighten toxicological risk, instead of reducing it, underscoring that microbial biocontrol strategies in agroecosystems must not rely solely on chemical depletion data but require comprehensive toxicological assessment, particularly through chronic exposure and long-term ecotoxicity studies. Key points • Rhodococcus pyridinivorans K404 efficiently removed ZEA (up to 90.3% in 72 h) • Transient toxicity increased via metabolites, while ZEA estrogenicity declined. • Transcriptomics at 48 h links peak cellular stress to metabolite driven toxicity.",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14071-x",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14071-x",
-      "openalex_id": "https://openalex.org/W7225234692",
-      "primary_topic": {
-        "id": "https://openalex.org/T10520",
-        "display_name": "Mycotoxins in Agriculture and Food",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Comparison of enzymes and amyloid hexapeptide for antibiofilm activity",
-      "authors": [
-        "Yanfeng Yan",
-        "Yutong Huang",
-        "Shihao Yang",
-        "林焕彩",
-        "Dongru Chen"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1007/s00253-026-14084-6",
-      "abstract": "This study screened and evaluated a panel of enzymes for their capacities to inhibit biofilm formation and disperse established biofilms, and compared their efficiencies with our previously developed amyloid hexapeptide GI6. Seven enzymes (mutanase, dextranase, collagenase I, dispase II, cellulase, lysozyme, and Dispersin B) and GI6 were evaluated against Streptococcus mutans (S. mutans) for anti-biofilm, bactericidal, and biofilm eradication activities. A human enamel block caries model was established, and the anti-biofilm and anti-caries effects were characterized by TEM, CLSM, SEM, and micro-CT. Among the seven enzymes under the tested conditions, only DspB (0.25 mg/mL) showed anti-biofilm activity. Immunofluorescence staining confirmed the presence of the DspB substrate poly‑N‑acetylglucosamine (PNAG) in S. mutans biofilms. Like GI6, DspB lacked bactericidal activity and could not disperse established biofilms. SEM and TEM confirmed reduced extracellular polysaccharides (EPS) and non-bactericidal effects for both. In the human enamel block caries model, both DspB and GI6 inhibited biofilm formation and reduced enamel demineralization, with GI6 showing better efficacy at a lower concentration. These findings indicate that most tested enzymes are ineffective against S. mutans biofilm under the tested conditions, and that DspB inhibits biofilm formation only at higher concentrations than GI6, suggesting that GI6 exhibits superior antibiofilm efficacy and anti-caries activity under the tested conditions. Future efforts in caries prevention may benefit from more effective biofilm-disrupting agents. KEY POINTS: • Both DspB and GI6 decrease biofilm formation, but fail to disrupt mature biofilms. • GI6 suppresses biofilm formation and enamel demineralization at lower concentrations than DspB. • Agents that more efficiently targeting EPS in mature biofilms would have caries superior prevention value.",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14084-6",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14084-6",
-      "openalex_id": "https://openalex.org/W7225244974",
-      "primary_topic": {
-        "id": "https://openalex.org/T10593",
-        "display_name": "Bacterial biofilms and quorum sensing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Pilot- to field-scale evaluation of a two-stage vertical flow constructed wetland system for piggery wastewater treatment",
-      "authors": [
-        "Karan Narasimha Murthy",
-        "Srikanth Mutnuri"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1007/s00253-026-14088-2",
-      "abstract": "Piggery wastewater is a high-strength effluent requiring efficient and sustainable treatment solutions. This study evaluates a two-stage vertical flow constructed wetland (VFCW) system through pilot- to field-scale investigation, with emphasis on hydraulic loading, passive aeration, and techno-economic feasibility. At pilot scale, the system was operated at flow rates of 4–6 L day⁻1. At 4 L day⁻1 (OLR: 653.4 ± 43 g m⁻2 day⁻1), optimal performance was achieved. The control wetland (CW) exhibited removal efficiencies of 88.95 ± 3.12% (COD), 86.32 ± 5.48% (TOC), 87.71 ± 1.12% (phosphate), 73.37 ± 4.95% (TAN), and 51.25 ± 3.46% (TN). In comparison, the passively aerated system (CW-A) showed improved performance, achieving 90.36 ± 2.98% (COD), 89.68 ± 3.87% (TOC), 90.23 ± 0.98% (phosphate), 87.23 ± 4.23% (TAN), and 67.12 ± 4.23% (TN). Passive aeration achieved using perforated pipes inserted within the VFCW, significantly enhanced nitrogen removal, particularly through improved ammonium oxidation and overall nitrogen transformation, while having only marginal effects on organic matter and phosphate removal. Based on pilot-scale results, scale-up was performed by maintaining a comparable organic loading rate, and a field-scale system treating 7200 L day⁻1 (OLR: 604.3 ± 90.6 g m⁻2 day⁻1) was implemented. The system achieved overall removals of 87.85 ± 12.47% (COD), 86.35 ± 12.08% (TOC), 91.08 ± 10.63% (phosphate), 81.02 ± 13.13% (TAN), 60.45 ± 12.74% (nitrate), and 64.86 ± 13.62% (TN). Stable performance was achieved after a 4–5 week stabilization period, with resilience to influent variability. Techno-economic analysis indicated a treatment cost of ₹45.5 ($ 0.48) m⁻3 and low energy consumption (0.16 kWh m⁻3). The results demonstrate that OLR-based scale-up enables reliable field performance, confirming VFCWs as a robust and cost-effective solution for decentralized piggery wastewater treatment. Key points • OLR-based scale-up ensured successful pilot to field translation. • Passive aeration enhanced TAN and TN removal whereas field-scale system achieved > 85% COD and TOC removal in VFCW. • Low-cost (₹45.5/m3) and energy-efficient (0.16 kWh/m3) treatment. Graphical Abstract",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14088-2",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14088-2",
-      "openalex_id": "https://openalex.org/W7225259789",
-      "primary_topic": {
-        "id": "https://openalex.org/T11624",
-        "display_name": "Constructed Wetlands for Wastewater Treatment",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2311",
-          "display_name": "Waste Management and Disposal"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Directing anaerobic co-production of acetate and lactate from chicken manure via pH regulation",
-      "authors": [
-        "Tongxin Xue",
-        "Mustafa Evren Erşahin",
-        "Wei Qiao"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104310",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104310",
-      "openalex_id": "https://openalex.org/W7225194738",
-      "primary_topic": {
-        "id": "https://openalex.org/T10284",
-        "display_name": "Anaerobic Digestion and Biogas Production",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Cost-effective industrial production and field endorsement of a Pseudomonas veronii G-16-S biofertilizer for sustainable phosphorus management in wheat",
-      "authors": [
-        "Md Dilshad Karim",
-        "Nirmal Chandra Barman",
-        "Mahir Ashef",
-        "Md.Latifir Rahman",
-        "Md.Shamim Sharker",
-        "Abdullah Al Sakib",
-        "Md Abuhena",
-        "S.M.Ashiful Islam",
-        "Jubair Al-Rashid"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104305",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104305",
-      "openalex_id": "https://openalex.org/W7225197107",
-      "primary_topic": {
-        "id": "https://openalex.org/T13246",
-        "display_name": "Agriculture, Plant Science, Crop Management",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Bioinsecticidal potential of Trichilia claussenii in the sustainable management of Spodoptera frugiperda and Euschistus heros",
-      "authors": [
-        "Lissara Polano Ody",
-        "Gustavo Andrade Ugalde",
-        "Franciéle dos Santos Soares",
-        "Jerson V.C. Guedes",
-        "Marcus V. Tres",
-        "Marcio Antonio Mazutti",
-        "Giovani L. Zabot"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104318",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104318",
-      "openalex_id": "https://openalex.org/W7225227919",
-      "primary_topic": {
-        "id": "https://openalex.org/T11065",
-        "display_name": "Insect Pest Control Strategies",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "L-methioninase activity of Streptomyces sp. JUBTK2 and its anticancer potential: comparison of monotherapy and combination therapy with tamoxifen in vitro",
-      "authors": [
-        "D. Kavya",
-        "Varalakshmi Kilingar Nadumane"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104319",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104319",
-      "openalex_id": "https://openalex.org/W7225237234",
-      "primary_topic": {
-        "id": "https://openalex.org/T12996",
-        "display_name": "Bacterial Cancer Therapy",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1305",
-          "display_name": "Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Green synthesis of pectin hydrogels using eggshell and its application in controlled fertilizer delivery",
-      "authors": [
-        "Tarun Kumar Gayen",
-        "Mohammad Amdad Ali",
-        "Sudhir Gopalrao Warkar"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-11-04",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104317",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104317",
-      "openalex_id": "https://openalex.org/W7225240924",
-      "primary_topic": {
-        "id": "https://openalex.org/T12642",
-        "display_name": "Polymer-Based Agricultural Enhancements",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1102",
-          "display_name": "Agronomy and Crop Science"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
