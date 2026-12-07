@@ -1,27 +1,27 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-06T09:53:12.207441+00:00",
+  "fetched_at": "2026-12-07T12:00:33.433082+00:00",
   "period": {
-    "from": "2026-11-06",
-    "to": "2026-12-06"
+    "from": "2026-11-07",
+    "to": "2026-12-07"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
     "Genome biology": 50,
-    "Genome Research": 14,
+    "Genome Research": 13,
     "Nucleic Acids Research": 50,
     "PLoS Computational Biology": 50,
-    "BMC Bioinformatics": 50,
-    "Molecular Systems Biology": 8,
+    "BMC Bioinformatics": 47,
+    "Molecular Systems Biology": 9,
     "Cell Systems": 2,
     "GigaScience": 5,
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 22,
     "Nature Computational Science": 11,
-    "Bioinformatics Advances": 16,
+    "Bioinformatics Advances": 15,
     "Nature Genetics": 29,
     "Nature Reviews Genetics": 2,
     "Cell Genomics": 2,
@@ -29,9 +29,79 @@
     "Genome Medicine": 18,
     "The American Journal of Human Genetics": 3,
     "Genomics Proteomics & Bioinformatics": 5,
-    "PLoS Genetics": 28
+    "PLoS Genetics": 27
   },
   "works": [
+    {
+      "title": "PeTEM: a bioinformatics pipeline for analysing associations between promoter-embedded transposable element methylation and gene expression",
+      "authors": [
+        "Yu-Chun Huang",
+        "Pei-Yu Lin",
+        "Kuan-Lin Chen",
+        "Pao‐Yang Chen"
+      ],
+      "journal": "BMC Bioinformatics",
+      "date": "2026-12-06",
+      "doi": "https://doi.org/10.1186/s12859-026-06809-1",
+      "abstract": "Background Transposable elements (TEs) are often silenced by DNA methylation to maintain genome stability. When TEs are embedded within promoter regions, their epigenetic states may be associated with the expression of neighboring genes, and such relationships have been reported in diverse organisms. However, existing bioinformatics tools do not specifically address these relationships within an integrated analytical framework, leaving their genome-wide patterns poorly characterized. This highlights the need for a systematic framework to investigate how promoter-embedded TE methylation relates to neighboring gene expression. Results We developed PeTEM (Promoter-embedded Transposable Element Methylation) Analyzer, a bioinformatics pipeline that integrates genome annotation, DNA methylation, and transcriptome data to characterize genome-wide associations between promoter-embedded TE methylation and neighboring gene expression. The workflow identifies promoter-embedded TEs, quantifies associations among TE methylation, TE expression, and gene expression, and performs cross-condition analyses to identify candidate TE-gene pairs associated with methylation variation. Application to fungal and plant datasets demonstrated that PeTEM identifies biologically meaningful TE-gene relationships, including distance-dependent, TE family-specific, and condition-related associations. PeTEM completed a typical Arabidopsis thaliana analysis in less than 8 min on a standard laptop, supporting efficient analysis of diverse eukaryotic genomes. Conclusions PeTEM provides a platform for exploring the associations between TE methylation and neighbouring gene expression. It is available on GitHub (https://github.com/PaoyangLab/PeTEM).",
+      "oa_url": "https://doi.org/10.1186/s12859-026-06809-1",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1186/s12859-026-06809-1",
+      "openalex_id": "https://openalex.org/W7247249517",
+      "primary_topic": {
+        "id": "https://openalex.org/T10434",
+        "display_name": "Chromosomal and Genetic Variations",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Anabolic limitation rearranges cell organization across structural and functional layers",
+      "authors": [
+        "Franziska Maria Mueller",
+        "Albert Leopold Müller",
+        "Wenyu Gu",
+        "Farshad Abdollah-Nia",
+        "Jiawei Sun",
+        "James R. Williamson",
+        "Kerwyn Casey Huang",
+        "Alfred Michael Spormann"
+      ],
+      "journal": "Molecular Systems Biology",
+      "date": "2026-12-05",
+      "doi": "https://doi.org/10.1038/s44320-026-00261-2",
+      "abstract": "Microbes must coordinate cellular architecture and metabolism according to fluctuating nutrient fluxes. While catabolic limitation has revealed well-defined growth strategies, anabolic constraints are less studied. We performed comprehensive systems-level analyses of the thermophilic acetogen Thermoanaerobacter kivui under phosphate limitation (growth rates µ = 0.001-0.06 h-1) using glucose-limited cells as a reference. Integrating proteome allocation, ribosome content, as well as cell geometry and composition, we uncovered coordinated reorganizations across structural, translational, and metabolic layers to adjust to lower phosphate availability: an increased abundance of a phosphate uptake system and alkaline phosphatase allows for higher phosphate-scavenging capacities. Cells remodeled geometry to longer, thinner shapes at constant volume, increasing the surface area-to-volume ratios and accommodating a larger membrane proteome, especially phosphate transporters, without altering cytoplasmic protein concentrations. Concentrations of phosphate-rich nucleic acids were reduced, and ribosome protein abundance decreased to near-stoichiometric balance with rRNA, yielding the lowest ribosome densities reported for growing cells. These results reveal multilayered physiological restructuring under anabolic limitation, distinct from classical catabolic growth laws, and demonstrate how elemental scarcity reshapes cellular organization.",
+      "oa_url": "https://doi.org/10.1038/s44320-026-00261-2",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s44320-026-00261-2",
+      "openalex_id": "https://openalex.org/W7242815442",
+      "primary_topic": {
+        "id": "https://openalex.org/T10120",
+        "display_name": "Bacterial Genetics and Biotechnology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data",
       "authors": [
@@ -361,7 +431,7 @@
       "journal": "PLoS Computational Biology",
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1371/journal.pcbi.1014992",
-      "abstract": "Influenza transmission varies across epidemic seasons, and these seasonal patterns may have been altered during and after the coronavirus disease 2019 (COVID-19) pandemic. Although absolute humidity (AH) is widely recognized as an important climatic driver of influenza transmission, climatic variation may not fully explain seasonal changes in transmission under changing epidemiological conditions. This study developed a susceptible-exposed-infectious-recovered transmission model that incorporates AH as a climatic factor and a periodic forcing component to examine influenza transmission dynamics in the Republic of Korea. We analyzed the 2016–17 and 2017–18 seasons as pre-COVID-19 seasons and 2022–23 as a post-COVID-19 season. Model parameters were estimated using the least-squares method (LSM) and the ensemble Kalman filter (EnKF). Compared with the AH-driven baseline formulation, the proposed formulation yielded lower root mean square error (RMSE) values across all three seasons, with reductions of 3.4%–30.2% under LSM and 31.7%–55.8% under EnKF. Within the proposed formulation, the EnKF further improved the in-sample fit, with RMSE reductions exceeding 80% and R 2 values above 0.99 across all seasons. Across the three seasons, the 2022–23 season had the longest cumulative period during which the effective reproduction number exceeded 1 (R e (t) > 1), at 19.4 weeks compared with 17.4 and 14.6 weeks in 2016–17 and 2017–18, respectively, despite having the lowest estimated maximum transmission potential (R 0, m a x = 2. 7 6 8). These findings highlight differences in maximum transmission potential and the cumulative duration of effective transmission between influenza seasons before and after the COVID-19 pandemic and may support influenza surveillance and preparedness under changing epidemiological conditions.",
+      "abstract": "Influenza transmission varies across epidemic seasons, and these seasonal patterns may have been altered during and after the coronavirus disease 2019 (COVID-19) pandemic. Although absolute humidity (AH) is widely recognized as an important climatic driver of influenza transmission, climatic variation may not fully explain seasonal changes in transmission under changing epidemiological conditions. This study developed a susceptible-exposed-infectious-recovered transmission model that incorporates AH as a climatic factor and a periodic forcing component to examine influenza transmission dynamics in the Republic of Korea. We analyzed the 2016-17 and 2017-18 seasons as pre-COVID-19 seasons and 2022-23 as a post-COVID-19 season. Model parameters were estimated using the least-squares method (LSM) and the ensemble Kalman filter (EnKF). Compared with the AH-driven baseline formulation, the proposed formulation yielded lower root mean square error (RMSE) values across all three seasons, with reductions of 3.4%-30.2% under LSM and 31.7%-55.8% under EnKF. Within the proposed formulation, the EnKF further improved the in-sample fit, with RMSE reductions exceeding 80% and R2 values above 0.99 across all seasons. Across the three seasons, the 2022-23 season had the longest cumulative period during which the effective reproduction number exceeded 1 (Re(t)>1), at 19.4 weeks compared with 17.4 and 14.6 weeks in 2016-17 and 2017-18, respectively, despite having the lowest estimated maximum transmission potential (R0, max=2.768). These findings highlight differences in maximum transmission potential and the cumulative duration of effective transmission between influenza seasons before and after the COVID-19 pandemic and may support influenza surveillance and preparedness under changing epidemiological conditions.",
       "oa_url": "https://doi.org/10.1371/journal.pcbi.1014992",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pcbi.1014992",
@@ -394,7 +464,7 @@
       "journal": "PLoS Computational Biology",
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1371/journal.pcbi.1015006",
-      "abstract": "Standard GWAS marginal models fail to capture indirect genetic effects from relatives. While family-based designs offer a way to study these effects, they often oversimplify familial dependence by modeling it merely as a covariance structure. We propose HERITAGE (Hierarchical Effects Regression with Interactions for Trait Analysis in GEnetics), a novel framework that reinterprets pedigrees as directed networks of intergenerational influence. The model partitions phenotypic variation into direct genetic effects and kinship-weighted ancestral spillover (reflecting genetic nurture). HERITAGE improves both interpretability and statistical efficiency by enforcing hierarchical sparsity: it allows spillover only when a variant also has a direct effect. Theoretical guarantees support its use in high-dimensional settings. Simulations demonstrate superior prediction performance and variable selection compared to penalized linear mixed models. In the Saguenay–Lac-Saint-Jean asthma family cohort, HERITAGE increases prediction performance of the methacholine concentration (mg/mL) inducing a 20% decrease in forced expiratory volume in 1 s (PC 20), a response associated with airway hyper-responsiveness, and distinguishes direct from indirect genetic pathways.",
+      "abstract": "Standard GWAS marginal models fail to capture indirect genetic effects from relatives. While family-based designs offer a way to study these effects, they often oversimplify familial dependence by modeling it merely as a covariance structure. We propose HERITAGE (Hierarchical Effects Regression with Interactions for Trait Analysis in GEnetics), a novel framework that reinterprets pedigrees as directed networks of intergenerational influence. The model partitions phenotypic variation into direct genetic effects and kinship-weighted ancestral spillover (reflecting genetic nurture). HERITAGE improves both interpretability and statistical efficiency by enforcing hierarchical sparsity: it allows spillover only when a variant also has a direct effect. Theoretical guarantees support its use in high-dimensional settings. Simulations demonstrate superior prediction performance and variable selection compared to penalized linear mixed models. In the Saguenay-Lac-Saint-Jean asthma family cohort, HERITAGE increases prediction performance of the methacholine concentration (mg/mL) inducing a 20% decrease in forced expiratory volume in 1 s (PC20), a response associated with airway hyper-responsiveness, and distinguishes direct from indirect genetic pathways.",
       "oa_url": "https://doi.org/10.1371/journal.pcbi.1015006",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pcbi.1015006",
@@ -458,7 +528,7 @@
       "journal": "BMC Bioinformatics",
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1186/s12859-026-06719-2",
-      "abstract": "One of the critical therapeutic targets for symptomatic therapy is acetylcholinesterase (AChE), and the discovery of potent inhibitors is a high priority. The Quantitative Structure-Activity Relationship (QSAR) model is a helpful computational tool to estimate bioactivity of compounds. But regression-type QSAR models are frequently plagued by distribution of activities, descriptor over-representation and restricted predictive power. To address these issues, this study introduces a new regression-aware data augmentation system using a Residual Adaptive Synthetic Minority Over-Sampling Technique with Gaussian Noise (RA-SMOGN), which is incorporated into a machine learning-based QSAR workflow and evaluated to enhance the predictive ability of pIC₅₀ activity for AChE inhibitors, outperforming traditional models in terms of accuracy and robustness despite simplifying algorithmic complexity. The methodology involves systematic data curation, normalization, reduction of features analysis of chemical space, and training of various multiple regression models such as Random Forest, Support Vector Regression, XGBoost, K-Nearest Neighbor, and ensemble models. Additionally, the study introduces a regression specific augmentation paradigm for the prediction of continuous bioactivities, that includes distribution aware preprocessing of data and chemically informed QSAR modeling. It systematically lays out solid data with evidence that data-level balancing approaches can be more effective than just adding more model complexity. The proposed augmentation technique proved to be effective towards regression imbalance, thus improving the robustness and predictive generalization of the model. The model with augmented variables performed very well, with high R² values (R² > 0.91), low RMSE and MAE values compared with the baseline models. Notably, efficient handling of the skewed bioactivity distributions also had a significant impact on performance than the algorithmic complexity itself. Additionally, Explainable AI techniques, specifically SHAP analysis, were integrated to interpret the model’s predictions and identify key molecular descriptors governing AChE inhibition. This approach enhances the reliability of drug discovery pipelines driven by AI, lowers experimental expenses, and speeds up the virtual screening of AChE inhibitors for Alzheimer’s therapies. Clinical trial number: Not applicable.",
+      "abstract": "One of the critical therapeutic targets for symptomatic therapy is acetylcholinesterase (AChE), and the discovery of potent inhibitors is a high priority. The Quantitative Structure-Activity Relationship (QSAR) model is a helpful computational tool to estimate bioactivity of compounds. But regression-type QSAR models are frequently plagued by distribution of activities, descriptor over-representation and restricted predictive power. To address these issues, this study introduces a new regression-aware data augmentation system using a Residual Adaptive Synthetic Minority Over-Sampling Technique with Gaussian Noise (RA-SMOGN), which is incorporated into a machine learning-based QSAR workflow and evaluated to enhance the predictive ability of pIC₅₀ activity for AChE inhibitors, outperforming traditional models in terms of accuracy and robustness despite simplifying algorithmic complexity. The methodology involves systematic data curation, normalization, reduction of features analysis of chemical space, and training of various multiple regression models such as Random Forest, Support Vector Regression, XGBoost, K-Nearest Neighbor, and ensemble models. Additionally, the study introduces a regression specific augmentation paradigm for the prediction of continuous bioactivities, that includes distribution aware preprocessing of data and chemically informed QSAR modeling. It systematically lays out solid data with evidence that data-level balancing approaches can be more effective than just adding more model complexity. The proposed augmentation technique proved to be effective towards regression imbalance, thus improving the robustness and predictive generalization of the model. The model with augmented variables performed very well, with high R² values (R² > 0.91), low RMSE and MAE values compared with the baseline models. Notably, efficient handling of the skewed bioactivity distributions also had a significant impact on performance than the algorithmic complexity itself. Additionally, Explainable AI techniques, specifically SHAP analysis, were integrated to interpret the model's predictions and identify key molecular descriptors governing AChE inhibition. This approach enhances the reliability of drug discovery pipelines driven by AI, lowers experimental expenses, and speeds up the virtual screening of AChE inhibitors for Alzheimer's therapies. Clinical trial number: Not applicable.",
       "oa_url": "https://doi.org/10.1186/s12859-026-06719-2",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1186/s12859-026-06719-2",
@@ -535,7 +605,7 @@
       "journal": "Nature Genetics",
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1038/s41588-026-02822-5",
-      "abstract": "Plasma protein levels are influenced by genetic and nongenetic factors and can serve as early disease biomarkers. When a protein is correlated with but not causally linked to disease, its genetic determinants add unwanted variability to protein–disease associations, and removing this genetic component may improve prediction. Here we tested this hypothesis by genetically adjusting 94 highly heritable proteins spanning diverse biological pathways and evaluating their associations with 37 incident diseases in 39,871 UK Biobank participants. Genetically adjusted proteins showed stronger associations in 88% of 1,312 significant protein–disease pairs, equivalent to a 30% median reduction in the required sample size. Of the 96 pairs with significantly different effects, 95 were stronger after adjustment. Associations with environmental and lifestyle factors were likewise stronger, and multi-protein scores built from adjusted proteins improved prediction for 10 diseases compared with unadjusted proteins. Removing genetic effects from plasma proteins is effective for biomarker discovery, consistent with most plasma proteins being noncausal to disease.",
+      "abstract": "Plasma protein levels are influenced by genetic and nongenetic factors and can serve as early disease biomarkers. When a protein is correlated with but not causally linked to disease, its genetic determinants add unwanted variability to protein-disease associations, and removing this genetic component may improve prediction. Here we tested this hypothesis by genetically adjusting 94 highly heritable proteins spanning diverse biological pathways and evaluating their associations with 37 incident diseases in 39,871 UK Biobank participants. Genetically adjusted proteins showed stronger associations in 88% of 1,312 significant protein-disease pairs, equivalent to a 30% median reduction in the required sample size. Of the 96 pairs with significantly different effects, 95 were stronger after adjustment. Associations with environmental and lifestyle factors were likewise stronger, and multi-protein scores built from adjusted proteins improved prediction for 10 diseases compared with unadjusted proteins. Removing genetic effects from plasma proteins is effective for biomarker discovery, consistent with most plasma proteins being noncausal to disease.",
       "oa_url": "https://doi.org/10.1038/s41588-026-02822-5",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41588-026-02822-5",
@@ -604,7 +674,7 @@
       "journal": "PLoS Genetics",
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1371/journal.pgen.1012383",
-      "abstract": "Introduction Biological systems are composed of multiple molecular layers, including the genome, epigenome, transcriptome, and metabolome. These layers are interconnected and interact, but are often studied independently. Multi-omics approaches aim to integrate these layers to better understand shared biological processes and their roles in complex traits, such as wellbeing. Methods and Materials This project used data from 2,320 participants from the Netherlands Twin Register (NTR), which includes genome, epigenome, and transcriptome data from the same individuals, providing a rare opportunity to study interactions between omics layers. Multi-Omics Factor Analysis (MOFA) was applied, an unsupervised dimensionality reduction method, to identify latent factors that capture shared variation across omics layers. These factors may reflect underlying biological mechanisms not directly observed in individual omics layers. The phenotypic focus of this study is wellbeing, a multifactorial trait involving emotional, psychological, and social dimensions. Results Following MOFA modeling, one latent factor showed to be statistically significantly associated with wellbeing. After studying the latent factor, it mainly seemed to capture epigenetic variation. The association between the latent factor and wellbeing did not remain significant after correcting for relevant covariates (e.g., demographic variables, blood cell count, batch effect and genetic principal components). The association was mainly driven by age, a well-known confounder of epigenetic signal. Discussion By adopting a multi-omics framework, this study managed to move beyond traditional single-omics, phenotype-driven approaches and provided a more integrated approach of how biological layers may jointly influence (or not) complex traits like wellbeing.",
+      "abstract": "INTRODUCTION: Biological systems are composed of multiple molecular layers, including the genome, epigenome, transcriptome, and metabolome. These layers are interconnected and interact, but are often studied independently. Multi-omics approaches aim to integrate these layers to better understand shared biological processes and their roles in complex traits, such as wellbeing. METHODS AND MATERIALS: This project used data from 2,320 participants from the Netherlands Twin Register (NTR), which includes genome, epigenome, and transcriptome data from the same individuals, providing a rare opportunity to study interactions between omics layers. Multi-Omics Factor Analysis (MOFA) was applied, an unsupervised dimensionality reduction method, to identify latent factors that capture shared variation across omics layers. These factors may reflect underlying biological mechanisms not directly observed in individual omics layers. The phenotypic focus of this study is wellbeing, a multifactorial trait involving emotional, psychological, and social dimensions. RESULTS: Following MOFA modeling, one latent factor showed to be statistically significantly associated with wellbeing. After studying the latent factor, it mainly seemed to capture epigenetic variation. The association between the latent factor and wellbeing did not remain significant after correcting for relevant covariates (e.g., demographic variables, blood cell count, batch effect and genetic principal components). The association was mainly driven by age, a well-known confounder of epigenetic signal. DISCUSSION: By adopting a multi-omics framework, this study managed to move beyond traditional single-omics, phenotype-driven approaches and provided a more integrated approach of how biological layers may jointly influence (or not) complex traits like wellbeing.",
       "oa_url": "https://doi.org/10.1371/journal.pgen.1012383",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pgen.1012383",
@@ -731,39 +801,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/3002",
           "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing",
-      "authors": [
-        "Luca Faretra",
-        "Francesco Napolitano",
-        "Massimo Pancione",
-        "Luigi Cerulo"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag833",
-      "abstract": "MOTIVATION: RNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical non-identifiability. RESULTS: We present a compartment-resolved kinetic framework that jointly models nuclear processing, export, post-export conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional post-export component rather than a specific molecular mechanism. Inference combines non-negative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional post-export conversion component under pharmacological transcriptional shutoff. AVAILABILITY: The complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag833",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag833",
-      "openalex_id": "https://openalex.org/W7242579034",
-      "primary_topic": {
-        "id": "https://openalex.org/T10604",
-        "display_name": "RNA Research and Splicing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -2180,41 +2217,6 @@
       }
     },
     {
-      "title": "MetaTracer: An alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads",
-      "authors": [
-        "Tara Furstenau",
-        "Isaac N. Shaffer",
-        "Kuei-Ling C. Hsu",
-        "Talima Pearson",
-        "Robert K. Ernst",
-        "Viacheslav Y. Fofanov"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag870",
-      "abstract": "SUMMARY: MetaTracer is a nucleotide alignment-based tool for metatranscriptomic analysis of complex bacterial communities that assigns sequence reads to both taxonomic groups and expressed genes in a single pass. Full nucleotide-level alignment improves accuracy relative to k-mer-based classifiers and preserves species-level resolution that is often lost in protein-based approaches. By retaining alignment coordinates and mapping reads directly to annotated genomic features, MetaTracer enables direct attribution of gene expression to specific microbial species. On simulated datasets, MetaTracer achieves high accuracy for both taxonomic and gene assignment. Applied to real dental plaque metatranscriptomic datasets, MetaTracer resolves species-specific transcriptional activity and detects reproducible differences in microbial gene expression between children with early childhood caries and healthy controls. AVAILABILITY AND IMPLEMENTATION: MetaTracer is implemented as a Python-based command line tool that depends on the mtsv-tools core engine, which is written in Rust. Both packages are open source under the MIT license and are available at github.com/FofanovLab/metatracer and github.com/FofanovLab/mtsv_tools. Versioned releases are archived at Zenodo (DOI: 10.5281/zenodo.18665766 and DOI: 10.5281/zenodo.18718002). Installation is supported via Bioconda. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag870",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag870",
-      "openalex_id": "https://openalex.org/W7131061801",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning",
       "authors": [
         "Daniel Gómez‐Pérez",
@@ -3045,7 +3047,7 @@
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1038/s41592-026-03414-1",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41592-026-03414-1",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41592-026-03414-1",
       "openalex_id": "https://openalex.org/W7242630741",
@@ -3888,7 +3890,7 @@
       "journal": "Cell Genomics",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.xgen.2026.101429",
-      "abstract": "Current genome-wide association study-expression quantitative trait locus (GWAS-eQTL) approaches prioritize genes whose mediating effects act through cis -regulation, while trans- acting genes remain underexplored. Perturbational screening can provide trans -effect estimates, but its integration with GWASs remains unexamined. We introduce Mr. PEG, a framework that integrates perturbational screens, eQTLs, and GWAS summary data to identify mediating genes of complex traits. Across 40 complex traits, Mr. PEG identifies 546 significant mediating genes. These genes are more constrained than background genes and exhibit longer enhancers on average and stronger co-expression than genes identified by cis -eQTL-based approaches. Mr. PEG effects estimated from common non-coding variants are associated with rare coding burden effects, highlighting its ability to capture mechanisms missed by cis -eQTL-based approaches. We highlight PTGS2 , a mediating gene uniquely identified by Mr. PEG for gout, which suggests opportunities for drug repurposing. Our findings demonstrate the value of integrating experimental perturbation screens and population-scale GWASs and cis -eQTLs to identify disease-relevant genes.",
+      "abstract": "Current genome-wide association study-expression quantitative trait locus (GWAS-eQTL) approaches prioritize genes whose mediating effects act through cis-regulation, while trans-acting genes remain underexplored. Perturbational screening can provide trans-effect estimates, but its integration with GWASs remains unexamined. We introduce Mr. PEG, a framework that integrates perturbational screens, eQTLs, and GWAS summary data to identify mediating genes of complex traits. Across 40 complex traits, Mr. PEG identifies 546 significant mediating genes. These genes are more constrained than background genes and exhibit longer enhancers on average and stronger co-expression than genes identified by cis-eQTL-based approaches. Mr. PEG effects estimated from common non-coding variants are associated with rare coding burden effects, highlighting its ability to capture mechanisms missed by cis-eQTL-based approaches. We highlight PTGS2, a mediating gene uniquely identified by Mr. PEG for gout, which suggests opportunities for drug repurposing. Our findings demonstrate the value of integrating experimental perturbation screens and population-scale GWASs and cis-eQTLs to identify disease-relevant genes.",
       "oa_url": "https://doi.org/10.1016/j.xgen.2026.101429",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.xgen.2026.101429",
@@ -4094,6 +4096,41 @@
       "primary_topic": {
         "id": "https://openalex.org/T10222",
         "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "MetaTracer: an alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads",
+      "authors": [
+        "Tara Furstenau",
+        "Isaac N. Shaffer",
+        "Kuei-Ling C. Hsu",
+        "Talima Pearson",
+        "Robert K. Ernst",
+        "Viacheslav Y. Fofanov"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag870",
+      "abstract": "SUMMARY: MetaTracer is a nucleotide alignment-based tool for metatranscriptomic analysis of complex bacterial communities that assigns sequence reads to both taxonomic groups and expressed genes in a single pass. Full nucleotide-level alignment improves accuracy relative to k-mer-based classifiers and preserves species-level resolution that is often lost in protein-based approaches. By retaining alignment coordinates and mapping reads directly to annotated genomic features, MetaTracer enables direct attribution of gene expression to specific microbial species. On simulated datasets, MetaTracer achieves high accuracy for both taxonomic and gene assignment. Applied to real dental plaque metatranscriptomic datasets, MetaTracer resolves species-specific transcriptional activity and detects reproducible differences in microbial gene expression between children with early childhood caries and healthy controls. AVAILABILITY AND IMPLEMENTATION: MetaTracer is implemented as a Python-based command line tool that depends on the mtsv-tools core engine, which is written in Rust. Both packages are open source under the MIT license and are available at github.com/FofanovLab/metatracer and github.com/FofanovLab/mtsv_tools. Versioned releases are archived at Zenodo (DOI: 10.5281/zenodo.18665766 and DOI: 10.5281/zenodo.18718002). Installation is supported via Bioconda.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag870",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag870",
+      "openalex_id": "https://openalex.org/W7131061801",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -4965,6 +5002,39 @@
       }
     },
     {
+      "title": "Kinetic model comparison identifies RNA trajectories consistent with postexport processing",
+      "authors": [
+        "Luca Faretra",
+        "Francesco Napolitano",
+        "Massimo Pancione",
+        "Luigi Cerulo"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag833",
+      "abstract": "MOTIVATION: RNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical non-identifiability. RESULTS: We present a compartment-resolved kinetic framework that jointly models nuclear processing, export, post-export conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional post-export component rather than a specific molecular mechanism. Inference combines non-negative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional post-export conversion component under pharmacological transcriptional shutoff. AVAILABILITY: The complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag833",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag833",
+      "openalex_id": "https://openalex.org/W7242579034",
+      "primary_topic": {
+        "id": "https://openalex.org/T10604",
+        "display_name": "RNA Research and Splicing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
       "authors": [
         "Marieke E. Ijsselsteijn",
@@ -5634,7 +5704,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-11-30",
       "doi": "https://doi.org/10.34133/csbj.0314",
-      "abstract": "Single-cell and spatial transcriptomics are transforming our understanding of cellular heterogeneity and tissue organization, yet their analytical complexity remains a major bottleneck. Here, we present EISCA and EISTA, two standardized, end-to-end pipelines for single-cell RNA-seq and imaging-based spatial transcriptomics analysis. Built on the Nextflow nf-core framework, both pipelines implement modular, scalable, and reproducible workflows spanning primary, secondary, and tertiary analyses, from raw data processing to advanced downstream analyses. EISCA supports droplet- and plate-based scRNA-seq technologies, while EISTA is tailored for high-resolution spatial platforms including Vizgen MERFISH and 10x Xenium. Together, they integrate state-of-the-art methods for quality control, normalization, clustering, integration, cell-type annotation, differential expression, and cell-cell communication, with EISTA further enabling spatial statistical analyses. A central design principle is to balance standardization with flexibility: workflows can be executed end-to-end or modularly, enabling iterative, exploratory analyses with minimal overhead. Both pipelines deliver rapid preliminary results alongside an out-of-the-box report, facilitating immediate data assessment and accelerating downstream discovery. Case studies in plant immunity and human sepsis demonstrate that EISTA and EISCA reproducibly can be used to recover biologically meaningful insights. Collectively, these pipelines provide efficient, flexible, and scalable solutions for comprehensive single-cell and spatial transcriptomics analyses.",
+      "abstract": "Single-cell and spatial transcriptomics are transforming our understanding of cellular heterogeneity and tissue organization, yet their analytical complexity remains a major bottleneck. Here, we present EISCA and EISTA, two standardized, end-to-end pipelines for single-cell RNAseq and imaging-based spatial transcriptomics analysis. Built on the Nextflow nf-core framework, both pipelines provide modular and configurable workflows spanning primary, secondary, and tertiary analysis, from raw data processing to advanced downstream analyses. EISCA supports droplet-and plate-based scRNA-seq technologies, while EISTA supports high-resolution spatial platforms including Vizgen MERFISH and 10x Xenium. Together, the pipelines incorporate established methods for quality control, normalization, clustering, data integration, cell-type annotation, differential expression analysis, and cell-cell communication analysis, with EISTA additionally supporting spatial statistical analyses. Both pipelines can be run end-to-end or as individual modules to support exploratory workflows with automated reports, enabling rapid initial assessment of datasets and facilitating subsequent analyses. Case studies in plant immunity and human sepsis demonstrate the practical applicability of the pipelines and their ability to recapitulate key observations from the original studies. Overall, EISCA and EISTA provide reproducible, flexible and integrated computational workflows for the systematic analysis of single-cell and spatial transcriptomics data.",
       "oa_url": "https://doi.org/10.34133/csbj.0314",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0314",
@@ -5737,7 +5807,7 @@
         "Alfonso Buil",
         "Enda M. Byrne",
         "Miguel Casas",
-        "William Copeland",
+        "William E. Copeland Jr.",
         "Thalia Catherine Eley",
         "Laurie J. Hannigan",
         "Catharina A. Hartman",
@@ -6634,7 +6704,7 @@
         "Sven Cichon",
         "Jonathan R. I. Coleman",
         "Hilary H Coon",
-        "William Copeland",
+        "William E. Copeland Jr.",
         "Darina Czamara",
         "Nina Dalkner",
         "Udo Dannlowski",
@@ -8192,7 +8262,7 @@
       "journal": "Bioinformatics",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1093/bioinformatics/btag858",
-      "abstract": "SUMMARY: Structural comparison of nucleic acids, particularly RNA, is critical for understanding evolutionary and functional relationships beyond sequence similarity, yet efficient tools for large-scale 3D structure search and alignment remain scarce. We extend GTalign to support nucleic acid structures, enabling unified, high-performance alignment across macromolecules. Benchmarking on diverse nucleic acid datasets demonstrates that GTalign achieves higher alignment accuracy, as measured by TM-score, than the other benchmarked methods, while its faster configurations achieve substantially reduced runtimes at the expense of some sensitivity. GTalign thus provides a scalable solution for nucleic acid structure comparison and database search. AVAILABILITY AND IMPLEMENTATION: https://github.com/minmarg/gtalign_alpha. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "abstract": "SUMMARY: Structural comparison of nucleic acids, particularly RNA, is critical for understanding evolutionary and functional relationships beyond sequence similarity, yet efficient tools for large-scale 3D structure search and alignment remain scarce. We extend GTalign to support nucleic acid structures, enabling unified, high-performance alignment across macromolecules. Benchmarking on diverse nucleic acid datasets demonstrates that GTalign achieves higher alignment accuracy, as measured by TM-score, than the other benchmarked methods, while its faster configurations achieve substantially reduced runtimes at the expense of some sensitivity. GTalign thus provides a scalable solution for nucleic acid structure comparison and database search. AVAILABILITY AND IMPLEMENTATION: https://github.com/minmarg/gtalign_alpha.",
       "oa_url": "https://doi.org/10.1093/bioinformatics/btag858",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/bioinformatics/btag858",
@@ -9224,7 +9294,6 @@
       "title": "Integrating MeSH semantics and knowledge graph topology for structure-agnostic drug-drug interaction prediction",
       "authors": [
         "Ardan Yılmaz",
-        "Szymon Szydlik",
         "Golnaz Taheri"
       ],
       "journal": "BMC Bioinformatics",
@@ -9385,7 +9454,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.34133/csbj.0308",
-      "abstract": "High-dimensional longitudinal time series data is prevalent across various real-world applications. Many such applications can be modeled as regression problems with high-dimensional time series covariates. Deep learning has been a popular and powerful tool for fitting these regression models. Yet, the development of interpretable and reproducible deep-learning models is challenging and remains underexplored. This study introduces a novel method, Deep Learning Inference using Knockoffs for Time series data (DeepLINK-T), focusing on the selection of significant time series variables in regression while controlling the false discovery rate (FDR) at a predetermined level. DeepLINK-T combines deep learning with knockoff inference to control FDR in feature selection for time series models, accommodating a wide variety of feature distributions. It addresses dependencies across time and features by leveraging a time-varying latent factor structure in time series covariates. Three key ingredients for DeepLINK-T are 1) a Long Short-Term Memory (LSTM) autoencoder for generating time series knockoff variables, 2) an LSTM prediction network using both original and knockoff variables, and 3) the application of the knockoffs framework for variable selection with FDR control. Extensive simulation studies have been conducted to evaluate DeepLINK-T's performance, showing its capability to control FDR effectively while demonstrating superior feature selection power for high-dimensional longitudinal time series data compared to its non-time series counterpart. DeepLINK-T is further applied to three metagenomic data sets, validating its practical utility and effectiveness, and underscoring its potential in real-world applications.",
+      "abstract": "High-dimensional longitudinal data poses challenges for variable selection when observations are serially dependent and feature-response relationships are nonlinear. We propose Deep Learning Inference using Knockoffs for Time series data (DeepLINK-T), which combines an LSTM autoencoder or stacked LSTM knockoff generator, an LSTM prediction network, and knockoff-based feature selection. Serial and cross-feature dependence is represented through a temporal latent factor structure. Under the stated symmetry conditions, the oracle knockoffs provides finite-sample false discovery rate (FDR) control with knockoff+ and modified FDR (mFDR) control with the ordinary knockoff rule. For empirical LSTM-generated knockoffs, the corresponding asymptotic guarantees are conditional on coupling, statistic-stability, and threshold-boundary assumptions, including accuracy of the reconstructed factor component and fitted residual law. The principal simulation comparisons provide empirical evidence on FDR control and power in the settings studied. DeepLINK-T is applied to three metagenomic time series datasets involving the infant gut microbiome, marine communities, and dietary glycan treatments. These applications yield exploratory candidate taxa for independent validation.",
       "oa_url": "https://doi.org/10.34133/csbj.0308",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0308",
@@ -11234,7 +11303,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-11-23",
       "doi": "https://doi.org/10.34133/csbj.0309",
-      "abstract": "Cancer-testis genes (CTGs) are attractive immunotherapeutic targets owing to their restricted testicular expression and aberrant activation in cancers. However, their regulatory mechanisms, spatial organization, and clinical utility remain incompletely understood. Here, we leveraged large-scale single-cell and spatial transcriptomic data to perform a comprehensive pan-cancer analysis of CTGs. We established a high-confidence pan-cancer CTG catalog and uncovered a heterogeneous epigenetic regulatory landscape in which X-linked CTGs are predominantly governed by DNA methylation, whereas autosomal CTGs are more strongly associated with chromatin regulators. Building on the observation that CTG activation is a robust pan-cancer hallmark of malignancy, we developed a computational framework that enables rapid malignant cell annotation with performance comparable to established copy number variation-based methods. Spatial transcriptomic analyses revealed that CTG expression in head and neck squamous cell carcinoma is preferentially enriched at the invasive tumor front. Clinically, we highlighted the underappreciated therapeutic potential of CTGs and prioritized CT83 and DCAF4L2 as promising candidate targets for T-cell receptor-engineered T-cell therapy in triple-negative breast cancer and liver cancer, respectively. Our study advances mechanistic understanding of CTG biology and provides a valuable resource for the development of CTG-based immunotherapies.",
+      "abstract": "Cancer-testis genes (CTGs) are attractive immunotherapeutic targets owing to their restricted testicular expression and aberrant activation in cancers. However, their regulatory mechanisms, spatial organization, and clinical utility remain incompletely understood. Here, we analyze single-cell and spatial transcriptomic data from 1,296 tumor samples. Defining CTGs by their recurrent expression in malignant cells, we establish a pan-cancer catalog of 443 genes, which show higher tumor enrichment than previously reported CTG sets in most cancer types. Using this catalog, we uncover a heterogeneous epigenetic regulatory landscape, in which the sample-specific expression of X-linked CTGs is associated with promoter DNA methylation, whereas autosomal CTG expression is associated with the activity of chromatin regulators. Building on the observation that CTG burden is elevated in malignant cells relative to lineage-matched normal cells across cancer types and cohorts, we develop MaligCTG, a computational framework that enables rapid malignant cell annotation with Downloaded from https://spj.science.org on December 05, 2026 performance comparable to established copy number variation-based methods. Spatial transcriptomic analyses suggest that CTG burden tends to decrease toward the tumor boundary in most cancer types, whereas higher burden is observed near the tumorstroma interface in an independent cohort of head and neck squamous cell carcinoma. Finally, we computationally prioritize CT83 and DCAF4L2 as candidate targets for Tcell receptor-engineered T-cell therapy in triple-negative breast cancer and liver cancer, respectively. Our study delineates the regulatory and spatial heterogeneity of CTG activation and provides a resource for the development of CTG-based immunotherapies.",
       "oa_url": "https://doi.org/10.34133/csbj.0309",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0309",
@@ -13672,7 +13741,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-11-18",
       "doi": "https://doi.org/10.34133/csbj.0299",
-      "abstract": "",
+      "abstract": "Cell-type annotation in single-cell RNA-seq analysis is traditionally performed by human experts and remains labor-intensive and subjective, while automated methods often sacrifice interpretability. GPTCelltype recently showed that ChatGPT can annotate cell types from marker genes in a single prompt. Here we present AICAT (AI-based Cell-type Annotation Tool), a multi-step framework that guides ChatGPT through the staged decisions of expert annotators-decomposing annotation into lineage, cell-type, and functional-state decisions, adding marker evidence when the model is not confident, and refining related clusters-and returns each decision together with the marker genes it relied on. Across 238 samples from eight atlas-scale datasets, AICAT agrees more closely with reference annotations than GPT-Celltype in 84.9% of samples, an advantage confirmed by blinded re-scoring. Its rationales are structured and inspectable, and the marker genes they cite are faithful: removing them lowers agreement and changes more predictions than a rerun does, whereas removing other genes does neither.",
       "oa_url": "https://doi.org/10.34133/csbj.0299",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0299",
@@ -14550,25 +14619,25 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-11-16",
       "doi": "https://doi.org/10.34133/csbj.0298",
-      "abstract": "",
+      "abstract": "Lung adenocarcinoma (LUAD) exhibits substantial molecular heterogeneity and diversity in tumor microenvironment (TME) composition. We integrated bulk transcriptomic, co-expression network, and preliminary survival analyses to identify and explore candidate genes in LUAD. Following candidate-gene integration and protein-protein interaction network characterization, AOC3, MS4A7, and IL7R were selected for study-specific exploratory prioritization and subsequent characterization. This prioritization was not based on a formal statistical ranking procedure, and subsequent single-cell analyses did not contribute to the initial gene-selection process. All three genes were positively associated with immune, stromal, and ESTIMATE scores in primary LUAD. In post-selection exploratory Cox analyses, higher expression of the three genes was associated with lower mortality hazard after adjustment for age, sex, and pathological stage; however, none of the associations survived transcriptome-wide false-discovery-rate correction or remained statistically significant in TNM-adjusted sensitivity analyses. Proportional-hazards concerns further complicated the interpretation of MS4A7. Associations with immune checkpoint-related markers changed substantially in magnitude and direction after adjustment for immune content and tumor purity, indicating sensitivity to bulk-tissue composition. Patient-level single-cell analyses showed the highest median MS4A7 expression in myeloid/macrophage profiles and IL7R expression in T-Downloaded from https://spj.science.org",
       "oa_url": "https://doi.org/10.34133/csbj.0298",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0298",
       "openalex_id": "https://openalex.org/W7234618304",
       "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
+        "id": "https://openalex.org/T12334",
+        "display_name": "Lung Cancer Research Studies",
         "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
         },
         "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
         }
       }
     },
@@ -15112,7 +15181,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-11-15",
       "doi": "https://doi.org/10.34133/csbj.0295",
-      "abstract": "",
+      "abstract": "Relative variability can change across individuals even when mean abundance remains similar. SGCB estimates unconditional arithmetic means and squared coefficients of variation (CV²) from two groups, including observed zeros. It learns recurrent distributional shapes across genes and combines the positiveabundance distribution with the probability of detection. In a fixed 4,000-feature panel with 1,000 true CV² changes, SGCB recovered 216 changes without false calls at 10:50 samples and 613 with three false calls at 50:50. Matched Gamma and lognormal models recovered fewer changes in these two designs. Across 64 independently generated mixed matrices at 50:50, CV² power averaged 71.5% and the false-discovery proportion averaged 4.0%. Sparse positive measurements limited precision at 10:10. Independent TaqMan measurements supported mean ranking on 683 genes (AUC 0.922, 95% CI 0.902-0.941), close to DESeq2 and edgeR. At the primary 0.05 cutoff, the empirical false discovery rate for mean changes ranged from 7.0% to 12.2% across the three mixed simulation designs. We recommend the mean endpoint for exploratory screening. Kidney cancer, systemic lupus erythematosus monocytes and metabolic liver disease illustrated increased SF3B1 variability, upper-tail expansion of IL1R2 and reduced EPHX1 variability, respectively. These associations concern variation in observed abundance across patients. Sequencing depth can also change that quantity at fixed biological dispersion.",
       "oa_url": "https://doi.org/10.34133/csbj.0295",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0295",
@@ -17313,245 +17382,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Bacterial protein function prediction via multimodal deep learning",
-      "authors": [
-        "Lukas Miklautz",
-        "Leyden Fernández",
-        "Giulia Muzio",
-        "Michael F. Adamer",
-        "Karsten Michael Borgwardt",
-        "Kemal Avican"
-      ],
-      "journal": "Genome Research",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1101/gr.282132.126",
-      "abstract": "Bacterial proteins are specialized with extensive functional diversity for survival in diverse and stressful environments. A significant portion of these proteins remains functionally uncharacterized, limiting our understanding of bacterial survival mechanisms. Hence, we develop Deep Expression STructure (DeepEST), a multimodal deep learning framework that predicts protein function in bacteria by assigning Gene Ontology (GO) terms. DeepEST comprises two modules: a multi-layer perceptron that uses gene expression and gene location, and a protein structure-based module that uses predicted structures and amino acid sequences. Within DeepEST, we integrate these modules through a learnable weighted linear combination and introduce a novel masked loss function to fine-tune the structure-based predictor for bacterial species. These choices are well suited for bacteria, in which functionally related genes frequently colocalize and are cotranscribed within operons, allowing transcription dynamics to serve as informative, condition-dependent signals. We show that DeepEST outperforms existing protein function prediction methods on a 25-species benchmark, relying solely on amino acid sequence or protein structure. Averaged over the 25 species, DeepEST reaches a protein-centric F max of 0.689 and a term-centric micro-AUPRC of 0.756, a relative improvement of 4.4% and 11.6% over the second-best method, the structure-based predictor DeepFRI. Moreover, DeepEST predicts GO terms for unclassified hypothetical proteins across 25 human bacterial pathogens, supporting their experimental characterization. DeepEST bridges organism-specific data integration and structure-based transfer learning, providing a method tailored for bacterial protein function prediction in settings with structural and multi-condition expression data.",
-      "oa_url": "http://dx.doi.org/10.1101/2024.10.30.621035",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1101/gr.282132.126",
-      "openalex_id": "https://openalex.org/W4404001291",
-      "primary_topic": {
-        "id": "https://openalex.org/T12254",
-        "display_name": "Machine Learning in Bioinformatics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "BICEP: an extension to indels and copy number variants for rare variant prioritisation in pedigree analysis",
-      "authors": [
-        "Cathal Ormond",
-        "Niamh Ryan",
-        "Aiden Peter Corvin",
-        "Elizabeth A. Heron"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1186/s12859-026-06676-w",
-      "abstract": "BICEP is a Bayesian inference model that evaluates how likely a rare variant is to be causal for a genomic trait in pedigree-based analyses. The original prior model in BICEP was designed for single nucleotide variants only. This is a limitation as other types of rare variants are known to influence Mendelian and complex traits. Here, we have developed an extension of the prior models for more comprehensive genomic analysis to include indels and copy number variants. We benchmark the performance of these new priors and show comparable performance accuracy with the existing single nucleotide variant prior model. For copy number variants we evaluate four different input predictors to the models and recommend the best performing ones as the default. We have described an extension of the original BICEP model to other classes of variants important for genomic traits. The updated prior models have been implemented in the current version of BICEP available from the project GitHub: https://github.com/cathaloruaidh/BICEP .",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06676-w",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06676-w",
-      "openalex_id": "https://openalex.org/W7135095160",
-      "primary_topic": {
-        "id": "https://openalex.org/T11642",
-        "display_name": "Genomics and Rare Diseases",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "GraphPepTox: a structure-aware pre-trained framework for peptide toxicity prediction using geometric graph transformer and LoRA-based fine-tuning",
-      "authors": [
-        "Soumyadeep Bhaduri",
-        "Debraj Das",
-        "Pralay Mitra"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1186/s12859-026-06744-1",
-      "abstract": "Peptides are widely used as potential therapeutic agents in drug development, vaccines, and antimicrobial treatments for their specificity, effectiveness, and relatively low production cost. Nevertheless, peptide toxicity remains a major concern due to its toxic consequences, such as membrane rupture, haemolysis, tissue damage, and adverse immunological responses. Early detection of toxic peptide candidates is vital for the development of safe and effective therapies. Current computational methods for predicting peptide toxicity are largely based on hand-crafted sequence descriptors or sequence-only deep learning architectures that may not fully account for the underlying three-dimensional structural determinants of peptide toxicity. We introduce GraphPepTox, a structure-aware geometric deep learning framework, which combines pre-trained geometric graph representation learning with hierarchical structural modelling to accurately predict peptide toxicity. Our framework learns geometry-aware embeddings from peptide structural graphs via self-supervised masked residue reconstruction, which is based on a Masked Graph Autoencoder (MGAE) built on a Geometric Graph Transformer (GGT) encoder. The pretrained structural representations are cross-fused via a multi-scale U-Net architecture to capture both local residue-level interactions and global conformational patterns associated with peptide toxicity. GraphPepTox explicitly models spatial relationships between residues, thereby efficiently capturing structural aspects that are generally neglected by sequence-based predictors, such as residue clustering, hydrophobic interactions, and electrostatic organization. On benchmark datasets, our framework shows decent performance improvement and interpretability over the existing state-of-the-art methods. Improved peptide toxicity prediction accuracy of GraphPepTox will expedite the construction of safer peptides in therapies.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06744-1",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06744-1",
-      "openalex_id": "https://openalex.org/W7162518031",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Database for ancestry-specific cross-tissue gene expression models: AGEMdb",
-      "authors": [
-        "Inti A. Pagnuco",
-        "Francisco Herrerías‐Azcué",
-        "Stephen Eyre",
-        "Magnus Rattray",
-        "Andrew P. Morris"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1186/s12859-026-06743-2",
-      "abstract": "Background Transcriptome-wide association studies (TWAS) integrate genetically regulated gene expression with genome-wide association study (GWAS) data to identify gene–trait associations. These analyses rely on accurate gene expression prediction models trained using genotype and transcriptomic data from the same set of individuals. However, most publicly available TWAS models are based on resources that predominantly consist of participants of European ancestry. This European ancestry bias limits the transferability and generalizability of gene expression models across diverse populations. Description Using genotype and gene expression data from the Genotype-Tissue Expression (GTEx) Project, we curated datasets comprising 689 European ancestry individuals and 111 African American individuals after quality control and confounder adjustment. We then developed ancestry-specific cross-tissue gene expression imputation models using the UTMOST framework. These models are accessible through AGEMdb, a web-based database that allows users to browse, search, and download gene expression imputation models with flexible filtered options (e.g. by tissue and gene). By incorporating African American-specific models, AGEMdb addresses the European ancestry bias present in existing TWAS resources and supports more equitable gene–trait association analyses. Conclusion AGEMdb provides a valuable resource for ancestry-specific TWAS, which promotes more inclusive studies that support the advancement of equitable genomic research.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06743-2",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06743-2",
-      "openalex_id": "https://openalex.org/W7165779824",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "KlaDB: a multi‑species database of protein Lysine Lactylation with benchmarking of prediction models",
-      "authors": [
-        "Cong Wang",
-        "Guiyue Wu",
-        "Xuesong Liu",
-        "Xiaolin Wu"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1186/s12859-026-06736-1",
-      "abstract": "Lysine lactylation (Kla), a lactate-derived lysine post-translational modification (PTM), has emerged as an important mechanistic interface between cellular metabolism and gene regulation. Kla has been implicated in diverse biological processes, including tumorigenesis, immune regulation, inflammation, and plant growth and development. Advances in high-resolution mass spectrometry (MS)-based proteomics have led to the identification of a rapidly expanding number of Kla sites. However, a dedicated and comprehensive resource for lysine lactylation remains lacking. Here, we present KlaDB, a manually curated Lysine Lactylation Database comprising 64,072 experimentally identified Kla sites from nine species. KlaDB provides a user-friendly and interactive web interface that enables intuitive browsing, searching, and retrieval of site-level information for each Kla event. Based on the curated dataset, we further performed cross-species motif and background-corrected enrichment analyses, showing lysine-rich flanking regions and differences in local sequence patterns among the analysed datasets. In addition, we performed a systematic multi-species comparative evaluation of four published Kla-site prediction models under a standardized benchmarking framework. By consolidating experimentally identified Kla sites with standardized model benchmarking, KlaDB provides a valuable resource for the lactylation research community and will facilitate future studies on the biological functions and regulatory mechanisms of Kla. The database is publicly accessible at https://kladb.wuxl-group.com.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06736-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06736-1",
-      "openalex_id": "https://openalex.org/W7225401769",
-      "primary_topic": {
-        "id": "https://openalex.org/T12254",
-        "display_name": "Machine Learning in Bioinformatics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SpatialROI: An Interactive R Shiny Platform for Customized Region-Aware Spatial Transcriptomics Analysis",
-      "authors": [
-        "Mengyao Lu",
-        "Aodong Qiu",
-        "Min Xu",
-        "Xinghua Lu",
-        "Lujia Chen"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1093/bioadv/vbag339",
-      "abstract": "Motivation Spatial transcriptomics captures high-throughput molecular information across tissue sections, but histological context remains essential for accurate biological insight. Clustering-derived spatial domains are sensitive to technical noise and may not align with morphologically defined structures that pathologists rely on for disease interpretation. Expert-guided region definition directly on H&E images enables precise identification of molecular signals within tissue architecture. However, existing tools require substantial programming expertise or lack seamless integration between image-based region selection and downstream transcriptomic analysis, limiting accessibility for non-computational users. Results We present SpatialROI, an interactive platform that enables users to define regions of interest (ROIs) directly on H&E images and perform targeted analyses without programming. SpatialROI supports standard 10x Visium data as both raw Space Ranger outputs and preprocessed Seurat objects. The platform incorporates eight analytical modules: ROI drawing, gene set and pathway visualization, ligand–receptor colocalization, cell-type deconvolution, spot clustering, differential expression, within-sample group comparison, and multi-sample ROI comparison. ROIs are exportable as Seurat objects or reusable spot-index files. Collectively, SpatialROI facilitates expert-guided, region-aware exploration of spatial transcriptomic data for biologically meaningful insights into tissue architecture. Availability and implementation SpatialROI is freely accessible at https://shiny.crc.pitt.edu/spatial_api/. Source code and example datasets are available at https://github.com/myaol/SpatialROI.",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag339",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag339",
-      "openalex_id": "https://openalex.org/W7225466296",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Transcriptome- and methylome-wide association studies prioritized lung cancer genes in East Asian populations",
-      "authors": [
-        "Xingjie Hao",
-        "Minghan Qu",
-        "Yi Jiang",
-        "Cheng Wang",
-        "Ziwei Zhu",
-        "Pinpin Long",
-        "Chaolong Wang",
-        "Hongxia Ma",
-        "Shanshan Cheng"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-11-06",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012332",
-      "abstract": "The relationship between gene expression, DNA methylation, and lung cancer remains elusive in East Asian (EAS) populations. Transcriptome- and methylome-wide association studies (TWAS/MWAS) help uncover gene-trait associations by integrating multi-omics data, yet models trained mainly on European references limit cross-population generalizability. To address this, we developed EAS-specific gene expression and DNA methylation prediction models using whole-blood data from over 800 and 4,300 individuals, respectively. Applying these to lung cancer GWAS from Nanjing Medical University (13,327 cases; 13,328 controls) and Biobank Japan (4,444 cases; 489,012 controls), we identified 25 genes and 42 CpGs associated with lung cancer risk in the discovery stage, with seven genes and 32 CpGs replicated. Three novel genes outside known GWAS loci-RP11-57K17.1 (6q22.31), RP11-313J2.1 (10q11.21), and BMS1P2 (10q11.22)-were identified. In addition, Mendelian randomization analyses suggested that methylation-mediated downregulation of RP11-147L13.11 can reduce lung cancer risk. Our study reveals new susceptibility genes and offers insights into genetic-epigenetic regulatory mechanisms in lung cancer among EAS populations.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012332",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012332",
-      "openalex_id": "https://openalex.org/W7225388976",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
