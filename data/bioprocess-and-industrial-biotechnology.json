@@ -1,17 +1,17 @@
 {
   "subject": "Bioprocess and industrial biotechnology",
   "subject_slug": "bioprocess-and-industrial-biotechnology",
-  "fetched_at": "2026-12-07T10:35:54.434087+00:00",
+  "fetched_at": "2026-12-08T13:08:43.318751+00:00",
   "period": {
-    "from": "2026-11-07",
-    "to": "2026-12-07"
+    "from": "2026-11-08",
+    "to": "2026-12-08"
   },
   "counts_by_journal": {
     "Biotechnology and Bioengineering": 28,
     "Biochemical Engineering Journal": 39,
     "Bioprocess and Biosystems Engineering": 3,
     "Journal of Chemical Technology & Biotechnology": 19,
-    "Process Biochemistry": 27,
+    "Process Biochemistry": 28,
     "Bioresource Technology": 50,
     "Engineering in Life Sciences": 0,
     "Applied Biochemistry and Biotechnology": 50,
@@ -21,18 +21,18 @@
     "ACS Sustainable Chemistry & Engineering": 50,
     "Current Opinion in Chemical Engineering": 3,
     "Nature Chemical Engineering": 16,
-    "Bioresources and Bioprocessing": 10,
+    "Bioresources and Bioprocessing": 8,
     "Metabolic Engineering": 13,
     "Microbial Cell Factories": 22,
     "Biotechnology for Biofuels and Bioproducts": 9,
-    "Journal of Industrial Microbiology & Biotechnology": 5,
+    "Journal of Industrial Microbiology & Biotechnology": 3,
     "Green Chemistry": 1,
-    "Applied Microbiology and Biotechnology": 36,
-    "Biofuels Bioproducts and Biorefining": 12,
+    "Applied Microbiology and Biotechnology": 35,
+    "Biofuels Bioproducts and Biorefining": 11,
     "Current Opinion in Biotechnology": 6,
     "Microbial Biotechnology": 4,
     "New Biotechnology": 18,
-    "Biotechnology Journal": 3,
+    "Biotechnology Journal": 7,
     "Frontiers in Bioengineering and Biotechnology": 50,
     "Nature Reviews Bioengineering": 6
   },
@@ -128,7 +128,22 @@
       "license": null,
       "journal_url": "https://doi.org/10.1021/acssuschemeng.6c09140",
       "openalex_id": "https://openalex.org/W7242900106",
-      "primary_topic": {}
+      "primary_topic": {
+        "id": "https://openalex.org/T10030",
+        "display_name": "Electrocatalysts for Energy Conversion",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
     },
     {
       "title": "Synthesis of Novel Bio-based Random Copolyesters from Castor Oil with Silicone-like Functional Potential for Cosmetic Applications",
@@ -160,6 +175,116 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "How body size influences impact biomechanics of highly reclined occupants: a preliminary numerical investigation with shape and pose controllable finite-element human body models",
+      "authors": [
+        "Yuanshuai Chen",
+        "Xin Feng",
+        "Kangte Yang",
+        "Jie Li",
+        "Zhouquan Lv",
+        "Taisong Cui",
+        "Yu Li",
+        "Biwei Zhou",
+        "Junmin Ma",
+        "Jisi Tang"
+      ],
+      "journal": "Frontiers in Bioengineering and Biotechnology",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.3389/fbioe.2026.1994673",
+      "abstract": "Purpose Autonomous driving is reshaping in-cabin layouts, where zero-gravity and highly-reclined seats may introduce safety issues due to under-constrained occupant ride-down. FE-HBMs are promising surrogates for studying occupant biomechanics, but conventional approaches do not readily generalize both body shape and posture. This study develops a workflow to jointly control morphology and posture, generate reclined occupant models across body sizes, and investigate impact biomechanics and occupant-restraint interactions in frontal crashes. Methods The 50th-percentile male AC-HUMs model, representing Chinese anthropometry, was parametrically transformed into fifth- and 95th-percentile male shapes. Reclined spinal geometry was reconstructed from medical images using B-splines. Vertebrae were recursively reoriented through orthogonal transformations to reproduce spinal alignment while preserving anatomy. The ribcage, pelvis, extremities, and surrounding soft tissues were reconfigured according to anatomy- and kinesiology-informed constraints. The resulting multi-shape, multi-posture models were subjected to frontal-impact simulations to evaluate key biomechanical responses and restraint effects across body sizes. Results The framework generated fifth-, 50th-, and 95th-percentile Chinese male occupant models in standard and highly reclined postures, with anthropometric dimensional errors below 1.5%. The numbers of elements with Jacobian values below 0.5 increased by 2.7%, 3.6%, and 4.3%, respectively, after posture reconstruction. Under a common baseline restraint configuration, submarining occurred in the 95th-percentile reclined model but not in the fifth- and 50th-percentile models. Enhanced lap-belt pretensioning suppressed submarining in the 95th-percentile model. Under the selected non-submarining configurations, the maximum predicted lumbar injury risks across L1-L5 were 52.9%, 29.0%, and 36.9%, respectively. Application of the existing active lumbar support strategy reduced these risks to 29.9%, 7.2%, and 22.7%, respectively, although BrIC increased in all three models. Because the 95th-percentile model used enhanced lap-belt pretensioning, cross-anthropometry injury-risk differences cannot be attributed to body size alone. Conclusion An integrated framework combining anthropometric transformation and medical-image-guided vertebra-level posture reconstruction was developed for highly reclined Chinese male occupants. The generated models reproduced prescribed anthropometric characteristics and vertebral orientations with generally satisfactory geometric consistency. Frontal-impact simulations demonstrated the framework’s applicability to examining occupant responses under different seating and restraint conditions, while highlighting potential trade-offs among the evaluated injury-related measures. The findings represent an initial numerical application rather than a comprehensive validation or optimization of occupant protection systems.",
+      "oa_url": "https://doi.org/10.3389/fbioe.2026.1994673",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.3389/fbioe.2026.1994673",
+      "openalex_id": "https://openalex.org/W7247574677",
+      "primary_topic": {
+        "id": "https://openalex.org/T11487",
+        "display_name": "Automotive and Human Injury Biomechanics",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Automated cell-free synthesis of a bacteriocin fold",
+      "authors": [
+        "Andrea Briones",
+        "Helen Lewis",
+        "Alex Hoose",
+        "Javier Garcia-Ruiz",
+        "Maxim G. Ryadnov"
+      ],
+      "journal": "Frontiers in Bioengineering and Biotechnology",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.3389/fbioe.2026.1989698",
+      "abstract": "Antimicrobial agents targeting bacterial membranes attract increasing interest as alternatives to conventional antibiotics. Amongst many, single polypeptide chain bacteriocins occupy a particular niche. These are evolutionarily conserved small proteins secreted by bacteria to outcompete other bacteria. Such proteins are ribosome-synthesized but leaderless, which means they mature to elicit folding-dependent antimicrobial effects straight after translation. Despite the potential these bacteriocins demonstrate for antimicrobial treatments their production in living cells remains ineffective. Here we probe the cell-free synthesis of an archetypal bacteriocin fold using an automated transcription-translation system. Cell-free synthesis has no a-priori constraints on protein folding allowing to evaluate the production of this type of bacteriocins against applicable metrics of identity, purity, yield, folding content and antibacterial activity–a characterization feat that remains challenging for cell-based platforms and overlooked for cell-free systems.",
+      "oa_url": "https://doi.org/10.3389/fbioe.2026.1989698",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.3389/fbioe.2026.1989698",
+      "openalex_id": "https://openalex.org/W7247641739",
+      "primary_topic": {
+        "id": "https://openalex.org/T10521",
+        "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Development of an integrated bioprocess for the large-scale production and purification of rubella virus-like particles for use in diagnostic applications",
+      "authors": [
+        "Lukas Graf",
+        "Franz Cemič",
+        "Marcel Pietrek",
+        "Michael Hartmann",
+        "Oliver Vosyka",
+        "Thomas Schumacher",
+        "Hugo M. Arends",
+        "Jürgen Hemberger"
+      ],
+      "journal": "Frontiers in Bioengineering and Biotechnology",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.3389/fbioe.2026.2005352",
+      "abstract": "Rubella virus-like particles (VLPs) represent a promising alternative to native viral antigens for serological assays, provided that scalable production and purification processes can be established. This study aimed to develop an integrated process for rubella VLP production, purification and characterization. To the best of our knowledge, no such integrated process has previously been described. The purified VLPs were evaluated for their suitability as serological antigens. A stable HEK293T cell line was generated by lentiviral transduction, adapted to serum-free suspension culture, and cultivated using an optimized fed-batch strategy. The process was successfully scaled up to approximately 40 L, yielding up to 8.8 mg/L rubella VLPs. Antibody affinity chromatography combined with tangential flow filtration achieved >95% purity and approximately 88% overall downstream recovery. The resulting VLPs consisted of rubella structural proteins and were of homogenous spherical shape with a mean hydrodynamic diameter of 75 ± 4 nm. The rubella VLP-based fluorescence immunoassay (FLIA) achieved 91.1% sensitivity and 100% specificity for IgG, and 100% sensitivity and 98.4% specificity for IgM. Enzyme-linked immunosorbent assay achieved complete discrimination between positive and negative samples within the investigated serum panels. These findings support the further evaluation of rubella VLPs as standardized antigens for serological assays.",
+      "oa_url": "https://doi.org/10.3389/fbioe.2026.2005352",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.3389/fbioe.2026.2005352",
+      "openalex_id": "https://openalex.org/W7247770031",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -201,6 +326,40 @@
       }
     },
     {
+      "title": "Bacterial nanotechnology for biosynthesized nanoparticles: bridging biotechnology, medicine, and a sustainable future",
+      "authors": [
+        "Dhyanam Raval",
+        "Khush H. Patel",
+        "Jhalak Dogra",
+        "Dhiraj Devidas Bhatia",
+        "Pankaj Yadav"
+      ],
+      "journal": "Microbial Cell Factories",
+      "date": "2026-12-06",
+      "doi": "https://doi.org/10.1186/s12934-026-03103-w",
+      "abstract": "Biosynthesis of metallic and metal‑oxide nanoparticles using bacteria has emerged as a sustainable alternative to conventional physical and chemical routes, which typically require toxic reagents, high energy input, and harsh conditions. Bacteria act as eco‑friendly nano-factories in which enzymes, exopolysaccharides, proteins, peptides, and other metabolites reduce metal ions and simultaneously cap and stabilize the resulting nanoparticles, often under mild, aqueous conditions. This review focuses on four major bacterial families of biotechnological relevance Bacillaceae , Lactobacillaceae , Streptomycetaceae , and Rhodococcaceae and systematically summarizes their taxonomic and physiological traits that underpin nanoparticle production. For each family, we highlight intra‑ and extracellular biosynthetic mechanisms and collate representative reports on the fabrication of silver, gold, zinc oxide, iron oxide, copper oxide, seleniumand related nanoparticles, including key physicochemical characteristics such as size, morphology, crystallinity, and colloidal stability. The diverse functional properties of these biogenic nanoparticles, emphasizing antimicrobial, antibiofilm, antioxidant, anticancer, catalytic, agricultural, and environmental remediation applications, as well as their integration into targeted drug delivery systems and biosensors is being analysed. Finally, current challenges related to mechanistic understanding, process scale up, standardization, and biosafety assessment are outlined, and future perspectives are proposed for engineering bacterial platforms as robust, tuneable, and clinically translatable sources of advanced nanomaterials.",
+      "oa_url": "https://doi.org/10.1186/s12934-026-03103-w",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1186/s12934-026-03103-w",
+      "openalex_id": "https://openalex.org/W7246382522",
+      "primary_topic": {
+        "id": "https://openalex.org/T10079",
+        "display_name": "Nanoparticles: synthesis and applications",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Corrigendum to “Intermittent dosing regulates the role of soluble extracellular polymeric substances during microalgal harvesting: Floc development and process performance” [Process Biochem. 173 (2027) 202–210]",
       "authors": [
         "Shinan Zhang",
@@ -210,7 +369,7 @@
       "date": "2026-12-05",
       "doi": "https://doi.org/10.1016/j.procbio.2026.11.027",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/j.procbio.2026.11.027",
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.procbio.2026.11.027",
       "openalex_id": "https://openalex.org/W7244060613",
@@ -1315,6 +1474,39 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Residual centrate solids reduce external carbon demand for nitritation–denitritation in granular sludge",
+      "authors": [
+        "Lu Kong",
+        "Ryan Trinne",
+        "Shao Yap",
+        "Yang Liu"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136353",
+      "abstract": "Residual suspended solids (SS) in anaerobic digestion centrate are commonly regarded as a treatment burden, yet their organic fraction represents a potential carbon source for denitritation. Here, we show that a granular sludge reactor retaining residual centrate solids sustained efficient nitrogen removal through nitritation-denitritation at a reduced acetate supply. Over 120 days, influent SS was increased from 1.0 to 3.0 g/L while the supplied soluble chemical oxygen demand to nitrogen (COD/N) ratio was reduced from 2.8 to 1.5. Ammonium and total inorganic nitrogen (TIN) removal remained above 99 % and 95 %, respectively, during stable operation at a six-hour hydraulic retention time. Without acetate addition, TIN removal reached 45 % with solids-rich centrate (∼3.0 g SS/L) compared with only 2 % after solids reduction (<0.3 g SS/L). Ammonia-oxidizing activity was maintained, nitrite-oxidizing activity declined and denitritation activity increased about threefold. These findings highlight the value of retaining particulate organic carbon in centrate to reduce external carbon demand while maintaining effective sidestream nitrogen removal.",
+      "oa_url": "https://doi.org/10.1016/j.biortech.2026.136353",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136353",
+      "openalex_id": "https://openalex.org/W7242160992",
+      "primary_topic": {
+        "id": "https://openalex.org/T10564",
+        "display_name": "Wastewater Treatment and Nitrogen Removal",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2310",
+          "display_name": "Pollution"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -3413,39 +3605,6 @@
       }
     },
     {
-      "title": "Residual centrate solids reduce external carbon demand for nitritation–denitritation in granular sludge",
-      "authors": [
-        "Lu Kong",
-        "Ryan Trinne",
-        "Shao Yap",
-        "Yang Liu"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136353",
-      "abstract": "Residual suspended solids (SS) in anaerobic digestion centrate are commonly regarded as a treatment burden, yet their organic fraction represents a potential carbon source for denitritation. Here, we show that a granular sludge reactor retaining residual centrate solids sustained efficient nitrogen removal through nitritation-denitritation at a reduced acetate supply. Over 120 days, influent SS was increased from 1.0 to 3.0 g/L while the supplied soluble chemical oxygen demand to nitrogen (COD/N) ratio was reduced from 2.8 to 1.5. Ammonium and total inorganic nitrogen (TIN) removal remained above 99 % and 95 %, respectively, during stable operation at a six-hour hydraulic retention time. Without acetate addition, TIN removal reached 45 % with solids-rich centrate (∼3.0 g SS/L) compared with only 2 % after solids reduction (<0.3 g SS/L). Ammonia-oxidizing activity was maintained, nitrite-oxidizing activity declined and denitritation activity increased about threefold. These findings highlight the value of retaining particulate organic carbon in centrate to reduce external carbon demand while maintaining effective sidestream nitrogen removal.",
-      "oa_url": "https://doi.org/10.1016/j.biortech.2026.136353",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136353",
-      "openalex_id": "https://openalex.org/W7242160992",
-      "primary_topic": {
-        "id": "https://openalex.org/T10564",
-        "display_name": "Wastewater Treatment and Nitrogen Removal",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Corrigendum to “A sustainable large language model predict framework for anaerobic digestion: bridging laboratory knowledge and industrial scaling” [Bioresour. Technol. 463 (2027) 135678]",
       "authors": [
         "Yi Zhang",
@@ -3646,11 +3805,26 @@
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.biortech.2026.136408",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/j.biortech.2026.136408",
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136408",
       "openalex_id": "https://openalex.org/W7242772128",
-      "primary_topic": {}
+      "primary_topic": {
+        "id": "https://openalex.org/T12688",
+        "display_name": "Microbial metabolism and enzyme function",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
     },
     {
       "title": "Modulating initial phase algal-bacterial biofilm formation in wastewater systems via exogenous AHLs addition",
@@ -3671,7 +3845,22 @@
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136425",
       "openalex_id": "https://openalex.org/W7242994999",
-      "primary_topic": {}
+      "primary_topic": {
+        "id": "https://openalex.org/T10593",
+        "display_name": "Bacterial biofilms and quorum sensing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
     },
     {
       "title": "Corrigendum to “Hydrogels derived from agricultural and food-processing solid wastes for soil remediation: material design, functional mechanisms, biodegradability, and life-cycle sustainability” [Bioresour. Technol. 466 (2026) 136285]",
@@ -3685,7 +3874,7 @@
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.biortech.2026.136361",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1016/j.biortech.2026.136361",
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136361",
       "openalex_id": "https://openalex.org/W7243319961",
@@ -3715,21 +3904,21 @@
       "journal": "Bioresource Technology",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.biortech.2026.136422",
-      "abstract": "",
+      "abstract": "In search of sustainable biological solutions to replace synthetic polymers, the current study amalgamates microalgae-mediated microbial biopolymer production with wastewater treatment. Six monocultures and one natural polyculture of Nordic microalgae were screened in several mixing ratios of untreated wastewater arising from Umeå municipality (MWW) and the paper & pulp industry (PnP) for carbohydrate production. The polyculture outcompeted the monocultures by generating 319.4 ± 30.5 mg L-1 of total carbohydrates in wastewater at a 2MWW:1PnP ratio. To extract substantial volumes of total soluble sugars with a focus on glucose, the wet polyculture biomass was subjected to acid, alkaline, deep eutectic solvent-based, or enzymatic thermochemical pre-treatments. A combination of 1% lactic acid pre-treatment with oven heating at 118 °C for 3 h and 3% enzymatic hydrolysis could efficiently extract 22 g L-1 of total sugars containing ∼20 g L-1 of glucose. The polyculture hydrolysate promoted a ∼6-fold higher growth of the bacterium Halomonas halophila, yielding a poly-3-hydroxybutyrate (PHB) content of 24.58 ± 0.36% dry cell weight. Simultaneous investigation revealed a ∼60 to 90% removal of nutrients from the wastewater mixture after ten days of polyculture cultivation. Hence, the study aims to contribute to sustainable waste management by highlighting the potential of a wastewater-isolated Nordic polyculture for wastewater treatment, developing a biodegradable and less toxic thermochemical pre-treatment by replacing sulfuric acid with lactic acid, eliminating the biomass drying stage by directly pre-treating wet biomass for hydrolysis, and generating sugar-rich hydrolysate to promote bacterial PHB production.",
       "oa_url": "https://doi.org/10.1016/j.biortech.2026.136422",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136422",
       "openalex_id": "https://openalex.org/W7243321900",
       "primary_topic": {
-        "id": "https://openalex.org/T10564",
-        "display_name": "Wastewater Treatment and Nitrogen Removal",
+        "id": "https://openalex.org/T10476",
+        "display_name": "Algal biology and biofuel production",
         "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -3892,7 +4081,7 @@
       "journal": "Bioresource Technology",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.biortech.2026.136416",
-      "abstract": "Fat, oil and grease (FOG) is an energy-rich co-substrate that can increase methane recovery from sewage-sludge anaerobic digestion, but its benefits are constrained by the release and accumulation of long-chain fatty acids (LCFAs). This review critically compares FOG–sludge co-digestion performance, LCFA inhibition and microbial adaptation, process-improvement strategies, and the formation and potential utilisation of FOG deposits. Reported digestion outcomes vary with FOG source and composition, loading basis, organic loading rate, hydraulic retention time, temperature, reactor configuration, feeding regime and inoculum adaptation; consequently, neither methane enhancement nor inhibition can be represented by a universal FOG-addition threshold. During sewer transport and accumulation, hydrolysis, calcium association, crystallisation and incorporation of mineral and non-lipid solids transform discharged FOG into heterogeneous deposits with altered LCFA availability. Batch studies show that grease-interceptor-derived deposits and sewer-recovered FOG-rich solids retain substantial methane potential. Evidence from defined LCFAs and calcium-saponified model FOG further indicates that calcium association can moderate acute LCFA exposure, although extensive precipitation or crystallisation may restrict substrate accessibility. The response therefore depends on FOG composition, calcium source, calcium/LCFA ratio and deposit structure. Future research should standardise deposit collection and characterisation, establish stable loading conditions under continuous feeding, directly link LCFA release with microbial conversion, and evaluate mineral accumulation, digestate quality, handling requirements, net energy and economic feasibility. Accordingly, FOG-deposit utilisation represents an emerging extension of conventional FOG co-digestion whose full-scale performance must be established through source-specific and continuous validation.",
+      "abstract": "Fat, oil and grease (FOG) is an energy-rich co-substrate that can increase methane recovery from sewage-sludge anaerobic digestion, but its benefits are constrained by the release and accumulation of long-chain fatty acids (LCFAs). This review critically compares FOG-sludge co-digestion performance, LCFA inhibition and microbial adaptation, process-improvement strategies, and the formation and potential utilisation of FOG deposits. Reported digestion outcomes vary with FOG source and composition, loading basis, organic loading rate, hydraulic retention time, temperature, reactor configuration, feeding regime and inoculum adaptation; consequently, neither methane enhancement nor inhibition can be represented by a universal FOG-addition threshold. During sewer transport and accumulation, hydrolysis, calcium association, crystallisation and incorporation of mineral and non-lipid solids transform discharged FOG into heterogeneous deposits with altered LCFA availability. Batch studies show that grease-interceptor-derived deposits and sewer-recovered FOG-rich solids retain substantial methane potential. Evidence from defined LCFAs and calcium-saponified model FOG further indicates that calcium association can moderate acute LCFA exposure, although extensive precipitation or crystallisation may restrict substrate accessibility. The response therefore depends on FOG composition, calcium source, calcium/LCFA ratio and deposit structure. Future research should standardise deposit collection and characterisation, establish stable loading conditions under continuous feeding, directly link LCFA release with microbial conversion, and evaluate mineral accumulation, digestate quality, handling requirements, net energy and economic feasibility. Accordingly, FOG-deposit utilisation represents an emerging extension of conventional FOG co-digestion whose full-scale performance must be established through source-specific and continuous validation.",
       "oa_url": "https://doi.org/10.1016/j.biortech.2026.136416",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136416",
@@ -3900,6 +4089,39 @@
       "primary_topic": {
         "id": "https://openalex.org/T10284",
         "display_name": "Anaerobic Digestion and Biogas Production",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "A fluorescence imaging-based method for microalgal biomass quantification in activated sludge–microalgae mixed cultures",
+      "authors": [
+        "Ranbin Liu",
+        "Shuai Wang",
+        "Dingrong Han",
+        "Xiaodi Hao"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136424",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136424",
+      "openalex_id": "https://openalex.org/W7246159252",
+      "primary_topic": {
+        "id": "https://openalex.org/T10476",
+        "display_name": "Algal biology and biofuel production",
         "field": {
           "id": "https://openalex.org/fields/21",
           "display_name": "Energy"
@@ -4979,7 +5201,7 @@
     {
       "title": "Expanding the Chemical Diversity of Mycosporine-like Amino Acids through Enzyme Engineering of the Stylophora pistillata D-Ala-D-Ala Ligase",
       "authors": [
-        "Miselle Hengardi",
+        "Miselle Tiana Hengardi",
         "Minh N. Nguyen",
         "Yee-Song Law",
         "Wei Qin Hong",
@@ -5357,7 +5579,7 @@
       "journal": "New Biotechnology",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.nbt.2026.12.002",
-      "abstract": "Calcineurin (Cn) regulates T-cell activation by dephosphorylating NFAT, enabling its nuclear translocation and transcription of immune-related genes. Clinical immunosuppressants such as cyclosporine A (CsA) inhibit Cn-dependent signaling but can cause substantial toxicity, motivating approaches that target the Cn–NFAT protein–protein interaction (PPI). We previously identified the C16orf74-derived peptide (C16) as a Cn–NFAT PPI inhibitor whose cellular application is limited by poor membrane permeability. Here, we conjugated C16 to the cell-penetrating peptides (CPPs) TAT and polyarginine (R11) and evaluated their biochemical and cellular activity. Structural modeling and fluorescence polarization competition assays supported retention of Cn binding following conjugation, while pull-down assays demonstrated association of C16 with endogenous Cn. Fluorescence microscopy demonstrated cellular uptake of both conjugates. TAT–C16 and R11–C16 reduced NFAT1 nuclear translocation in HeLa cells and attenuated NFAT-dependent reporter activity and IL2 transcription in Jurkat T cells at 10 µM. Viability assays indicated limited effects on Jurkat cell viability at concentrations up to 50 µM under the tested conditions. In primary human T cells from two healthy donors stimulated with anti-CD3/CD28 antibodies, TAT–C16 reduced IL2 mRNA and secreted IL-2 levels. Although cellular inhibition was less pronounced than with CsA, these findings support CPP–C16 conjugates as cell-permeable modulators of Cn–NFAT signaling and demonstrate functional activity in primary human T cells. Further studies are required to establish selectivity, primary-cell viability, and suitability for therapeutic development.",
+      "abstract": "Calcineurin (Cn) regulates T-cell activation by dephosphorylating NFAT, enabling its nuclear translocation and transcription of immune-related genes. Clinical immunosuppressants such as cyclosporine A (CsA) inhibit Cn-dependent signaling but can cause substantial toxicity, motivating approaches that target the Cn-NFAT protein-protein interaction (PPI). We previously identified the C16orf74-derived peptide (C16) as a Cn-NFAT PPI inhibitor whose cellular application is limited by poor membrane permeability. Here, we conjugated C16 to the cell-penetrating peptides (CPPs) TAT and polyarginine (R11) and evaluated their biochemical and cellular activity. Structural modeling and fluorescence polarization competition assays supported retention of Cn binding following conjugation, while pull-down assays demonstrated association of C16 with endogenous Cn. Fluorescence microscopy demonstrated cellular uptake of both conjugates. TAT-C16 and R11-C16 reduced NFAT1 nuclear translocation in HeLa cells and attenuated NFAT-dependent reporter activity and IL2 transcription in Jurkat T cells at 10µM. Viability assays indicated limited effects on Jurkat cell viability at concentrations up to 50µM under the tested conditions. In primary human T cells from two healthy donors stimulated with anti-CD3/CD28 antibodies, TAT-C16 reduced IL2 mRNA and secreted IL-2 levels. Although cellular inhibition was less pronounced than with CsA, these findings support CPP-C16 conjugates as cell-permeable modulators of Cn-NFAT signaling and demonstrate functional activity in primary human T cells. Further studies are required to establish selectivity, primary-cell viability, and suitability for therapeutic development.",
       "oa_url": "https://doi.org/10.1016/j.nbt.2026.12.002",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.nbt.2026.12.002",
@@ -5448,6 +5670,143 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Two‐Stage Workflow for Efficient Preparation of PQQ‐Dependent Methanol Dehydrogenase",
+      "authors": [
+        "Yan Wang",
+        "Haichuan Zhou",
+        "Min Wu",
+        "Huifeng Jiang"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/biot.70352",
+      "abstract": "Pyrroloquinoline quinone (PQQ)-dependent methanol dehydrogenases (MDHs), including MxaFI- and XoxF-type isoforms, are critical for environmental methane and methanol metabolism and show promising prospects for industrial methanol bioconversion. In this study, we established a two-stage workflow for the efficient preparation of MxaFI-type MDHs, which integrates heterologous production of the Ca2 +-free, PQQ-containing protein in Escherichia coli with the subsequent in vitro Ca2 + incorporation for holoenzyme reconstitution. Leveraging this strategy, we successfully acquired a MxaFI type MDH from Methylobacterium extorquens AM1 and identified a novel homolog from the earthworm nephridial symbiont Verminephrobacter eiseniae. This optimized workflow provides a robust technical platform for rapidly obtaining functional PQQ-dependent MDHs, facilitating their discovery and engineering and thereby promoting broader applications in industrial methanol bioconversion.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70352",
+      "openalex_id": "https://openalex.org/W7247541652",
+      "primary_topic": {
+        "id": "https://openalex.org/T12688",
+        "display_name": "Microbial metabolism and enzyme function",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Omics‐Guided Sugar Transporter Discovery for Microbial Biomass Conversion",
+      "authors": [
+        "Laurens Lambrecht",
+        "Inge Van Bogaert"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/biot.70348",
+      "abstract": "Lignocellulosic biomass is one of the most abundant renewable feedstocks for the sustainable microbial production of value-added chemicals. However, widely used industrial microorganisms generally lack the capacity to efficiently import and metabolize the pentose sugars xylose and arabinose, the second and third most abundant sugars after glucose. They also frequently exhibit limited utilization of cellobiose, the main product released during cellulose hydrolysis. Although extensive metabolic engineering has enabled pentose and cellobiose utilization, improving their uptake remains a critical bottleneck in advancing lignocellulosic bioprocesses. Additionally, there is also a need for transporters capable of supporting the co-consumption of glucose and pentose sugars. To address these challenges, omics-driven strategies have significant potential to reveal putative sugar transporters across fungi, yeasts, and bacteria, particularly given that substantial underexplored ecological niches and publicly available datasets remain largely untapped. In this review, we discuss bioinformatic workflows, in silico analyses, and experimental methods relevant for sugar transporter discovery and characterization, followed by an overview of recent discoveries of promising transporters for xylose, arabinose, and cellobiose uptake identified through the application of these computational and experimental methods in combination with omics technologies.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70348",
+      "openalex_id": "https://openalex.org/W7247641539",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Rational Vector Design for Robust Expression of Diverse Modalities via Targeted Integration",
+      "authors": [
+        "Shengyuan Zhao",
+        "Lin‐Chien Huang",
+        "Qinghao Zhang",
+        "William John Feaver",
+        "Johan Jeong",
+        "Gabriele Vincelli",
+        "Nicholas A. Pierson",
+        "Lin Zhang"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/biot.70350",
+      "abstract": "As biotherapeutic modalities become increasingly complex and the demand for advanced therapies continues to grow, there is an urgent need for highly efficient and streamlined cell line development platforms that deliver both robust expression and superior product quality. To address this need, we demonstrated the utility of a dual-landing-pad targeted integration (TI) CHO expression platform featuring two highly transcriptionally active loci for the development of three distinct modalities: a monoclonal antibody, a bispecific antibody with a two-armed scFv-Fc x Fab-Fc format, and a single-chain multi-specific molecule. We found that incorporating a cHS4 insulator between adjacent transcription units, optimizing gene positioning within each targeting vector at each locus, and increasing gene copy number could enhance both transcript and protein expression across all three modalities. Furthermore, for the bispecific antibody, rotating the positions of LC, HC, and scFvFc within the same vector revealed that the LHS (LC-HC-scFvFc) configuration achieved the optimal chain balance required for superior product quality. In summary, by utilizing rational vector design to address the inherent gene copy number constraints of the TI system, we harness its speed and precision to expedite cell line development while achieving the high expression levels and consistent product quality required for manufacturing biotherapeutics.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70350",
+      "openalex_id": "https://openalex.org/W7247653668",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Curcumin Loaded CuS/Silica Xerogel Nanocomposite: A Near Infrared (NIR) Light‐Activated Curcumin Release With Synergistic Photothermal and Photodynamic Antibacterial Effects",
+      "authors": [
+        "Abdurrahman Mustafa",
+        "Ahmed AlSarori",
+        "Duygu Yanardağ",
+        "İsmail Cihan Kaya",
+        "Hasan Akyıldız",
+        "Hüseyin Deveci",
+        "Gülcihan Guzel Kaya"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/biot.70353",
+      "abstract": "CuS/silica xerogel nanocomposite was designed as a light-activated carrier by a cost-effective sol-gel technique. The structural, morphological, optical, and textural properties as well as photothermal and photodynamic effects of the nanocomposites including different CuS ratio were investigated. Under NIR light, nanocomposite suspensions exhibited a temperature increase and ROS generation. The temperature of the nanocomposite including 10 wt.% CuS reached 43.8°C in 10 min (photothermal conversion efficiency: 46.65%). To determine the maximum loading efficiency, curcumin incorporation was conducted at three distinct stages: prior to gelation, during aging, and post-drying. The highest loading efficiency was specified as 93.0% in the aging stage. The release experiments showed enhanced curcumin release under NIR light. In the antibacterial activity tests, at high nanocomposite concentrations, no significant influence of light was observed. However, with the suspension concentration of 250 µg mL-1, NIR light-triggered curcumin release as well as photothermal/photodynamic effects improved antibacterial activity. The antibacterial activity against S. aureus and E. coli was determined as 98.56% and 97.55%, respectively. Mechanistic experiments revealed that curcumin release was the dominant contributor to antibacterial activity, followed by photothermal effect, and minor photodynamic contribution. These findings demonstrate the potential of curcumin-loaded CuS/silica xerogel nanocomposite as an NIR-responsive antibacterial platform.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70353",
+      "openalex_id": "https://openalex.org/W7247769341",
+      "primary_topic": {
+        "id": "https://openalex.org/T10782",
+        "display_name": "Nanoplatforms for cancer theranostics",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
         }
       }
     },
@@ -5745,6 +6104,41 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Chemical and activity evaluation of raw Angelicae Sinensis Radix: Optimized ultrasonic-assisted ethanol extraction vs water extraction",
+      "authors": [
+        "Jing Yang",
+        "Xingyu Zhou",
+        "Farooq Adil",
+        "Xingye Li",
+        "Pengfei Li",
+        "Lin Song"
+      ],
+      "journal": "Process Biochemistry",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1016/j.procbio.2026.11.023",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.procbio.2026.11.023",
+      "openalex_id": "https://openalex.org/W7241625448",
+      "primary_topic": {
+        "id": "https://openalex.org/T11709",
+        "display_name": "Traditional Chinese Medicine Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2707",
+          "display_name": "Complementary and alternative medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
         }
       }
     },
@@ -9295,45 +9689,6 @@
       }
     },
     {
-      "title": "Static magnetic field enhanced S⁰/Fe⁰-mediated sulfur‑iron based autotrophic denitrification: Simultaneous nitrogen and phosphorus removal performance and microbial coupled sulfur‑iron cycling mechanism",
-      "authors": [
-        "Kaiyao Hu",
-        "Jun Li",
-        "Xiang Jia",
-        "Zongyi Yang",
-        "Xingrong Yao",
-        "Wanqi Liu",
-        "Dongyue Li",
-        "Kailun Yang",
-        "Xing-Xing Xiong",
-        "Pengbiao Jia"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136356",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136356",
-      "openalex_id": "https://openalex.org/W7240046444",
-      "primary_topic": {
-        "id": "https://openalex.org/T10564",
-        "display_name": "Wastewater Treatment and Nitrogen Removal",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Initial oxidation and surface modification of polyethylene by the Bacillus cereus BR6119 ‐derived recombinant cytochrome P450",
       "authors": [
         "Bo‐Ra Choi",
@@ -11462,47 +11817,6 @@
       }
     },
     {
-      "title": "In vivo tibiofemoral kinematic changes before and 6 months after anterior cruciate ligament reconstruction assessed with biplanar dynamic fluoroscopy: an exploratory single-arm pilot study",
-      "authors": [
-        "Zhuo Yang",
-        "Huiting Li",
-        "Bohao Zhang",
-        "Peidong Liu",
-        "Chaofan Liao",
-        "Penghui Cui",
-        "Hong Cao",
-        "Yunzhao Bai",
-        "Ye Geng",
-        "Yonggang Tang",
-        "Qiuzhen Liang",
-        "Liang Zhang"
-      ],
-      "journal": "Frontiers in Bioengineering and Biotechnology",
-      "date": "2026-11-24",
-      "doi": "https://doi.org/10.3389/fbioe.2026.1970358",
-      "abstract": "Background Conventional methods for assessing knee stability after anterior cruciate ligament (ACL) reconstruction are unable to accurately evaluate dynamic function under weight-bearing conditions. In this exploratory single-arm pilot study, biplanar dynamic fluoroscopy was used to describe changes in tibial kinematic parameters in ACL-reconstructed knees between preoperative and 6-month postoperative assessments. Methods In this exploratory single-arm pilot study, twenty patients (7 females, 13 males; mean age 33.45 ± 8.70 years) with Magnetic resonance imaging (MRI) confirmed ACL rupture were prospectively enrolled. Biplanar dynamic fluoroscopy and computed tomography-based 3D modeling were used to assess tibial kinematics during weight-bearing knee extension and rotation tasks. Linear mixed-effects models (LMMs) were used to analyze kinematic data during the knee extension task. Femoral and tibial tunnel positions were quantified on postoperative CT using the Bernard-Hertel quadrant and Stäubli methods, and their associations with kinematics were examined using exploratory Spearman correlations with false discovery rate correction. For the rotation task, kinematic ranges were quantified using noise-robust 95th–5th percentile ranges and compared using paired *t*-tests. The 95% confidence intervals (CIs) were also reported. Results At 6 months postoperatively, Lysholm and IKDC subjective scores were significantly higher than preoperative values (both P < 0.001). Regarding the first exploratory question, linear mixed-effects models showed a significant main effect of time on anterior-posterior tibial translation during weight-bearing knee extension (P = 0.007) without a significant time × angle interaction; angle-specific analyses indicated significantly lower postoperative values at deep flexion (−1.05 mm at 90°, bootstrap 95% CI −1.75 to −0.19; −1.60 mm at 105°, −2.33 to −0.59). Regarding the second exploratory question, the range of tibial internal-external rotation during the weight-bearing rotation task did not differ significantly between assessments (P = 0.080); this question was therefore not supported. As a secondary, hypothesis-generating finding, the 95th–5th percentile range of anterior-posterior translation during the rotation task was lower postoperatively (3.48 ± 1.23 vs. 2.48 ± 1.26 mm; mean difference 1.00 mm, 95% CI 0.26 to 1.75; P = 0.011). Superior-inferior tibial position was also lower postoperatively (main effect of time, P < 0.001); because absolute superior-inferior values depend on the coordinate-system origin, this finding should not be interpreted as joint-space narrowing or clinical improvement. Femoral tunnels were located at 19.2% ± 6.5% along Blumensaat’s line and 26.9% ± 7.2% in notch height, and tibial tunnels at 39.4% ± 7.3% anteroposteriorly; no tunnel position parameter was significantly associated with postoperative kinematics after false discovery rate correction (all q > 0.05). Conclusion In this exploratory single-arm pilot cohort, anterior-posterior tibial position was lower at 90° and 105° at 6 months in exploratory angle-specific comparisons, despite a nonsignificant time-by-angle interaction. Anterior-posterior excursion during the voluntary weight-bearing rotation task was also lower postoperatively. These preliminary findings require confirmation in larger controlled studies. Tunnel positions, although variable, showed no significant association with 6-month kinematics in exploratory analyses.",
-      "oa_url": "https://doi.org/10.3389/fbioe.2026.1970358",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.3389/fbioe.2026.1970358",
-      "openalex_id": "https://openalex.org/W7239436001",
-      "primary_topic": {
-        "id": "https://openalex.org/T10442",
-        "display_name": "Knee injuries and reconstruction techniques",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2746",
-          "display_name": "Surgery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
       "title": "A Platform Approach to Continuous mRNA Purification",
       "authors": [
         "Ashley Reeder",
@@ -12117,37 +12431,6 @@
       }
     },
     {
-      "title": "From Biotransformation to Bioprocess: Bridging Reaction Performance and Manufacturing Feasibility in Microbial Biocatalysis for Food Ingredients",
-      "authors": [
-        "Abeer Essam Noman",
-        "Naif S. Al-barha"
-      ],
-      "journal": "Journal of Industrial Microbiology & Biotechnology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/jimb/kuag031",
-      "abstract": "Microbial enzymes and whole cells convert food-derived precursors into food ingredients under mild conditions, but laboratory conversion alone does not establish food-grade manufacturability. Previous reviews have emphasized catalysts, engineering strategies, or individual products. This critical narrative review complements those perspectives through a descriptive comparison of six transformation classes-hydrolysis and selective deconjugation, glycosylation, epimerization, decarboxylation, redox conversion, and acyl transfer-and their dominant constraints: selectivity, donor supply and economy, equilibrium, pH and salt burden, cofactor balance and product toxicity, or phase behavior and water activity. Detailed analysis then covers five food-ingredient categories-D-allulose, isoquercitrin, γ-aminobutyric acid, vanillin, and structured lipids-represented by six selected product-process-application units. These are assessed using common descriptive categories covering reaction, process, operational, recovery and specification, food-system, and safety, regulatory, and economic evidence. Conversion or titer alone cannot establish manufacturing readiness without realistic loading, catalyst lifetime, isolated-product recovery, product specification, and application evidence. Operational evidence varied across the selected processes, ranging from laboratory-scale catalyst stability measurements to reported pilot- and industrial-scale validation of continuous structured-lipid production. However, complete downstream recovery, finished-ingredient specifications, and process-level economic evidence remained insufficiently documented. Evidence from prolonged operation does not in itself establish isolated-product recovery or performance in the intended food application. No single engineering approach addresses the different constraints of all transformation classes.",
-      "oa_url": "https://doi.org/10.1093/jimb/kuag031",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1093/jimb/kuag031",
-      "openalex_id": "https://openalex.org/W7238873851",
-      "primary_topic": {
-        "id": "https://openalex.org/T14150",
-        "display_name": "Biochemical and biochemical processes",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1305",
-          "display_name": "Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "ClpC regulates stress adaptation and virulence in methicillin-resistant Staphylococcus aureus",
       "authors": [
         "Hechao Du",
@@ -12353,84 +12636,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Trimanganese tetraoxide nanozymes improved cardiac function after myocardial infarction in mice",
-      "authors": [
-        "Han Liu",
-        "Kun-peng Lv",
-        "Yiwei Li",
-        "Teng-zhi Ma",
-        "Yang Ma",
-        "Siyu Lu",
-        "Sa Liu",
-        "Ke-yin Liu",
-        "Hao Wang",
-        "Weidong Qin",
-        "Bin Liu",
-        "王东海"
-      ],
-      "journal": "Frontiers in Bioengineering and Biotechnology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.3389/fbioe.2026.1971420",
-      "abstract": "Background Myocardial infarction (MI), a life-threatening disease with high morbidity and mortality, was mainly caused by occlusion of coronary artery. Trimanganese tetraoxide (Mn 3 O 4) nanozymes have antioxidative activities and play a protective effect in acute kidney injury and inflammatory bowel disease. However, their potential application in MI has not yet been clearly established. Materials and methods A thermosensitive chitosan (CS) hydrogel was synthesized and used to encapsulate Mn 3 O 4 nanoparticles (Mn 3 O 4 @CS hydrogel). The biocompatibility and antioxidative effect of Mn 3 O 4 @CS hydrogel were evaluated by CCK-8 assay and live/dead staining as well as molecular analysis in H9C2 cardiomyocytes. In vivo, MI was established by ligation of the left anterior descending (LAD) coronary artery in mice, followed by local injection of the Mn 3 O 4 @CS hydrogel into the infarcted region. Echocardiography was performed to assess cardiac function. Heart morphology was analyzed by H&E and Masson staining. RT-qPCR and Western blotting analysis were used to evaluate the inflammatory response. Results After gradient experiment, 10 μg/mL Mn 3 O 4 nanoparticles and 600 μM hydrogen peroxide (H 2 O 2) were selected for subsequent assays. In vitro, the Mn 3 O 4 @CS hydrogel exhibited excellent biocompatibility and had no toxic effects on H9C2 cells. Mn 3 O 4 @CS hydrogel reduced H 2 O 2 induced cell death and inflammatory cytokines expression, probably through ROS/PARP-1/NF-κB pathway. In MI mice, local injection of the Mn 3 O 4 @CS hydrogel markedly reduced mortality and infarct size, improved cardiac function, alleviated myocardial fibrosis, and reduced inflammatory cytokines expression. Conclusion Mn 3 O 4 @CS hydrogel alleviated MI and improved cardiac function by inhibition of inflammation and fibrosis. Mn 3 O 4 nanoparticles might be an optimal choice in the treatment of MI.",
-      "oa_url": "https://doi.org/10.3389/fbioe.2026.1971420",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.3389/fbioe.2026.1971420",
-      "openalex_id": "https://openalex.org/W7238733674",
-      "primary_topic": {
-        "id": "https://openalex.org/T12302",
-        "display_name": "Advanced Nanomaterials in Catalysis",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2505",
-          "display_name": "Materials Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Research progress of mesenchymal stem cells in the treatment of refractory wounds",
-      "authors": [
-        "Wenqi Sun",
-        "Shengmeng Yuan",
-        "Jiting Li",
-        "Shuang Wu",
-        "Zhaorui Jin",
-        "Fangjun Huo",
-        "Chao Yang",
-        "Weidong Tian"
-      ],
-      "journal": "Frontiers in Bioengineering and Biotechnology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.3389/fbioe.2026.1916836",
-      "abstract": "Refractory wounds, such as diabetic foot ulcers, ischemic ulcers associated with chronic limb-threatening ischemia, and venous ulcers, pose substantial clinical challenges because of their complex pathophysiology, which is characterized by persistent inflammation, impaired angiogenesis, and abnormal extracellular matrix remodeling. Mesenchymal stem cells and their derivatives have shown great promise in wound repair owing to their multifaceted biological functions, including immunomodulation, proangiogenic activity, anti-apoptotic effects, promotion of re-epithelialization and extracellular matrix remodeling. Compared with conventional interventions such as debridement or skin grafting, MSCs may enhance wound healing by reshaping the local microenvironment. Based on current understanding of the pathological mechanisms of refractory wounds, this review summarizes the key mechanisms through which MSCs promote wound healing and compares the advantages and potential applications of various cell sources and delivery strategies. In recent years, novel delivery approaches based on MSC secretome combined with functional biomaterials have shown potential for improved efficacy and safety. With the rational selection of delivery methods and optimization of delivery systems, MSC-based therapies are expected to achieve clinical translation and personalized treatment in the treatment of refractory wounds.",
-      "oa_url": "https://doi.org/10.3389/fbioe.2026.1916836",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.3389/fbioe.2026.1916836",
-      "openalex_id": "https://openalex.org/W7238738039",
-      "primary_topic": {
-        "id": "https://openalex.org/T10771",
-        "display_name": "Wound Healing and Treatments",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2746",
-          "display_name": "Surgery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     },
@@ -14701,43 +14906,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Characterisation of Limosilactobacillus reuteri BG-R33®, an evolved aerotolerant derivative of the probiotic strain ATCC PTA 5289",
-      "authors": [
-        "Malin Sendelius",
-        "Ludwig Ermann Lundberg",
-        "Punya Pallabi Mishra",
-        "Peidi Liu",
-        "Sebastian Håkansson",
-        "Jakob BF Axelsson",
-        "Gianfranco Grompone",
-        "Stefan Roos"
-      ],
-      "journal": "Journal of Industrial Microbiology & Biotechnology",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1093/jimb/kuag030",
-      "abstract": "Probiotic strains intended for use in the oral cavity and upper respiratory tract are exposed to substantially higher oxygen levels than strains targeting the intestinal environment. We hypothesised that continuous oxygen exposure of an established probiotic strain used under conditions of high oxidative pressure, namely Limosilactobacillus reuteri ATCC PTA 5289 (Lr5289), would enable the natural selection of a variant better adapted to such an environment. Using this approach, the novel strain L. reuteri BG-R33® (DSM 33633) was obtained and demonstrated improved tolerance to an oxygen-rich environment. Interestingly, the strain also exhibited increased tolerance to hydrogen peroxide, a frequent challenge in the oral environment. In addition, compared to its progenitor, the novel strain showed a slightly improved capacity to inhibit the oral pathogen Streptococcus mutans and enterotoxigenic Escherichia coli, mainly through production of the antimicrobial metabolite reuterin. Tolerance to gastrointestinal stressors was also evaluated, and BG-R33® displayed increased bile tolerance compared with Lr5289, whereas tolerance to low pH (2.0) and adhesion to mucus and saliva did not differ between the strains. Both the genotype and phenotype of the novel strain were shown to be stable. Finally, BG-R33® was characterised in direct comparison with Lr5289 and exhibited a similar genomic and phenotypic safety profile, with no concerns identified. These subtle but distinct differences between the strains provide a rationale for further investigation of L. reuteri BG-R33® for applications targeting disorders of the oral cavity and upper respiratory tract.",
-      "oa_url": "https://doi.org/10.1093/jimb/kuag030",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/jimb/kuag030",
-      "openalex_id": "https://openalex.org/W7235724259",
-      "primary_topic": {
-        "id": "https://openalex.org/T10141",
-        "display_name": "Probiotics and Fermented Foods",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1106",
-          "display_name": "Food Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -17444,175 +17612,6 @@
         "domain": {
           "id": "https://openalex.org/domains/2",
           "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "Sequential regulation of dual catalytic modules for the directed biosynthesis of 2,5-furandicarboxylic acid in Escherichia coli",
-      "authors": [
-        "Fan Yang",
-        "Yan Li",
-        "Xinrui Qi",
-        "Huanan Li",
-        "Wanli Cheng",
-        "Jiashu Liu",
-        "Zhengbing Jiang"
-      ],
-      "journal": "Bioresources and Bioprocessing",
-      "date": "2026-11-07",
-      "doi": "https://doi.org/10.1186/s40643-026-01159-5",
-      "abstract": "Bioconversion of 5-hydroxymethylfurfural (HMF) to 2,5-furandicarboxylic acid (FDCA) confers advantages of mild conditions, high selectivity, and eco-friendliness. However, enzymatic catalysis is expensive and multi-strain microbial catalysis is limited by the transmembrane transport of intermediates between strains, restricting the efficient synthesis of FDCA and generating a byproduct. In this study, we aimed to establish sequential regulation of dual catalytic modules in Escherichia coli to precisely control the expression of hydroxymethylfurfural oxidase (HMFO) and vanillin dehydrogenase (VDH1), enabling the directed one-pot conversion of HMF to FDCA with no detectable accumulation of the measured intermediates and simplifying the operational process. At a 15 mM HMF scale, this strategy achieved a FDCA yield of 100%, significantly higher than the 78.6% yield of the dual-enzyme cascade system established by HMFO and VDH1, and the 56.73% yield from the dual-strain catalysis constructed by two engineered E. coli strains that harbor either hmfo or vdh1(Student's t-test, p < 0.0001). Furthermore, at a laboratory scale (production of a fermentation broth containing 100 g of FDCA), life cycle assessment demonstrated sequential regulation of dual catalytic modules represented the lowest environmental impact among the three systems (dual-strain catalysis and dual-enzyme cascade). It reduced global warming potential, fossil fuel depletion, and ecotoxicity by 70-82% compared with the other two systems. Overall, this study establishes a more efficient and sustainable strategy for directed FDCA biosynthesis.",
-      "oa_url": "https://doi.org/10.1186/s40643-026-01159-5",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s40643-026-01159-5",
-      "openalex_id": "https://openalex.org/W7225451646",
-      "primary_topic": {
-        "id": "https://openalex.org/T11009",
-        "display_name": "Catalysis for Biomass Conversion",
-        "field": {
-          "id": "https://openalex.org/fields/15",
-          "display_name": "Chemical Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1503",
-          "display_name": "Catalysis"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Integrated simultaneous fermentation–pervaporation for intensified bioethanol production and recovery in a corn stover cascade biorefinery",
-      "authors": [
-        "Helena Candela",
-        "Alba Esther Illera",
-        "Pedro Barea",
-        "María Teresa Sanz"
-      ],
-      "journal": "Bioresources and Bioprocessing",
-      "date": "2026-11-07",
-      "doi": "https://doi.org/10.1186/s40643-026-01152-y",
-      "abstract": "Corn stover was valorized through an integrated cascade biorefinery combining subcritical water pretreatment, enzymatic hydrolysis, alcoholic fermentation, and pervaporation for intensified bioethanol production and recovery. Subcritical water treatment effectively solubilized the hemicelluloses while increasing cellulose accessibility in the solid residue. This enabled glucose yields of approximately 80% after 24 h of enzymatic hydrolysis. The resulting hydrolysate was then used in two strategies for the production and recovery of bioethanol. In the first one, the glucose-rich liquid was efficiently fermented by Saccharomyces cerevisiae, achieving complete glucose consumption within 15 h and an ethanol yield of 91%. Subsequently, ethanol was recovered through pervaporation, where silicone membranes were identified as the most suitable option due to their superior permeation performance. A novel integrated simultaneous fermentation-pervaporation (SFP) approach was developed as the second strategy to intensify bioethanol production and recovery by coupling both processes in a single operation. Operating the hybrid process at 38 °C substantially enhanced ethanol removal, allowing 98% of the produced ethanol to be recovered within only 15.3 h, compared with 60% recovery achieved by the sequential strategy. SFP at 38 °C achieved the highest overall yield, reaching 97% and demonstrated that integrating fermentation and pervaporation at this temperature effectively improved ethanol recovery and process productivity, providing a promising approach for sustainable lignocellulosic biorefineries.",
-      "oa_url": "https://doi.org/10.1186/s40643-026-01152-y",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s40643-026-01152-y",
-      "openalex_id": "https://openalex.org/W7225451989",
-      "primary_topic": {
-        "id": "https://openalex.org/T10171",
-        "display_name": "Biofuel production and bioconversion",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Adaptive laboratory evolution of Cupriavidus necator to sodium salts as a whole cell engineering strategy for enhanced trehalose production",
-      "authors": [
-        "Lisa van der Sande",
-        "Manuel Müller",
-        "Habibu Aliyu",
-        "Anne‐Kristin Kaster",
-        "Dirk Holtmann"
-      ],
-      "journal": "Microbial Cell Factories",
-      "date": "2026-11-07",
-      "doi": "https://doi.org/10.1186/s12934-026-03167-8",
-      "abstract": "Trehalose is an important compatible solute with diverse applications in the pharmaceutical, food, and cosmetic industries. In Cupriavidus necator, trehalose biosynthesis is naturally associated with osmotic stress, but typically retained intracellularly as an osmo-protectant. In this study, adaptive laboratory evolution (ALE) was used as a whole cell engineering strategy to adapt C. necator H16 to increasing osmotic stress. ALE was performed with independent lineages and gradually increasing concentrations of NaCl and Na₂SO₄, reaching stable growth at up to 500 mM NaCl or 400 mM Na₂SO₄. In selected single colonies of the adapted cultures, the SetA sugar efflux transporter from Escherichia coli was expressed to enable trehalose secretion. Moderate concentrations of Na₂SO₄ were identified as most effective osmotic trigger, balancing growth and trehalose production. Under the selected production conditions the best-performing adapted isolate produced 11.5 g/L trehalose from 20 g/L fructose, corresponding to 60.5% of the theoretical maximum yield, compared to 7.4 g/L and 42.1% in the parental strain. Genome sequencing revealed mutations affecting transporters, membrane structure, metabolism and regulators. These mutations are considered contributors to the observed osmoadaptive phenotype, while individual effects on trehalose production were not resolved. Overall, the results demonstrate the potential of ALE as a whole cell engineering strategy for generating C. necator isolates with improved extracellular trehalose production under defined conditions.",
-      "oa_url": "https://doi.org/10.1186/s12934-026-03167-8",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s12934-026-03167-8",
-      "openalex_id": "https://openalex.org/W7225450397",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Bacillus subtilis as a heterologous host for production and secretion of a hyperthermostable archaeal subtilisin-like protease",
-      "authors": [
-        "Miha Bahun",
-        "Nataša Poklar Ulrih"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-07",
-      "doi": "https://doi.org/10.1007/s00253-026-14093-5",
-      "abstract": "Pernisine is a subtilisin-like protease from the hyperthermophilic archaeon Aeropyrum pernix. Its ability to degrade resistant protein substrates such as prion proteins makes this protease attractive for industrial applications. Here, we used Bacillus subtilis as a heterologous host for expression and secretion prepropernisine, a precursor of pernisine. The native secretion signal peptide of prepropernisine was replaced with a signal peptide of native B. subtilis preprosubtilisin E to achieve efficient secretion. Among the four promoters tested, xylose-inducible promoter yielded the highest level of propernisine production, with a titer of 175 mg per l of culture. The produced propernisine was purified from the culture medium using a combination of ultrafiltration, anion-exchange chromatography, and heat treatment. Approximately 115 mg of propernisine with 80% purity was obtained per liter of culture, representing a 10-fold higher yield than previously achieved with other heterologous hosts. Activated pernisine obtained from B. subtilis exhibited remarkably high thermostability, with optimal activity at temperatures above 90 °C and across a pH range of 7 to 9. In addition, it retained approximately 60% of initial activity after autoclaving and efficiently degraded collagen and meat. The stability and performance of pernisine from B. subtilis were nearly identical to that of pernisine produced in Escherichia coli. Overall, these findings demonstrate that B. subtilis is a promising host for further optimization of cultivation conditions and scale-up to controlled bioreactor cultivation, to achieve production of pernisine at industrial level. Key points • Bacillus subtilis efficiently produced and secreted recombinant propernisine. • Propernisine was readily purified from the culture medium. • Activated pernisine exhibited high thermostability and efficient meat hydrolysis.",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14093-5",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14093-5",
-      "openalex_id": "https://openalex.org/W7225387061",
-      "primary_topic": {
-        "id": "https://openalex.org/T11617",
-        "display_name": "Enzyme Production and Characterization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1305",
-          "display_name": "Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Theoretical georeferenced potential for biomethane production in Brazil from organic waste, including logistics and cost aspects",
-      "authors": [
-        "Andreza Nascimento Vaz",
-        "Electo Eduardo Silva Lora",
-        "Ana Paula Mattos",
-        "Leonardo Peña Pupo",
-        "Matheus Siqueira Barros",
-        "Olasunkanmi Opeoluwa Adeoye"
-      ],
-      "journal": "Biofuels Bioproducts and Biorefining",
-      "date": "2026-11-07",
-      "doi": "https://doi.org/10.1002/bbb.70237",
-      "abstract": "One of the challenges for biomethane production in Brazil, as well as its use, is related to transportation logistics, owing to the lack of detailed studies of the entire supply chain at a national level, which includes all the stages from waste collection to transportation for its final use. In addition, the lack of adequate logistics and infrastructure for biomethane can make its production economically unfeasible. Given this, this article aims to present a study of the potential for producing biomethane from animal manure, sewage sludge, and vinasse from sugar cane and corn, considering its end use, biogas production costs, and purification technologies, using the Geographic Information Systems method for georeferencing. ArcGIS Pro 3.7 software was used to study logistics and create biomethane potential and cost maps. Amine scrubbing was the most efficient technology, at around 97.02%. With this technology, a biomethane production potential of 1.101 billion m 3 per year was estimated from the total waste studied in Brazil. However, water scrubbing had the lowest specific production cost for plants with capacities greater than 500 m 3 h −1, around 29.97 US$ MWh −1 for a 2000 m 3 h −1 plant, considering transportation by truck and 33.97 US$ MWh −1 considering the same size plant and direct injection into the natural gas network. Considering the average price of natural gas in Brazil in 2024 of 68.87 US$ MWh −1, biomethane proved to be economically viable from a capacity of 500 m 3 h −1 using water scrubbing, pressure swing adsorption, and membrane separation technologies, and from 700 m 3 h −1 with amine scrubbing technology. This shows that it is economically possible to produce biomethane in some regions of Brazil when the logistics are adequately exploited.",
-      "oa_url": "https://doi.org/10.1002/bbb.70237",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/bbb.70237",
-      "openalex_id": "https://openalex.org/W7225456379",
-      "primary_topic": {
-        "id": "https://openalex.org/T10284",
-        "display_name": "Anaerobic Digestion and Biogas Production",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     }
