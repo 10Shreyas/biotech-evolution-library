@@ -1,29 +1,271 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-08T16:07:15.565730+00:00",
+  "fetched_at": "2026-12-09T16:51:49.646684+00:00",
   "period": {
-    "from": "2026-11-08",
-    "to": "2026-12-08"
+    "from": "2026-11-09",
+    "to": "2026-12-09"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 37,
+    "ACS Synthetic Biology": 38,
     "Metabolic Engineering": 13,
-    "Nature Chemical Biology": 37,
-    "Nature Biotechnology": 9,
+    "Nature Chemical Biology": 38,
+    "Nature Biotechnology": 11,
     "Synthetic Biology": 1,
-    "Cell Systems": 3,
+    "Cell Systems": 5,
     "Molecular Systems Biology": 9,
     "Journal of Biological Engineering": 10,
     "Synthetic and Systems Biotechnology": 13,
-    "Current Opinion in Biotechnology": 6,
-    "Biotechnology Journal": 7,
-    "Trends in biotechnology": 12,
-    "ACS Chemical Biology": 19,
+    "Current Opinion in Biotechnology": 7,
+    "Biotechnology Journal": 9,
+    "Trends in biotechnology": 13,
+    "ACS Chemical Biology": 21,
     "Nature Reviews Bioengineering": 6,
-    "Microbial Biotechnology": 4
+    "Microbial Biotechnology": 5
   },
   "works": [
+    {
+      "title": "Predicting Anticancer Peptides by Weighted Integration of Enhanced Structural Descriptors and ESM3-Based Semantic Representations with Multi-Scale Temporal Convolutional Networks",
+      "authors": [
+        "Raza Ali",
+        "Shahid Akbar",
+        "Quan Zou",
+        "Wajdi Alghamdi",
+        "Arshad Ahmad",
+        "Lei Xu"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00600",
+      "abstract": "Cancer remains a major global health concern and poses serious risks to humans. Conventional cancer therapies and laboratory-based approaches have been widely adopted; however, their high cost and associated side effects limit their overall effectiveness. Over the past decade, significant progress has been made in cancer treatment using anticancer peptides (ACPs), which offer a promising alternative for developing safer and more reliable therapies with minimal side effects. In this study, we propose an efficient computational model, pAntiCPs-ESM3, to accurately predict ACP samples. The input peptide sequences were transformed into a 2D structural matrix using RECM-based residual embedding. Subsequently, the generated RECM matrices were further processed using LPQ and DWT to produce new feature descriptors, namely RECM-LPQ and RECM-DWT. In addition, an ESM3-based protein language model was employed to extract contextual and semantic features. The extracted descriptors were integrated using differential evolution-based weighted feature fusion to form a multimodal representation. To further enhance performance, a two-tier feature selection technique was employed to select the optimal informative feature set. Finally, a multi-scale temporal convolution network (MsTCN) was trained using the optimized feature set. Our proposed pAntiCPs-ESM3 model achieved a training accuracy of 94.43% and an AUC of 0.98. To examine generalization performance, the model was tested on two independent datasets, achieving improved testing accuracies of approximately 9% and 5% for Ind-I and Ind-II, respectively. The generalized efficacy and stability of the pAntiCPs-ESM3 predictor highlight its potential as a valuable web server in academic research, diagnosis, and treating cancer diseases. Additionally, we provide a user-friendly web server of pAntiCPs-ESM3, which is available at https://panticpsesm3.pythonanywhere.com/, and code and datasets are available at https://github.com/shahidawkum/pAntiCPs-ESM3.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00600",
+      "openalex_id": "https://openalex.org/W7248860808",
+      "primary_topic": {
+        "id": "https://openalex.org/T12254",
+        "display_name": "Machine Learning in Bioinformatics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Sialic acid augments therapeutic T cell fitness through cellular stress response",
+      "authors": [
+        "Yujie Shi",
+        "Yingqin Hou",
+        "Leigh-Anne Cui",
+        "Eleanor E. Bashian",
+        "Jaroslav Žák",
+        "Isaraphorn Pratumchai",
+        "John Ross Teijaro",
+        "Robert Saddawi‐Konefka",
+        "Jorge Silvio Gutkind",
+        "Chuan Wu",
+        "Peng Wu"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1038/s41589-026-02396-7",
+      "abstract": "Hyperosmolarity is a hallmark of the tumor microenvironment that contributes to profound immune suppression, yet its impact on T cell differentiation remains underexplored. Here, through systematic osmolyte screening, we identify N -acetylneuraminic acid (Neu5Ac), the most abundant form of sialic acid in humans, as a unique osmotic regulator that simultaneously preserves T cell stemness while promoting proliferation. Mechanistically, Neu5Ac activates the tonicity-responsive transcription factor NFAT5-mediated osmosensing while scavenging reactive oxygen species. These dual stress–response pathways converge on AKT inhibition, leading to preservation of T cell stemness via activation of the master differentiation regulator FOXO1. In parallel, reduced reactive oxygen species levels improve redox homeostasis and mitochondrial fitness, thereby promoting T cell proliferation. Together, these findings reveal an underappreciated role of osmotic and oxidative stress in shaping T cell fate and establish Neu5Ac supplementation as a simple, translatable strategy to generate therapeutically relevant quantities of T cells with superior functional quality.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02396-7",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02396-7",
+      "openalex_id": "https://openalex.org/W7248878189",
+      "primary_topic": {
+        "id": "https://openalex.org/T10031",
+        "display_name": "T-cell and B-cell Immunology",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Building a better board",
+      "authors": [
+        "Mark Kessel"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1038/s41587-026-03425-5",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03425-5",
+      "openalex_id": "https://openalex.org/W7248769475",
+      "primary_topic": {
+        "id": "https://openalex.org/T10019",
+        "display_name": "Corporate Finance and Governance",
+        "field": {
+          "id": "https://openalex.org/fields/20",
+          "display_name": "Economics, Econometrics and Finance"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2003",
+          "display_name": "Finance"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "authors": [
+        "Jiayi Li",
+        "Xiaoxu Wei",
+        "Haoqing Dou",
+        "Huixian Tang",
+        "Ying Yu",
+        "Zongyi Yi",
+        "Wensheng Wei"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1038/s41587-026-03367-y",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03367-y",
+      "openalex_id": "https://openalex.org/W7248834086",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Systems biology-driven cell–cell interactions between mammalian cells and their microbiome",
+      "authors": [
+        "Arjun Patel",
+        "Juan Diez-Trujillo",
+        "Diego Martinez",
+        "Cristal Zúñiga"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103593",
+      "abstract": "Unraveling host–microbiome interactions is increasingly important for more efficient and sustainable ways to test therapies and produce biologics, chemicals, and other high-value products. Achieving this goal requires integrating cell communication and microbial community biology with mammalian-cell systems to capture the complexity of health and disease. Systems biology underpins this integration by combining multi-omics data with genome-scale metabolic models of microbial communities, host cells, and their interactions. These approaches support the generation of thousands of simulated conditions, standardized metadata, data-driven, and experimentally validated strategies for biological design and process optimization. Combining systems biology with artificial intelligence can accelerate the identification of interpretable, mechanistically grounded phenomena that improve our understanding and control of host–microbe interactions.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103593",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103593",
+      "openalex_id": "https://openalex.org/W7248805751",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Profiling the N -Acyl l -Homoserine Lactone Landscape: How Acyl Chain Length (C1−C20) and 3-Oxo Modification Drive LuxR-type Receptor Activation and Inhibition",
+      "authors": [
+        "Isabel D. Cannell",
+        "Daniel E. Manson",
+        "Helen E. Blackwell"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1021/acschembio.6c00724",
+      "abstract": "Common bacteria coordinate group behaviors in a cell-density-dependent manner through quorum sensing. In Gram-negative bacteria, quorum sensing is typically mediated by LuxI/LuxR systems, where LuxI-type synthases produce N-acyl l-homoserine lactone (AHL) signals that are detected by LuxR-type receptors to regulate gene expression. Although AHLs share a conserved l-homoserine lactone headgroup, receptor selectivity is encoded by the acyl tail, which varies in length and oxidation state. Here, we systematically interrogate the chemical determinants of AHL activity by synthesizing a set of 37 analogues spanning all acyl chain lengths from C1 to C20 with and without 3-oxo substitution. Evaluation of these compounds across seven LuxR-type receptors using cell-based reporter assays revealed detailed structure-activity relationships linking acyl tail architecture to receptor modulation. We identified distinct chain-length optima for agonism and antagonism and demonstrated that both parameters are strongly receptor-dependent. Interestingly, many of the antagonists displayed non-classical partial agonism behavior, with both antagonistic and agonistic activity on a receptor depending on concentration. Together, these results define several key chemical features governing LuxR:ligand recognition and establish generalizable principles for tuning AHL activity across some of the most studied LuxR-type receptors. This work also provides a framework for understanding how structural variation in native AHLs influences signaling specificity and for building hypotheses about the potential roles of LuxI/LuxR quorum sensing in interspecies interactions in complex mixed-microbial environments.",
+      "oa_url": "https://doi.org/10.1021/acschembio.6c00724",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00724",
+      "openalex_id": "https://openalex.org/W7202215605",
+      "primary_topic": {
+        "id": "https://openalex.org/T10593",
+        "display_name": "Bacterial biofilms and quorum sensing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Chemically Induced Deoxyribose Conformational Switch at Abasic Sites Controls Exonucleolytic Stalling of T4 DNA Polymerase",
+      "authors": [
+        "Yahong Liu",
+        "Xu-Yang Shen",
+        "Si-Cheng Yang",
+        "Ruo-Yao Cui",
+        "Ying Liu",
+        "Ying‐Lin Zhou",
+        "Xin‐Xiang Zhang"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1021/acschembio.6c00791",
+      "abstract": "Abasic (AP) sites are DNA lesions with open-chain/closed-ring deoxyribose equilibria, but whether this chemistry can regulate nuclease activity remains unknown. Here, we uncover a chemically programmable deoxyribose conformational switch at AP sites that enables single-nucleotide control over T4 DNA polymerase exonuclease activity. Hydrazine labeling followed by reductive stabilization locks AP-site deoxyribose into an open-chain conformation, stalling the enzyme precisely one nucleotide downstream of the lesion, whereas nonreduced oxyamine adducts appear to favor closed-ring structures permitting complete digestion. Critically, these distinct enzymatic outcomes are consistent with a chemically induced open-chain/closed-ring conformational switch of AP-site deoxyribose, rather than the steric bulk or other features of the modifiers. Molecular dynamics simulations reveal that the open-chain conformation disrupts a critical deoxyribose-Asn214 hydrogen bond in the active site, misaligning the scissile phosphate relative to catalytic metal ions and blocking hydrolysis. This work establishes a \"chemistry-conformation-function\" relationship for controlling DNA-enzyme interactions and offers a useful foundation for developing lesion-responsive DNA analytical strategies.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00791",
+      "openalex_id": "https://openalex.org/W7248776541",
+      "primary_topic": {
+        "id": "https://openalex.org/T10432",
+        "display_name": "DNA and Nucleic Acid Chemistry",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Development of Novel Artificial Promoters in Saccharomyces Cerevisiae and Their Application in 7-Dehydrocholesterol Production",
       "authors": [
@@ -1068,6 +1310,37 @@
       }
     },
     {
+      "title": "Machine learning inference of natural product chemistry across biosynthetic gene cluster types",
+      "authors": [
+        "Martin Larralde",
+        "Georg Zeller"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101788",
+      "abstract": "With ever-increasing volumes of sequencing data for biosynthetic gene clusters (BGCs), computational methods to accurately predict which secondary metabolites result from these are critically lacking. Here, we present chemical hierarchy approximation for secondary metabolism clusters obtained in silico (CHAMOIS), a machine learning-based tool for predicting chemical properties of secondary metabolites from protein domains annotated in the input BGCs. CHAMOIS infers 539 chemical properties from the ChemOnt ontology using logistic regression. It accurately predicts 120 such properties (AUPRC > 0.5) in cross-validation against known instances. Although CHAMOIS is not explicitly trained on biosynthetic knowledge, many of the inferred links between protein domains and metabolite properties are consistent with scientific literature; others suggest biochemical functions of uncharacterized biosynthetic domains. Finally, CHAMOIS can pinpoint which BGC within a given genome produces a pre-specified metabolite (correct BGC in 75% of cases ranked among the top 5), which holds great potential for prioritizing experimental BGC characterization and discovery of novel biosynthetic enzymes. A record of this paper's transparent peer review process is included in the supplemental information.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101788",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101788",
+      "openalex_id": "https://openalex.org/W4408602979",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
       "authors": [
         "Changchun Yang",
@@ -1190,6 +1463,40 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Root epidermal cellular patterning diversity emerged independently of plant evolutionary history",
+      "authors": [
+        "Silvia Rognone",
+        "Liam Walker",
+        "Salva Duran‐Nebreda",
+        "Vincenzo Nicosia",
+        "George W. Bassel"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101810",
+      "abstract": "The root epidermis forms a vital boundary facilitating nutrient uptake and microbial interactions, with cellular patterning varying widely across plant species. To explore the quantitative relationship between epidermal patterning and evolutionary history, we applied 3D image analysis and spatial network measures to root samples across multiple lineages. We found highly ordered patterning but no correlation between cellular organization and phylogenetic proximity, pointing instead to convergent evolution. Furthermore, computational simulations of tissue damage revealed that highly organized patterns are more resilient to attacks like herbivory. However, this robustness does not correlate with evolutionary time. The lack of quantitative evolutionary traces across epidermal patterning indicates that these configurations are not driven by gradualist evolutionary forces, revealing a previously undescribed plasticity in plant roots. A record of this paper's transparent peer review process is included in the supplemental information.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101810",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101810",
+      "openalex_id": "https://openalex.org/W7248796713",
+      "primary_topic": {
+        "id": "https://openalex.org/T10184",
+        "display_name": "Plant Molecular Biology Research",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -1381,6 +1688,92 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Machine Learning‐Assisted Early Biopharmaceutical CHO Cell Line Selection Using Label‐Free Multimodal Nonlinear Optical Microscopy",
+      "authors": [
+        "Jindou Shi",
+        "Alexander Ho",
+        "Janet Elise Sorrells",
+        "Edita Aksamitiene",
+        "Eric James Chaney",
+        "Kevin K. D. Tan",
+        "Aneesh Alex",
+        "Remben V. Talaban",
+        "Darold R. Spillman",
+        "Marina Marjanović",
+        "Minh Doan",
+        "Gary Finka",
+        "Mark Reid Groseclose",
+        "Steve R. Hood",
+        "Stephen A. Boppart"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/biot.70343",
+      "abstract": "The identification of high-performing Chinese hamster ovary (CHO) cell lines remains an important challenge in biopharmaceutical development, as conventional selection workflows often require extensive clonal expansion and downstream screening while offering limited capability to characterize early phenotypic heterogeneity at the single-cell level. Here, we evaluate whether label-free multimodal nonlinear optical signatures can provide discriminative single-cell information to support early CHO cell line selection at pre-clonal and early clonal development stages. Using nonlinear optical microscopy, we acquired intrinsic metabolic and structural contrasts from eight recombinant monoclonal antibody-producing CHO cell populations, including six monoclonal lines derived from two parental transfection pools, cultured across six passages. We performed quantitative single-cell profiling and classification, achieving consistently high performance across all passages, with balanced accuracies exceeding 0.96. Low-dimensional feature embeddings revealed passage-dependent evolution of cell line separability. Feature importance analysis identified correlation-based multimodal features as dominant contributors to classification, highlighting the importance of integrated metabolic and structural relationships. Together, these results demonstrate that label-free multimodal optical signatures provide non-destructive biomarkers for CHO cell line classification and establish a quantitative foundation for their potential use in early-stage cell line selection. This work establishes a scalable framework for cell line identification and monitoring during early-stage biopharmaceutical development.",
+      "oa_url": "https://doi.org/10.1002/biot.70343",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/biot.70343",
+      "openalex_id": "https://openalex.org/W7248777801",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Computational Framework for Scaling Up Monoclonal Antibody Production in pH‐Heterogeneous Bioreactors",
+      "authors": [
+        "Katherine Raudenbush",
+        "Jayanth Venkatarama Reddy",
+        "Omkar Kedge",
+        "Luisa Attfield",
+        "Giulia Marchese",
+        "Artemis‐Danae Charalambidou",
+        "Yekaterina Naida",
+        "Layla Ashraf",
+        "Gabriele Bano",
+        "Pavlos Kotidis",
+        "Gary Finka",
+        "Eleftherios Terry Papoutsakis",
+        "Marianthi Ierapetritou"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1002/biot.70349",
+      "abstract": "Scale-up of mammalian cell culture bioreactors can introduce spatial heterogeneities in parameters such as pH, which may impact production-scale bioreactor performance. We present a computational scale-up framework which couples multiphase computational fluid dynamics (CFD) with an experimentally trained kinetic model of cellular metabolism to assess the effects of pH heterogeneities on bioprocess behavior throughout large-scale fed-batch culture. The novelty of this framework is its efficient iterative coupling of physical and biological models, wherein short-timescale pH fluctuations (generated by CFD) were aggregated into summary exposure statistics (e.g., average pH and oscillation amplitude) and subsequently integrated with biological response timescales. The approach was applied to a proprietary CHO cell line using small-scale experiments for kinetic model training and CFD simulations of a 2,000 L single-use bioreactor to quantify CO2-driven pH heterogeneities. The kinetic model achieved a mean R2 of 0.972 across fits to viable cell density, antibody titer, and five metabolite concentrations under the tested pH conditions. CFD-derived pH oscillations remained below 0.025 pH units throughout the simulated culture. Incorporating these evolving oscillations produced minimal changes in predicted growth and monoclonal antibody production relative to homogeneous pH conditions. The framework quantifies the impact of heterogeneities on process performance during bioreactor scale-up.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70349",
+      "openalex_id": "https://openalex.org/W7248829353",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -1787,6 +2180,42 @@
       }
     },
     {
+      "title": "Electrifying biomineralization: engineering synthetic consortia for resilient, self-healing living interfaces",
+      "authors": [
+        "Yuval Dorfan",
+        "Ron Flatau",
+        "Valeriia Kravchik",
+        "Ronit Suissa-Vaknin",
+        "Daniel Tchelet",
+        "Ramez Daniel",
+        "Ilana Kolodkin‐Gal"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.11.012",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.012",
+      "openalex_id": "https://openalex.org/W7248762791",
+      "primary_topic": {
+        "id": "https://openalex.org/T12247",
+        "display_name": "Microbial Applications in Construction Materials",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "A Chemoinformatics-Guided Platform for Efficient Discovery of RNA-Binding Small Molecules: Proof-of-Concept for Myotonic Dystrophy Type 1",
       "authors": [
         "Amirhossein Taghavi",
@@ -1855,6 +2284,38 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Genome‐Resolved Functional Architecture of a Methane‐Fed Mixed Consortium for Single‐Cell Protein Production",
+      "authors": [
+        "Tianxiang Xu",
+        "Shohei Yasuda",
+        "Akihiko Terada"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1111/1751-7915.70498",
+      "abstract": "Methane (CH4)-based biorefineries that leverage methylotrophs are promising for converting CH4 into value-added compounds; however, the functions of methylotrophic communities remain poorly understood, limiting biorefinery dissemination. We present genome-resolved metagenomics of a rice-paddy-derived CH4-fed consortium for single-cell protein (SCP) production. We identified diverse carbon- and nitrogen-acquisition capabilities, along with broadly shared amino acid biosynthetic potential relevant to SCP production. Extractable protein represented 18.6% ± 2.7% of volatile suspended solids (VSS), and the specific CH4 consumption rate was 55.4 ± 5.9 mg CH4 g VSS-1 h-1. Among 18 recovered metagenome-assembled genomes (MAGs), methane-oxidizing bacteria (MOB) accounted for 12.7% of MAG-based community abundance; methanol-assimilating bacteria (MAB) accounted for 27.6%. Methanol transfer between MOB and MAB and the use of other released organic compounds by non-methylotrophic members emerged as candidate nutritional links. Genes for the serine and Calvin-Benson-Bassham cycles indicated CO2-assimilation potential, while a potentially novel Methylosarcina member carried nifHDK genes for N2 fixation. MAGs representing approximately 75% of MAG-based community abundance met the gene-based criteria for eight target amino acid biosynthesis modules. These findings provide a functional basis for testing how carbon and nitrogen supplies shape CH4-based microbial community composition, function and recoverable protein production potential.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70498",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70498",
+      "openalex_id": "https://openalex.org/W7248781399",
+      "primary_topic": {
+        "id": "https://openalex.org/T12688",
+        "display_name": "Microbial metabolism and enzyme function",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -2636,7 +3097,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-11-27",
       "doi": "https://doi.org/10.1016/j.synbio.2026.11.004",
-      "abstract": "Simvastatin is an important cholesterol-lowering drug, but its current manufacturing relies on semi-synthetic routes involving multiple chemical transformations and environmentally unfavorable processes. Microbial biosynthesis offers a sustainable alternative, yet efficient production of simvastatin remains challenging. Here, we engineered the yeast host Komagataella phaffii for efficient simvastatin synthesis by integrating pathway partitioning, metabolic engineering and bioprocess optimization. Systematic evaluation of pathway partitioning strategies identified a single-host configuration as the most effective architecture under the tested conditions. A combined “block-push” engineering strategy was then employed by alleviating degradation of the acyl donor and activating pathway expression using a blue-light induction system. Further optimization of carbon sources and cultivation conditions enabled simvastatin titres of 93.1 mg L −1 . This work establishes K. phaffii as a promising microbial platform for simvastatin biosynthesis and offers a reference for constructing microbial cell factories capable of simvastatin production.",
+      "abstract": "Simvastatin is an important cholesterol-lowering drug, but its current manufacturing relies on semi-synthetic routes involving multiple chemical transformations and environmentally unfavorable processes. Microbial biosynthesis offers a sustainable alternative, yet efficient production of simvastatin remains challenging. Here, we engineered the yeast host Komagataella phaffii for efficient simvastatin synthesis by integrating pathway partitioning, metabolic engineering and bioprocess optimization. Systematic evaluation of pathway partitioning strategies identified a single-host configuration as the most effective architecture under the tested conditions. A combined \"block-push\" engineering strategy was then employed by alleviating degradation of the acyl donor and activating pathway expression using a blue-light induction system. Further optimization of carbon sources and cultivation conditions enabled simvastatin titres of 93.1 mg L-1. This work establishes K. phaffii as a promising microbial platform for simvastatin biosynthesis and offers a reference for constructing microbial cell factories capable of simvastatin production.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.004",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.004",
@@ -3783,7 +4244,7 @@
         "Hailey M. Tanner",
         "Chang-Hyun Choi",
         "Clifford P. Brangwynne",
-        "José L. Avalos‬"
+        "José L. Avalos"
       ],
       "journal": "Nature Chemical Biology",
       "date": "2026-11-23",

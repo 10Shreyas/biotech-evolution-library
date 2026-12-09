@@ -1,37 +1,981 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-08T14:59:32.273680+00:00",
+  "fetched_at": "2026-12-09T15:26:00.333438+00:00",
   "period": {
-    "from": "2026-11-08",
-    "to": "2026-12-08"
+    "from": "2026-11-09",
+    "to": "2026-12-09"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
     "Genome biology": 50,
-    "Genome Research": 13,
+    "Genome Research": 14,
     "Nucleic Acids Research": 50,
     "PLoS Computational Biology": 50,
-    "BMC Bioinformatics": 46,
+    "BMC Bioinformatics": 48,
     "Molecular Systems Biology": 9,
-    "Cell Systems": 3,
+    "Cell Systems": 5,
     "GigaScience": 5,
     "NAR Genomics and Bioinformatics": 0,
-    "Computational and Structural Biotechnology Journal": 24,
+    "Computational and Structural Biotechnology Journal": 28,
     "Nature Computational Science": 12,
     "Bioinformatics Advances": 15,
-    "Nature Genetics": 35,
+    "Nature Genetics": 36,
     "Nature Reviews Genetics": 2,
     "Cell Genomics": 2,
     "Annual Review of Genomics and Human Genetics": 0,
     "Genome Medicine": 19,
     "The American Journal of Human Genetics": 3,
-    "Genomics Proteomics & Bioinformatics": 5,
+    "Genomics Proteomics & Bioinformatics": 7,
     "PLoS Genetics": 28
   },
   "works": [
+    {
+      "title": "PhenoEncoder: A Discriminative Embedding to Genomic Data Compression",
+      "authors": [
+        "Gizem Taş",
+        "Eric O. Postma",
+        "Marleen Balvert",
+        "Alexander Schönhuth"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag842",
+      "abstract": "MOTIVATION: Exploring the heritability of complex genetic traits requires methods that can handle the genome's vast scale and the intricate relationships among genetic markers. Widely accepted association studies overlook non-linear effects (epistasis), prompting the adoption of deep neural networks (DNNs) for their scalability and ability to detect complex relationships. However, the curse of dimensionality continues to limit the potential of DNNs, underscoring the critical need for dimensionality reduction for suitably sizing and shaping genetic inputs, while preserving epistasis. Linkage disequilibrium (LD), reflecting strong correlation between neighboring genetic loci, enables genome compression with minimal information loss. Using LD, the genome can be segmented into so-called haplotype blocks, which can be compressed using autoencoders. While autoencoders excel at preserving the main non-linear patterns, they risk losing phenotype-relevant information when dominated by other sources of genetic variation. METHOD: We propose a novel approach, PhenoEncoder, that incorporates phenotypic variance directly into compression. PhenoEncoder employs multiple autoencoders, each dedicated to compressing one haplotype block. The window-based sparsity of the model eases computation by simultaneously processing multiple blocks. Concurrently, an auxiliary classifier predicts phenotype from compressed haplotype blocks. This design aims to maintain epistasis both within and between haplotype blocks through non-linearity in the autoencoders and the classifier. Through joint optimization of compression and classification losses, PhenoEncoder preserves disease-causing patterns during compression. RESULTS: Applied to protein expression and simulated complex phenotype datasets, PhenoEncoder demonstrated enhanced generalizability in downstream classification tasks compared to baseline autoencoder compression. Through phenotype-aware compression, PhenoEncoder emerges as a promising approach for discriminative genomic feature extraction.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag842",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag842",
+      "openalex_id": "https://openalex.org/W4405208117",
+      "primary_topic": {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
+      "authors": [
+        "Chaoyu Cao",
+        "Jing Du",
+        "Zedong Li",
+        "Haoqing Zhang",
+        "Chunyan Yao",
+        "Ang Li",
+        "Bin Li",
+        "Xiayu Xu",
+        "Feng Xu",
+        "Ting Wen",
+        "Minli You"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag922",
+      "abstract": "MOTIVATION: Deep learning models have become central to the computational analysis of RNA-binding proteins (RBPs). Nevertheless, accurately identifying RNA-binding residues and predicting protein-RNA binding affinities remain challenging, owing to the structural complexity of protein-RNA interfaces and the limited availability of high-quality experimental structures. RESULTS: Here, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures. RBP-FAM integrates representations and confidence metrics derived from AlphaFold3 with graph neural networks to model local residue interactions within a broader structural context inferred in silico. Across benchmark datasets, RBP-FAM achieves state-of-the-art performance in both tasks. It also provides interpretable residue-level attributions, quantifying the contribution of residues to binding site and binding affinity prediction. As a case study, RBP-FAM was applied to the newly reported MERS coronavirus proofreading exoribonuclease and its RNA binders, where it demonstrated top-tier performance. Together, these results demonstrate that AlphaFold3-derived representations can be directly leveraged for RBP function annotation, offering a scalable and interpretable approach for studying RBP-RNA interactions and supporting applications such as RNA aptamer selection. AVAILABILITY: The source code and datasets for RBP-FAM are available at https://github.com/ChaoyuCao/RBP-FAM and https://doi.org/10.5281/zenodo.24863357, respectively. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag922",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag922",
+      "openalex_id": "https://openalex.org/W7248808453",
+      "primary_topic": {
+        "id": "https://openalex.org/T10044",
+        "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Mapping cell membranes by connecting electron microscopy data and simulations",
+      "authors": [],
+      "journal": "Nature Methods",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1038/s41592-026-03286-5",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41592-026-03286-5",
+      "openalex_id": "https://openalex.org/W7248797724",
+      "primary_topic": {
+        "id": "https://openalex.org/T10407",
+        "display_name": "Lipid Membrane Structure and Behavior",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits",
+      "authors": [
+        "Linda Kvastad",
+        "Aaron Kollotzek",
+        "Rasool Saghaleyni",
+        "C.J. Chang",
+        "Tianze Cao",
+        "Tuuli Lappalainen"
+      ],
+      "journal": "Genome biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1186/s13059-026-04342-1",
+      "abstract": "Spatial transcriptomics enables mapping of disease-associated molecular processes within tissues. We develop STEAM (Spatial Trait Enrichment Analysis with perMutation testing), a permutation-based framework integrating genetically implicated disease genes with spatial transcriptomic data. Across 31 human and mouse datasets spanning eight organs and 32 diseases, STEAM identifies trait-enriched structures and spatially coexpressed disease-gene subsets, recovers known biology, and reveals novel disease-associated niches. Integration with single-cell datasets demonstrates complementary insights into disease-relevant tissue organization. STEAM also enables the spatial prioritization of drug targets for repurposing. The STEAM R package provides a robust, generalizable framework for mapping trait-relevant tissue structures and cell types.",
+      "oa_url": "https://doi.org/10.1186/s13059-026-04342-1",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1186/s13059-026-04342-1",
+      "openalex_id": "https://openalex.org/W4410059939",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Large-scale comparative transcriptomics reveals drivers of specialized metabolism in Actinomycetota",
+      "authors": [
+        "Anna Rudenko",
+        "Omkar S. Mohite",
+        "Boin Yun",
+        "Byung Tae Lee",
+        "Byeongsub Lee",
+        "Jin‐Kyung Kwon",
+        "Hahk‐Soo Kang",
+        "Alberto Santos",
+        "Tilmann Weber",
+        "Hyun Uk Kim",
+        "Pep Charusanti"
+      ],
+      "journal": "Genome biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1186/s13059-026-04378-3",
+      "abstract": "Actinomycetota are major sources of specialized metabolites with applications in drug discovery and agriculture, yet much of their biosynthetic potential remains silent under standard laboratory conditions. Limited understanding of the mechanisms controlling biosynthetic gene cluster (BGC) activation constrains metabolite discovery and production. Here, we generate 1,426 RNA-seq datasets from 132 Actinomycetota strains grown in multiple media to identify patterns associated with BGC expression. On average, strains express 44% of their encoded BGCs across the tested conditions, with a higher proportion of known BGCs expressed (61%) than of uncharacterized BGCs (35%). Co-expression analyses reveal frequent associations between BGCs and transporters, transcriptional regulators, and proteins containing DUF397 and DUF742 domains. Targeted overexpression of candidate genes selected from BGC-associated co-expression modules increases metabolite production, with DUF397- and DUF742-containing operons showing the broadest effects by boosting the levels of several specialized metabolites. Other genes increase metabolite levels in a metabolite-specific manner. Together, our results support a multilayered model of BGC regulation in Actinomycetota, in which BGC expression is shaped by medium composition, BGC-specific regulators, and the integration of BGCs into broader transcriptional network modules. By connecting BGC expression to specific media and co-expressed genes, this study also provides a resource for selecting growth conditions and engineering specialized metabolism.",
+      "oa_url": "https://doi.org/10.1186/s13059-026-04378-3",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13059-026-04378-3",
+      "openalex_id": "https://openalex.org/W7165174391",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Cophylogenetic inference of virus-host interactions using CoEvoLink",
+      "authors": [
+        "Md Zarzees Uddin Shah Chowdhury",
+        "T. M. Murali",
+        "Palash Sashittal"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1101/gr.282195.126",
+      "abstract": "Advances in metagenomics have expanded viral discovery, revealing vast diversity across Earth's virosphere. Yet most virus-host interactions, which viruses infect which hosts, remain unrecorded. Identifying these interactions is essential for anticipating zoonotic spillover and advancing applications such as bacteriophage therapy. However, the diversity of viruses and hosts makes experimental mapping infeasible, motivating computational approaches. Most existing methods rely on supervised learning with sequence-derived features, such as codon usage bias or k -mer frequencies, and do not model the coevolutionary processes that shape virus-host interactions. We introduce CoEvoLink, a framework for predicting virus-host interactions that integrates sequence-based evidence with phylogenetic signal by modeling the viral and host coevolutionary histories. CoEvoLink infers likely but unobserved interactions by minimizing the evolutionary events required to explain them, yielding the most parsimonious interactions under a coevolutionary model. This generalizes classical maximum parsimony, typically defined on a single phylogeny, to virus and host phylogenies jointly. We incorporate sequence-based information by assigning each potential interaction a cost reflecting its likelihood from genomic features. By connecting parsimony on interaction matrices to maximum parsimony on phylogenetic networks, we derive a polynomial-time algorithm that balances parsimony with sequence-derived cost. We demonstrate CoEvoLink's effectiveness on simulated data under diverse coevolutionary models. Using CoEvoLink, we identify putative bat hosts of betacoronaviruses not yet cataloged in the VIRION database. On a metagenomic benchmark, CoEvoLink improves existing phage-host prediction tools using cophylogenetic information.",
+      "oa_url": "https://doi.org/10.64898/2026.02.26.708038",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1101/gr.282195.126",
+      "openalex_id": "https://openalex.org/W7131839412",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "The ModelSEED Biochemistry Database, 2026 update: grading multi-source thermodynamics",
+      "authors": [
+        "Andrew Freiburger",
+        "José P. Faria",
+        "Ruijie Zhu",
+        "Janaka N. Edirisinghe",
+        "Filipe Liu",
+        "Cooper Taylor",
+        "Vibhav Setlur",
+        "Robert T. Giessmann",
+        "Moritz E. Beber",
+        "Elad Noor",
+        "Vikas Upadhyay",
+        "Mohit Anand",
+        "Costas D. Maranas",
+        "Sebastian Huß",
+        "Zoran Nikoloski",
+        "Adam P. Arkin",
+        "Robert W. Cottingham",
+        "Elisha M. Wood‐Charlson",
+        "Arvind Ramanathan",
+        "Christopher S. Henry",
+        "Samuel M. D. Seaver"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1093/nar/gkag1123",
+      "abstract": "The ModelSEED Biochemistry Database (https://modelseed.org/biochem) supplies foundational mass- and charge-balanced reaction networks for metabolic reconstructions. Here, we present an update on the biochemistry where the database has been expanded to ${\\sim}46\\,000$ compounds, featuring ${\\sim}37\\,000$ metabolic structures, and ${\\sim}48\\,000$ reactions. We expanded our approach for handling thermodynamic data, enabling multiple sources of data to be derived, integrated, and presented to the wider research community. We now publish predictions of pKa, reaction energy (and respective uncertainties), and estimates of reaction direction from multiple independent sources. Reaction directions are graded gold, silver, or bronze according to the strength of supporting evidence, which is complemented by the prediction from an ensemble of large language models. These diverse sources empower users to understand agreements or discrepancies in directionality for ${\\sim}27,000$ reactions. Finally, to ensure data integrity, a new conflict-resolution pipeline reconciles structures across sources, documenting input from curators. Our work is publicly available at https://github.com/ModelSEED/ModelSEEDDatabase.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1123",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1123",
+      "openalex_id": "https://openalex.org/W7213518699",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "GENCODE 2027: reference gene annotation for human and mouse",
+      "authors": [
+        "Adam Frankish",
+        "Sílvia Carbonell Sala",
+        "Mark Diekhans",
+        "José González Martínez",
+        "Ryan Merritt",
+        "Toby Hunt",
+        "Irwin Jungreis",
+        "Jane E. Loveland",
+        "Jonathan M. Mudge",
+        "Tamara Perteghella",
+        "Carme Arnan",
+        "If Barnes",
+        "Ruth Bennett",
+        "Andrew E. Berry",
+        "Beatrice Borsari",
+        "James Burgess",
+        "Jack Carpenter",
+        "Daniel Cerdán-Vélez",
+        "Jim Clauwaert",
+        "Kelly Cochran",
+        "Lucas T Cortés",
+        "Claire Davidson",
+        "Fabien Degalez",
+        "Stavros Diamantakis",
+        "Sarah Donaldson",
+        "Reham Fatima",
+        "Tong Hao",
+        "Matthew Hardy",
+        "Prajna Hebbar",
+        "Zoe Hollis",
+        "Yunzhe Jiang",
+        "Rory Johnson",
+        "Tom Kassa-Belaouchat",
+        "Gazaldeep Kaur",
+        "Simarpreet Kaur Bhurji",
+        "Mike Kay",
+        "Clara Lopes Novo",
+        "Pilar Lumbreras Iglesias",
+        "Riley J. Mangan",
+        "Miguel Maquedano",
+        "Nourhen Mathlouthi",
+        "Ryan Murray",
+        "Ramil Nurtdinov",
+        "Emilio Palumbo",
+        "Sarah Quigley",
+        "Melissa Simpson",
+        "Cristina Sisu",
+        "Kerstin Spirohn",
+        "Marie‐Marthe Suner",
+        "Andrea Tanzer",
+        "Barbara Uszczyńska-Ratajczak",
+        "Cristian Valls",
+        "Nechama Wieder",
+        "Yucheng T. Yang",
+        "Xuezhu Yu",
+        "Yuxi Zhang",
+        "Robert D. Finn",
+        "Mark Gerstein",
+        "Roderic Guigó",
+        "David Edwin Hill",
+        "Tim Hubbard",
+        "M Kellis",
+        "Anshul Bharat Kundaje",
+        "Mats E. Ljungman",
+        "Benedict Paten",
+        "John R. Prensner",
+        "Michael L. Tress",
+        "Marc Vidal",
+        "Fergal J. Martin"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1093/nar/gkag1200",
+      "abstract": "The GENCODE project produces comprehensive, high-quality reference gene annotation for the human and mouse genomes. Here, we describe recent developments that substantially expand transcript annotation while improving its organization, interpretation, and application across genomes. We have systematically integrated long-read transcriptomic data into GENCODE using manually supervised computational workflows that apply stringent filters derived from expert human annotation. This has led to an increase in the number of annotated protein-coding transcripts of approximately three-fold in both human and mouse. To support users in navigating this increased transcript complexity, we continue to develop GENCODE Primary, a functionally derived subset of the comprehensive annotation, together with intragene transcript rankings. We have also developed a Nextflow pipeline, LEAP, to improve transcript termini using long-read data with experimentally supported transcription start and poly(A) sites. Further application of Ribo-seq data and comparative genomics is extending our representation of noncanonical translation and small proteins. GENCODE is increasingly being used as a reference for annotation beyond the primary human genome assembly, including Human Pangenome Reference Consortium haplotypes, and nonhuman primate genomes. These developments maintain GENCODE as a comprehensive reference resource while addressing the increasing biological and genomic complexity revealed by technological and scientific advances. GENCODE resources are freely available at our web portal www.gencodegenes.org, and via the Ensembl and UCSC genome browsers.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1200",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1200",
+      "openalex_id": "https://openalex.org/W7248794666",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "miRNATissueAtlas 2027 update: exploring miRNA expression comparability across human, mouse, and macaque",
+      "authors": [
+        "Shusruto Rishik",
+        "Pascal Hirsch",
+        "Andreas Keller"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1093/nar/gkag1167",
+      "abstract": "As miRNAs are becoming medically relevant, translating their expression between physiological tissue and model organisms like M. mulatta, M. musculus, in vitro systems like cell lines and organoids becomes important. We make this explorable with our updated miRNATissueAtlas, by uniformly processing short read sequencing data available publicly and from our lab, extending the dataset to 76 917 samples (H. sapiens, M. musculus, and M. mulatta). For M. mulatta, an unprecedented breath of 49 tissues is represented. We included organoids for humans from five different tissues. Label harmonization allows comparison of homologous miRNA expression between H. sapiens and 17 and 39 organs for M. mulatta and M. musculus, respectively. We make this explorable across different biotypes such as physiological tissues, cell lines, and organoids. Adding to the 9 classes of non-coding RNA, we also quantify the emerging tRNA-derived fragment (tRFs) non-coding RNA class. As such, this also represents the largest corpus of tRF expression currently available, totaling 15 321 fragments from three species. We made quality control metrics explorable, to help wet-lab biologists conduct data-driven experimental design. Finally, we included an API to enable both programmatic access and retrieval augmented generation. The updated miRNATissueAtlas 2027 is freely available at https://web.ccb.uni-saarland.de/mirnatissueatlas_2027.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1167",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1167",
+      "openalex_id": "https://openalex.org/W7248850889",
+      "primary_topic": {
+        "id": "https://openalex.org/T10062",
+        "display_name": "MicroRNA in disease regulation",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1306",
+          "display_name": "Cancer Research"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "UniProt: the Universal Protein Knowledgebase in 2027",
+      "authors": [
+        "Alex G. Bateman",
+        "Maria-Jesus Martin",
+        "Stephanie W. Lo",
+        "Sandra E. Orchard",
+        "Michele Magrane",
+        "Aduragbemi S. Adesina",
+        "Shadab Ahmad",
+        "Emily Bowler-Barnett",
+        "David C. J. Carpentier",
+        "Paul Denny",
+        "Vinícius de Souza",
+        "Tunca Doğan",
+        "Jun Fan",
+        "Leonardo Jose da Costa Gonzales",
+        "Abdulrahman Hussein",
+        "Alexandr Ignatchenko",
+        "Giuseppe Insana",
+        "Rizwan Ishtiaq",
+        "Vishal Joshi",
+        "Dushyanth Jyothi",
+        "Swaathi Kandasaamy",
+        "Antonia Lock",
+        "Aurélien Luciani",
+        "Jie Luo",
+        "Yvonne Lussi",
+        "Fábio Madeira",
+        "Juan Sebastián Martínez Marín",
+        "Juan Jose Medina Reyes",
+        "Pedro Raposo",
+        "Daniel L Rice",
+        "Friday Ojie Ehiguese",
+        "James D. Stephenson",
+        "Prabhat Totoo",
+        "Tanushree Tunstall",
+        "Nadya Urakova",
+        "Preethi Vasudev",
+        "Supun Wijerathne",
+        "Minjoon Kim",
+        "Conny Wing-Heng Yu",
+        "Chuqiao Gong",
+        "Nazia Sultana",
+        "Muhammad Aditya Hilmy",
+        "Paul D Thomas",
+        "Alan James Bridge",
+        "Lucila Aimo",
+        "Guilaine Argoud-Puy",
+        "Andrea H Auchincloss",
+        "Kristian B. Axelsen",
+        "Parit Bansal",
+        "Delphine Baratin",
+        "Teresa M Batista Neto",
+        "Marie-Claude Blatter",
+        "Jerven Tjalling Bolleman",
+        "Emmanuel Boutet",
+        "Lionel Breuza",
+        "Cristina Casals‐Casas",
+        "Kamal Chikh Echioukh",
+        "Elisabeth Coudert",
+        "Beatrice Cuche",
+        "Edouard de Castro",
+        "Anne Estreicher",
+        "Maria Livia Famiglietti",
+        "Marc Feuermann",
+        "Elisabeth Gasteiger",
+        "Pascale Gaudet",
+        "Sébastien Géhant",
+        "Vivienne Baillie Gerritsen",
+        "Arnaud Gos",
+        "Nadine M. Gruaz",
+        "Chantal Hulo",
+        "Nevila Hyka‐Nouspikel",
+        "Florence Jungo",
+        "Arnaud Kerhornou",
+        "Philippe Le Mercier",
+        "Damien Lieberherr",
+        "Patrick Masson",
+        "Anne Morgat",
+        "Salvo Paesano",
+        "Ivo Pedruzzi",
+        "Sandrine Pilbout",
+        "Lucille Pourcel",
+        "Sylvain Poux",
+        "Monica Pozzato",
+        "Manuela Pruess",
+        "Nicole Redaschi",
+        "Catherine Rivoire",
+        "Christian J A Sigrist",
+        "Karin Sonesson",
+        "Shyamala Sundaram",
+        "Anastasia Sveshnikova",
+        "Cathy H. Wu",
+        "Cecilia N. Arighi",
+        "Leslie Arminski",
+        "Chuming Chen",
+        "Yongxing Chen",
+        "Samir Gupta",
+        "Hongzhan Huang",
+        "Kati Laiho",
+        "Minna Lehväslaiho",
+        "Peter B. McGarvey"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1093/nar/gkag1225",
+      "abstract": "The aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species. UniProtKB cross-links data from 190 selected external resources, while expert curation has expanded knowledge of human enzymes and transporters, microproteins, biological pathways, and genetic variants. Functional coverage is further extended by rule-based automatic annotation systems and the Protein Natural Language Model, which annotate 91 493 387 and 26 857 UniProtKB/TrEMBL entries, respectively. We also explore the usefulness of AI on a curation project focused on Alzheimer's disease variants. Large-scale integrations of genetic variation, proteomics, and immune epitopes further enrich annotations across human and other species. Finally, collaboration with the Common Fund Data Ecosystem has enabled protein-centric knowledge graph integration with other omics datasets, supporting cross-dataset analysis, hypothesis generation, and biological discovery.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1225",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1225",
+      "openalex_id": "https://openalex.org/W7248866449",
+      "primary_topic": {
+        "id": "https://openalex.org/T10887",
+        "display_name": "Bioinformatics and Genomic Networks",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
+      "authors": [
+        "Aleksandar Anžel",
+        "Hassan Ahmed Hassan",
+        "Anja Blasse",
+        "Ellen Zuther",
+        "Iris Hunger",
+        "Maximilian Sprang",
+        "Katharina Ladewig",
+        "Georges Hattab"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015001",
+      "abstract": "This paper examines dual-use research of concern (DURC) in the context of rapidly advancing biological artificial intelligence (AI), with a focus on genomics, proteomics, and adjacent fields. We argue that biological-sequence models, design tools, and large language models integrated with laboratory automation simultaneously accelerate discovery and lower barriers to misuse. This challenges existing bio-risk governance approaches, although the magnitude and operational relevance of this effect remain contested. Drawing on international DURC and biosecurity frameworks, we adapt a three-phase institutional risk assessment model—spanning identification, risk–benefit analysis, and iterative review and decision—to AI-enabled life science and biomedical research. On this basis, we propose ten practical tips that translate high-level dual-use concerns into concrete steps for individual researchers, groups, and institutions, aiming to embed proactive DURC assessment, legal and regulatory compliance, and self-governance into the use of AI in high-stakes biological domains while preserving legitimate scientific progress.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015001",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015001",
+      "openalex_id": "https://openalex.org/W7248765298",
+      "primary_topic": {
+        "id": "https://openalex.org/T13851",
+        "display_name": "Law, AI, and Intellectual Property",
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1702",
+          "display_name": "Artificial Intelligence"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "A strategy for ionic current analysis of nanopore protein readouts",
+      "authors": [
+        "Andrew J. Stein",
+        "Neda Ghohabi Esfahani",
+        "Stuart Akeson",
+        "Pooria Daneshvar Kakhaki",
+        "Daphne Kontogiorgos-Heintz",
+        "Jeff Nivala",
+        "Miten Jain"
+      ],
+      "journal": "BMC Bioinformatics",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1186/s12859-026-06789-2",
+      "abstract": "Background Nanopore-based protein reading holds promise for single-molecule proteomics, but analyzing the resulting ionic current signals presents substantial computational challenges. Unlike nucleic acids, peptide-associated ionic signals exhibit complex patterns with subtle transitions between amino acids that can be obscured by noise. We developed an integrated computational strategy for processing nanopore protein ionic current signals from synthetic protein constructs containing all 20 amino acids in controlled sequence contexts. We started with denoising to remove artifacts, followed by change point detection using variable-number and fixed-number segmentation methods. Results We employed dynamic time warping barycenter averaging to generate amino acid-specific reference templates. In parallel, we performed classification of amino acid regions using bidirectional LSTM networks trained on segment-level statistical features. Accuracy for 20-way amino acid classification remained limited, while charge-based binary classification reached 93.3% accuracy. Pairwise classification revealed that certain amino acids, particularly negatively charged residues, generate distinctive signatures. We used a profile hidden Markov model to capture sequential structure of protein translocation. Conclusion This approach provides computational strategies for automated segmentation, classification, and modeling of nanopore peptide translocation ionic current data.",
+      "oa_url": "https://doi.org/10.1186/s12859-026-06789-2",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1186/s12859-026-06789-2",
+      "openalex_id": "https://openalex.org/W7218506696",
+      "primary_topic": {
+        "id": "https://openalex.org/T11582",
+        "display_name": "Nanopore and Nanochannel Transport Studies",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "A primer-delimited read-level framework for assembly-free VNTR/STR genotyping from short-read sequencing data",
+      "authors": [
+        "Vladislav Shevtsov",
+        "Gilles Vergnaud",
+        "Oxana Khapilina",
+        "Ruslan N. Kalendar",
+        "Aisulu Ismailova",
+        "Yuliya Yefremova",
+        "Ainur Sarsenova",
+        "Alexandr Shevtsov"
+      ],
+      "journal": "BMC Bioinformatics",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1186/s12859-026-06794-5",
+      "abstract": "Tandem-repeat genotyping remains important for microbial VNTR/MLVA and organellar SSR analyses, but short-read sequencing may lose repeat-length and within-locus allele information when repetitive loci are reconstructed through genome assembly or reduced to single consensus states. We developed ReadTRAIL, a primer-delimited, assembly-free and reference-genome-alignment-free framework for VNTR/STR allele inference directly from individual short reads in effectively haploid systems. ReadTRAIL combines primer-based candidate-read selection, full-length primer validation, primer-delimited fragment reconstruction, repeat-copy allele inference, read-length-dependent detectability modelling, and locus-level quality-control classification. In six pure Francisella tularensis samples and five artificial DNA mixtures analysed across 24 VNTR loci, all distinguishable expected parental major alleles were recovered above an empirically defined 10% background threshold except one allele whose primer-delimited fragment exceeded the read-level observability limit. Mean absolute deviations between observed allele shares and expected DNA-input proportions were 5.05% points in balanced intra-subspecies mixtures and 14.79% points in asymmetric inter-subspecies mixtures. In 39 conventionally MLVA-genotyped F. tularensis subsp. holarctica isolates, 929 of 936 sample–locus observations yielded callable dominant alleles, all concordant with the corresponding in vitro MLVA genotypes. In silico shortening of the original 301-bp reads to 250 bp reduced the PASS rate from 76.6% to 70.5% while preserving 100% dominant-allele concordance among comparable calls; at 150 bp, PASS decreased to 7.9% and HIDDEN increased to 80.2%, whereas dominant-allele concordance remained 99.9%. In a benchmark using the same 39 datasets, ReadTRAIL required 12.3 min compared with 45.7 min for sequential SPAdes assembly and showed lower peak memory use (8.6 vs. 12.8 GB) and disk output (6.3 vs. 57.5 GB). In an independent Malus chloroplast validation, read-level major alleles agreed with assembly-derived cpSSR calls in 114 of 119 comparisons (95.8%). ReadTRAIL enables MLVA/SSR-compatible genotyping directly from short-read data while explicitly separating dominant-allele assignment from confidence in locus observability and exclusion of additional allele components. Performance depends on the relationship between read length and primer-delimited target length rather than on a universal minimum read length. The framework is therefore suited to predefined primer-flanked tandem-repeat panels in effectively haploid bacterial and organellar genomes and provides a computationally efficient alternative to assembly-first genotyping when tandem-repeat analysis is the primary objective.",
+      "oa_url": "https://doi.org/10.1186/s12859-026-06794-5",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s12859-026-06794-5",
+      "openalex_id": "https://openalex.org/W7248786771",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "dna-parser: a Python Library Written in Rust for Fast Encoding of DNA and RNA Sequences",
+      "authors": [
+        "Matthieu Vilain",
+        "Stéphane Aris‐Brosou"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.34133/csbj.0322",
+      "abstract": "Background The ever-growing amount of available biological data leads modern analysis to be performed on large datasets. Unfortunately, bioinformatics tools for preprocessing and analyzing data are not always designed to treat such large amounts of data efficiently. Notably, this is the case when encoding DNA and RNA sequences into numerical representations, also called descriptors, before passing them to machine learning models. Furthermore, current Python tools available for this preprocessing step are not well suited to be integrated into pipelines resulting in slow encoding speeds. Results We introduce dna-parser, a Python library written in Rust to encode DNA and RNA sequences into numerical features. The combination of Rust and Python allows to encode sequences rapidly and in parallel across multiple threads while maintaining compatibility with packages from the Python ecosystem. Moreover, this library implements many of the most widely used types of numerical feature schemes coming from bioinformaticss and natural language processing. Conclusion dna-parser is an easy to install Python library that offers many Python wheels for Linux (muslinux and manylinux), macOS, and Windows via pip (https://pypi.org/project/dna-parser/). The open source code is available on GitHub (https://github.com/Mvila035/dna_parser) along with the documentation (https://mvila035.github.io/dna_parser/documentation/).",
+      "oa_url": "https://doi.org/10.34133/csbj.0322",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0322",
+      "openalex_id": "https://openalex.org/W7125493582",
+      "primary_topic": {
+        "id": "https://openalex.org/T12946",
+        "display_name": "Fractal and DNA sequence analysis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Iterative Gene Enrichment Analysis: interpretable networks for human and AI-assisted biological insights",
+      "authors": [
+        "Maxim V. Kuleshov",
+        "Yair Benita"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.34133/csbj.0319",
+      "abstract": "Background Over-representation analysis (ORA) is widely used to interpret gene lists from high-throughput biological experiments. However, ORA often produces long and fragmented lists of enriched terms that are difficult to translate into coherent, testable biological hypotheses. This challenge is amplified by the rapid growth of gene set collections and the need to integrate results across multiple gene-set collections. Large language models (LLMs) can assist in summarizing enrichment outputs, but their effectiveness is limited by the lack of reproducibility and statistically supported representations. Results We introduce iterative Gene Enrichment Analysis (iGEA), a software framework that transforms ORA-based enrichment outputs into structured, interpretable networks, supporting human interpretation and AI-assisted exploration. iGEA iteratively selects the most significant enriched term, removes its overlapping genes from the input list, and repeats enrichment until no significant terms remain. Applied independently across gene-set collections, this procedure yields a compact set of non-overlapping enriched terms within each collection. Integration of collection-specific results yields a cross-collection gene-term network in which genes connect terms from different collections. Using a published set of HIV dependency factors, iGEA identified five compact modules spanning secretory trafficking, nuclear transport, transcription elongation, proteostasis, and innate immune signaling, enabling rapid hypothesis generation and interactive exploration. The resulting network structure supports standardized prompting and provides a structured representation for LLM-assisted summarization and exploration of enrichment results. Conclusionsn iGEA provides a software framework for gene enrichment analysis that addresses the interpretation challenge of ORA by generating compact, empirically benchmarked cross-collection gene-term networks. This network representation reduces within-collection redundancy, exposes relationships across gene-set collections, and provides a structure that makes modules and hub genes easier to identify through visualization, network-based analysis, and LLM-assisted exploration. Availability Source code is available at: https://github.com/aion-labs/Gene-Enrichment-Analysis A web-based version of the application is available at: https://iterative-gene-enrichment.streamlit.app Contact yair@aionlabs.com",
+      "oa_url": "https://doi.org/10.34133/csbj.0319",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0319",
+      "openalex_id": "https://openalex.org/W7213067126",
+      "primary_topic": {
+        "id": "https://openalex.org/T10887",
+        "display_name": "Bioinformatics and Genomic Networks",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "P3Bind: An interaction-aware sequence framework for quantitative PDZ-PBM affinity prediction and motif design",
+      "authors": [
+        "Yongqi C. Huang",
+        "Yibo C. Shi",
+        "Hanzhi C. Wang",
+        "Parker C. Wilson"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.34133/csbj.0323",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.34133/csbj.0323",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0323",
+      "openalex_id": "https://openalex.org/W7248766735",
+      "primary_topic": {
+        "id": "https://openalex.org/T10044",
+        "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Predicting SEC-Defined Dispersity of Therapeutic DARPins from Amino Acid Sequences: A Comparison of MLP and Attention-Based Bi-LSTM",
+      "authors": [
+        "Alessandro Abbati",
+        "Pietro Bongini",
+        "Timo Eichner",
+        "Monica Bianchini"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.34133/csbj.0320",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.34133/csbj.0320",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0320",
+      "openalex_id": "https://openalex.org/W7248805912",
+      "primary_topic": {
+        "id": "https://openalex.org/T12254",
+        "display_name": "Machine Learning in Bioinformatics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Integrative Transcriptomic Analysis Reveals Disease-Associated Cellular States and Intercellular Communication Networks in Alzheimer’s Disease",
+      "authors": [
+        "Jiahui Liu",
+        "Kun Huang",
+        "Jie Zhang",
+        "Timothy I. Richardson",
+        "Mackenzie M. Spicer",
+        "Travis S. Johnson"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.34133/csbj.0318",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.34133/csbj.0318",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0318",
+      "openalex_id": "https://openalex.org/W7248817523",
+      "primary_topic": {
+        "id": "https://openalex.org/T10086",
+        "display_name": "Alzheimer's disease research and treatments",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Sensitivity of Path-Preservation Metrics to Reference-Path Density Under Dimensionality Reduction: A Case Study in Low-Dimensional Single-Cell Protein Data",
+      "authors": [
+        "Polina Bombina",
+        "Kevin Coombes"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.34133/csbj.0321",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.34133/csbj.0321",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0321",
+      "openalex_id": "https://openalex.org/W7248861457",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma",
+      "authors": [
+        "Francesco Maura",
+        "Ciara Louise L. Freeman",
+        "Kylee H. Maclachlan",
+        "Marta Larráyoz",
+        "Marta Chesi",
+        "Bachisio Ziccheddu",
+        "Erin W. Meermeier",
+        "Juan‐José Garcés",
+        "Michael A. Durante",
+        "Holly Lee",
+        "Ross Firestone",
+        "Meghan A. Menges",
+        "Kayla M. Reid",
+        "Benjamin T. Diamond",
+        "Marios Papadimitriou",
+        "Ariosto Siqueira Silva",
+        "Praneeth Reddy Sudalagunta",
+        "Noémie Leblay",
+        "Sungwoo Ahn",
+        "Ethan Fuller",
+        "Edward Briercheck",
+        "Meaghen E. Sharik",
+        "Megan T. Du",
+        "Phaedra Agius",
+        "Doris K. Hansen",
+        "Xiaofei Song",
+        "Xiaohong Zhao",
+        "Mark B. Meads",
+        "Jamie K. Teer",
+        "Tomáš Jelínek",
+        "Patrick R. Hagner",
+        "Rachid Baz",
+        "Melissa Alsina",
+        "Anusuya M. Ramasubramanian",
+        "Eric L. Smith",
+        "Sergio Giralt",
+        "Sham Mailankody",
+        "Peter Leif Bergsagel",
+        "Paola E. Neri",
+        "Karlo Perica",
+        "Jose Angel Martinez-Climent",
+        "Frederick Lundry Locke",
+        "Nizar Jacques Bahlis",
+        "Ola Landgren",
+        "Issam S. Hamadeh",
+        "Saad Z. Usmani",
+        "Kenneth H. Shain"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1038/s41588-026-02869-4",
+      "abstract": "Chimeric antigen receptor T cell (CAR-T) and T cell engager (TCE) therapies targeting B cell maturation antigen (BCMA) are transforming treatment of multiple myeloma (MM), yet most patients eventually relapse despite strong initial responses. To address this unmet need, we performed whole-genome sequencing on MM cells from 102 patients treated with anti-BCMA CAR-T or TCE therapy. Suboptimal response was associated with high genomic complexity (for example, TP53 alterations) and mutations in genes regulating plasma cell identity. Single-cell RNA sequencing from 16 patients showed that MM cells from CAR-T nonresponders had high proliferation signatures, reduced BCMA ( TNFRSF17 ) expression and depleted plasma cell-associated transcriptional programs—a phenomenon we term ‘plasma cell identity escape.’ This profile correlated with CD8 T cell dysregulation, including increased activation and exhaustion. Preclinical MM mouse models functionally validated this evolution toward a more proliferative, lineage-divergent, therapy-resistant state. Together, these results comprehensively define the cellular and molecular mechanisms underlying primary resistance to anti-BCMA T cell redirecting therapies.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02869-4",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02869-4",
+      "openalex_id": "https://openalex.org/W4417314003",
+      "primary_topic": {
+        "id": "https://openalex.org/T10649",
+        "display_name": "Multiple Myeloma Research and Treatments",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2720",
+          "display_name": "Hematology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+      "authors": [
+        "Ariel Larey",
+        "Elay Dahan",
+        "Amit Bleiweiss",
+        "Raizy Kellerman",
+        "Guy Leib",
+        "Omri Nayshool",
+        "Dan Ofer",
+        "Tal Zinger",
+        "Dan Dominissini",
+        "Gideon Rechavi",
+        "Nicole Bussola",
+        "Simon Lee",
+        "Shane O’Connell",
+        "Dung T. Hoang",
+        "Marissa Wirth",
+        "Alexander W. Charney",
+        "Yoli Shavit",
+        "Nati Daniel"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag919",
+      "abstract": "SUMMARY: The rapid scaling of Genomic Foundation Models (GFMs) has created a critical need for standardized evaluation frameworks. Current benchmarking practices are often fragmented, relying on model-specific preprocessing and inconsistent metric implementations that hinder reproducible comparisons. We present GFMBench-API, a high-level Python interface designed to unify the evaluation lifecycle of GFMs. GFMBench-API provides a modular 'middleware' architecture that decouples model-specific tokenization and embedding logic from task-specific data streams and performance metrics. By standardizing the input/output schemas for common genomic tasks, such as regulatory element prediction, variant effect scoring, and long-range interaction mapping, GFMBench-API enables researchers to integrate new models or tasks with minimal 'glue code'. Our interface ensures mathematical consistency across evaluations, providing a robust foundation for the transparent and systematic benchmarking of GFMs. AVAILABILITY AND IMPLEMENTATION: GFMBench-API is implemented in Python and can be found on GitHub at https://github.com/NVIDIA/GFMBench-api, archived on Zenodo at https://doi.org/10.5281/zenodo.23299168, and released under the Apache License 2.0 for open-source use. The repository is actively maintained and accepts community contributions. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag919",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag919",
+      "openalex_id": "https://openalex.org/W7130641325",
+      "primary_topic": {
+        "id": "https://openalex.org/T12254",
+        "display_name": "Machine Learning in Bioinformatics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data",
       "authors": [
@@ -207,7 +1151,7 @@
       "journal": "Nature Methods",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1038/s41592-026-03292-7",
-      "abstract": "Biophysical models provide mechanistic insight into brain function, from single-neuron dynamics to large-scale circuits. Many biologically meaningful model parameters are unknown, and optimizing them improves the fit to experimental data. Existing methods require repeated numerical integration of differential equations, making population-scale studies computationally prohibitive. Here we introduce DEep Learning for Surrogate Statistics Optimization in MEan field modeling (DELSSOME), which bypasses numerical integration by directly predicting whether parameters generate realistic brain dynamics. Across three large-scale circuit models, DELSSOME achieves a 1,500–8,000× speedup over numerical integration in predicting model realism. When embedded within an evolutionary optimization strategy, DELSSOME enables 50–100× faster parameter estimation without sacrificing agreement with numerical integration. This efficiency enables estimation of the cortical excitation/inhibition (E/I) ratio at the individual level. Across 12,005 individuals from 14 datasets, we derive normative lifespan trajectories of the E/I ratio, revealing sex differences and network-specific patterns. Overall, DELSSOME enables population-scale mechanistic modeling, unlocking new opportunities for understanding brain function.",
+      "abstract": "Biophysical models provide mechanistic insight into brain function, from single-neuron dynamics to large-scale circuits. Many biologically meaningful model parameters are unknown, and optimizing them improves the fit to experimental data. Existing methods require repeated numerical integration of differential equations, making population-scale studies computationally prohibitive. Here we introduce DEep Learning for Surrogate Statistics Optimization in MEan field modeling (DELSSOME), which bypasses numerical integration by directly predicting whether parameters generate realistic brain dynamics. Across three large-scale circuit models, DELSSOME achieves a 1,500-8,000× speedup over numerical integration in predicting model realism. When embedded within an evolutionary optimization strategy, DELSSOME enables 50-100× faster parameter estimation without sacrificing agreement with numerical integration. This efficiency enables estimation of the cortical excitation/inhibition (E/I) ratio at the individual level. Across 12,005 individuals from 14 datasets, we derive normative lifespan trajectories of the E/I ratio, revealing sex differences and network-specific patterns. Overall, DELSSOME enables population-scale mechanistic modeling, unlocking new opportunities for understanding brain function.",
       "oa_url": "https://doi.org/10.1038/s41592-026-03292-7",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41592-026-03292-7",
@@ -257,7 +1201,7 @@
       "journal": "Nature Methods",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1038/s41592-026-03340-2",
-      "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein–nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein–nucleic acid complexes.",
+      "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
       "oa_url": "https://doi.org/10.1038/s41592-026-03340-2",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41592-026-03340-2",
@@ -294,7 +1238,7 @@
       "journal": "Nature Methods",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1038/s41592-026-03313-5",
-      "abstract": "Nucleic acid sequence design and protein–DNA binding specificity prediction can both be framed as inverse-folding problems: finding the most likely nucleic acid sequences given a fixed three-dimensional structure of a nucleic acid or nucleic acid–protein complex. While task-specific tools have been developed, no unified deep learning model for nucleic acid inverse folding has been described; a single model would have larger and more diverse datasets available for training and a considerably greater range of applicability. Here we introduce Nucleic Acid MPNN (NA-MPNN), a message-passing neural network that represents proteins, DNA and RNA within a shared geometric graph framework. NA-MPNN outperforms previous methods on RNA pseudoknot sequence design and fixed-dock protein–DNA specificity prediction from predicted geometries, while enabling sequence design of DNA and protein-bound nucleic acids, and should be useful for de novo design of nucleic acids and structure-based assessment of DNA-binding specificity.",
+      "abstract": "Nucleic acid sequence design and protein-DNA binding specificity prediction can both be framed as inverse-folding problems: finding the most likely nucleic acid sequences given a fixed three-dimensional structure of a nucleic acid or nucleic acid-protein complex. While task-specific tools have been developed, no unified deep learning model for nucleic acid inverse folding has been described; a single model would have larger and more diverse datasets available for training and a considerably greater range of applicability. Here we introduce Nucleic Acid MPNN (NA-MPNN), a message-passing neural network that represents proteins, DNA and RNA within a shared geometric graph framework. NA-MPNN outperforms previous methods on RNA pseudoknot sequence design and fixed-dock protein-DNA specificity prediction from predicted geometries, while enabling sequence design of DNA and protein-bound nucleic acids, and should be useful for de novo design of nucleic acids and structure-based assessment of DNA-binding specificity.",
       "oa_url": "https://doi.org/10.1038/s41592-026-03313-5",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41592-026-03313-5",
@@ -367,7 +1311,7 @@
       "journal": "Nature Methods",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1038/s41592-026-03365-7",
-      "abstract": "N 6 -methyladenosine (m 6 A) is a critical RNA modification, but tools to manipulate it in cells remain limited. Current m 6 A demethylases (FTO and ALKBH5) exhibit low catalytic efficiencies, hindering their applications in epitranscriptomic research and biotechnology. Here we develop a fluorescence-based directed evolution platform that enables rapid screening of m 6 A demethylases with enhanced activities. Using this platform, we developed FTO-818, an evolved FTO variant with 13-fold increased catalytic efficiency compared with wild-type FTO. FTO-818 demonstrates enhanced demethylation performance both on biological RNAs in vitro and when overexpressed in human cells. Furthermore, we constructed a targeted m 6 A editor dCas13b-FTO-818 that achieves site-specific demethylation of m 6 A from individual messenger RNAs and long noncoding RNA with greater efficiency than the wild-type FTO-based editor. Targeted m 6 A demethylation by dCas13b-FTO-818 shows more pronounced functional modulations on m 6 A-mediated processes including RNA stability and alternative splicing. This directed evolution platform and the resulting FTO-818 enzyme expand the toolkit for investigating m 6 A biology and potentially advancing epitranscriptomic biotechnology.",
+      "abstract": "N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited. Current m6A demethylases (FTO and ALKBH5) exhibit low catalytic efficiencies, hindering their applications in epitranscriptomic research and biotechnology. Here we develop a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. Using this platform, we developed FTO-818, an evolved FTO variant with 13-fold increased catalytic efficiency compared with wild-type FTO. FTO-818 demonstrates enhanced demethylation performance both on biological RNAs in vitro and when overexpressed in human cells. Furthermore, we constructed a targeted m6A editor dCas13b-FTO-818 that achieves site-specific demethylation of m6A from individual messenger RNAs and long noncoding RNA with greater efficiency than the wild-type FTO-based editor. Targeted m6A demethylation by dCas13b-FTO-818 shows more pronounced functional modulations on m6A-mediated processes including RNA stability and alternative splicing. This directed evolution platform and the resulting FTO-818 enzyme expand the toolkit for investigating m6A biology and potentially advancing epitranscriptomic biotechnology.",
       "oa_url": "https://doi.org/10.1038/s41592-026-03365-7",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41592-026-03365-7",
@@ -575,9 +1519,9 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.34133/csbj.0316",
-      "abstract": "The comparison of protein structures is necessary to determine molecular functions and evolutionary relationships and can also facilitate drug design and the prediction of separation options. The number of available protein structures is rapidly increasing, driven by experimental determination but also prediction methods such as AlphaFold. In this context, traditional structure comparison based on atomic superposition becomes computationally inefficient. To enable scalable analysis and surface shape comparison, alternative approaches represent protein structures using compact, fixed-length vectors known as descriptors. Current vectors often contain hundreds of entries, such as three-dimensional Zernike descriptors composed of 121 entries, or combinations of molecular and geometric properties. Here, we propose to use the Laplace–Beltrami spectrum, a mathematical representation of object surfaces derived from the eigenvalues of the Laplace–Beltrami operator, as an efficient option to capture protein structural properties and facilitate structural classification. Specifically, protein surfaces are encoded using only the first 10 non-zero eigenvalues of this spectrum. We used the SHREC 2025 dataset as a benchmark and achieved 85.8% accuracy on the original 97 protein structure classes and 97.7% accuracy on the homology-grouped 45 classes. Our method is fast, requiring ∼75 min computation time for the 11,555 protein surface meshes of the SHREC 2025 dataset on a conventional AMD Ryzen 7 5700X 8-Core processor with 32 GB RAM. The approach can easily be applied to large protein structure databases because it is readily parallelizable and allows the incorporation of other descriptors, including surface features such as charge. This rapid screening tool can therefore be used to identify proteins with related surface shapes independent of sequence homology.",
+      "abstract": "Protein structure comparison is necessary to determine molecular functions and can facilitate drug design and prediction of separation options. The number of available protein structures is rapidly increasing, driven by experimental determination but also prediction methods such as AlphaFold. In this context, traditional structure comparison based on atomic superposition becomes computationally inefficient. To enable scalable analysis and surface shape comparison, alternative approaches represent protein structures using compact, fixed-length vectors known as descriptors. Current vectors often contain hundreds of entries, such as threedimensional Zernike descriptors composed of 121 entries, or combinations of molecular and geometric properties. Here, we propose to use the Laplace-Beltrami spectrum, a mathematical representation of object surfaces derived from the eigenvalues of the Laplace-Beltrami operator, as an efficient option to capture protein structural properties and facilitate structural classification. Specifically, protein surfaces are encoded using the first 11 eigenvalues of this spectrum. We used the SHREC 2025 dataset as a benchmark and achieved 85.8% accuracy on the original 97 protein structure classes and 97.7% accuracy on the homology-grouped 45 classes. Our method is fast, requiring ~40 min computation time for 11 eigenvalues of 11,555 protein surface meshes on a conventional AMD Ryzen 7 5700X 8-Core processor with 32 GB RAM. The approach can easily be applied to large protein structure databases because it is readily parallelizable and allows the incorporation of other descriptors, including surface features such as charge. This rapid screening tool can therefore be used to identify proteins with related surface shapes independent of sequence homology.",
       "oa_url": "https://doi.org/10.34133/csbj.0316",
-      "license": "cc-by",
+      "license": "other-oa",
       "journal_url": "https://doi.org/10.34133/csbj.0316",
       "openalex_id": "https://openalex.org/W7213278155",
       "primary_topic": {
@@ -700,7 +1644,7 @@
       "journal": "Nature Genetics",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1038/s41588-026-02870-x",
-      "abstract": "Huntington’s disease (HD) is caused by inherited CAG-repeat expansions in HTT that continue expanding somatically in the brain, hastening disease onset, progression and severity. Therapeutically diminishing somatic expansions is expected to be clinically beneficial. However, it is unknown whether interventionally modifying CAG expansions will actually modify clinically relevant phenotypes and, if so, what the therapeutic window and time-to-benefit are. Here we show that acute (6-week) delivery of the contraction-inducing slipped-CAG DNA ligand naphthyridine-azaquinolone (NA) to 4-week-old (CAG)120 HD mice induces brain-wide CAG contractions that correlated with improved motor function (locomotion, balance, coordination and muscle strength), cognition (learning and memory), molecular disease landmarks (mutant HTT aggregates, nuclear envelope morphology, nuclear pore complex organization, nucleocytoplasmic mRNA transport, transcriptomic dysregulation and neuroinflammation) and neurodegeneration. NA-induced CAG contractions occurred in the brain, heart, muscle and blood. Blood instability correlated with brain instability, and blood serum had diminished levels of neurofilament light (a neurodegeneration biomarker), supporting blood as a source to monitor target engagement and efficacy. These data support the intuition that inducing repeat contractions could be a rapid disease-modifying therapeutic avenue for HD and other repeat-expansion diseases. Our findings support pathoetiologic pathways interconnected to somatic CAG expansions that will inform the design of clinical trials expecting clinical benefit by modulating somatic expansions.",
+      "abstract": "Huntington's disease (HD) is caused by inherited CAG-repeat expansions in HTT that continue expanding somatically in the brain, hastening disease onset, progression and severity. Therapeutically diminishing somatic expansions is expected to be clinically beneficial. However, it is unknown whether interventionally modifying CAG expansions will actually modify clinically relevant phenotypes and, if so, what the therapeutic window and time-to-benefit are. Here we show that acute (6-week) delivery of the contraction-inducing slipped-CAG DNA ligand naphthyridine-azaquinolone (NA) to 4-week-old (CAG)120 HD mice induces brain-wide CAG contractions that correlated with improved motor function (locomotion, balance, coordination and muscle strength), cognition (learning and memory), molecular disease landmarks (mutant HTT aggregates, nuclear envelope morphology, nuclear pore complex organization, nucleocytoplasmic mRNA transport, transcriptomic dysregulation and neuroinflammation) and neurodegeneration. NA-induced CAG contractions occurred in the brain, heart, muscle and blood. Blood instability correlated with brain instability, and blood serum had diminished levels of neurofilament light (a neurodegeneration biomarker), supporting blood as a source to monitor target engagement and efficacy. These data support the intuition that inducing repeat contractions could be a rapid disease-modifying therapeutic avenue for HD and other repeat-expansion diseases. Our findings support pathoetiologic pathways interconnected to somatic CAG expansions that will inform the design of clinical trials expecting clinical benefit by modulating somatic expansions.",
       "oa_url": "https://doi.org/10.1038/s41588-026-02870-x",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41588-026-02870-x",
@@ -846,7 +1790,7 @@
       "journal": "Nature Genetics",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1038/s41588-026-02840-3",
-      "abstract": "Coronary artery disease (CAD) remains a leading cause of death worldwide, despite treatment advances aimed at lowering established risk factors. To uncover pathogenic mechanisms and therapeutic targets, here we examined the gene burden of rare predicted loss-of-function (LoF) variants and individual missense variants for association with CAD in up to 272,007 cases and 1,519,081 controls of European descent. We identified three new CAD associations in LoF burden tests: TTN (odds ratio (OR) = 1.53, P = 6.7 × 10 −12 ), FLNC (OR = 3.52, P = 1.2 × 10 −7 ) and DSP (OR = 1.89, P = 5.5 × 10 −8 ). We further identified six new CAD associations with rare missense variants in COL4A1 (OR = 0.87, P = 2.5 × 10 −9 ), HTRA1 (OR = 2.22, P = 4.6 × 10 −9 ), IFIH1 (OR = 0.92, P = 3.9 × 10 −10 ), HEATR5A (OR = 0.85, P = 4.5 × 10 −11 ), APOB (OR = 2.36, P = 2.5 × 10 −22 ) and CELSR2 (OR = 0.89, P = 6.4 × 10 −15 ). Missense variant associations, together with the LoF burden effects on disease, indicate that therapeutic modulation of HEATR5A and IFIH1 may protect against CAD independently of conventional risk factors. Our study shows how genetics can predict adverse effects and expand indications for therapeutic targets.",
+      "abstract": "Coronary artery disease (CAD) remains a leading cause of death worldwide, despite treatment advances aimed at lowering established risk factors. To uncover pathogenic mechanisms and therapeutic targets, here we examined the gene burden of rare predicted loss-of-function (LoF) variants and individual missense variants for association with CAD in up to 272,007 cases and 1,519,081 controls of European descent. We identified three new CAD associations in LoF burden tests: TTN (odds ratio (OR) = 1.53, P = 6.7 × 10-12), FLNC (OR = 3.52, P = 1.2 × 10-7) and DSP (OR = 1.89, P = 5.5 × 10-8). We further identified six new CAD associations with rare missense variants in COL4A1 (OR = 0.87, P = 2.5 × 10-9), HTRA1 (OR = 2.22, P = 4.6 × 10-9), IFIH1 (OR = 0.92, P = 3.9 × 10-10), HEATR5A (OR = 0.85, P = 4.5 × 10-11), APOB (OR = 2.36, P = 2.5 × 10-22) and CELSR2 (OR = 0.89, P = 6.4 × 10-15). Missense variant associations, together with the LoF burden effects on disease, indicate that therapeutic modulation of HEATR5A and IFIH1 may protect against CAD independently of conventional risk factors. Our study shows how genetics can predict adverse effects and expand indications for therapeutic targets.",
       "oa_url": "https://doi.org/10.1038/s41588-026-02840-3",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41588-026-02840-3",
@@ -984,6 +1928,76 @@
       }
     },
     {
+      "title": "PLA2G6 as A Metabolic Liability in Immunosuppressive Microenvironment Promotes Hepatocarcinogenesis",
+      "authors": [
+        "Meiyi Li",
+        "Yuetong Wang",
+        "Chunyan Yuan",
+        "Shuming Wang",
+        "Chen Lif",
+        "Zixin Hug"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag116",
+      "abstract": "Early detection of the transition from chronic inflammation to hepatocarcinogenesis is critical for the effective prevention and treatment of hepatocellular carcinoma (HCC). We previously identified PLA2G6, an upstream regulator of arachidonic acid, as a potential early indicator of inflammation-driven hepatocarcinogenesis using a dynamic network biomarker method; however, the underlying mechanism remains unclear. Transcriptomic profiling of mouse models treated with diethylnitrosamine and carbon tetrachloride revealed that Pla2g6 promotes the transition from hepatic inflammation to hepatocarcinogenesis, which was validated by liver-specific Pla2g6 knockout mice, and Pla2g6 positively correlates with Tgfb1 expression. Flow cytometry indicated that hepatocyte-specific PLA2G6 activity influences expansion and function of regulatory T (Treg) cells. Molecular docking predicted that PLA2G6-induced 12-HETE directly binds latent TGF-β1. Mechanistically, hepatocyte-derived PLA2G6 upregulates 12-HETE, which stabilizes latent TGF-β1, thereby enhancing Treg cell expansion indirectly, rather than through direct effects on CD4+ T cells. This process promotes an immunosuppressive microenvironment, thereby facilitating immune evasion and suppressing antitumor immunity. Clinically, activation of the PLA2G6-TGF-β axis correlates with early-stage hepatocarcinogenesis and predicts HCC progression. This work identifies dysregulated arachidonic acid metabolism as a mechanistic link between inflammatory hepatocytes and Treg cells during liver carcinogenesis, providing a basis for potential strategies in early diagnosis and intervention.",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag116",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag116",
+      "openalex_id": "https://openalex.org/W4413393670",
+      "primary_topic": {
+        "id": "https://openalex.org/T10073",
+        "display_name": "Hepatocellular Carcinoma Treatment and Prognosis",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2721",
+          "display_name": "Hepatology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "ABCT: A Cell Type Annotator for Spatial Single-cell Data Based on Anchor Cells of Marker Genes",
+      "authors": [
+        "Jiwoo Moon",
+        "Jiwon Yu",
+        "Soryung Jung",
+        "Eun Seop Seo",
+        "Woong‐Yang Park",
+        "Sanghyuk Lee"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag117",
+      "abstract": "In situ spatial single-cell data often contain a limited number of gene probes, complicating cell type annotation. Tools for conventional single-cell RNA sequencing (scRNA-seq) data struggle with spatial data due to the lack of suitable marker genes and reference profiles. We present ABCT (Anchor-Based Cell Typer), a novel tool for annotating in situ spatial single-cell data. ABCT calculates cell type scores for each cell using marker genes and spatial-neighborhood information and identifies \"anchor\" cells with high-confidence assignments. The expression profiles of anchor cells are aggregated to create endogenous reference profiles for each cell type, which are then used to classify all cells. This self-contained hybrid strategy combines spatially informed anchor selection with endogenous reference construction, enabling profile-based classification without an external reference dataset. As an additional feature for tumor samples, ABCT first identifies malignant cells and then classifies the remaining cells. Benchmark tests on Xenium, CosMx, MERFISH, and CODEX datasets demonstrate ABCT's strong and consistent performance across platforms, tumor types, and gene panel sizes. Importantly, ABCT is context-aware because (1) users can provide custom cell types and marker genes, enabling the detection of rare but relevant cell types, and (2) reference profiles are generated directly from spatial-data-derived anchor cells rather than imported from external scRNA-seq datasets, avoiding the need for cross-platform integration and reducing potential discrepancies between external reference and target datasets. With its accuracy, simplicity, and customizable features, ABCT is a valuable tool for annotating spatial single-cell data. ABCT is available at https://github.com/ercsb-spatial/ABCT.",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag117",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag117",
+      "openalex_id": "https://openalex.org/W7248854699",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "The B-value calculator: Expected diversity with background selection",
       "authors": [
         "Jacob Ian Marsh",
@@ -993,7 +2007,7 @@
       "journal": "PLoS Genetics",
       "date": "2026-12-07",
       "doi": "https://doi.org/10.1371/journal.pgen.1012370",
-      "abstract": "Background selection (BGS), the indirect effect of purifying selection at linked and unlinked sites, is a key evolutionary process shaping genomic patterns of variation. Calculating the expected diversity at neutral sites experiencing BGS relative to that under strict neutrality (referred to as B -value or simply B) is important for developing null models when performing population genomic inference, in particular, demographic inference and detection of selective sweeps. We extend and integrate previous theory to estimate B -values analytically, assuming no selective interference, with novel expressions to account for gene conversion between proximal sites. Here, we present the B -value calculator, Bvalcalc, an easy-to-use command-line interface written in Python for efficient analytical calculation of expected genome-wide B at single base-pair resolution. Bvalcalc has several modules for calculating diversity as a function of distance from a single selected element or considering the multiplicative effects of all selected elements across the genome, accounting for recombination maps, gene conversion, self-fertilization, single population size changes, and unlinked effects from other chromosomes. We validated the effectiveness of Bvalcalc with comparisons against simulated results, and generated B -maps for the model species Homo sapiens, Drosophila melanogaster and Arabidopsis thaliana as a proof of concept using public data. Bvalcalc is available with documentation at https://johrilab.github.io/Bvalcalc/.",
+      "abstract": "Background selection (BGS), the indirect effect of purifying selection at linked and unlinked sites, is a key evolutionary process shaping genomic patterns of variation. Calculating the expected diversity at neutral sites experiencing BGS relative to that under strict neutrality (referred to as B-value or simply B) is important for developing null models when performing population genomic inference, in particular, demographic inference and detection of selective sweeps. We extend and integrate previous theory to estimate B-values analytically, assuming no selective interference, with novel expressions to account for gene conversion between proximal sites. Here, we present the B-value calculator, Bvalcalc, an easy-to-use command-line interface written in Python for efficient analytical calculation of expected genome-wide B at single base-pair resolution. Bvalcalc has several modules for calculating diversity as a function of distance from a single selected element or considering the multiplicative effects of all selected elements across the genome, accounting for recombination maps, gene conversion, self-fertilization, single population size changes, and unlinked effects from other chromosomes. We validated the effectiveness of Bvalcalc with comparisons against simulated results, and generated B-maps for the model species Homo sapiens, Drosophila melanogaster and Arabidopsis thaliana as a proof of concept using public data. Bvalcalc is available with documentation at https://johrilab.github.io/Bvalcalc/.",
       "oa_url": "https://doi.org/10.1371/journal.pgen.1012370",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pgen.1012370",
@@ -4643,6 +5657,37 @@
       }
     },
     {
+      "title": "Machine learning inference of natural product chemistry across biosynthetic gene cluster types",
+      "authors": [
+        "Martin Larralde",
+        "Georg Zeller"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101788",
+      "abstract": "With ever-increasing volumes of sequencing data for biosynthetic gene clusters (BGCs), computational methods to accurately predict which secondary metabolites result from these are critically lacking. Here, we present chemical hierarchy approximation for secondary metabolism clusters obtained in silico (CHAMOIS), a machine learning-based tool for predicting chemical properties of secondary metabolites from protein domains annotated in the input BGCs. CHAMOIS infers 539 chemical properties from the ChemOnt ontology using logistic regression. It accurately predicts 120 such properties (AUPRC > 0.5) in cross-validation against known instances. Although CHAMOIS is not explicitly trained on biosynthetic knowledge, many of the inferred links between protein domains and metabolite properties are consistent with scientific literature; others suggest biochemical functions of uncharacterized biosynthetic domains. Finally, CHAMOIS can pinpoint which BGC within a given genome produces a pre-specified metabolite (correct BGC in 75% of cases ranked among the top 5), which holds great potential for prioritizing experimental BGC characterization and discovery of novel biosynthetic enzymes. A record of this paper's transparent peer review process is included in the supplemental information.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101788",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101788",
+      "openalex_id": "https://openalex.org/W4408602979",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
       "authors": [
         "Changchun Yang",
@@ -4765,6 +5810,40 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Root epidermal cellular patterning diversity emerged independently of plant evolutionary history",
+      "authors": [
+        "Silvia Rognone",
+        "Liam Walker",
+        "Salva Duran‐Nebreda",
+        "Vincenzo Nicosia",
+        "George W. Bassel"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101810",
+      "abstract": "The root epidermis forms a vital boundary facilitating nutrient uptake and microbial interactions, with cellular patterning varying widely across plant species. To explore the quantitative relationship between epidermal patterning and evolutionary history, we applied 3D image analysis and spatial network measures to root samples across multiple lineages. We found highly ordered patterning but no correlation between cellular organization and phylogenetic proximity, pointing instead to convergent evolution. Furthermore, computational simulations of tissue damage revealed that highly organized patterns are more resilient to attacks like herbivory. However, this robustness does not correlate with evolutionary time. The lack of quantitative evolutionary traces across epidermal patterning indicates that these configurations are not driven by gradualist evolutionary forces, revealing a previously undescribed plasticity in plant roots. A record of this paper's transparent peer review process is included in the supplemental information.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101810",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101810",
+      "openalex_id": "https://openalex.org/W7248796713",
+      "primary_topic": {
+        "id": "https://openalex.org/T10184",
+        "display_name": "Plant Molecular Biology Research",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -5265,7 +6344,7 @@
       }
     },
     {
-      "title": "PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites",
+      "title": "PlasmoRhythm: a comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites",
       "authors": [
         "Sourbh Rankawat",
         "Kavita Kundal",
@@ -5280,7 +6359,7 @@
       "journal": "Bioinformatics",
       "date": "2026-11-30",
       "doi": "https://doi.org/10.1093/bioinformatics/btag846",
-      "abstract": "MOTIVATION: The malaria transmission cycle is temporally organized across three interacting biological systems: the parasite, vertebrate host, and mosquito vector. Rhythms in parasite development, host physiology, and vector behavior govern infection dynamics, transmission, and the efficacy of stage-specific antimalarial interventions. However, the molecular architecture linking these rhythms remains difficult to interrogate because time-resolved omics datasets are distributed across species, experimental paradigms, and analytical frameworks, lacking a unified resource for comparative analysis. RESULTS: We developed PlasmoRhythm, a curated database integrating 67 transcriptomic, proteomic, and metabolomic datasets from 15 studies, encompassing 1,105 sampling events across Plasmodium species, mammalian hosts, and Anopheles vectors. Harmonized metadata and rhythmicity outputs from JTK_CYCLE, ARSER, Lomb-Scargle, and the meta2d function support interactive cross-study interrogation of molecular profiles. Dedicated modules enable the exploration of rhythmic virulence factors and antimalarial drug interactors, providing a unified framework for hypothesis generation across the malaria transmission cycle. AVAILABILITY: PlasmoRhythm is freely accessible at https://project.iith.ac.in/cgntlab/PlasmoRhythm/. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "abstract": "MOTIVATION: The malaria transmission cycle is temporally organized across three interacting biological systems: the parasite, vertebrate host, and mosquito vector. Rhythms in parasite development, host physiology, and vector behavior govern infection dynamics, transmission, and the efficacy of stage-specific antimalarial interventions. However, the molecular architecture linking these rhythms remains difficult to interrogate because time-resolved omics datasets are distributed across species, experimental paradigms, and analytical frameworks, lacking a unified resource for comparative analysis. RESULTS: We developed PlasmoRhythm, a curated database integrating 67 transcriptomic, proteomic, and metabolomic datasets from 15 studies, encompassing 1105 sampling events across Plasmodium species, mammalian hosts, and Anopheles vectors. Harmonized metadata and rhythmicity outputs from JTK_CYCLE, ARSER, Lomb-Scargle, and the meta2d function support interactive cross-study interrogation of molecular profiles. Dedicated modules enable the exploration of rhythmic virulence factors and antimalarial drug interactors, providing a unified framework for hypothesis generation across the malaria transmission cycle. AVAILABILITY AND IMPLEMENTATION: PlasmoRhythm is freely accessible at https://project.iith.ac.in/cgntlab/PlasmoRhythm/.",
       "oa_url": "https://doi.org/10.1093/bioinformatics/btag846",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/bioinformatics/btag846",
@@ -6037,7 +7116,7 @@
       "journal": "Bioinformatics",
       "date": "2026-11-30",
       "doi": "https://doi.org/10.1093/bioinformatics/btag833",
-      "abstract": "MOTIVATION: RNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical non-identifiability. RESULTS: We present a compartment-resolved kinetic framework that jointly models nuclear processing, export, post-export conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional post-export component rather than a specific molecular mechanism. Inference combines non-negative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional post-export conversion component under pharmacological transcriptional shutoff. AVAILABILITY: The complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics.",
+      "abstract": "MOTIVATION: RNA processing is commonly modeled as occurring before nuclear export, yet compartment-resolved transcriptomic measurements can exhibit temporal patterns that are not fully explained by nuclear processing alone. Time-resolved RNA sequencing combined with subcellular fractioning provides an opportunity to test for such patterns, but statistical inference is challenging because kinetic parameters are constrained, measurements are noisy, and sparse time courses can lead to practical nonidentifiability. RESULTS: We present a compartment-resolved kinetic framework that jointly models nuclear processing, export, postexport conversion, and RNA decay. The parameter σc represents a phenomenological conversion from cytoplasmic unprocessed to processed RNA, so evidence for σc>0 indicates kinetic patterns consistent with an additional postexport component rather than a specific molecular mechanism. Inference combines nonnegative least squares with a replicate-level generative bootstrap accounting for measurement uncertainty and the boundary constraint σc≥0. Extensive simulations characterize calibration, power, practical identifiability, and robustness to experimental misspecification. Across four public compartment-resolved RNA-seq time courses, 16 retained-intron events reached nominal q<0.05 and are reported as prioritized candidates for an additional postexport conversion component under pharmacological transcriptional shutoff. AVAILABILITY AND IMPLEMENTATION: The complete analysis code and workflows used to reproduce the results are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.22944109 and an R implementation is available at https://github.com/bioinformatics-sannio/postexportKinetics.",
       "oa_url": "https://doi.org/10.1093/bioinformatics/btag833",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/bioinformatics/btag833",
@@ -6821,7 +7900,7 @@
         "Uxue Zubizarreta‐Arruti",
         "GLAD+",
         "NIHR BioResource",
-        "Ole A Andreassen",
+        "Nathalie Kingston",
         "Silvia Alemany",
         "Ole A. Andreassen",
         "Helga Ask",
@@ -9279,102 +10358,6 @@
       }
     },
     {
-      "title": "Nucleic acid 3D structure search and alignment with GTalign",
-      "authors": [
-        "Mindaugas Margelevičius",
-        "Shikhar Rana"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-24",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag858",
-      "abstract": "SUMMARY: Structural comparison of nucleic acids, particularly RNA, is critical for understanding evolutionary and functional relationships beyond sequence similarity, yet efficient tools for large-scale 3D structure search and alignment remain scarce. We extend GTalign to support nucleic acid structures, enabling unified, high-performance alignment across macromolecules. Benchmarking on diverse nucleic acid datasets demonstrates that GTalign achieves higher alignment accuracy, as measured by TM-score, than the other benchmarked methods, while its faster configurations achieve substantially reduced runtimes at the expense of some sensitivity. GTalign thus provides a scalable solution for nucleic acid structure comparison and database search. AVAILABILITY AND IMPLEMENTATION: https://github.com/minmarg/gtalign_alpha.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag858",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag858",
-      "openalex_id": "https://openalex.org/W7163218182",
-      "primary_topic": {
-        "id": "https://openalex.org/T10521",
-        "display_name": "RNA and protein synthesis mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Fast genomic read alignment with minibwa",
-      "authors": [
-        "Heng Li",
-        "Nils Homer"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-24",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag856",
-      "abstract": "MOTIVATION: BWA-MEM remains a popular short-read mapper especially for the purpose of variant calling. Several groups have accelerated this algorithm as it has been the performance bottleneck of many current workflows. However, constrained by the original design, these drop-in replacements could only achieve limited speedup. Breaking changes to BWA-MEM are required for further improvement. RESULTS: We developed minibwa for aligning short and accurate long reads against a reference genome. It combines BWA-MEM variable-length seeding with minimap2 chaining and base alignment. It speeds up BWA-MEM2 further with additional prefetch for seeding, new heuristics to skip unnecessary mate rescue and reduced effort in highly repetitive regions where reads would anyway be wrongly mapped due to structural changes. Minibwa is about four times as fast as BWA-MEM and over twice as fast as BWA-MEM2 at comparable accuracy. It also natively supports directional bisulfite sequencing data to high mapping accuracy. AVAILABILITY AND IMPLEMENTATION: https://github.com/lh3/minibwa.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag856",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag856",
-      "openalex_id": "https://openalex.org/W7164910087",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Hyperiax and Phylogenetic Inference from Shape Data",
-      "authors": [
-        "Gefan Yang",
-        "Marcus Teller",
-        "Christy A. Hipsley",
-        "Rasmus Nielsen",
-        "Stefan Sommer"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-24",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag861",
-      "abstract": "SUMMARY: Phylogenetic inference on high-dimensional morphological traits requires algorithms that account for both the nonlinear geometry of the shape data and the phylogenetic tree structure. The Backward Filtering Forward Guiding (BFFG) framework provides smoothing for nonlinear stochastic processes on trees and enables inference of parameters and ancestral states. As practical adoption has been limited by a lack of efficient implementations, we present Hyperiax, an open-source library for tree traversal algorithms and message passing using JAX, designed particularly to support operations needed for BFFG. Hyperiax enables efficient execution of operations on trees with large numbers of nodes and, coupled with the BFFG-specific operations, this allows efficient inference in both discrete-time and stochastic differential equation models. Concretely, we demonstrate that Hyperiax enables parameter inference and ancestral reconstruction for butterfly wing shapes represented by landmarks in two dimensions, and analyses of avian beaks from landmarks in three dimensions. Both cases demonstrate application of BFFG on two substantially larger phylogenetic trees with 850 and 696 nodes with higher resolution shape data (118 two-dimensional landmarks and 79 three-dimensional landmarks, specifically) than previously possible. AVAILABILITY AND IMPLEMENTATION: Hyperiax source code and documentation are available at GitHub and GitHub Pages. Analysis scripts, experiment data, and configuration files are available at hyperiax-phylo 10.5281/zenodo.23393988.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag861",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag861",
-      "openalex_id": "https://openalex.org/W7166064726",
-      "primary_topic": {
-        "id": "https://openalex.org/T12417",
-        "display_name": "Morphological variations and asymmetry",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1105",
-          "display_name": "Ecology, Evolution, Behavior and Systematics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Author Correction: GHT-SELEX demonstrates unexpectedly high intrinsic sequence specificity and complex DNA binding of many human transcription factors",
       "authors": [
         "Arttu Jolma",
@@ -9845,7 +10828,7 @@
       "journal": "Genome Research",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1101/gr.282193.126",
-      "abstract": "Biological aging progresses at different rates across individuals, yet identifying the molecular determinants underlying this variation remains a central challenge. Using whole-genome bisulfite sequencing and transcriptomic profiling of hepatic tissue from the model fish species, Japanese medaka (Oryzias latipes), we develop and compare epigenetic and transcriptomic aging clocks to assess how distinct molecular modalities capture aging signals across the lifespan. Both clocks accurately predict chronological age, although CpG methylation-based models outperform those derived from gene expression. Critically, the relative age acceleration metrics from these two clocks are largely uncorrelated, indicating that they capture distinct facets of biological aging. Despite this lack of correlated aging signal, age-associated changes in DNA methylation and gene expressions display patterns of spatial overlap, suggesting localized regulatory interactions. Genetic association scans of sequenced exomes identify variants associated with age acceleration metrics. In particular, variants within a region containing nfixb and rad23a exert strong effects on epigenetic age estimates, a finding which is validated in an independent cohort. Age-associated methylation at nfixb transcription start sites, together with genotype-specific effects on methylation and exon usage, implicate nfixb as a modifier of epigenetic aging. Comparative methylome analyses reveal conserved age-related methylation at nfixb/Nfix in medaka and mice, and is consistent with recent findings implicating a role for NF1 transcription factors in human epigenetic aging. Collectively, these findings show epigenetic and transcriptomic clocks capture distinct aging dimensions shaped by genetic and stochastic factors. They highlight the modular architecture of aging and position medaka as a powerful model for dissecting conserved mechanisms of vertebrate aging.",
+      "abstract": "Biological aging progresses at different rates across individuals, yet identifying the molecular determinants underlying this variation remains a central challenge. Using whole-genome bisulfite sequencing and transcriptomic profiling of hepatic tissue from the model fish species, Japanese medaka (Oryzias latipes), we develop and compare epigenetic and transcriptomic aging clocks to assess how distinct molecular modalities capture aging signals across the life span. Both clocks accurately predict chronological age, although CpG methylation-based models outperform those derived from gene expression. Critically, the relative age acceleration metrics from these two clocks are largely uncorrelated, indicating that they capture distinct facets of biological aging. Despite this lack of correlated aging signal, age-associated changes in DNA methylation and gene expressions display patterns of spatial overlap, suggesting localized regulatory interactions. Genetic association scans of sequenced exomes identify variants associated with age acceleration metrics. In particular, variants within a region containing nfixb and rad23a exert strong effects on epigenetic age estimates, a finding that is validated in an independent cohort. Age-associated methylation at nfixb transcription start sites, together with genotype-specific effects on methylation and exon usage, implicate nfixb as a modifier of epigenetic aging. Comparative methylome analyses reveal conserved age-related methylation at nfixb/Nfix in medaka and mice and are consistent with recent findings implicating a role for NF1 transcription factors in human epigenetic aging. Collectively, these findings show epigenetic and transcriptomic clocks capture distinct aging dimensions shaped by genetic and stochastic factors. They highlight the modular architecture of aging and position medaka as a powerful model for dissecting conserved mechanisms of vertebrate aging.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1101/gr.282193.126",
@@ -10581,37 +11564,6 @@
       }
     },
     {
-      "title": "Tracking individual birds by their song",
-      "authors": [
-        "Amanda K. Navine",
-        "Patrick J. Hart"
-      ],
-      "journal": "Nature Methods",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1038/s41592-026-03406-1",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41592-026-03406-1",
-      "openalex_id": "https://openalex.org/W7238844257",
-      "primary_topic": {
-        "id": "https://openalex.org/T11665",
-        "display_name": "Animal Vocal Communication and Behavior",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1105",
-          "display_name": "Ecology, Evolution, Behavior and Systematics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "G2PT: a genotype–phenotype transformer to assess and explain polygenic risk",
       "authors": [
         "Ingoo Lee",
@@ -10790,6 +11742,38 @@
       }
     },
     {
+      "title": "UniOP: universal operon prediction for high-throughput prokaryotic (meta-)genomic data",
+      "authors": [
+        "Hong Su",
+        "Ruoshi Zhang",
+        "Johannes Söding"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.1093/nar/gkag1324",
+      "abstract": "The study of metagenomic and genomic sequences is challenging due to the severe lack of functional annotations. Predicting operons, groups of functionally related genes transcribed as single unit, is critical for bridging this gap. However, existing methods often rely on supervised training, comparative genomics, or external annotations, making them inapplicable to poorly characterized genomes, particularly phylogenetically distant and metagenome-assembled genomes (MAGs). Here, we present UniOP, a fully unsupervised Bayesian framework that infers operon structure directly from intergenic distance distributions within the target genome, requiring no external information or species-specific assumptions. UniOP consistently outperforms state-of-the-art methods on both complete genomes and fragmented MAGs, remaining robust performance across diverse prokaryotes and insensitive to genome fragmentation. Moreover, UniOP completes operon prediction for a typical genome (~5000 genes) in under 2 s. UniOP is thus an accurate, unbiased, and practical tool for operon prediction, well suited for large-scale and annotation-sparse genomic and metagenomic data.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1324",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1324",
+      "openalex_id": "https://openalex.org/W4404234641",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Androgen stimulation rapidly reorganizes temporal 3D genome and epigenome states to trigger AR-mediated transcription in prostate cancer",
       "authors": [
         "Elyssa M. Campbell",
@@ -10828,6 +11812,50 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1306",
           "display_name": "Cancer Research"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "DNA topological regulation by topoisomerase IIβ–DNA-PK interaction is important for controlled hypoxia-inducible gene expression",
+      "authors": [
+        "Heeyoun Bunch",
+        "Jihye Park",
+        "Jasper K. Solverson",
+        "Jan Kubeš",
+        "이정호",
+        "Ji‐Seung Yoo",
+        "Huiming Lu",
+        "Jaeyeon Jang",
+        "Young-Ran Yoon",
+        "Jae‐Han Jeon",
+        "Inuk Jung",
+        "Stuart K. Calderwood",
+        "Keunsoo Kang",
+        "Matthew J. Schellenberg",
+        "Anthony J. Davis"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.1093/nar/gkag1330",
+      "abstract": "Hypoxic stress responses are essential for cellular and organismal survival by coordinating gene regulation across diverse biological pathways, including cell cycle progression and energy metabolism. Here, we show that topoisomerase IIβ (TOP2B) regulates DNA topology and transcription of hypoxia-inducible genes (HIGs) in a DNA-dependent protein kinase (DNA-PK)-dependent manner. Integrated cellular, biochemical, and genomic analyses reveal antagonistic yet correlated activities of TOP2B and DNA-PK in controlling HIG transcription. Under normoxic conditions, TOP2B associates with HIGs and represses transcription by suppressing negative DNA supercoiling formation and chromatin accessibility. Under hypoxic exposure, TOP2B dissociates from HIGs, while DNA-PK and HIF1α are recruited to activate HIGs. Notably, DNA-PK is required for the repressive function of TOP2B: DNA-PK knockout abrogates TOP2B release and activity and elevates the expression of a number of HIGs. Mechanistically, DNA-PK phosphorylates TOP2B at T1403, stimulating its catalytic activity to restrain DNA unwinding and accessibility, thereby suppressing HIG transcription. Collectively, these findings identify a novel role for TOP2B and establish DNA-PK-dependent phosphorylation of TOP2B as a previously unrecognized mechanism that coordinates TOP2B activity with transcriptional states and determines DNA topology to regulate Pol II transcription.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1330",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1330",
+      "openalex_id": "https://openalex.org/W4406107724",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -11542,6 +12570,43 @@
       }
     },
     {
+      "title": "Beyond histone binding: how histone modifications translate into nucleosome DNA methylation",
+      "authors": [
+        "Drew T. McDonald",
+        "Emma Sachs",
+        "Talia Rapoport",
+        "Daniel Niizawa",
+        "Manxin Cao",
+        "Nataly Konechne",
+        "Elizabeth Lee",
+        "Norbert O. Reich"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.1093/nar/gkag1354",
+      "abstract": "Histone modifications frequently correlate with genomic patterns of DNA methylation, but how they influence DNMT3A1 activity on nucleosomes remains unclear. We combined steady-state kinetics, nanopore mapping of linker methylation, and nucleosome competition assays using engineered nucleosome substrates. Histone modifications produced only modest differences in catalytic efficiency when substrates were assayed individually. However, disruption of the DNMT3A1 ADD-H3K4me0 interaction redistributed methylation away from nucleosome-proximal linker sites, demonstrating that histone contacts control where DNMT3A1 methylates DNA even when kcat/Km shows little change. In competition, H3K4me0- and H3K36me2-containing nucleosomes were strongly preferred for methylation, whereas H3K27me3 and PRC2 did not alter substrate selection or linker methylation patterns. H2AK119ub1 enhanced UDR-dependent binding but did not increase methylation relative to an unmodified competitor, uncoupling nucleosome affinity from catalytic selection. Binding analyses showed that full-length DNMT3A1 is buffered against disruption of individual contacts, whereas isolated domains and C-terminally truncated constructs remain modification-sensitive, consistent with multivalent avidity. We propose a model wherein differential commitment to catalysis following nucleosome engagement reconciles how modest changes in apparent catalytic efficiency produce robust substrate selectivity. Together, these results highlight interconnected roles of avidity and histone-dependent positioning, while pointing toward a catalytic commitment step as a potential driver of DNMT3A1-mediated chromatin methylation.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1354",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1354",
+      "openalex_id": "https://openalex.org/W7160033285",
+      "primary_topic": {
+        "id": "https://openalex.org/T10269",
+        "display_name": "Epigenetics and DNA Methylation",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "The Updateable Human Virome Database and toolkit: a novel framework for human virome analysis",
       "authors": [
         "Carson J. Miller",
@@ -11652,19 +12717,27 @@
       }
     },
     {
-      "title": "An NHEJ-independent role for DNA-PKcs in ATR activation at DNA double-strand breaks",
+      "title": "Orchestrated metal ion repositioning defines the dynamic catalytic strategy of the essential DNA repair nuclease APE1",
       "authors": [
-        "Oanh Huynh",
-        "W. Matthew Michael"
+        "Leonardo Farias Serafim",
+        "Susan E. Tsutakawa",
+        "Andrew S. Arvai",
+        "Bradley R. Kossmann",
+        "Anil Kumar Mantha",
+        "Rachel Abbotts",
+        "David M. Wilson",
+        "Sankar P. Mitra",
+        "John A. Tainer",
+        "Ivaylo N. Ivanov"
       ],
       "journal": "Nucleic Acids Research",
       "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1295",
-      "abstract": "DNA double-strand breaks (DSBs) are threats to genome integrity, and to mitigate this risk, cells activate the ataxia telangiectasia and Rad3-related (ATR) kinase, which halts cell cycle progression to allow time for repair. While ATR signaling during replication stress is well understood, how ATR is activated at DSBs remains unclear. Topoisomerase 2-binding protein 1 (TOPBP1) is a key activator of ATR, and activation is mediated by phosphorylation of TOPBP1 at serine 1131 (S1131). Previous work showed that the ataxia telangiectasia mutated (ATM) kinase phosphorylates TOPBP1 at S1131. ATM is primarily linked to the homologous-recombination-based repair of DSBs; however, the majority of cellular DSBs are repaired via the non-homologous end-joining (NHEJ) repair pathway, raising the question of how (or if) ATR is activated in an ATM-independent manner. Here, using Xenopus egg extracts, we demonstrate that DNA-dependent protein kinase catalytic subunit (DNA-PKcs) controls a pathway acting in parallel to ATM that promotes ATR signaling at DSBs. We show that, like ATM, DNA-PKcs phosphorylates TOPBP1 at S1131. DNA-PKcs is best known for orchestrating NHEJ, however, we find that its roles in NHEJ and ATR signaling are separable. Our findings reveal an alternative pathway for ATR activation in which DNA-PKcs directly couples DSB recognition to ATR signaling.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1295",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1295",
-      "openalex_id": "https://openalex.org/W7165589620",
+      "doi": "https://doi.org/10.1093/nar/gkag1264",
+      "abstract": "Human AP-endonuclease 1 (APE1) is a vital enzyme in the base excision repair pathway that protects genome stability by eliminating ubiquitous abasic DNA lesions. Despite its importance and therapeutic potential, how APE1 achieves high specificity and single-metal-ion catalytic efficiency remains unclear. Here, we present a high-resolution structure of the APE1-DNA substrate complex coordinated with physiological cofactor Mg2+. Integrating this snapshot with ab initio molecular dynamics and metadynamics simulations reveals a novel mechanism in which Mg2+ undergoes orchestrated repositioning to trigger a concerted catalytic reaction, bypassing the formation of an associative pentavalent intermediate. This distinct catalytic strategy, driven by concerted active-site reorganization, enables APE1 to efficiently process damaged DNA using only one metal ion cofactor. A previously unrecognized hydrogen-bonding network couples catalytic water activation to the metal ion repositioning-two events that strikingly occur on opposite sides of the active site. These findings provide a blueprint for how enzymes synchronize distal active site rearrangements with transition state formation. Our combined findings offer a foundation for the design of inhibitors targeting APE1 overexpression in cancer.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1264",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1264",
+      "openalex_id": "https://openalex.org/W7161201132",
       "primary_topic": {
         "id": "https://openalex.org/T10123",
         "display_name": "DNA Repair Mechanisms",
@@ -11675,257 +12748,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "tinyRNA-seq: an optimized approach to sequencing tiny RNAs and primitive RNA genomes",
-      "authors": [
-        "Ben W. F. Colville",
-        "Jamie Zhao",
-        "Liam Hade",
-        "Jack W. Szostak"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1337",
-      "abstract": "Very short RNAs play critical roles in modern biology and are thought to have been crucial for genome replication during the origin of life. Next-generation sequencing is an essential tool for characterizing pools of small RNAs, but current library preparation methods suffer from strong size and sequence biases. Here, we present tinyRNA-seq, an optimized library preparation method designed to minimize length- and sequence-dependent capture bias, enabling the sequencing of RNA fragments as short as 2 nucleotides. We use degenerate adaptor regions to reduce ligation sequence bias and facilitate unique molecular identifier installation. We benchmarked tinyRNA-seq against commercial kits using a model primordial RNA genome consisting of hundreds of defined oligonucleotides ranging from 2 to 12 nucleotides. tinyRNA-seq reproduced the input RNA distribution without the size and sequence bias of the commercial kits. tinyRNA-seq also enables the detection of de novo oligonucleotide generation, an important process for the origins of life. Applied to biologically derived small RNAs, including miRNAs, piRNAs, and cityRNAs, tinyRNA-seq showed significantly lower capture bias and recovered a wider range of sequences than commercial kits. tinyRNA-seq may thus provide a more complete and quantitatively accurate representation of small RNAs from both biological and chemical sources.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1337",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1337",
-      "openalex_id": "https://openalex.org/W7201831760",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "BGC Atlas v2: biosynthetic gene clusters with taxonomic and environmental context at scale",
-      "authors": [
-        "Caner Bağcı",
-        "Alec Talamas-Tanner",
-        "Nadine Ziemert"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1174",
-      "abstract": "Genomic and metagenomic studies have revealed that microbes have the capacity to produce an enormous diversity of secondary metabolites. These compounds play important roles in microbial interactions and are also a major source of medicines and other useful natural products, yet only a small fraction of this biosynthetic potential has been experimentally characterized. BGC Atlas was developed to explore this largely uncharacterized diversity by placing biosynthetic gene clusters (BGCs) into genomic and environmental context. Here, we present BGC Atlas v2, which expands the collection more than eight-fold to >16 million predicted BGCs and extends it from metagenomic assemblies to metagenome-assembled genomes, single-amplified genomes, and isolate genomes. The new release provides taxonomic assignments for nearly all BGCs, harmonized environmental metadata, nested searches across biosynthetic, taxonomic, environmental and geographic properties, and protein-sequence searches against BGC-encoded genes. Its scale also reveals how much bacterial and archaeal biosynthetic diversity remains unexplored. By connecting pathways to related families, organisms, and environments, BGC Atlas v2 supports natural-product discovery and investigations of prokaryotic biosynthetic diversity across taxa and ecosystems. BGC Atlas v2 is freely available at https://bgc-atlas.ziemertlab.com/.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1174",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1174",
-      "openalex_id": "https://openalex.org/W7213654166",
-      "primary_topic": {
-        "id": "https://openalex.org/T10252",
-        "display_name": "Microbial Natural Products and Biosynthesis",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "BFVD v3—the atlas of predicted viral protein structures",
-      "authors": [
-        "Seongeun Kim",
-        "Olga Pimenova",
-        "Eli Levy Karin",
-        "Milot Mirdita",
-        "Martin Steinegger"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1206",
-      "abstract": "The Big Fantastic Virus Database (BFVD) v3 is the most comprehensive resource for ColabFold-AlphaFold2-predicted viral protein structures. It holds 5 776 417 structures of nearly all viral sequences in UniProt 2025_03, a 16.4-fold increase compared to the representative-only catalogs of BFVD v1 and v2. Structure prediction quality has also improved, with high-confidence predictions accounting for 75.3% of BFVD v3 entries. Contributing factors include Logan's enormous sequence assembly, now mined for the entire BFVD v3 instead of only for shallow alignments, alongside continued prediction quality improvements. BFVD v3 covers 72.7% of International Committee on Taxonomy of Viruses virus species, 1.54-fold more than BFVD v2. With this version, the fraction of fully covered viral reference proteomes increases from 1.5% to 72.6%. BFVD v3 thus brings us closer to a structural catalog of the known virosphere and is freely available at bfvd.steineggerlab.workers.dev and bfvd.foldseek.com.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1206",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1206",
-      "openalex_id": "https://openalex.org/W7213656781",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "DHX30 is a replication stress-responsive R-loop helicase that safeguards genome stability",
-      "authors": [
-        "Elena R. Nedelcu",
-        "Nan Cher Yeo",
-        "Hannes Huber",
-        "Archana Bairavasundaram Prusty",
-        "Thinh Q. Truong",
-        "Nghi Doan-Phuong Dang",
-        "Soenke Harder",
-        "Johannes Lederbauer",
-        "Ivana Lessel",
-        "Nina Ripin",
-        "Christina Kiel",
-        "Utz Fischer",
-        "Hans‐Jürgen Kreienkamp",
-        "Davor Lessel"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1328",
-      "abstract": "R-loops are three-stranded nucleic acid structures formed primarily during transcription that can obstruct replication fork progression, leading to replication stress and genome instability. Although RNA helicases are increasingly implicated in R-loop metabolism, how individual helicases safeguard genome integrity remains incompletely understood. Here, we identify DHX30, a neurodevelopmental disorder-associated DExH-box RNA helicase, as a replication stress-responsive regulator of R-loops. We show that DHX30 localizes to the nucleus in addition to its known cytoplasmic and mitochondrial pools, and that its nuclear abundance increases following aphidicolin or camptothecin treatment. DHX30 deficiency results in RNA:DNA hybrid accumulation in human cells and zebrafish, R-loop-dependent DNA double-strand breaks, micronucleus formation, reduced DNA synthesis, and altered expression of immediate-early stress genes under basal conditions and following replication perturbation. Biochemically, DHX30 binds branched nucleic acid structures and directly unwinds R-loop substrates containing a 3' single-stranded RNA overhang in an ATP- and polarity-dependent manner. Proteomic analyses place DHX30 within a nuclear network of RNA- and R-loop-associated factors. These findings establish DHX30 as a conserved R-loop-resolving helicase that protects from R-loop-induced replication perturbations, contributes to transcriptional homeostasis, and maintains genome stability, and identify impaired R-loop processing as a potential mechanism contributing to DHX30-associated neurodevelopmental disorders.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1328",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1328",
-      "openalex_id": "https://openalex.org/W7224021800",
-      "primary_topic": {
-        "id": "https://openalex.org/T10123",
-        "display_name": "DNA Repair Mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction to ‘Multiplexed CRISPR base editing enables pulse-activated irreversible biocontainment of engineered bacteria’",
-      "authors": [],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1308",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1308",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1308",
-      "openalex_id": "https://openalex.org/W7238726760",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "PhageScope 2.0: a million-scale resource for integrated exploration of phage genomic, functional, and structural diversity",
-      "authors": [
-        "Yichun Wang",
-        "Shuo Yang",
-        "Ruo Han Wang",
-        "Xueying Wang",
-        "Shuai Cheng Li"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1226",
-      "abstract": "Understanding phage diversity is essential for studying microbial ecosystems and developing phage-based applications. However, existing phage databases lack systematic integration of protein family and structural information. Here, we present PhageScope 2.0 (https://phagescope.deepomics.org), a database and analysis platform for exploring phage genomic, functional, and structural diversity. The update incorporates 12 environmental and metagenomic data sources, expanding the collection to 2 576 925 phage sequences, with 12 610 425 protein families and structures for 58 314 540 proteins. The platform supports family-based exploration of functional annotations and genomic neighbourhoods, structure visualization, structure search with Foldseek, and sequence-based structure-similarity prediction with TM-Vec. New and updated tools further support phage recovery from sequencing reads and cross-checking of host, lifestyle, and taxonomic predictions against existing annotations. Together, these updates enable integrated exploration of phage diversity and guide functional studies of poorly characterized proteins.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1226",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1226",
-      "openalex_id": "https://openalex.org/W7238734160",
-      "primary_topic": {
-        "id": "https://openalex.org/T11048",
-        "display_name": "Bacteriophages and microbial interactions",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2406",
-          "display_name": "Virology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "AAV-mediated XIST deletion in female human hepatocytes with skewed X-inactivation induces limited reactivation of the X-linked OTC gene in vivo",
-      "authors": [
-        "Mawj Mandwie",
-        "Sharon C. Cunningham",
-        "Erhua Zhu",
-        "Katherine A. Giles",
-        "Samantha L. Ginn",
-        "Eva B. van Dijk",
-        "Suzanne Scott",
-        "Anne H. Klein",
-        "Maya Sugden",
-        "Laurence O. W. Wilson",
-        "Susan Siew",
-        "Grant J. Logan",
-        "James Kerr",
-        "Nader Aryamanesh",
-        "Phillippa C. Taberlay",
-        "Anthony J. Cesare",
-        "Ryan Lister",
-        "Ian E. Alexander"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1237",
-      "abstract": "Reactivation of silenced wild-type alleles on the inactive X chromosome (Xi) offers a promising therapeutic avenue for X-linked disorders affecting females. The long non-coding RNA XIST is central to Xi silencing, yet its complete loss risks chromosome-wide dosage imbalance. To explore reactivation in a translational context, we employed chimeric mouse-human FRG livers repopulated with primary hepatocytes from a female patient with ornithine transcarbamylase (OTC) deficiency exhibiting highly skewed X-inactivation. Adeno-associated virus (AAV)-mediated CRISPR-Cas9 delivery was used to disrupt XIST in vivo to assess effects on chromatin landscape and OTC expression. Despite differential XIST promoter methylation, the Xi remained accessible to CRISPR-Cas9, with editing frequencies comparable to those of the active X chromosome. XIST deletion induced limited reactivation of the wild-type OTC allele and was accompanied by broader epigenetic effects. CUT&RUN profiling distinguished effects of vector delivery and XIST deletion, including global H3K4me3 reduction after AAV transduction, X chromosome-restricted H3K27me3 reduction after XIST deletion, and broader H3K27ac reduction in edited hepatocytes. These findings demonstrate the feasibility of manipulating the human Xi in vivo while revealing distinct Xi-specific and broader chromatin effects. Together, they highlight the need for precise, locus-specific strategies to achieve therapeutic gene reactivation while preserving chromosome-wide epigenetic regulation.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1237",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1237",
-      "openalex_id": "https://openalex.org/W7238814247",
-      "primary_topic": {
-        "id": "https://openalex.org/T10613",
-        "display_name": "Virus-based gene therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -14180,39 +15002,6 @@
       }
     },
     {
-      "title": "A statistical framework to identify gene-gene interactions underlying multiple dichotomous phenotypes from genotype data",
-      "authors": [
-        "Siru Wang",
-        "Xuhui Zhu",
-        "Yu Li",
-        "Gengjie Jia"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1014962",
-      "abstract": "Identifying gene-gene (G × G) interactions across multiple dichotomous phenotypes is challenging due to the extreme sparsity of SNP-derived interaction matrices and the reduced statistical power associated with binary outcomes. Existing G × G association methods are restricted to either single or multiple continuous phenotypes. Here we introduce GiMat (Gene Interaction and Multiple-phenotype Association Test), a statistical framework that extends multivariate kernel regression to model G × G interactions jointly across dichotomous phenotypes, while explicitly capturing homogeneous and heterogeneous interaction effects. Extensive simulations demonstrate that GiMat controls type I error conservatively and adapts power flexibly to different types of relationships between interaction effects and phenotypes. Applied to type 2 diabetes and hypertension comorbidity in the UK Biobank, GiMat identified four previously unreported G × G interaction pairs associated with both phenotypes. This scalable framework enables robust discovery of complex genetic interactions underlying multiple correlated phenotypes.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014962",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014962",
-      "openalex_id": "https://openalex.org/W4416192321",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Complex-valued representations of time-series gene expression profiles for network analysis",
       "authors": [
         "Jianqiang Sun",
@@ -14342,38 +15131,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "AICAT: an AI tool for hierarchical cell-type annotation",
-      "authors": [
-        "Dailin Gan",
-        "Siyuan Zhang",
-        "Jun Li"
-      ],
-      "journal": "Computational and Structural Biotechnology Journal",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.34133/csbj.0299",
-      "abstract": "Cell-type annotation in single-cell RNA-seq analysis is traditionally performed by human experts and remains labor-intensive and subjective, while automated methods often sacrifice interpretability. GPTCelltype recently showed that ChatGPT can annotate cell types from marker genes in a single prompt. Here we present AICAT (AI-based Cell-type Annotation Tool), a multi-step framework that guides ChatGPT through the staged decisions of expert annotators-decomposing annotation into lineage, cell-type, and functional-state decisions, adding marker evidence when the model is not confident, and refining related clusters-and returns each decision together with the marker genes it relied on. Across 238 samples from eight atlas-scale datasets, AICAT agrees more closely with reference annotations than GPT-Celltype in 84.9% of samples, an advantage confirmed by blinded re-scoring. Its rationales are structured and inspectable, and the marker genes they cite are faithful: removing them lowers agreement and changes more predictions than a rerun does, whereas removing other genes does neither.",
-      "oa_url": "https://doi.org/10.34133/csbj.0299",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.34133/csbj.0299",
-      "openalex_id": "https://openalex.org/W7236614887",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -17281,46 +18038,6 @@
       }
     },
     {
-      "title": "Short-read sequencing benchmarking with donor-specific assemblies",
-      "authors": [
-        "Sean R. McGee",
-        "Joshua D. Smith",
-        "Christian D. Frazar",
-        "Erica Ryke",
-        "Mitchell Robert Vollger",
-        "Youngjun Kwon",
-        "Min-Hwan Sohn",
-        "James T. Bennett",
-        "Evan E. Eichler",
-        "Andrew B. Stergachis",
-        "Chia‐Lin Wei"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-10",
-      "doi": "https://doi.org/10.1186/s13059-026-04331-4",
-      "abstract": "High-throughput short-read sequencing has become a core technology for genomics, but the rapid expansion of available platforms has made it increasingly important to benchmark them under standardized conditions. A major challenge is that conventional reference-based comparisons confound true sequencing errors with inherited variation and reference bias, making it difficult to isolate platform-intrinsic performance. We benchmark nine short-read chemistries across seven DNA sequencers using two highly characterized benchmark samples, HG002 and COLO829BL, together with donor-specific assemblies to measure sequencing errors against sample-matched genomic references. This strategy separates authentic platform errors from biological divergence and reveals substantial differences in substitution, indel, read-position, and sequence-context error profiles. Element AVITI UltraQ and Roche SBX-D show the lowest substitution error rates, whereas Ultima and Roche chemistries exhibit the strongest indel-associated biases. We find pronounced platform-specific effects in low-complexity regions and trinucleotide contexts, including homopolymer-associated errors and context-dependent substitution skews that are directly relevant to rare-variant detection. In addition, we show that donor-specific references are essential for unbiased base-quality recalibration because they minimize reference bias and more faithfully support cross-platform comparison and low-frequency variant-calling thresholds. Donor-specific assembly-based benchmarking provides a robust framework for measuring true short-read sequencing errors and comparing platforms on a common, sample-matched basis. Our results establish a comprehensive reference for the community and show that authentic error profiles can guide platform selection, quality filtering, and improved detection of rare somatic variation.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04331-4",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04331-4",
-      "openalex_id": "https://openalex.org/W7166433522",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Ultrafast alignment-free detection of viral genome variation with bronko",
       "authors": [
         "Ryan Doughty",
@@ -17611,7 +18328,7 @@
       "journal": "Genome Medicine",
       "date": "2026-11-10",
       "doi": "https://doi.org/10.1186/s13073-026-01831-7",
-      "abstract": "Background Atrial fibrillation (AF) is a common adverse outcome in patients with type 2 diabetes (T2D); however, the role of genetics in identifying those at risk of AF within this high-risk group have not been comprehensively studied. Methods A total of 20,009 individuals from two prospective cohorts of Chinese patients with T2D were analyzed. We calculated a polygenic risk score (PRS AF) comprising 97 variants previously associated with AF risk. Associations of PRS AF with incident AF and other cardiovascular endpoints were assessed using Cox regression, adjusted for baseline covariates. We also determined whether adding PRS AF improved prediction compared to the CHARGE-AF score using C-index, net reclassification improvement index, and integrated discrimination improvement index. Results Incident AF occurred in 986 patients (5.1%) across the two cohorts. A higher PRS AF, adjusted for sex, age, duration of diabetes, and principal components, was associated with increased risks of incident AF (HR [95% CI] per SD = 1.42 [1.33–1.51]), stroke (1.07 [1.01–1.12]), and congestive heart failure (1.10 [1.04–1.17]). These associations remained significant in the fully adjusted model. Patients in the top PRS AF quintile were over 2.5-fold (95% CI = 2.08–3.17) as likely to develop AF than those in the bottom quintile. A novel risk score that integrates the PRS AF into the CHARGE-AF score significantly improved both discrimination and reclassification compared to the CHARGE-AF score alone. Conclusions In patients with T2D, PRS AF is an independent risk factor for AF, providing incremental value in prediction and risk stratification, beyond that achieved with a validated clinical risk score.",
+      "abstract": "BACKGROUND: Atrial fibrillation (AF) is a common adverse outcome in patients with type 2 diabetes (T2D); however, the role of genetics in identifying those at risk of AF within this high-risk group have not been comprehensively studied. METHODS: A total of 20,009 individuals from two prospective cohorts of Chinese patients with T2D were analyzed. We calculated a polygenic risk score (PRSAF) comprising 97 variants previously associated with AF risk. Associations of PRSAF with incident AF and other cardiovascular endpoints were assessed using Cox regression, adjusted for baseline covariates. We also determined whether adding PRSAF improved prediction compared to the CHARGE-AF score using C-index, net reclassification improvement index, and integrated discrimination improvement index. RESULTS: Incident AF occurred in 986 patients (5.1%) across the two cohorts. A higher PRSAF, adjusted for sex, age, duration of diabetes, and principal components, was associated with increased risks of incident AF (HR [95% CI] per SD = 1.42 [1.33-1.51]), stroke (1.07 [1.01-1.12]), and congestive heart failure (1.10 [1.04-1.17]). These associations remained significant in the fully adjusted model. Patients in the top PRSAF quintile were over 2.5-fold (95% CI = 2.08-3.17) as likely to develop AF than those in the bottom quintile. A novel risk score that integrates the PRSAF into the CHARGE-AF score significantly improved both discrimination and reclassification compared to the CHARGE-AF score alone. CONCLUSIONS: In patients with T2D, PRSAF is an independent risk factor for AF, providing incremental value in prediction and risk stratification, beyond that achieved with a validated clinical risk score.",
       "oa_url": "https://doi.org/10.1186/s13073-026-01831-7",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1186/s13073-026-01831-7",
@@ -17668,57 +18385,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Community benchmarking of generative models for privacy-preserving synthetic bulk RNA-seq data generation",
-      "authors": [
-        "Hakime Öztürk",
-        "Tejumade Afonja",
-        "Joonas Jälkö",
-        "Rūta Binkytė",
-        "Pablo Rodríguez-Mier",
-        "Sebastian Lobentanzer",
-        "A B Wicks",
-        "Jules Kreuer",
-        "Sofiane Ouaari",
-        "Nico Pfeifer",
-        "Shane Menzies",
-        "Sikha Pentyala",
-        "Daniil Filienko",
-        "Steven Golob",
-        "P.S. McKeever",
-        "Jineta Banerjee",
-        "Luca Foschini",
-        "Martine De Cock",
-        "Julio Sáez-Rodríguez",
-        "Mario Fritz",
-        "Oliver Stegle",
-        "Antti Honkela"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-09",
-      "doi": "https://doi.org/10.1186/s13059-026-04326-1",
-      "abstract": "BACKGROUND: The synthesis of anonymized data derived from real-world cohorts offers a promising strategy for regulatory-compliant and privacy-preserving biological data sharing, potentially facilitating model development that can improve predictive performance. However, the extent to which generative models can preserve biological signals while remaining resilient to adversarial privacy attacks in high-dimensional omics contexts remains underexplored. To address this gap, the CAMDA 2025 Health Privacy Challenge launched a community-driven effort to evaluate synthetic and privacy-preserving data generation for bulk RNA-seq cohorts. RESULTS: Building on this initiative, we systematically benchmark 11 generative methods across two cancer cohorts (~ 1,000 and ~ 5,000 patients) over 978 landmark genes. Methods are evaluated across distributional fidelity, downstream utility, biological plausibility and empirical privacy risk, with emphasis on trade-offs between vulnerability to membership inference attacks and other evaluation dimensions. Expressive deep generative models achieve strong predictive utility and differential expression recovery, but are often more vulnerable to membership inference risk under the evaluated threat model. Differentially private methods improve resistance to attacks at the cost of reduced utility, while simpler statistical approaches offer competitive utility with moderate privacy risk and fast training. CONCLUSIONS: Synthetic bulk RNA-seq quality is inherently multi-dimensional and shaped by trade-offs between utility, biological preservation and privacy. Our results indicate that model architecture drives distinct trade-offs across these axes, suggesting that model choice should align with dataset characteristics, intended downstream use and privacy requirements. Privacy risk should also be assessed using multiple complementary attack methods and, where possible, mitigated through formal differential privacy protection.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04326-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04326-1",
-      "openalex_id": "https://openalex.org/W7133523950",
-      "primary_topic": {
-        "id": "https://openalex.org/T10764",
-        "display_name": "Privacy-Preserving Technologies in Data",
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1702",
-          "display_name": "Artificial Intelligence"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     },
@@ -17878,44 +18544,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Computational repurposing and cellular evaluation of enalaprilat as a PD-1/PD-L1 interaction modulator",
-      "authors": [
-        "Ming‐Hon Hou",
-        "Chun-Wei Lin",
-        "Sankar Panthi",
-        "Chih-Chun Chang",
-        "Chi-Chien Lin",
-        "Horacio Pérez‐Sánchez",
-        "Jorge-Ricardo Alonso-Fernández",
-        "Sheng-Hao Lin",
-        "Jen‐Ning Tsai"
-      ],
-      "journal": "Computational and Structural Biotechnology Journal",
-      "date": "2026-11-08",
-      "doi": "https://doi.org/10.34133/csbj.0286",
-      "abstract": "Immune checkpoint antibodies targeting the PD-1/PD-L1 axis have revolutionized cancer immunotherapy; however, their high production costs and manufacturing complexity continue to limit global accessibility. To explore cost-effective alternatives, we investigated small-molecule modulators of the PD-1/PD-L1 interaction. A curated subset of benzene-derived compounds from the ZINC database was screened computationally against PD-1, based on the critical role of aromatic interactions at the PD-1/PD-L1 interface. Structure-based molecular docking identified six candidate compounds: PGA, enalaprilat, leucal, cefalexin, amoxicillin, and leucovorin. Molecular dynamics simulations were subsequently performed to assess the dynamic behavior of the predicted protein-ligand complexes; these simulations did not consistently favor a single candidate. Enalaprilat was prioritized for experimental evaluation on the basis of a combination of docking and simulation results, predicted pharmacokinetic and safety properties, and its established clinical use, and was tested alongside the anti-PD-1 antibody nivolumab using a Jurkat T-cell and A549 cancer cell co-culture model. Following 48 hours of treatment, high micromolar concentrations of enalaprilat significantly enhanced Jurkat T-cell-mediated cytotoxicity and increased IFN-γ production, resulting in the suppression of A549 cell growth. Cell viability assays confirmed that enalaprilat did not alter baseline Jurkat survival, aligned with its predicted in silico safety profile. In a cell-free AlphaLISA assay, enalaprilat produced Downloaded from https://spj.science.org on December 04, 2026 a modest, partial (26.1%) reduction of the PD-1/PD-L1 interaction signal at 1 μM, providing preliminary evidence for modulation of the PD-1/PD-L1 interaction; direct binding to PD-1 was not tested, and the proposed binding mode remains a computational hypothesis requiring experimental validation. Although the high micromolar concentrations required for cellular activation exceed clinically achievable plasma levels by 3 to 4 orders of magnitude, these exploratory findings identify enalaprilat only as a starting point for further investigation, including orthogonal binding assays, assay-interference counterscreens, and medicinal chemistry optimization.",
-      "oa_url": "https://doi.org/10.34133/csbj.0286",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.34133/csbj.0286",
-      "openalex_id": "https://openalex.org/W7225562750",
-      "primary_topic": {
-        "id": "https://openalex.org/T10158",
-        "display_name": "Cancer Immunotherapy and Biomarkers",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     }
