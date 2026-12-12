@@ -1,29 +1,247 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-11T20:23:56.463296+00:00",
+  "fetched_at": "2026-12-12T19:44:44.448913+00:00",
   "period": {
-    "from": "2026-11-11",
-    "to": "2026-12-11"
+    "from": "2026-11-12",
+    "to": "2026-12-12"
   },
   "counts_by_journal": {
     "ACS Synthetic Biology": 37,
-    "Metabolic Engineering": 13,
-    "Nature Chemical Biology": 37,
+    "Metabolic Engineering": 12,
+    "Nature Chemical Biology": 31,
     "Nature Biotechnology": 25,
     "Synthetic Biology": 1,
-    "Cell Systems": 5,
+    "Cell Systems": 6,
     "Molecular Systems Biology": 9,
-    "Journal of Biological Engineering": 10,
-    "Synthetic and Systems Biotechnology": 12,
-    "Current Opinion in Biotechnology": 11,
+    "Journal of Biological Engineering": 11,
+    "Synthetic and Systems Biotechnology": 14,
+    "Current Opinion in Biotechnology": 13,
     "Biotechnology Journal": 9,
     "Trends in biotechnology": 13,
     "ACS Chemical Biology": 24,
     "Nature Reviews Bioengineering": 5,
-    "Microbial Biotechnology": 6
+    "Microbial Biotechnology": 7
   },
   "works": [
+    {
+      "title": "Understanding chemostat selection dynamics for pathway evolution",
+      "authors": [
+        "Eliya Milshtein",
+        "Aryeh Wides",
+        "Elad Noor",
+        "Ron Milo"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-12",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103600",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103600",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103600",
+      "openalex_id": "https://openalex.org/W7250400486",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline",
+      "authors": [
+        "Eleonora Tassinari",
+        "Lesley Ives",
+        "Erica Hawkins",
+        "Davide Annese",
+        "Sónia Fonseca",
+        "Yuxuan Lan",
+        "Wilfried Haerty",
+        "Edyta E. Wojtowicz",
+        "Carolina Grandellis"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00635",
+      "abstract": "High-quality plasmid DNA isolation at high throughput remains a significant bottleneck in molecular biology and bioengineering. Current methods frequently fail to deliver sufficient yields of pure DNA required for genetic engineering applications, such as for mammalian cells engineering. Here, we present a Biofoundry-based automated pipeline using the CyBio FeliX robotic liquid handling platform to rapidly isolate plasmid DNA with minimal manual intervention. The protocol leverages Solid Phase Reversible Immobilisation (SPRI)-based magnetic bead technology to support consistent and scalable processing of between 8 and 96 samples per run, making it adaptable across a wide range of experimental scales. In this work, we employed the pipeline to isolate plasmid DNA from 528 pools and built a barcoded lentiviral library for lineage tracing. The library was validated by sequencing, and we demonstrated that the single combined, column-purified DNA supported HEK293T transfection, lentiviral particle production and K562 transduction. The protocol is openly available via the Earlham Institute GitHub repository, enabling broad adoption across the bioscientific community and contributing to the growing toolkit of reproducible, scalable engineering biology workflows.",
+      "oa_url": "https://doi.org/10.1021/acssynbio.6c00635",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00635",
+      "openalex_id": "https://openalex.org/W7167674898",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Pore geometry as a design variable for the transcription of chromatin regulators: selective HAT1 modulation in hADSCs on 3D-printed PCL/β-TCP scaffolds",
+      "authors": [
+        "Mahdie Matin",
+        "Hosein Shahsavarani",
+        "Naser Farrokhi",
+        "Alireza Alikhanian",
+        "Pär K. Ingvarsson",
+        "Shirin Farivar"
+      ],
+      "journal": "Journal of Biological Engineering",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1186/s13036-026-00807-w",
+      "abstract": "Background Whether pore shape, independent of pore size and material chemistry, influences stem-cell behaviour remains unresolved in bone tissue engineering because these parameters are confounded in most scaffold designs. The question is mechanistically grounded: the boundary an adherent cell encounters sets the distribution of its focal adhesions and its cytoskeletal tension, both proximal inputs to the chromatin-modifying machinery. We therefore asked whether pore shape alone modulates the transcription of epigenetic regulators during osteogenesis. Results PCL/β-TCP scaffolds were 3D-printed from a single ink batch with identical strut diameter and layer number, differing in pore shape (triangular versus square) at matched pore cross-sectional area (~ 59,000 μm²); perimeter and vertex angle differ as inseparable geometric correlates of shape. Human adipose-derived mesenchymal stem cells from three independent donors showed comparable adhesion, proliferation and osteogenic commitment on both geometries, confirmed by resazurin assay, scanning electron microscopy, ALP activity and RT-qPCR for RUNX2 and BGLAP at day 14. Among the epigenetic regulators examined (DNMT1, DNMT3A, DNMT3B, HDAC1, KAT2B, HAT1), HAT1 was the only transcript that differed between geometries, reaching approximately 21-fold over untreated controls on triangular pores versus 5.7-fold on square pores (p < 0.05); all others showed no significant difference, indicating a selective rather than a global effect. Conclusions At matched pore area and material composition, pore shape was associated with a selective transcriptional response in the chromatin-modifying machinery, while osteogenic marker expression remained comparable between geometries. Because the readout is transcriptional, these data identify HAT1 as a geometry-responsive transcript and do not demonstrate altered HAT1 protein levels, enzymatic activity or histone acetylation. Pore shape may therefore be considered a scaffold design variable whose consequences at the protein and chromatin levels remain to be defined.",
+      "oa_url": "https://doi.org/10.1186/s13036-026-00807-w",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1186/s13036-026-00807-w",
+      "openalex_id": "https://openalex.org/W7250411590",
+      "primary_topic": {
+        "id": "https://openalex.org/T10059",
+        "display_name": "Bone Tissue Engineering Materials",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa",
+      "authors": [
+        "Zirui Dai",
+        "Qinle Xie",
+        "Nuo Cai",
+        "Zirong Zhu",
+        "Xirong Liu",
+        "Liqiu Xia",
+        "Jie Rang",
+        "ShengBiao HU"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.010",
+      "abstract": "Spinosad production by Saccharopolyspora spinosa is constrained by the complex balance among cellular growth, morphological differentiation, precursor supply, and secondary metabolism. Although the ppGpp-mediated stringent response globally regulates cellular resource allocation, its engineering potential in S. spinosa remains unclear. Here, nitrogen limitation induced ppGpp accumulation and upregulated genes associated with spinosad biosynthesis, indicating the involvement of the stringent response in spinosad production. To establish a chassis suitable for dynamic regulation, atmospheric and room-temperature plasma (ARTP) mutagenesis combined with mannose-directed screening generated strain EX-38, which exhibited enhanced mannose utilization and produced 405.17 mg/L spinosad, 1.83-fold that of the wild-type S. spinosa . Mannose also alleviated glucose-mediated carbon catabolite repression of the AraC-pBAD system. Bioinformatics-guided truncation of the C-terminal regulatory domain of RSH generated RelAss420, which exhibited high ppGpp-synthetic activity and low hydrolase activity, favoring intracellular ppGpp accumulation. Constitutive overexpression of relAss420 increased the spinosad titer to 586.97 mg/L (2.65-fold over the wild-type S. spinosa ) but impaired growth and sporulation. Dynamic induction of relAss420 overexpression on day 4 increased production to 860.04 mg/L, a further 46.5% improvement over constitutive expression. Transcriptomic and physiological analyses indicated that ppGpp reprogrammed growth- and production-associated cellular processes, characterized by suppression of growth, transcription, translation, and respiratory energy generation together with enhanced carbon utilization, precursor-generating capacity, and spinosad biosynthesis. These findings establish a stringent-response engineering strategy integrating chassis optimization, RSH truncation, and dynamic regulation for enhanced spinosad production.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.010",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.010",
+      "openalex_id": "https://openalex.org/W7250342284",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement",
+      "authors": [
+        "Cuifang Ye",
+        "Xiaoqian Li",
+        "Yanyun Zhu",
+        "Qiyan Chen",
+        "Tao Liu",
+        "Shiyu LI",
+        "Qingchi Wang",
+        "Kecheng Li",
+        "Yuanxiang Jin",
+        "Zhongji Pu",
+        "Guiling Yang",
+        "Jintao Cheng",
+        "Peiwu Li"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.009",
+      "abstract": "β-Elemene is a highly valuable broad-spectrum antitumor sesquiterpene whose oral emulsion and injectable formulations have been approved by the National Medical Products Administration (NMPA) of China. However, plant extraction is constrained by low yields and high costs, whereas chemical synthesis suffers from low efficiency and poor enantioselectivity, and raises environmental concerns. Here, we constructed an efficient Komagataella phaffii cell factory for β-elemene biomanufacturing as a scalable and sustainable alternative. By combining protein language model (PLM)-guided pre-screening with iterative mutagenesis, we identified a superior double variant, Av GAS L43A/Y44L , which increased β-elemene biosynthesis by 5.31-fold in vivo. Molecular dynamics (MD) simulations suggested that these distal mutations potentially modulate the allosteric network, promoting a catalytically favorable gauche + substrate conformation and enhancing the symmetry of the Mg 2+ cluster. Furthermore, overexpressing the endogenous transporter YDR65 facilitated sesquiterpene efflux and alleviated intracellular product accumulation during biphasic fermentation. By integrating enzyme and transporter engineering with precursor optimization, the engineered strain achieved a β-elemene titer of 7.30 g/L and a productivity of 59.94 mg/L/h in a 5-L bioreactor coupled with in situ biphasic extraction, representing a 358.2-fold increase over the initial strain. To our knowledge, this is the highest β-elemene titer reported in K. phaffii to date. This study provides transferable strategies for PLM-guided rational enzyme design and transporter engineering, laying a foundation for the sustainable biomanufacturing of valuable sesquiterpenoids in yeast.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.009",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.009",
+      "openalex_id": "https://openalex.org/W7250403381",
+      "primary_topic": {
+        "id": "https://openalex.org/T11882",
+        "display_name": "Plant biochemistry and biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Coupled electrocatalytic–biocatalytic strategies for CO2-based biomanufacturing",
+      "authors": [
+        "Jianming Liu",
+        "Hangbin Lei",
+        "Yongjun Mao",
+        "An-Ping Zeng"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103601",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103601",
+      "openalex_id": "https://openalex.org/W7250379843",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "A Frameshift Mutation Drives Divergent Biosynthesis of Metallophores in Methylobacterium extorquens",
       "authors": [
@@ -73,7 +291,7 @@
       "journal": "ACS Synthetic Biology",
       "date": "2026-12-10",
       "doi": "https://doi.org/10.1021/acssynbio.6c00310",
-      "abstract": "The precise quantitative characterization and rational design of complex gene regulatory networks (GRNs), particularly multi-state motifs like the toggle switch, inherently rely on multi-input environments. However, traditional characterization methods are bottlenecked by labor-intensive manual configurations and the inability to rapidly generate and sustain precise, combinatorial gradients. Here, we developed a powerful dual-layer microfluidic platform to orthogonally mix independent inputs, enabling the simultaneous on-chip establishment of 16 multiplexed combinatorial induction environments for sustained dynamic observation. Using a synthetic inducible mutually repressing toggle switch in Escherichia coli as a model system, we acquired continuous, high-resolution time-series data of circuit protein expression across these parallel environments. By employing a dynamic delay model that incorporates biochemical delays and stochastic noise, we comprehensively quantified the global circuit kinetics, efficiently capturing dose−response steady states, dynamic processes, and bistable behaviors. Ultimately, by eliminating the inaccuracies and limited throughput of conventional batch assays, this integrated system provides a rapid and highly efficient strategy for extracting global circuit kinetics across diverse combinatorial environments, establishing a powerful platform for the comprehensive characterization of synthetic gene circuits.",
+      "abstract": "The precise quantitative characterization and rational design of complex gene regulatory networks (GRNs), particularly multi-state motifs like the toggle switch, inherently rely on multi-input environments. However, traditional characterization methods are bottlenecked by labor-intensive manual configurations and the inability to rapidly generate and sustain precise, combinatorial gradients. Here, we developed a powerful dual-layer microfluidic platform to orthogonally mix independent inputs, enabling the simultaneous on-chip establishment of 16 multiplexed combinatorial induction environments for sustained dynamic observation. Using a synthetic inducible mutually repressing toggle switch in Escherichia coli as a model system, we acquired continuous, high-resolution time-series data of circuit protein expression across these parallel environments. By employing a dynamic delay model that incorporates biochemical delays and stochastic noise, we comprehensively quantified the global circuit kinetics, efficiently capturing dose-response steady states, dynamic processes, and bistable behaviors. Ultimately, by eliminating the inaccuracies and limited throughput of conventional batch assays, this integrated system provides a rapid and highly efficient strategy for extracting global circuit kinetics across diverse combinatorial environments, establishing a powerful platform for the comprehensive characterization of synthetic gene circuits.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1021/acssynbio.6c00310",
@@ -1194,7 +1412,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1016/j.synbio.2026.11.006",
-      "abstract": "Parkeol is a key precursor of marine saponins and an attractive corticosteroid precursor. However, the application of parkeol and its derivatives in the pharmaceutical industry is hampered by their limited accessibility from natural sources. Here, we developed a microbial platform for efficient biosynthesis of parkeol and its derivative dihydroparkeol in Saccharomyces cerevisiae . Comparative screening of three parkeol-forming enzymes, AjPS from Apostichopus japonicus , OsPS from Oryza sativa , and an engineered Saccharomyces cerevisiae Erg7 variant, identified codon-optimized AjPS as the best-performing candidate for parkeol production. Active-site mutagenesis identified the AjPS T448N variant, which increased the whole-cell parkeol titer by approximately 30% relative to wild-type AjPS. Subsequent metabolic pathway optimization, including overexpression of genes involved in the MVA pathway and 2,3-oxidosqualene supply, multicopy integration of SynAjPS T448N , attenuation of the competing lanosterol branch by replacing the native ERG7 promoter with P HXT1 , and rewiring of the GAL regulatory system, improved parkeol production to an estimated titer of 432 mg L −1 (expressed as dihydroparkeol equivalents) in glucose-based fed-batch fermentation. Finally, to enable dihydroparkeol production, a sterol C24 reductase encoded by DrDHCR24 from Danio rerio was introduced, resulting in a dihydroparkeol titer of 506 mg L −1 in glucose-based fed-batch fermentation. This study establishes an efficient microbial platform for parkeol production and demonstrates its potential for the biosynthesis of parkeol derivatives.",
+      "abstract": "Parkeol is a key precursor of marine saponins and an attractive corticosteroid precursor. However, the application of parkeol and its derivatives in the pharmaceutical industry is hampered by their limited accessibility from natural sources. Here, we developed a microbial platform for efficient biosynthesis of parkeol and its derivative dihydroparkeol in Saccharomyces cerevisiae. Comparative screening of three parkeol-forming enzymes, AjPS from Apostichopus japonicus, OsPS from Oryza sativa, and an engineered Saccharomyces cerevisiae Erg7 variant, identified codon-optimized AjPS as the best-performing candidate for parkeol production. Active-site mutagenesis identified the AjPST448N variant, which increased the whole-cell parkeol titer by approximately 30% relative to wild-type AjPS. Subsequent metabolic pathway optimization, including overexpression of genes involved in the MVA pathway and 2,3-oxidosqualene supply, multicopy integration of SynAjPS T448N , attenuation of the competing lanosterol branch by replacing the native ERG7 promoter with P HXT1 , and rewiring of the GAL regulatory system, improved parkeol production to an estimated titer of 432 mg L-1 (expressed as dihydroparkeol equivalents) in glucose-based fed-batch fermentation. Finally, to enable dihydroparkeol production, a sterol C24 reductase encoded by DrDHCR24 from Danio rerio was introduced, resulting in a dihydroparkeol titer of 506 mg L-1 in glucose-based fed-batch fermentation. This study establishes an efficient microbial platform for parkeol production and demonstrates its potential for the biosynthesis of parkeol derivatives.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.006",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.006",
@@ -1630,7 +1848,7 @@
         "Eline Fijlstra",
         "Sangram S. Kale",
         "Peter Timmerman",
-        "Tilman M. Hackeng",
+        "Tilman Mathias Hackeng",
         "Paul Proost",
         "Michael Goldflam",
         "Ingrid Dijkgraaf"
@@ -2365,6 +2583,42 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1110",
           "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Cell fate timers operate independently in T cells and enable prediction of combined effects of immunosuppressive drugs",
+      "authors": [
+        "Susanne Heinzel",
+        "HoChan Cheon",
+        "Bryan Lye",
+        "Jeigh Tiu",
+        "David Vremec",
+        "Ken R. Duffy",
+        "Philip D. Hodgkin"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101811",
+      "abstract": "Immune cells vary their response strength using molecular timers to govern the speed of division, the timing of the division burst, and the initiation of cell death to clear the cells. These timers operate simultaneously and vary in individual cells, resulting in complex cell dynamics. A model of these processes, including the variation, captures these kinetic features, enabling the performance of each timer to be measured. This model, Cyton2, was used here to analyze the effect of standard-of-care immunosuppressive drugs on murine T cell proliferation, cessation, and death. The results confirm the model assumptions of independent regulation by internal timers and illustrate how a universal drug calculus can be developed to accurately predict the effect of combinations of compounds on T cell response dynamics. The results suggest Cyton2-informed experiments in vitro and in silico might be generalizable to predict drug synergy in in vivo settings.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101811",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101811",
+      "openalex_id": "https://openalex.org/W7250398712",
+      "primary_topic": {
+        "id": "https://openalex.org/T10621",
+        "display_name": "Gene Regulatory Network Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -3225,6 +3479,40 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Armoured Probiotics With Biogenic Selenium Nanoparticles and Mesoporous Polydopamine‐Bridged Quercetin for Synergistic Colitis Therapy via ROS Scavenging, Microbiota Modulation and Mucosal Repair",
+      "authors": [
+        "Xi Chen",
+        "Renyu Jin",
+        "Yunshan Zhang",
+        "Hao Zheng",
+        "Weihua Chu"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1111/1751-7915.70502",
+      "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease driven by gut microbiota dysbiosis, excessive oxidative stress and intestinal barrier disruption, yet current single-target therapies fail to address these interconnected pathological processes. Here, we develop an armoured probiotic platform (MQ-Se@Lr) by integrating selenium nanoparticle-enriched Lacticaseibacillus rhamnosus with mesoporous polydopamine-mediated quercetin conjugation. Network pharmacology identifies quercetin as a mucosal-repair candidate, whereas biogenic selenium nanoparticles confer potent ROS-scavenging capacity; the mesoporous polydopamine coating further enhances gastrointestinal tolerance without compromising bacterial viability. In both prophylactic and therapeutic DSS-induced colitis models, oral administration of MQ-Se@Lr alleviated body weight loss, colonic shortening and mucosal damage, whereas restoring tight junction proteins (Occludin and ZO-1), suppressing oxidative stress and inflammatory cytokines (TNF-α, IL-6, IL-1β) and modulating gut microbiota composition, including increased Firmicutes/Bacteroidetes ratio and recovery of beneficial genera such as Lactobacillus and Lachnospiraceae. Collectively, this work establishes a multifunctional living therapeutic platform that integrates ROS scavenging, microbiota regulation and mucosal repair, offering a promising strategy for next-generation probiotic-based interventions in IBD.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70502",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70502",
+      "openalex_id": "https://openalex.org/W7250375250",
+      "primary_topic": {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1106",
+          "display_name": "Food Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -7262,319 +7550,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10602",
         "display_name": "Glycosylation and Glycoproteins Research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Critical Single-Point Mutation Enhancing the Catalytic Performance of Flavin-Dependent Halogenase RebH for Chlorination of Aminoquinolines",
-      "authors": [
-        "Jia-Teng Shi",
-        "Cheng Peng",
-        "Xiao‐Ling Tang",
-        "Ren‐Chao Zheng",
-        "Yu‐Guo Zheng"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00639",
-      "abstract": "Flavin-dependent halogenases (FDHs) are promising biocatalysts capable of installing halogen atoms into aromatic and aliphatic compounds. However, the leakage of hypohalous acid (HOX), primarily caused by the imbalance between HOX generation and consumption rates, impairs their catalytic efficiency and limits practical applications. Herein, a structure-guided engineering strategy was performed to engineer FDH RebH for the efficient chlorination of aminoquinolines. A critical single-point variant, S110P, was screened via a facile high-throughput screening assay. Compared with the wild-type RebH, S110P exhibited 2.0- to 6.0-fold higher specific activity, 38%-94% enhanced catalytic efficiency, and significantly improved thermostability, with a 9.1 °C increase in melting temperature (Tm) and a 3.3-fold extended half-life (t1/2) at 35 °C. Moreover, S110P delivered 1.8- to 13.1-fold higher chlorination yields in 50 mL conversion reactions and showed a broadened substrate scope toward diverse quinolines. Computational analyses revealed that this single-point mutation modulated the conformational dynamics of key functional regions, strengthened HOCl binding in the active site, thereby reducing HOCl leakage by 73.5% over 30 min, and enhanced the propensity to form pre-reaction conformations. This work systematically elucidated the structure-function relationship of FDHs through mutational effect analysis of the critical site and laid an important foundation for their applications in biocatalytic halogenation of electron-deficient quinoline ring.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00639",
-      "openalex_id": "https://openalex.org/W7225777938",
-      "primary_topic": {
-        "id": "https://openalex.org/T10404",
-        "display_name": "Enzyme Catalysis and Immobilization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Upgrading yeast-based low-carbon biomanufacturing by harnessing a universal in vivo evolution system",
-      "authors": [
-        "段师锐",
-        "Zhihui Shi",
-        "Xinru Wang",
-        "Weihe Rong",
-        "Guoqing Peng",
-        "Lili Yun",
-        "Shuang Liang",
-        "Qian Chen",
-        "Aixuan Xiao",
-        "Songqi Liu",
-        "Hailin He",
-        "M.D. Abuhena",
-        "Wenxi Liu",
-        "Hongfei Ma",
-        "Yuping Lin",
-        "Xiaoping Liao",
-        "Guokun Wang"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102579",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102579",
-      "openalex_id": "https://openalex.org/W7225715394",
-      "primary_topic": {
-        "id": "https://openalex.org/T10497",
-        "display_name": "Fungal and yeast genetics research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Temperature dependence of binding entropy drives evolution in LacI family proteins",
-      "authors": [
-        "Rosemary Georgelin",
-        "Hannah Bott",
-        "Joe A. Kaczmarski",
-        "Rebecca L. Frkic",
-        "Li Lynn Tan",
-        "Nobuhiko Tokuriki",
-        "Matthew A. Spence",
-        "Colin J. Jackson"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1038/s41589-026-02371-2",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1101/2025.03.23.644840",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41589-026-02371-2",
-      "openalex_id": "https://openalex.org/W4408836921",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "FlAsH-ID enables live-cell photoproximity labeling with a short peptide tag",
-      "authors": [
-        "Wuyue Zhou",
-        "Shashank Nagaraja",
-        "Jihye Kim",
-        "Thomas Venables",
-        "Madison T. Jones",
-        "Sojeong Lee",
-        "Jinyoung Kang",
-        "Ezgi Hacisuleyman",
-        "Matthew E. Pipkin",
-        "Ciaran P. Seath"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1038/s41589-026-02366-z",
-      "abstract": "Proximity labeling has emerged as a valuable tool for the interrogation of protein-protein and protein-RNA interactions. Almost all proximity labeling methods are deployed using large fusion proteins, which, while powerful in many contexts, can disrupt native biology or obscure important epitopes on the protein under study. Here we develop a photoproximity labeling method that is localized to a short 6-aa peptide sequence. Termed FlAsH-ID, this method uses the combination of the Tsien tetracysteine tag with the FlAsH dye for localized singlet oxygen generation. We demonstrate that this green-light-based method is nontoxic and can be used to label proteins within several cellular compartments. Lastly, we establish that FlAsH-ID can be deployed in primary CD8+ T cells to assess the interactome of the transcription factor RUNX3. Our results suggest this technique will expand the field of proximity labeling to small, functionally sensitive proteins in primary cells without perturbing their function.",
-      "oa_url": "https://doi.org/10.1038/s41589-026-02366-z",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41589-026-02366-z",
-      "openalex_id": "https://openalex.org/W4415621368",
-      "primary_topic": {
-        "id": "https://openalex.org/T13127",
-        "display_name": "Biotin and Related Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1307",
-          "display_name": "Cell Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Molecular echoes of a hot Earth",
-      "authors": [
-        "Jiří Damborský",
-        "Linda Kasiarova",
-        "Alan Strunga"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1038/s41589-026-02373-0",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.26434/chemrxiv.15007671/v1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41589-026-02373-0",
-      "openalex_id": "https://openalex.org/W7203831809",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A conformation-sensitive product inhibitor of HDAC1/2 potentiates WNT signaling",
-      "authors": [
-        "Olga Charlat",
-        "Ling Li",
-        "Zheng Zhou",
-        "Rohan E. J. Beckwith",
-        "Lijian Feng",
-        "Liqing Geng",
-        "Aleem Fazal",
-        "Jason R. Thomas",
-        "Jason Murphy",
-        "Nicolas Pizzato",
-        "Fabian Wu",
-        "Judith Knehr",
-        "Sebastian Bergling",
-        "Helen Trinh Pham",
-        "Daniel Fuller",
-        "Deborah I. Scheffer",
-        "Zijun Chen",
-        "Jun Gao",
-        "Daniel S. Palacios",
-        "Stephen M. Canham",
-        "Gregory A. Michaud",
-        "Claude Shelton",
-        "Scott M. Brittain",
-        "Marc Hild",
-        "Kristie Wetzel",
-        "Paola Capodieci",
-        "Frederic D. Sigoillot",
-        "Jeremy L. Jenkins",
-        "Jeffery A. Porter",
-        "En Li",
-        "John A. Tallarico",
-        "Markus Schirle",
-        "Barna D. Fodor",
-        "Justin Gu",
-        "Feng Cong"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1038/s41589-026-02385-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41589-026-02385-w",
-      "openalex_id": "https://openalex.org/W7225773858",
-      "primary_topic": {
-        "id": "https://openalex.org/T11736",
-        "display_name": "Histone Deacetylase Inhibitors Research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A chemical key to the brain",
-      "authors": [
-        "Cristina Díaz‐Perlas",
-        "Benjamí Oller‐Salvia"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1038/s41589-026-02384-x",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41589-026-02384-x",
-      "openalex_id": "https://openalex.org/W7225806804",
-      "primary_topic": {
-        "id": "https://openalex.org/T11872",
-        "display_name": "Barrier Structure and Function Studies",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2808",
-          "display_name": "Neurology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "NuRDing out",
-      "authors": [
-        "Kwangwoon Lee"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-11",
-      "doi": "https://doi.org/10.1038/s41589-026-02340-9",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41589-026-02340-9",
-      "openalex_id": "https://openalex.org/W7225834308",
-      "primary_topic": {
-        "id": "https://openalex.org/T11736",
-        "display_name": "Histone Deacetylase Inhibitors Research",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
