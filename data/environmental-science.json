@@ -1,10 +1,10 @@
 {
   "subject": "Environmental science",
   "subject_slug": "environmental-science",
-  "fetched_at": "2026-12-13T18:11:40.874767+00:00",
+  "fetched_at": "2026-12-14T19:15:58.828194+00:00",
   "period": {
-    "from": "2026-11-13",
-    "to": "2026-12-13"
+    "from": "2026-11-14",
+    "to": "2026-12-14"
   },
   "counts_by_journal": {
     "Environmental Science & Technology": 50,
@@ -12,7 +12,7 @@
     "Bioresource Technology": 50,
     "Environmental Microbiology": 20,
     "The ISME Journal": 19,
-    "Applied and Environmental Microbiology": 47,
+    "Applied and Environmental Microbiology": 45,
     "Green Chemistry": 1,
     "Nature Sustainability": 19,
     "Nature Water": 12,
@@ -24,6 +24,78 @@
     "Journal of Cleaner Production": 50
   },
   "works": [
+    {
+      "title": "3D-Bioprinted Living Hydrogel Constructs Create Anaerobic Microniches to Enable Photobiological Hydrogen Production under Aerobic Conditions",
+      "authors": [
+        "Zhichao Tian",
+        "Junyao Zhang",
+        "Meng Zhang",
+        "Jun Lan",
+        "Xuejing Yang",
+        "Bruce E. Logan",
+        "Xiuping Zhu"
+      ],
+      "journal": "Environmental Science & Technology",
+      "date": "2026-12-13",
+      "doi": "https://doi.org/10.1021/acs.est.6c11919",
+      "abstract": "Although purple nonsulfur bacteria present a promising approach for simultaneous wastewater treatment and photobiological hydrogen production, the hydrogen production process is constrained by the oxygen sensitivity of nitrogenase enzymes, which require strictly anaerobic conditions that are highly challenging to maintain in open wastewater treatment environments. Here, we overcame this challenge by 3D-bioprinting spatially organized living hydrogel constructs (LHCs) to decouple the internal microenvironment from bulk environmental constraints, enabling efficient anaerobic photobiological hydrogen production from real wastewater under aerobic external operating conditions. As a result, LHCs increased the hydrogen production rate 55-fold compared with liquid cultures, while maintaining robust long-term stability during operation with real wastewater. Theoretical modeling, encompassing oxygen diffusion and optical ray-tracing analyses, validated the mechanisms of localized oxygen transfer limitations and enhanced light harvesting within the engineered LHCs. Transcriptomic analyses further revealed the upregulation of nitrogenase and light-reaction genes, indicating that microenvironmental remodeling driven by physical design redirects microbial metabolic flux toward hydrogen production. Collectively, this study establishes a paradigm in which macroscopic physical design impacts microscopic metabolic states, providing a generalizable framework for overcoming the oxygen impact paradox in sustainable wastewater valorization.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.est.6c11919",
+      "openalex_id": "https://openalex.org/W7251280230",
+      "primary_topic": {
+        "id": "https://openalex.org/T11231",
+        "display_name": "Microbial Fuel Cells and Bioremediation",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting",
+      "authors": [
+        "Mingming Zhu",
+        "Wudi Cao",
+        "Si Zhang",
+        "Junnan Ding",
+        "Yilin Zhao",
+        "Lin Wu",
+        "Zifa Wang"
+      ],
+      "journal": "Environmental Science & Technology",
+      "date": "2026-12-13",
+      "doi": "https://doi.org/10.1021/acs.est.6c13062",
+      "abstract": "Timely ozone forecasts are essential for effective urban responses to pollution episodes, yet regional forecasting systems often perform unevenly across cities. Multimodel ensembles can improve forecast robustness, but effectively exploiting heterogeneous model information remains challenging when individual models represent atmospheric evolution differently. Here we developed an adaptive hybrid artificial intelligence framework that learns a unified representation of both regional and city-specific ozone evolution. The framework dynamically integrates information from four operational chemical transport models (CTMs) across space and forecast lead times through a mixture-of-attention mechanism, with observations from 5,257 stations providing information on local ozone conditions. Applied to 72-h forecasts for 38 cities in northern China, the framework reduced regional root-mean-square error (RMSE) by 29.8% and narrowed the intercity RMSE range by 57.7% relative to the multi-CTM ensemble mean. We found that, within cities and at comparable lead times and ozone levels, the hybrid model attenuated forecast-error amplification as CTM predictions diverged, indicating enhanced robustness to CTM disagreement. Model diagnostics revealed shared regional learning with nonuniform treatment of cities: the network drew on regional chemical information encoded in distinct CTM-specific representations and wind-field information associated with regional ozone transport, while adjusting its use of recent ozone observations in a manner consistent with recurrent city-specific diurnal CTM biases. Such hybridization provides a scalable route to more reliable city-level ozone early warning that supports short-term urban adaptation.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.est.6c13062",
+      "openalex_id": "https://openalex.org/W7251299638",
+      "primary_topic": {
+        "id": "https://openalex.org/T12120",
+        "display_name": "Air Quality Monitoring and Forecasting",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
     {
       "title": "The Detectability of Global HFC Breaches under the Kigali Amendment Using a One-Dimensional Model",
       "authors": [
@@ -197,6 +269,41 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2307",
           "display_name": "Health, Toxicology and Mutagenesis"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Hydroxyapatite scaffold depletion destabilizes anammox granules under calcium deficiency",
+      "authors": [
+        "Weiyi Wang",
+        "Min Ye",
+        "Junho Cha",
+        "Shen Cui",
+        "Jianyong Liu",
+        "Yu‐You Li"
+      ],
+      "journal": "Water Research",
+      "date": "2026-12-12",
+      "doi": "https://doi.org/10.1016/j.watres.2026.127527",
+      "abstract": "Calcium (Ca)–phosphate (P) biomineralization has emerged as a promising strategy to enhance anammox granule settleability and retention through the formation of an internal hydroxyapatite (HAP) scaffold, thereby supporting high-rate nitrogen removal. However, whether the pre-existing HAP scaffold can maintain granule structural stability once sustained HAP formation is interrupted remains unclear. This study investigated HAP-anammox granule destabilization under calcium deficiency by tracking reactor performance, granule structure, and mineral loss. The pre-existing HAP scaffold sustained high-rate nitrogen removal for approximately 15 d, after which destabilization impaired biomass retention and caused a 42.6% reduction in nitrogen loading rate over 60 d. Ca and P contents of granules decreased by 75.6% and 79.1%, respectively, while granule density declined from 1.11 to 0.99 g/cm 3 . Micro-computed tomography revealed progressive loss of HAP scaffold continuity from the periphery to the core, accompanied by an increase in the internal cavity fraction from 18.3% to 65.9%. The proposed destabilization mechanism involves interruption of HAP formation, scaffold depletion and granule hollowing, followed by gas retention, density loss, flotation, fragmentation, and biomass washout. These findings identify HAP scaffold integrity as a key determinant of anammox granule stability, providing a basis for sustaining high-rate nitrogen removal in wastewater treatment.",
+      "oa_url": "https://doi.org/10.1016/j.watres.2026.127527",
+      "license": "other-oa",
+      "journal_url": "https://doi.org/10.1016/j.watres.2026.127527",
+      "openalex_id": "https://openalex.org/W7250742580",
+      "primary_topic": {
+        "id": "https://openalex.org/T10564",
+        "display_name": "Wastewater Treatment and Nitrogen Removal",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2310",
+          "display_name": "Pollution"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -746,6 +853,112 @@
       }
     },
     {
+      "title": "Remodelling carbon allocation with butyric and valeric acid co-substrates for 3-hydroxyvalerate-enriched polyhydroxyalkanoate synthesis in Halomonas venusta under saline conditions",
+      "authors": [
+        "Yingying Zheng",
+        "Dongna Li",
+        "Fumeng Yang",
+        "Fen Yin",
+        "Xiaojun Ma",
+        "Xiao‐Li Dong"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136472",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136472",
+      "openalex_id": "https://openalex.org/W7250210205",
+      "primary_topic": {
+        "id": "https://openalex.org/T10661",
+        "display_name": "biodegradable polymer synthesis and properties",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2502",
+          "display_name": "Biomaterials"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Thermal proteome profiling guided enhanced menaquinone-7 production in Yarrowia lipolytica",
+      "authors": [
+        "Wenjia Wang",
+        "Shike Liu",
+        "Yaling Yang",
+        "Manlin Wu",
+        "Wenli Liao",
+        "Liang Zhang",
+        "Jingwen Zhou"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136470",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136470",
+      "openalex_id": "https://openalex.org/W7250231583",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Physiological and transcriptomic insights into the enhanced growth and carbamazepine tolerance of Chlorella sorokiniana under mixotrophic cultivation with watermelon peel aqueous extract",
+      "authors": [
+        "Huan Zhou",
+        "Haoge Lv",
+        "Zhi Qiang Lei",
+        "Qing Han",
+        "Jingyan Qin",
+        "张胜花"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136482",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136482",
+      "openalex_id": "https://openalex.org/W7250339075",
+      "primary_topic": {
+        "id": "https://openalex.org/T10476",
+        "display_name": "Algal biology and biofuel production",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Editorial Board",
       "authors": [],
       "journal": "Bioresource Technology",
@@ -757,6 +970,41 @@
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136451",
       "openalex_id": "https://openalex.org/W7250353680",
       "primary_topic": {}
+    },
+    {
+      "title": "Synergistic engineering of an (S)-selective ω-transaminase by Region-Wise rotation and multilevel anchoring evolution strategy for the efficient synthesis of (S)-1-(2,6-Dimethylphenoxy)-2-propanamine",
+      "authors": [
+        "Youyu Xie",
+        "Jingxuan Yang",
+        "Guohong Chen",
+        "Dayong Xu",
+        "Xiaomin Wu",
+        "Feng Li"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136483",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136483",
+      "openalex_id": "https://openalex.org/W7250355778",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
     },
     {
       "title": "Making the relevance of water research explicit",
@@ -1164,7 +1412,7 @@
       "date": "2026-12-10",
       "doi": "https://doi.org/10.1021/acs.est.6c14838",
       "abstract": "Oil-spill remediation in polar waters is challenging because extreme cold can compromise the performance of existing technologies, and most technologies lack sustainability. Inspired by the phenomenon of polar animal fur being susceptible to oil contamination, we report a recyclable textile sorbent for efficient oil-spill cleanup, even under extreme environments. Commercial textiles are encapsulated with dynamic siloxane-based poly(β-enaminodiamide) networks, generating a core-shell structure that combines capillary-driven oil sorption with a hydrophobic-oleophilic surface. The resulting fabrics exhibit enhanced mechanical strength (20.0-23.5 vs 5.0 MPa), water repellency (water contact angle of 130-145 vs 0°), and 2.4-4.2-fold higher oil sorption capabilities compared to the uncoated counterparts, while showing high oil-water separation efficiency of 98% and oil flux of up to 4760 L m-2 h-1. Importantly, the performances are robust across a wide temperature range of -50 to 50 °C or upon harsh treatments including external collision and exposures to saline solutions, sludge, and even liquid nitrogen. The dynamic β-enaminodiamide linkages allow chemical recycling of the sorbent to recover both the fabrics and the coating materials in high quality. Life cycle assessment reveals that the chemical recycling presents the lowest life-cycle carbon footprint among incineration, landfilling, and mechanical recycling scenarios.",
-      "oa_url": "https://infoscience.epfl.ch/handle/20.500.14299/270459",
+      "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1021/acs.est.6c14838",
       "openalex_id": "https://openalex.org/W7250246115",
@@ -1585,6 +1833,75 @@
       }
     },
     {
+      "title": "Solar-driven conversion of cadmium into bacteria–CdS biohybrids redirects auxin signaling toward synergistic plant–bacteria interaction",
+      "authors": [
+        "Tan Ke",
+        "Yue Tao",
+        "Yang Zhou",
+        "Suzhen Huang"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136467",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.2139/ssrn.6641641",
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136467",
+      "openalex_id": "https://openalex.org/W7155518278",
+      "primary_topic": {
+        "id": "https://openalex.org/T10076",
+        "display_name": "Plant-Microbe Interactions and Immunity",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "An l-threonine-inducible biosensor derived from the tryptophan-repressed trp promoter of Escherichia coli for high-throughput screening of l-threonine overproducers",
+      "authors": [
+        "Buli Su",
+        "Peixuan Lai",
+        "Xiong Xiong",
+        "Yonghong Wang",
+        "Man Li",
+        "Honghui Zhu",
+        "Ming‐Rong Deng"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136468",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.64898/2026.10.01.755634",
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136468",
+      "openalex_id": "https://openalex.org/W7215822851",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Decoupling lignin fractionation from structural deterioration with dual-action deep eutectic solvent for non-condensed and high-whiteness lignin",
       "authors": [
         "Qiaolong Zhai",
@@ -1618,6 +1935,77 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Targeted interference of protein arabinosylation weakens the Chlorella vulgaris cell wall for enhanced oil extraction",
+      "authors": [
+        "Wenhua Zhang",
+        "Zhaoyang Qin",
+        "Xintong Wu",
+        "Zuhan Miao",
+        "Hui Dong",
+        "Yunuo Hao",
+        "Di Xu",
+        "Bin Liu",
+        "Xiaonan Zang"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136443",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136443",
+      "openalex_id": "https://openalex.org/W7250215199",
+      "primary_topic": {
+        "id": "https://openalex.org/T10476",
+        "display_name": "Algal biology and biofuel production",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Quorum sensing and ruminal methanogenesis: A mechanistic framework and research perspective for methane mitigation",
+      "authors": [
+        "Wenhua Wei",
+        "Kehui Ouyang",
+        "Mingren Qu",
+        "Qinghua Qiu"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136458",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136458",
+      "openalex_id": "https://openalex.org/W7250263048",
+      "primary_topic": {
+        "id": "https://openalex.org/T10098",
+        "display_name": "Ruminant Nutrition and Digestive Physiology",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1103",
+          "display_name": "Animal Science and Zoology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -2895,6 +3283,40 @@
       "primary_topic": {}
     },
     {
+      "title": "Thiocyanate-driven nitrogen-sulfur synergistic conversion in industrial wastewater: from metabolic networks to process integration",
+      "authors": [
+        "Ruichen Xie",
+        "Ling Jiang",
+        "Kundi Zhang",
+        "Jialin Li",
+        "Liang Zhang"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136429",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136429",
+      "openalex_id": "https://openalex.org/W7249390025",
+      "primary_topic": {
+        "id": "https://openalex.org/T10564",
+        "display_name": "Wastewater Treatment and Nitrogen Removal",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2310",
+          "display_name": "Pollution"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Editorial Board",
       "authors": [],
       "journal": "Bioresource Technology",
@@ -2906,6 +3328,42 @@
       "journal_url": "https://doi.org/10.1016/j.biortech.2026.136392",
       "openalex_id": "https://openalex.org/W7249528570",
       "primary_topic": {}
+    },
+    {
+      "title": "Bio-electrocatalytic synergy enables continuous CO2-to-ethanol conversion in anaerobic membrane bioreactor",
+      "authors": [
+        "Zhongcheng Yang",
+        "Lanyue Qi",
+        "Yue Yang",
+        "Junwen Qi",
+        "Zhigao Zhu",
+        "Yujun Zhou",
+        "Jiansheng Li"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136436",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136436",
+      "openalex_id": "https://openalex.org/W7249545327",
+      "primary_topic": {
+        "id": "https://openalex.org/T11231",
+        "display_name": "Microbial Fuel Cells and Bioremediation",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2305",
+          "display_name": "Environmental Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
     },
     {
       "title": "Conductive–bioaffinity Ni–Mn–P/hydroxide composite anodes for enhanced treatment of aged landfill leachate and electricity generation in microbial fuel cells",
@@ -3653,78 +4111,6 @@
       }
     },
     {
-      "title": "Online Sensing Differential Urban Air Pollution Health Effects Using Various Diseased Rats",
-      "authors": [
-        "Chenyu Zhu",
-        "Kejian Shi",
-        "Huaying Liu",
-        "Maosheng Yao"
-      ],
-      "journal": "Environmental Science & Technology",
-      "date": "2026-12-08",
-      "doi": "https://doi.org/10.1021/acs.est.6c15926",
-      "abstract": "Air pollution poses unequal health effects on populations with different diseases. Such differences are often neglected or captured only after a delay, as they rely on offline biomarkers or epidemiological evidence. Here, by monitoring multiple breath-borne biomarkers, we demonstrated, at high time resolution, that male healthy rats, spontaneously hypertensive rats (SHRs), obese rats, chronic obstructive pulmonary disease (COPD) rats, and Alzheimer's disease (AD) rats exhibited differential, disease-specific response patterns when simultaneously exposed to real-world, PM2.5-dominated air pollution over one month in urban Beijing during winter. SHRs showed a clear hypersensitive inflammatory response, characterized by a pronounced 860% surge in exhaled NO, mechanistically linked to synergistic upregulation of pulmonary nitric oxide synthases. In contrast, AD and COPD models showed attenuated exhaled H2S responses, attributable to their hyposensitive or impaired antioxidant defense capacity. Obese rats uniquely exhibited a significant exacerbation of exhaled VOCs, indicating amplified lipid metabolism disorders. Elevated systemic inflammation and oxidative stress and multiple reprogrammed metabolic pathways in diseased rats revealed the mechanisms underlying distinct breath-borne biomarker signatures. By screening a total of 33 breath-borne biomarkers, five panels of highly responsive, disease-specific biomarkers such as NO and acetic acid for air pollution were identified. Through monitoring these exhaled biomarkers of various diseased rats, sensitive, real-time, and comprehensive air toxicity assessment can be achieved, thus providing a new platform for online monitoring of the air-pollution burden on the real-world population.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.est.6c15926",
-      "openalex_id": "https://openalex.org/W7248827340",
-      "primary_topic": {
-        "id": "https://openalex.org/T10190",
-        "display_name": "Air Quality and Health Impacts",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2307",
-          "display_name": "Health, Toxicology and Mutagenesis"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Particle Size-Dependent Environmental Behavior and Ecotoxicological Effects of Imidacloprid FS in the Soil-Wheat- Nontarget Organism Continuum",
-      "authors": [
-        "Aiping Wang",
-        "Yingli Zhang",
-        "Chengying Ding",
-        "Shuwen Xi",
-        "Kaizhen Liu",
-        "Pengyue Zhao",
-        "Chong Cao",
-        "Manli Yu",
-        "Lidong Cao",
-        "Qiliang Huang"
-      ],
-      "journal": "Environmental Science & Technology",
-      "date": "2026-12-08",
-      "doi": "https://doi.org/10.1021/acs.est.6c15446",
-      "abstract": "Particle size governs the environmental behavior and ecotoxicological effects of pesticide formulations, yet its systematical influences on biological outcomes across the \"soil-crop-nontarget organism\" continuum remains poorly understood. In this study, imidacloprid flowable concentrate for seed treatment (FS) were prepared with five distinct particle sizes to systematically evaluate the size-dependent effects on target control efficacy against target aphid, seedling physiological responses, crop uptake and translocation, soil-pore water distribution, and soil ecological risks. The results showed that, within 14 days, the 200 nm formulation achieved 1.3-fold higher aphid control efficacy than the 7 μm counterpart, yet exhibited a 2.78-fold increase in earthworm toxicity. Mechanistic analysis demonstrated that the nanoscale formulation substantially increased pesticide concentrations in pore water. Consequently, this enhanced root uptake, facilitated translocation to aboveground tissues, thereby improving aphid control while simultaneously raising the risk of phytotoxicity. Concurrently, the elevated pore water concentrations prolonged the persistence of bioavailable imidacloprid in the topsoil, thereby increasing the probability of exposure risk to the nontarget organisms. These findings suggest that the 400 nm-3 μm range represents the optimal particle size window for imidacloprid seed coating formulations. This study elucidates the particle-size-dependent mechanisms underlying the trade-off between efficacy and ecotoxicity of nanopesticides, providing critical scientific evidence for the rational design of particle size and the precision management of environmental risks.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.est.6c15446",
-      "openalex_id": "https://openalex.org/W7248840874",
-      "primary_topic": {
-        "id": "https://openalex.org/T11180",
-        "display_name": "Pesticide and Herbicide Environmental Studies",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Effect of vivianite oxidation on its magnetic susceptibility and implications for phosphorus recovery",
       "authors": [
         "Vivi Nguyen",
@@ -3930,6 +4316,39 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2105",
           "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Biomass gasification for Fischer–Tropsch synthesis: From gasification strategy to synthesis gas preparation and process integration",
+      "authors": [
+        "Xiaowen Zhou",
+        "Lianfeng Zhu",
+        "Abuliti Abudula",
+        "Guoqing Guan"
+      ],
+      "journal": "Bioresource Technology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1016/j.biortech.2026.136427",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136427",
+      "openalex_id": "https://openalex.org/W7248833330",
+      "primary_topic": {
+        "id": "https://openalex.org/T10088",
+        "display_name": "Thermochemical Biomass Conversion Processes",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2103",
+          "display_name": "Fuel Technology"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -6762,42 +7181,6 @@
       }
     },
     {
-      "title": "Combined application of White-Rot fungi inoculation and intermittent Micro-Aeration: A Novel strategy for enhancing Methane production from recalcitrant substrates",
-      "authors": [
-        "Xuepeng Wang",
-        "Haohao Mao",
-        "Ying Deng",
-        "Qilin Yu",
-        "Bingnan Ye",
-        "Junting Pan",
-        "Yaobin Zhang"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-04",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136417",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136417",
-      "openalex_id": "https://openalex.org/W7242598870",
-      "primary_topic": {
-        "id": "https://openalex.org/T10284",
-        "display_name": "Anaerobic Digestion and Biogas Production",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Engineering the hyperthermophilic archaeon Pyrococcus furiosus for 2,3-butanediol production informed by metabolic modeling and metabolomics",
       "authors": [
         "Hailey C. O'Quinn",
@@ -7722,114 +8105,6 @@
       }
     },
     {
-      "title": "Molecular insights into biochar-mediated extracellular polymeric substances remodeling and enhancing its electron transfer capacity for alleviating salinity inhibition in Anammox systems",
-      "authors": [
-        "Yonggan Li",
-        "Wenxia Wang",
-        "秦加福",
-        "Zhenguo Chen",
-        "Jiayi Li",
-        "Yongxing Chen",
-        "Yu Zhang",
-        "Chao Chen",
-        "Xiaojun Wang"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136410",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136410",
-      "openalex_id": "https://openalex.org/W7242156849",
-      "primary_topic": {
-        "id": "https://openalex.org/T10564",
-        "display_name": "Wastewater Treatment and Nitrogen Removal",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Residual centrate solids reduce external carbon demand for nitritation–denitritation in granular sludge",
-      "authors": [
-        "Lu Kong",
-        "Ryan Trinne",
-        "Shao Yap",
-        "Yang Liu"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136353",
-      "abstract": "Residual suspended solids (SS) in anaerobic digestion centrate are commonly regarded as a treatment burden, yet their organic fraction represents a potential carbon source for denitritation. Here, we show that a granular sludge reactor retaining residual centrate solids sustained efficient nitrogen removal through nitritation-denitritation at a reduced acetate supply. Over 120 days, influent SS was increased from 1.0 to 3.0 g/L while the supplied soluble chemical oxygen demand to nitrogen (COD/N) ratio was reduced from 2.8 to 1.5. Ammonium and total inorganic nitrogen (TIN) removal remained above 99 % and 95 %, respectively, during stable operation at a six-hour hydraulic retention time. Without acetate addition, TIN removal reached 45 % with solids-rich centrate (∼3.0 g SS/L) compared with only 2 % after solids reduction (<0.3 g SS/L). Ammonia-oxidizing activity was maintained, nitrite-oxidizing activity declined and denitritation activity increased about threefold. These findings highlight the value of retaining particulate organic carbon in centrate to reduce external carbon demand while maintaining effective sidestream nitrogen removal.",
-      "oa_url": "https://doi.org/10.1016/j.biortech.2026.136353",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136353",
-      "openalex_id": "https://openalex.org/W7242160992",
-      "primary_topic": {
-        "id": "https://openalex.org/T10564",
-        "display_name": "Wastewater Treatment and Nitrogen Removal",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "A bidirectional electron buffering model for metabolic shifts in microaerobic algal-bacterial granules coupled with γ-Fe2O3/CQDs",
-      "authors": [
-        "Zhimin He",
-        "Jing Luo",
-        "Zhenyu Hang",
-        "Yu Zhang",
-        "Youlin Chen",
-        "Gopalakrishnan Kumar",
-        "Kaiqin Xu",
-        "Gongduan Fan"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136409",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136409",
-      "openalex_id": "https://openalex.org/W7242201387",
-      "primary_topic": {
-        "id": "https://openalex.org/T10564",
-        "display_name": "Wastewater Treatment and Nitrogen Removal",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2310",
-          "display_name": "Pollution"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "Fusarium verticillioides infection associated with an oviposition-attracting and feeding-repelling strategy in a four-species interaction system",
       "authors": [
         "Mengyu Zhang",
@@ -8209,80 +8484,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2305",
           "display_name": "Environmental Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Preparation of PEG-modified cellulase via flexible ion-pair interaction and evaluation of its enzymatic hydrolysis performance",
-      "authors": [
-        "Mingyue Zhou",
-        "Xiao yang Liu",
-        "Shitao Yu",
-        "Li Lu",
-        "Yue Liu"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136380",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.2139/ssrn.6839845",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136380",
-      "openalex_id": "https://openalex.org/W7162527695",
-      "primary_topic": {
-        "id": "https://openalex.org/T10171",
-        "display_name": "Biofuel production and bioconversion",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Corrigendum to “A sustainable large language model predict framework for anaerobic digestion: bridging laboratory knowledge and industrial scaling” [Bioresour. Technol. 463 (2027) 135678]",
-      "authors": [
-        "Yi Zhang",
-        "Peng Quan",
-        "Fangyun Wang",
-        "Zhixing Pan",
-        "Xinzi Wang",
-        "Hengyu Lin",
-        "Zheng Hao Leong",
-        "Jiayue Zhang",
-        "Jianfeng Peng",
-        "Yeqing Li",
-        "Wen Zongguo"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136351",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1016/j.biortech.2026.136351",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136351",
-      "openalex_id": "https://openalex.org/W7242165994",
-      "primary_topic": {
-        "id": "https://openalex.org/T10284",
-        "display_name": "Anaerobic Digestion and Biogas Production",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -8783,209 +8984,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Emergency calls as sensors for detecting intentional contamination of water distribution systems",
-      "authors": [
-        "Ehsan Roshani"
-      ],
-      "journal": "Water Research",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.watres.2026.127509",
-      "abstract": "Deliberate contamination of a water distribution system disperses casualties in space and time, so recognising it quickly is the limiting problem. We treat anonymised emergency-call metadata as a city-scale sensor. A space-time scan statistic calibrated on a full year of real emergency-call records gives 0.75 false alarms per month and, on the undifferentiated stream, identifies real multi-casualty incidents a median of 16 min after the first call. Against releases propagated through a SCADA-driven hydraulic and water-quality model it detected 77.8% of intrusions, a fraction no network of up to 2,500 optimally placed perfect sensors reached, warned a median of 2.75 h, localised sources more finely than any such network and matched roughly 970 sensors on exposure reduction; a learned detector detected 83.6% of held-out scenarios against 77.0% for the largest network on the same scenarios. Calibrating on a synthetic background understated false alarms fifteenfold. Findings held in a second system with a synthetic null. It needs no instrumentation and works wherever emergency calls are answered.",
-      "oa_url": "https://doi.org/10.1016/j.watres.2026.127509",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.watres.2026.127509",
-      "openalex_id": "https://openalex.org/W7250215335",
-      "primary_topic": {
-        "id": "https://openalex.org/T11220",
-        "display_name": "Water Systems and Optimization",
-        "field": {
-          "id": "https://openalex.org/fields/22",
-          "display_name": "Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2205",
-          "display_name": "Civil and Structural Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Solar-driven conversion of cadmium into bacteria–CdS biohybrids redirects auxin signaling toward synergistic plant–bacteria interaction",
-      "authors": [
-        "Tan Ke",
-        "Yue Tao",
-        "Yang Zhou",
-        "Suzhen Huang"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136467",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.2139/ssrn.6641641",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136467",
-      "openalex_id": "https://openalex.org/W7155518278",
-      "primary_topic": {
-        "id": "https://openalex.org/T10076",
-        "display_name": "Plant-Microbe Interactions and Immunity",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Multiple lines of evidence point to Dehalococcoides dechlorination of trichloroethene supported by non-hydrogen interspecies electron transfer",
-      "authors": [
-        "Ziyi Zeng",
-        "Jie Yang",
-        "Yaojun Bao",
-        "Haoming Li",
-        "Chaofeng Shen"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136486",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.2139/ssrn.6962543",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136486",
-      "openalex_id": "https://openalex.org/W7165119392",
-      "primary_topic": {
-        "id": "https://openalex.org/T11231",
-        "display_name": "Microbial Fuel Cells and Bioremediation",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2305",
-          "display_name": "Environmental Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "An intergenic rbcS1-rbcS2 insertion mutant of Chlamydomonas reinhardtii with enhanced lipid content",
-      "authors": [
-        "Zhewen Ge",
-        "Jie Zhao",
-        "Jiani Kuang",
-        "Shiyu Ye",
-        "Quanxi Wang",
-        "Lili Xu"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136377",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.2139/ssrn.7005138",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136377",
-      "openalex_id": "https://openalex.org/W7166030407",
-      "primary_topic": {
-        "id": "https://openalex.org/T10476",
-        "display_name": "Algal biology and biofuel production",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Carbon quantum dots in photocatalytic hydrogen evolution: Functional roles, interfacial charge transfer, and mechanistic insights",
-      "authors": [
-        "Zijing Wang",
-        "Zesheng Zhang",
-        "Rahil Changotra",
-        "Jie Yang",
-        "Chunxue Li",
-        "Quan He"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136426",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.2139/ssrn.7315755",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136426",
-      "openalex_id": "https://openalex.org/W7203743578",
-      "primary_topic": {
-        "id": "https://openalex.org/T10078",
-        "display_name": "Advanced Photocatalysis Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2105",
-          "display_name": "Renewable Energy, Sustainability and the Environment"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "An l-threonine-inducible biosensor derived from the tryptophan-repressed trp promoter of Escherichia coli for high-throughput screening of l-threonine overproducers",
-      "authors": [
-        "Buli Su",
-        "Peixuan Lai",
-        "Xiong Xiong",
-        "Yonghong Wang",
-        "Man Li",
-        "Honghui Zhu",
-        "Ming‐Rong Deng"
-      ],
-      "journal": "Bioresource Technology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.biortech.2026.136468",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.64898/2026.10.01.755634",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biortech.2026.136468",
-      "openalex_id": "https://openalex.org/W7215822851",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -11467,7 +11465,7 @@
       "doi": "https://doi.org/10.1111/1462-2920.70504",
       "abstract": "The relationship between biodiversity and ecological stability is a central question in ecology, yet whether bacterial diversity is positively associated with network stability, and how this relationship varies with eutrophication, remain unclear. We investigated bacterial metacommunities in 21 subtropical reservoirs spanning a broad trophic gradient (trophic state index, TSI: 32-63) during wet and dry seasons. Diversity-network stability coupling varied with trophic state, bacterial lifestyle and community assembly processes. Segmented regression supported a putative trophic-state transition near TSI 50. Below this transition, free-living (FL) communities exhibited positive relationships between diversity and model-based local network stability in both seasons, accompanied by a substantial contribution of homogeneous selection. Above TSI≈50, this positive coupling weakened, and FL diversity was no longer significantly associated with network stability. Concurrently, bloom-associated taxa, including Cylindrospermopsis CRJ1 and members of the Leptolyngbyaceae, became more prominent under eutrophic conditions. Particle-attached (PA) communities exhibited trophic-state-dependent and seasonally heterogeneous diversity-network stability relationships, potentially associated with greater dispersal limitation and microhabitat heterogeneity. We propose TSI 50 as a provisional benchmark for an increased likelihood of shifts in diversity-network stability coupling. Monitoring network properties, including modularity and centralisation, alongside trophic state may help detect microbial community reorganisation.",
       "oa_url": "https://doi.org/10.1111/1462-2920.70504",
-      "license": "other-oa",
+      "license": null,
       "journal_url": "https://doi.org/10.1111/1462-2920.70504",
       "openalex_id": "https://openalex.org/W7240934855",
       "primary_topic": {
@@ -14003,68 +14001,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Predominance of viral core functions over auxiliary metabolism among carbohydrate-active enzymes annotated in the global soil virosphere",
-      "authors": [
-        "Dominik Merges"
-      ],
-      "journal": "Applied and Environmental Microbiology",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1128/aem.01813-26",
-      "abstract": "Soil viruses are increasingly recognized as components of microbial communities with the potential to alter ecosystem functioning, yet the frequency and functional distribution of virus-encoded metabolic genes in soils remain poorly understood. Here, the Global Soil Virus Atlas gene catalog, comprising 1,432,147 viral genes from 1,223 samples across 12 ecosystem types, was searched against KEGG, Pfam, and CAZy for functions related to carbon cycling, nitrogen cycling, and antimicrobial resistance. Annotations associated with host entry or cell-wall lysis were separated from putative auxiliary metabolic functions. Of 5,020 initial gene-level functional annotations across the three categories, 3,322 (66.2%) were classified as peptidoglycanases. Their exclusion left 1,698 genes (0.14% of the gene catalog restricted to contigs ≥10 kb), and carbon-cycling functions represented 96.7% of the enzyme-resolved annotations. Chitinase-associated genes formed the largest carbon category, but 78.0% belonged to GH19, a family containing both chitinases and phage endolysins. Among GH19 genes on contigs encoding detectable holins or spanins, 84.2% occurred within three genes of these lysis components, a distribution comparable to that of canonical phage lysozymes. Across six matched metagenomic studies, estimated viral contributions to the targeted functions ranged from 0.00% to 8.45% (mean: 2.27%). Two of the three estimates exceeding 2% were GH19-associated chitinase estimates from rhizosphere soils and were therefore treated as upper estimates. Thus, the putative soil viral metabolic inventory was sparse and concentrated in carbon-degradation functions, whereas much of the initial carbohydrate-active enzyme signal reflected core viral lysis functions rather than auxiliary metabolism. IMPORTANCE: Soil microorganisms drive decomposition and nutrient cycling, and the viruses that infect them may alter these processes by carrying genes that affect host metabolism. However, genes annotated as carbohydrate-degradation enzymes may instead help viruses enter cells or break host cell walls when new virus particles are released. In a worldwide catalog of soil viruses, approximately two-thirds of the initial functional assignments represented these infection or release activities. After their removal, putative viral auxiliary metabolic genes were uncommon and concentrated mainly in carbon degradation. Genes potentially involved in chitin degradation were most frequent, but many occurred near viral genes used to break host cells; their estimated contribution should therefore be viewed as an upper limit. Distinguishing core viral functions from host metabolic modification is essential to avoid overestimating viral contributions to soil processes and to identify the strongest candidates for experimental testing.",
-      "oa_url": "https://doi.org/10.1128/aem.01813-26",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1128/aem.01813-26",
-      "openalex_id": "https://openalex.org/W4405687250",
-      "primary_topic": {
-        "id": "https://openalex.org/T11048",
-        "display_name": "Bacteriophages and microbial interactions",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2406",
-          "display_name": "Virology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Rhodococcus rhodnii boosts host tolerance and mitigates virulence of Serratia species in Rhodnius prolixus",
-      "authors": [
-        "Sandra Y. Mendiola",
-        "W. Oliver Safir",
-        "Kevin J. Vogel"
-      ],
-      "journal": "Applied and Environmental Microbiology",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1128/aem.01669-26",
-      "abstract": "Insects contend with myriad microbes throughout their lives. These microbial interactions, ranging from beneficial to pathogenic, have important consequences for the insect host, and simultaneous infection with multiple microbes is the norm. We are increasingly aware of how within-host interactions between the endogenous microbiota and invading pathogens can influence host infection outcomes. In this study, we examined how symbiont-pathogen interactions influence pathogen infection in the insect Rhodnius prolixus and how virulence can vary drastically with the context of infection, including cases where the endogenous microbiota is disrupted. Leveraging our ability to rear symbiont-free, or aposymbiotic, individuals, we first challenged symbiotic and aposymbiotic R. prolixus with three Serratia strains of varying virulence (two virulent Serratia marcescens strains and one avirulent Serratia ureilytica strain). We further altered the context of infection by varying the order of symbiont and pathogen colonization, as well as the method of inoculation (i.e., ingestion vs injection). Within R. prolixus, we showed a strong mitigating effect on virulence with the presence of Rhodococcus rhodnii, a well-established R. prolixus symbiont, despite high Serratia burdens. Virulence varied not only by Serratia strain but also by host species, with R. prolixus being particularly susceptible to infection among the four insect species tested. Our findings corroborate the importance of context in determining pathogen virulence, with symbiont presence, in particular, playing a key role in the outcome of pathogen infection for R. prolixus.IMPORTANCEThroughout their lives, insects encounter many bacteria, some beneficial and some detrimental. Increasingly, we are aware of how resident bacteria in the insect gut impact the ability of pathogenic microbes to establish and cause harm. Understanding the factors that underlie the specificity of these interactions is important in furthering our ability to leverage pathogenic microbes for the control of insect pests. This study focuses on the kissing bug, Rhodnius prolixus, a medically important insect that transmits Chagas disease. We tested the impact of different conditions in determining the virulence of the pathogen Serratia marcescens. Kissing bugs suffered high levels of mortality when infected with Serratia, particularly compared to other insect species. We determined that the presence of a beneficial bacterium (Rhodococcus rhodnii) in the kissing bug mitigated the ill effects of infection with Serratia. Early establishment of the beneficial bacteria was key to maximizing this effect.",
-      "oa_url": "https://doi.org/10.1128/aem.01669-26",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1128/aem.01669-26",
-      "openalex_id": "https://openalex.org/W7225986039",
-      "primary_topic": {
-        "id": "https://openalex.org/T12134",
-        "display_name": "Insect symbiosis and bacterial influences",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1109",
-          "display_name": "Insect Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }

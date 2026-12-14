@@ -1,37 +1,90 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-13T17:24:16.954408+00:00",
+  "fetched_at": "2026-12-14T18:20:33.648336+00:00",
   "period": {
-    "from": "2026-11-13",
-    "to": "2026-12-13"
+    "from": "2026-11-14",
+    "to": "2026-12-14"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
-    "Genome biology": 50,
+    "Genome biology": 48,
     "Genome Research": 15,
     "Nucleic Acids Research": 50,
     "PLoS Computational Biology": 50,
-    "BMC Bioinformatics": 42,
-    "Molecular Systems Biology": 9,
+    "BMC Bioinformatics": 40,
+    "Molecular Systems Biology": 8,
     "Cell Systems": 6,
     "GigaScience": 4,
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 25,
-    "Nature Computational Science": 15,
+    "Nature Computational Science": 14,
     "Bioinformatics Advances": 21,
-    "Nature Genetics": 39,
+    "Nature Genetics": 38,
     "Nature Reviews Genetics": 2,
-    "Cell Genomics": 16,
+    "Cell Genomics": 14,
     "Annual Review of Genomics and Human Genetics": 0,
     "Genome Medicine": 21,
     "The American Journal of Human Genetics": 3,
     "Genomics Proteomics & Bioinformatics": 8,
-    "PLoS Genetics": 28
+    "PLoS Genetics": 26
   },
   "works": [
+    {
+      "title": "Host-switch rather than co-evolution with hosts determines the eco-evolution of a recently emergent multiple-host bacterial pathogen",
+      "authors": [
+        "Qiang Lin",
+        "Leen Timbermont",
+        "Minh Ngoc Nguyen",
+        "David E. Tabor",
+        "Qiue Yang",
+        "Jelle Vlaeminck",
+        "Thomas Ewout van der Schalk",
+        "Dina Raafat",
+        "Christine Lammens",
+        "Silva Holtfreter",
+        "Fleur P. Paling",
+        "Hasan S. Jafri",
+        "Bruno François",
+        "Bret R. Sellman",
+        "Mark Thomas Esser",
+        "Marc J. M. Bonten",
+        "Herman Goossens",
+        "Uwe Völker",
+        "Willem J. B. van Wamel",
+        "Youri Glupczynski",
+        "Samir Kumar‐Singh",
+        "Jan A. J. W. Kluytmans",
+        "Surbhi Malhotra‐Kumar",
+        "on behalf of the COMBACTE-NET WP6A & WP6B working groups"
+      ],
+      "journal": "Genome Medicine",
+      "date": "2026-12-13",
+      "doi": "https://doi.org/10.1186/s13073-026-01854-0",
+      "abstract": "Staphylococcus aureus ST398 is a typical multi-host pathobiont able to asymptomatically colonize livestock and cause severe invasive infection in humans. The mechanisms underlying ST398 multiple-host tropism development on a global scale remain underexplored. To explore the role of the accessory genes in determining the multiple-host tropism in One Health perspective, we conducted a continental-scale sampling effort of 176 isolates combined with a global-scale genome collection to perform a meta-analysis of 1079 high-quality genomes of ST398 from 13 host species, spanning 23 years and 25 countries across 5 continents. We find that in the early period before 2010, a substantial expansion in the accessory gene pool of ST398, aligned with an increase in the host-species spectrum. The more recent shifts in accessory genes were mainly driven by stochastic processes with genes transferring frequently across ST398 from different host-species and therefore, barely forming host-specific gene pools. These results indicate that short-term and frequent host switches rather than long-term co-evolution with a host have predominantly shaped the contemporary eco-evolution of ST398. Both accessory and core genome analyses implied nutrient metabolism as a major driver for ST398 eco-evolution. Human-ST398 was a major recipient of accessory gene transfer and showed a higher evolution potential than animal-ST398. Longitudinal analyses of ST398 causing human infection revealed relatively conserved phylogenomic features of ST398 during infection development within a patient, and identified a novel cluster ST398-9 to be closely associated with human infection. Our findings highlight the crucial roles of host-switch in the contemporary eco-evolution and multiple-host tropism development of global ST398 isolates, and revealed conserved phylogenomic features of infectious ST398 isolates within a patient during infection development.",
+      "oa_url": "https://doi.org/10.1186/s13073-026-01854-0",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13073-026-01854-0",
+      "openalex_id": "https://openalex.org/W7251358173",
+      "primary_topic": {
+        "id": "https://openalex.org/T10195",
+        "display_name": "Antimicrobial Resistance in Staphylococcus",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2725",
+          "display_name": "Infectious Diseases"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
     {
       "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
       "authors": [
@@ -182,7 +235,7 @@
       "journal": "GigaScience",
       "date": "2026-12-12",
       "doi": "https://doi.org/10.1093/gigascience/giag105",
-      "abstract": "Background Although pangenome references offer richer population diversity compared to linear references, current mainstream pangenome-based variant callers are limited to detecting only known variants stored in the graph. To address this limitation, we developed PanVariants, a novel pipeline designed to improve the detection of both known and novel variants accurately. We systematically evaluated its performance against the traditional linear alignment solution (BWA+GATK/Manta) and the existing pangenome-aware solution (DRAGEN/PanGenie) in three contexts: small variants (SNVs/indels) and structural variants (SVs) accuracy in Genome in a Bottle samples, clinical detection on positive samples, and application in cohort-based joint calling. Results By integrating k-mer-based and mapping-based methods, PanVariants significantly reduced variant errors (FPs + FNs), achieving a 73% reduction compared to BWA+GATK and a 45% reduction compared to DRAGEN v4.2 for SNVs using T2T Q100 truthset. Retraining the DeepVariant model with high-quality DNBSEQ data further decreased errors by 15%. For SVs detection, PanVariants attained an F1-score of 89.39%, markedly outperforming DRAGEN (68.18%) and BWA+Manta (58.33%), approaching long-read sequencing performance (95.22%) using SV v0.6 truthset. In validation using clinical positive samples, PanVariants successfully detected all expected pathogenic variants while PanGenie failed. In the cohort joint-calling analysis, PanVariants detected more variants, made fewer Mendelian inheritance errors, and gave better per-sample accuracy than GATK. Conclusions PanVariants establishes a robust framework and best-practice pipeline for pangenome-based variant detection, achieving both sensitive novel variant discovery and high accuracy for SNVs, indels and SVs. Our systematic evaluation of optional processing steps and input variables offers practical guidance for users. Validated across diagnostic and population-based applications, our findings strongly support the transition from linear to pangenome references in future genomics.",
+      "abstract": "BACKGROUND: Although pangenome references offer richer population diversity compared to linear references, current mainstream pangenome-based variant callers are limited to detecting only known variants stored in the graph. To address this limitation, we developed PanVariants, a novel pipeline designed to improve the detection of both known and novel variants accurately. We systematically evaluated its performance against the traditional linear alignment solution (BWA+GATK/Manta) and the existing pangenome-aware solution (DRAGEN/PanGenie) in three contexts: small variants (SNVs/indels) and structural variants (SVs) accuracy in Genome in a Bottle samples, clinical detection on positive samples, and application in cohort-based joint calling. RESULTS: By integrating k-mer-based and mapping-based methods, PanVariants significantly reduced variant errors (FPs + FNs), achieving a 73% reduction compared to BWA+GATK and a 45% reduction compared to DRAGEN v4.2 for SNVs using T2T Q100 truthset. Retraining the DeepVariant model with high-quality DNBSEQ data further decreased errors by 15%. For SVs detection, PanVariants attained an F1-score of 89.39%, markedly outperforming DRAGEN (68.18%) and BWA+Manta (58.33%), approaching long-read sequencing performance (95.22%) using SV v0.6 truthset. In validation using clinical positive samples, PanVariants successfully detected all expected pathogenic variants while PanGenie failed. In the cohort joint-calling analysis, PanVariants detected more variants, made fewer Mendelian inheritance errors, and gave better per-sample accuracy than GATK. CONCLUSIONS: PanVariants establishes a robust framework and best-practice pipeline for pangenome-based variant detection, achieving both sensitive novel variant discovery and high accuracy for SNVs, indels and SVs. Our systematic evaluation of optional processing steps and input variables offers practical guidance for users. Validated across diagnostic and population-based applications, our findings strongly support the transition from linear to pangenome references in future genomics.",
       "oa_url": "https://doi.org/10.1093/gigascience/giag105",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/gigascience/giag105",
@@ -213,7 +266,7 @@
       "journal": "GigaScience",
       "date": "2026-12-12",
       "doi": "https://doi.org/10.1093/gigascience/giag107",
-      "abstract": "Background The rapid growth of biological data demands scalable yet robust phylogenetic methods. Distance-based approaches are widely adopted not only in alignment-based molecular phylogenetics but also in emerging applications involving alternative distance measures. Balanced minimum evolution (BME) is an important principle in distance-based phylogenetic inference. A heuristic for BME using a taxon addition strategy was developed and provided by the FastME package, producing accurate tree topologies compared with alternative methods. However, beyond the original FastME implementation, there has been little development aimed at scaling this algorithm to the size of modern datasets. Findings We present a significantly redesigned implementation of the BME algorithm that substantially improves computational efficiency while preserving the mathematical procedure of the original algorithm. The key algorithmic improvement is the replacement of recursive tree traversal with flattened, incrementally growing arrays representing tree topology, traversal order and node properties. This design reduces traversal overhead, improves memory locality, and enables parallelization of the taxon-addition BME algorithm for the first time. Benchmarks show that our implementation delivers multiple dozen-fold speedup while consuming about 70% of FastME’s memory (or half excluding distance matrix loading) on datasets with tens of thousands of taxa. It can effectively analyze datasets of over 100,000 taxa, which are prohibitive with FastME. In addition, this implementation compares favorably in both efficiency and solution quality with a modern implementation of neighbor joining (NJ), an alternative BME heuristic using an agglomerative clustering strategy. Conclusions Our BME algorithm has been released as part of the open-source Python library scikit-bio. It substantially broadens access to BME-based phylogenetic inference at scale.",
+      "abstract": "BACKGROUND: The rapid growth of biological data demands scalable yet robust phylogenetic methods. Distance-based approaches are widely adopted not only in alignment-based molecular phylogenetics but also in emerging applications involving alternative distance measures. Balanced minimum evolution (BME) is an important principle in distance-based phylogenetic inference. A heuristic for BME using a taxon addition strategy was developed and provided by the FastME package, producing accurate tree topologies compared with alternative methods. However, beyond the original FastME implementation, there has been little development aimed at scaling this algorithm to the size of modern datasets. FINDINGS: We present a significantly redesigned implementation of the BME algorithm that substantially improves computational efficiency while preserving the mathematical procedure of the original algorithm. The key algorithmic improvement is the replacement of recursive tree traversal with flattened, incrementally growing arrays representing tree topology, traversal order and node properties. This design reduces traversal overhead, improves memory locality, and enables parallelization of the taxon-addition BME algorithm for the first time. Benchmarks show that our implementation delivers multiple dozen-fold speedup while consuming about 70% of FastME's memory (or half excluding distance matrix loading) on datasets with tens of thousands of taxa. It can effectively analyze datasets of over 100,000 taxa, which are prohibitive with FastME. In addition, this implementation compares favorably in both efficiency and solution quality with a modern implementation of neighbor joining (NJ), an alternative BME heuristic using an agglomerative clustering strategy. CONCLUSIONS: Our BME algorithm has been released as part of the open-source Python library scikit-bio. It substantially broadens access to BME-based phylogenetic inference at scale.",
       "oa_url": "https://doi.org/10.1093/gigascience/giag107",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/gigascience/giag107",
@@ -762,7 +815,7 @@
       "authors": [
         "Bin He",
         "Shulang Lin",
-        "R Li",
+        "Rongxuan Li",
         "Chang Liu",
         "Lingjie Kong",
         "Zhiwei Huang"
@@ -7155,7 +7208,7 @@
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1038/s41592-026-03359-5",
       "abstract": "",
-      "oa_url": "https://infoscience.epfl.ch/handle/20.500.14299/270228",
+      "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41592-026-03359-5",
       "openalex_id": "https://openalex.org/W7242578987",
@@ -9530,7 +9583,7 @@
       }
     },
     {
-      "title": "PyTube: Python-Based Tube Tracing of 3D Neuronal Morphology",
+      "title": "PyTube: Python-based tube tracing of 3D neuronal morphology",
       "authors": [
         "Zhixi Yun",
         "Kangxu Fan",
@@ -9540,7 +9593,7 @@
       "journal": "Bioinformatics",
       "date": "2026-11-30",
       "doi": "https://doi.org/10.1093/bioinformatics/btag900",
-      "abstract": "SUMMARY: Reconstruction of neuronal morphology from three-dimensional (3D) microscopy images is essential for quantitative neuroanatomical analysis. Tube fitting is a useful strategy to model neuron reconstruction, however existing implementations such as NeuTube can be difficult to deploy in various applications. Here, we present PyTube, an open-source Python-based tube-fitting software package for automated reconstruction of neuronal morphology from 3D fluorescence microscopy volumes. PyTube provides a modular framework spanning image preprocessing, seed initialization, iterative tracing, graph-based chain connection, and morphology postprocessing, with performance-critical components implemented in Cython. In addition to single-volume execution, the package supports batch tracing, intermediate diagnostic outputs, and SWC export for downstream analysis. Evaluation on 1,512 AIBS/SEU-ALLEN mouse-brain image volumes and 163-image Gold166 benchmark showed that PyTube and NeuTube achieved comparable aggregate reconstruction accuracy and topology-aware DIADEM scores against manual reconstructions on both datasets. Median runtime was 18.5% lower for PyTube on AIBS/SEU-ALLEN and 16.9% lower on Gold166. PyTube also supports scripted and batch-oriented execution. AVAILABILITY: PyTube is implemented in Python and Cython and released under the BSD 3-Clause License. Source code, documentation, and installation instructions are available at the project GitHub repository: https://github.com/YunZhixi98/PyTube. This study utilized the release version 0.1.0 with the commit hash 32d1c7bf67bf50a42171c4829a2332dabb6e072a. The exact AIBS/SEU-ALLEN image blocks, corresponding manual reconstructions, and benchmark scripts used in this study are archived at Zenodo (10.5281/zenodo.22664836). The underlying fMOST imaging data and single-neuron reconstructions reported by Peng et al. (2021) are also publicly available through the Brain Image Library. The Gold166 benchmark dataset used for the independent evaluation is publicly available through Zenodo (DOI: 10.5281/zenodo.168168). For the comparative results generated with neuTube, we used the NeuTube plugin distributed with the Vaa3D tools repository at commit 475e4ca92d4e51de10f1c05d80cef6615432c087, available at https://github.com/Vaa3D/vaa3d_tools/tree/475e4ca92d4e51de10f1c05d80cef6615432c087/released_plugins/v3d_plugins/bigneuron_ting_neutube. The corresponding plugin documentation provides the NeuTube source archive at https://www.dropbox.com/s/g2alfleyp6d9dfc/NeuTu.zip. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "abstract": "SUMMARY: Reconstruction of neuronal morphology from three-dimensional (3D) microscopy images is essential for quantitative neuroanatomical analysis. Tube fitting is a useful strategy to model neuron reconstruction, however existing implementations such as NeuTube can be difficult to deploy in various applications. Here, we present PyTube, an open-source Python-based tube-fitting software package for automated reconstruction of neuronal morphology from 3D fluorescence microscopy volumes. PyTube provides a modular framework spanning image preprocessing, seed initialization, iterative tracing, graph-based chain connection, and morphology postprocessing, with performance-critical components implemented in Cython. In addition to single-volume execution, the package supports batch tracing, intermediate diagnostic outputs, and SWC export for downstream analysis. Evaluation on 1512 AIBS/SEU-ALLEN mouse-brain image volumes and 163-image Gold166 benchmark showed that PyTube and NeuTube achieved comparable aggregate reconstruction accuracy and topology-aware DIADEM scores against manual reconstructions on both datasets. Median runtime was 18.5% lower for PyTube on AIBS/SEU-ALLEN and 16.9% lower on Gold166. PyTube also supports scripted and batch-oriented execution. AVAILABILITY AND IMPLEMENTATION: PyTube is implemented in Python and Cython and released under the BSD 3-Clause License. Source code, documentation, and installation instructions are available at the project GitHub repository: https://github.com/YunZhixi98/PyTube. This study utilized the release version 0.1.0 with the commit hash 32d1c7bf67bf50a42171c4829a2332dabb6e072a. The exact AIBS/SEU-ALLEN image blocks, corresponding manual reconstructions, and benchmark scripts used in this study are archived at Zenodo (10.5281/zenodo.22664836). The underlying fMOST imaging data and single-neuron reconstructions are also publicly available through the Brain Image Library (https://www.brainimagelibrary.org/). The Gold166 benchmark dataset used for the independent evaluation is publicly available through Zenodo (DOI: 10.5281/zenodo.168168). For the comparative results generated with neuTube, we used the NeuTube plugin distributed with the Vaa3D tools repository at commit 475e4ca92d4e51de10f1c05d80cef6615432c087, available at https://github.com/Vaa3D/vaa3d_tools/tree/475e4ca92d4e51de10f1c05d80cef6615432c087/released_plugins/v3d_plugins/bigneuron_ting_neutube. The corresponding plugin documentation provides the NeuTube source archive at https://www.dropbox.com/s/g2alfleyp6d9dfc/NeuTu.zip.",
       "oa_url": "https://doi.org/10.1093/bioinformatics/btag900",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/bioinformatics/btag900",
@@ -11066,7 +11119,7 @@
       "doi": "https://doi.org/10.34133/csbj.0312",
       "abstract": "OpenCurateGPT combines PubMed, Europe PMC and open-access retrieval with rules or language-model extraction for expert-guided oncology evidence curation. We evaluated stored-text agreement, reviewer assessment, direction and retrieval separately. Two biomedical reviewers independently labelled 50 cases; each confirmed 31/40 accepted rows (both 26/40; Cohen's kappa 0.284). Pool-weighted recall was 19.4-26.2% and specificity 89.9-93.1%. Rules using full text where available assigned directions in 41/267 CIViC Supports items (post hoc subset), agreeing in 26; alteration-aware queries agreed with OncoKB in 18/50 cases. On 60 shared CIViC cases with unequal inputs, reference-label accuracy was numerically higher for the GeneRxGPT-style PubMed adaptation (71.7%) than OpenCurateGPT LLM extraction (60.0%; exact McNemar p = 0.14). Higher apparent specificity largely reflected more abstention and accompanied lower recall; it does not establish superior identification of unsupported biological relationships. Accepted evidence text matched stored retrieval fields, which could concatenate excerpts; this establishes neither a contiguous original-publication quotation nor biological correctness. Expanded retrieval recovered 31/60 reference publications versus 19/60 with baseline retrieval. On held-out set 3, model-directed retrieval recovered 31 versus 24; the full pipeline and rules each made 14 correct accepted calls, with eight correct only under each configuration and no net increase. Given its low recall, OpenCurateGPT supports evidence organisation and expert-guided curation rather than comprehensive or fully automated relationship identification. The application is available at https://opencurate.shinyapps.io/opencurate/.",
       "oa_url": "https://doi.org/10.34133/csbj.0312",
-      "license": "other-oa",
+      "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0312",
       "openalex_id": "https://openalex.org/W7241589370",
       "primary_topic": {
@@ -11854,7 +11907,7 @@
         "Ting Zhou",
         "J Engreitz",
         "Amanda Everitt",
-        "Andreas Roman Gschwind",
+        "Andreas R. Gschwind",
         "Anshul Bharat Kundaje",
         "Nianping Liu",
         "Alexandra Yanyan Mo",
@@ -14662,7 +14715,7 @@
       "journal": "Nucleic Acids Research",
       "date": "2026-11-23",
       "doi": "https://doi.org/10.1093/nar/gkag1363",
-      "abstract": "Adeno-associated virus (AAV), the predominant vector for gene therapy of monogenic diseases, contains a single-stranded DNA genome within a 60-subunit icosahedral capsid. Empty capsids assemble in the nucleus, where AAV Rep proteins package the genome, likely through a channel at one of the five-fold symmetry axes. However, the molecular contacts, stoichiometry, and translocation mechanism of Rep–capsid interactions remain unclear. Using single-particle cryo-electron microscopy, we found that Rep proteins assemble within the five-fold capsid pore as pentameric or hexameric rings. Both ring types dock via their post-sensor1 β-hairpin2 motif (pos1βh2), which triggers folding of the capsid HI loop and extension of the pos1βh2 β-sheet. Only hexameric rings appear compatible with DNA translocation, as shown by the structure of the hexameric Rep–capsid complex with single-stranded DNA in the inner channel. Comparison of free and capsid-bound ssDNA complexes show that binding to the capsid induces conformational changes in the hexameric ring, optimizing it for DNA translocation. These findings suggest that Rep–capsid interactions may be conserved across parvoviruses, clarify the mechanism of AAV genome encapsidation, and may guide strategies to improve recombinant AAV packaging efficiency.",
+      "abstract": "Adeno-associated virus (AAV), the predominant vector for gene therapy of monogenic diseases, contains a single-stranded DNA genome within a 60-subunit icosahedral capsid. Empty capsids assemble in the nucleus, where AAV Rep proteins package the genome, likely through a channel at one of the five-fold symmetry axes. However, the molecular contacts, stoichiometry, and translocation mechanism of Rep-capsid interactions remain unclear. Using single-particle cryo-electron microscopy, we found that Rep proteins assemble within the five-fold capsid pore as pentameric or hexameric rings. Both ring types dock via their post-sensor1 β-hairpin2 motif (pos1βh2), which triggers folding of the capsid HI loop and extension of the pos1βh2 β-sheet. Only hexameric rings appear compatible with DNA translocation, as shown by the structure of the hexameric Rep-capsid complex with single-stranded DNA in the inner channel. Comparison of free and capsid-bound ssDNA complexes show that binding to the capsid induces conformational changes in the hexameric ring, optimizing it for DNA translocation. These findings suggest that Rep-capsid interactions may be conserved across parvoviruses, clarify the mechanism of AAV genome encapsidation, and may guide strategies to improve recombinant AAV packaging efficiency.",
       "oa_url": "https://doi.org/10.1093/nar/gkag1363",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1093/nar/gkag1363",
@@ -14768,7 +14821,7 @@
       "journal": "Nucleic Acids Research",
       "date": "2026-11-23",
       "doi": "https://doi.org/10.1093/nar/gkag1362",
-      "abstract": "Microexons are short exons that are highly conserved in vertebrates and are essential for neurodevelopment. Their small size poses a challenge for regulatory protein binding and exon-definition splice site recognition, which typically relies on standard length exons. Here, we determine the sequence and RNA structural features of neural microexons in humans and in the chick developmental model organism. We demonstrate that a subset of neural microexons undergoes dynamic, stage-specific regulation during chick embryonic brain development that correlates with expression of known microexon regulators, SRRM4 and NOVA1. Using experimental RNA structure-probing on a subset of neural microexons, we show that shared RNA secondary structures between orthologous human and chicken microexon precursor mRNAs primarily occur in regions of high sequence conservation. We find that both human and chicken neural microexons have extended functional distance between the branchpoint and the 3′ splice site. Structurally, branchpoint-to-splice site regions are unusually accessible and relatively unpaired compared to other exon classes. Perturbation of the flexible structure in the branchpoint-to-3′ splice site region in select microexons impairs inclusion. Our data suggest that microexon splicing relies on structural accessibility of the branchpoint-to-splice site region, which may influence accessibility for splicing regulators like SRRM4 to bind.",
+      "abstract": "Microexons are short exons that are highly conserved in vertebrates and are essential for neurodevelopment. Their small size poses a challenge for regulatory protein binding and exon-definition splice site recognition, which typically relies on standard length exons. Here, we determine the sequence and RNA structural features of neural microexons in humans and in the chick developmental model organism. We demonstrate that a subset of neural microexons undergoes dynamic, stage-specific regulation during chick embryonic brain development that correlates with expression of known microexon regulators, SRRM4 and NOVA1. Using experimental RNA structure-probing on a subset of neural microexons, we show that shared RNA secondary structures between orthologous human and chicken microexon precursor mRNAs primarily occur in regions of high sequence conservation. We find that both human and chicken neural microexons have extended functional distance between the branchpoint and the 3' splice site. Structurally, branchpoint-to-splice site regions are unusually accessible and relatively unpaired compared to other exon classes. Perturbation of the flexible structure in the branchpoint-to-3' splice site region in select microexons impairs inclusion. Our data suggest that microexon splicing relies on structural accessibility of the branchpoint-to-splice site region, which may influence accessibility for splicing regulators like SRRM4 to bind.",
       "oa_url": "https://doi.org/10.1093/nar/gkag1362",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/nar/gkag1362",
@@ -14985,7 +15038,7 @@
       "journal": "Nucleic Acids Research",
       "date": "2026-11-23",
       "doi": "https://doi.org/10.1093/nar/gkag1356",
-      "abstract": "Transposable elements (TEs) are major drivers of genome evolution, yet their annotation and classification remain inconsistent and hard to reproduce across species. Fragmented repeats, lineage-specific mutations, and the use of heterogeneous taxonomies across databases and tools make comparative analyses difficult and hamper progress in TE biology. To address this, we developed PanTEon, a cross-kingdom deep learning framework for reproducible TE classification that combines a harmonized database with an open, modular benchmarking platform. The PanTEon Database is an automatically curated, taxonomically broad TE repository spanning animals, plants, and fungi. The PanTEon platform standardizes training, evaluation, and inference across nine machine learning methods, while being extensible to user-defined architectures. We use this framework to benchmark machine learning-based TE classifiers and find that performance varies markedly across TE superfamilies and major eukaryotic lineages (F1 score: 0.31–0.95 across lineages/tools). Ensemble approaches and phylum-specific models improve predictive performance (increasing F1 scores by up to 0.09), but cross-species generalization remains challenging. Together, the PanTEon Database and platform provide a reproducible, scalable, and extensible foundation for TE classification, enabling standardized evaluation of future AI methods and supporting community-driven annotation efforts.",
+      "abstract": "Transposable elements (TEs) are major drivers of genome evolution, yet their annotation and classification remain inconsistent and hard to reproduce across species. Fragmented repeats, lineage-specific mutations, and the use of heterogeneous taxonomies across databases and tools make comparative analyses difficult and hamper progress in TE biology. To address this, we developed PanTEon, a cross-kingdom deep learning framework for reproducible TE classification that combines a harmonized database with an open, modular benchmarking platform. The PanTEon Database is an automatically curated, taxonomically broad TE repository spanning animals, plants, and fungi. The PanTEon platform standardizes training, evaluation, and inference across nine machine learning methods, while being extensible to user-defined architectures. We use this framework to benchmark machine learning-based TE classifiers and find that performance varies markedly across TE superfamilies and major eukaryotic lineages (F1 score: 0.31-0.95 across lineages/tools). Ensemble approaches and phylum-specific models improve predictive performance (increasing F1 scores by up to 0.09), but cross-species generalization remains challenging. Together, the PanTEon Database and platform provide a reproducible, scalable, and extensible foundation for TE classification, enabling standardized evaluation of future AI methods and supporting community-driven annotation efforts.",
       "oa_url": "https://doi.org/10.1093/nar/gkag1356",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/nar/gkag1356",
@@ -18869,446 +18922,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "G-quadruplex profiling using single-cell CUT&Tag offers insight into the epigenetic landscape of the developing mouse brain",
-      "authors": [
-        "Jing Lyu",
-        "Szabolcs Hetey",
-        "Mehmet Ali Öztürk",
-        "Gonçalo Castelo‐Branco",
-        "Marek Bartošovič",
-        "Simon J. Elsässer"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1186/s13059-026-04339-w",
-      "abstract": "BACKGROUND: G-quadruplexes (G4s) are non-canonical DNA structures that have gained increasing attention for their potential roles in gene regulation and role in neurodegenerative diseases and cancer. Despite their biological significance, G4 structures have not been studied systematically across tissues and cell types. RESULTS: In this study, we employ G4 single-cell CUT&Tag (G4 scCUT&Tag) to characterize G4 landscapes in postnatal mouse brain cells, leveraging single-cell analytical approaches commonly used in scRNA-Seq and scATAC-Seq datasets. Using conventional single-cell omics workflows to process and explore our data, we distinguish distinct cell lineages based on G4 heterogeneity and establish that a subset of lineage-specific genes show unique promoter G4s. Multi-omics integration with scRNA-Seq gene expression profiles, using both a covariance-based technique (canonical correlation analysis) and a transfer learning-based approach, enables more accurate cell-type annotation. These integrations not only reveal correlations between G4 signal and gene expression, but demonstrate that G4 scCUT&Tag enables detailed examination of G4 heterogeneity in complex tissues and supports integrative analysis of G4 profiles with other omics layers, offering new insights into the epigenomic landscapes of the developing brain. CONCLUSIONS: Our findings establish G4 scCUT&Tag as a framework for investigating the cellular heterogeneity of G4 landscapes in complex tissues and provide a basis for exploring their relationships with gene regulation and other layers of chromatin organization.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04339-w",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04339-w",
-      "openalex_id": "https://openalex.org/W4409189943",
-      "primary_topic": {
-        "id": "https://openalex.org/T10432",
-        "display_name": "DNA and Nucleic Acid Chemistry",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Structure-guided engineering of eukaryotic Fanzor-ωRNA system enhances in vivo gene editing for dystrophin restoration in a Duchenne mouse model",
-      "authors": [
-        "Zhifang Li",
-        "Changchang Xin",
-        "Zhuang Shao",
-        "Jiajia Lin",
-        "Jinqi Shi",
-        "Shengsheng Ma",
-        "Yuan Wei",
-        "Rongrong Yang",
-        "Peng Yang",
-        "Xiaona Huo",
-        "Guoling Li",
-        "Jiaxu Hong",
-        "Chunyi Hu",
-        "Shuangyu Ma"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1186/s13059-026-04332-3",
-      "abstract": "Background Eukaryotic Fanzor (Fz) proteins are compact RNA-guided endonucleases homologous to prokaryotic TnpB/Cas12, offering theoretical advantages for single AAV delivery. However, their low editing efficiency and poorly defined specificity in mammals have hindered therapeutic development. Results Here, we perform structure-guided engineering of Spizellomyces punctatus Fanzor1 nuclease (SpuFz1) to enhance its utility for in vivo genome editing and identify several Fanzor variants whose efficiencies are comparable or only slightly lower than widely-used miniature enAsCas12f1 and large-sized SpCas9. We demonstrate that catalytically dead dSpuFz1-v4.2 can be repurposed for CRISPRa-mediated transcriptional activation in a proof-of-concept manner. Genome-wide PEM-seq in mice reveal low translocation frequencies (below 0.05%, much lower than the background threshold set by the PEM-seq protocol), with no detected events attributable to off-target editing. GUIDE-seq analysis also confirms genome-wide low off-target profile for SpuFz1-v4.2 in human cells, with small amounts of off-target editing due to 3’ terminal sequence tolerability. Embryonic mRNA injection efficiently generates mutant mice. Crucially, single AAV9 delivery of SpuFz1-v4.2 in a humanized Duchenne muscular dystrophy model induces targeted exon skipping, restores dystrophin expression to ~ 10% of wild-type levels, and improves muscle contractile force. Conclusions Structure-guided optimization overcomes the activity barrier of eukaryotic Fanzors while maintaining low off-target effect. The engineered SpuFz1-v4.2 retains the hypercompact size necessary for single AAV packaging, establishing a robust platform for in vivo gene editing. This work positions Fanzor by a preliminary proof-of-concept therapeutic study as a viable, miniature alternative to CRISPR-Cas systems for genetic disease intervention and functional genomics.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04332-3",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04332-3",
-      "openalex_id": "https://openalex.org/W7223460017",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "AnnST: robust cross-section tissue domain label transfer in spatial transcriptomics via contrastive learning and optimal transport",
-      "authors": [
-        "Mengke Guo",
-        "Yaxuan Cui",
-        "Wushuang Wang",
-        "Leyi Wei",
-        "Xiucai Ye",
-        "Tetsuya Sakurai"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1186/s12859-026-06754-z",
-      "abstract": "Transferring tissue domain labels across spatial transcriptomics sections remains a challenge. A key problem is how to jointly address technical dropout and inter-section batch effects while preserving spatial tissue organization. Existing methods usually address only part of these challenges and often fail to maintain robust annotation across sections. In this study, we introduce AnnST, a robust framework for cross-section label transfer in spatial transcriptomics. AnnST constructs clean, dropout-perturbed, and batch effect-perturbed expression views. Contrastive learning improves robustness to dropout noise, while optimal transport reduces variation caused by batch effects. Label-aware spatial regularization is further used during supervised fine-tuning to preserve local tissue organization. We evaluate AnnST on the DLPFC Visium, SEA-AD MERFISH, and human breast cancer Visium datasets. AnnST achieves competitive annotation performance across these datasets, while showing stable results across random seeds. It also remains robust under multiple technical perturbations. Downstream analyses further show that the predicted annotations preserve cortical laminar organization and support biologically meaningful functional analysis. AnnST provides a robust and biologically interpretable framework for cross-section annotation in spatial transcriptomics and offers a practical solution for downstream spatial analysis in datasets generated using different ST platforms.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06754-z",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06754-z",
-      "openalex_id": "https://openalex.org/W7226025852",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Gene-Miner: an evidence-integrating Nextflow pipeline for reference re-annotation and protein-coding gene discovery",
-      "authors": [
-        "Yejin Lee",
-        "Joo-Seok Park",
-        "Yang Jae Kang"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1186/s12859-026-06758-9",
-      "abstract": "The principal bottleneck in genomics has shifted from assembly to annotation. Reference catalogues reach near-complete gene sets only through billions of reads and years of curation, which most genomes lack. No reference annotation is final, so a reproducible pipeline that re-derives a protein-coding catalogue from modest public data serves both unannotated genomes and audits of existing ones. Gene-Miner, a portable Nextflow workflow, takes the union of RNA-seq transcript reconstruction, two ab initio finders (AUGUSTUS and the evidence-trained GeneMark-ETP) and protein homology, then removes contaminant- and transposable-element-derived models. On identical inputs it matched or exceeded BRAKER3 in conserved-ortholog completeness on all four genomes, while BRAKER3 reproduced reference exon structures more closely — a measure that ranks agreement with the reference rather than correctness. Gene-Miner instead recovered more of every reference annotation and proposed more loci the references lack: on rice, 95.1% BUSCO completeness (poales_odb10), 69% of RAP-DB genes recovered and 16,542 loci RAP-DB does not contain, from four public libraries (118 million read pairs, 2.7% of the reads behind the RefSeq annotation) and Swiss-Prot. Completeness was 92.0% on soybean, 98.8% on Drosophila melanogaster and 97.6% on Caenorhabditis elegans , with 66–88% of each reference annotation recovered. Each locus is released in the GFF3 with its evidence flags and one of three confidence tiers, set by how many of RNA-seq, homology and orthology support it. Gene-Miner extends and audits an existing annotation rather than reproducing it. Curated reference databases remain the authority, and a consensus pipeline such as BRAKER3 stays closer to a reference annotation than a detection-first union does. In 3 h per animal genome, 6 h for rice and 22 h for soybean on one 24-core workstation, it produces an isoform-aware catalogue near-complete in conserved orthologs and candidate model updates for expert review: structural revisions, novel loci and RNA-seq-supported isoforms, each with the evidence behind it.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06758-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06758-9",
-      "openalex_id": "https://openalex.org/W7226037040",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Network-guided prioritization of plasma protein signatures across 23 diseases",
-      "authors": [
-        "Xiangtai Kong",
-        "Hong Yang",
-        "Mengzhen Li",
-        "Tonghua Zhang",
-        "María Bueno Álvez",
-        "Xinmeng Liao",
-        "Xiya Song",
-        "Lingqi Meng",
-        "Özlem Altay",
-        "Leyla Türker Şener",
-        "Cheng Zhang",
-        "Mathias Uhlén",
-        "Adil Mardinoğlu"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1038/s44320-026-00256-z",
-      "abstract": "Population-scale plasma proteomics has begun to map the circulating proteome across human diseases, yet reducing these large datasets to interpretable compact protein panels that remain accurate across independent cohorts is a major challenge. Here, we developed a network-guided framework that links the Human Disease Blood Atlas (HDBA) to the UK Biobank Pharma Proteomics Project (UKB-PPP) through 1154 proteins quantified in both cohorts and evaluates protein signatures across 23 human diseases. For each disease, we considered two classification tasks: disease versus healthy and disease versus diseases. Compact protein panels achieved a mean area under the receiver operating characteristic curve (AUROC) of 0.741 and 0.736 for the two tasks, compared with 0.827 and 0.797 for a baseline model comprising all shared proteins, and outperformed this baseline in 7 of 23 diseases per task. Integrating panel membership with differential protein levels and disease-associated co-expression modules reveals disease-enriched candidates from disease-shared proteins associated with multiple conditions. This framework provides a structured, systems-level basis for prioritizing plasma protein signatures across diverse diseases.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00256-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00256-z",
-      "openalex_id": "https://openalex.org/W7226006303",
-      "primary_topic": {
-        "id": "https://openalex.org/T10887",
-        "display_name": "Bioinformatics and Genomic Networks",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Training reservoirs without looking back",
-      "authors": [
-        "Hanglin He",
-        "Alexandros Emboras"
-      ],
-      "journal": "Nature Computational Science",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1038/s43588-026-01079-6",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s43588-026-01079-6",
-      "openalex_id": "https://openalex.org/W7226025540",
-      "primary_topic": {
-        "id": "https://openalex.org/T12611",
-        "display_name": "Neural Networks and Reservoir Computing",
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1702",
-          "display_name": "Artificial Intelligence"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "A unified framework for defining and analyzing spatial niches in spatial omics data analysis",
-      "authors": [
-        "Pan Liu",
-        "Jingyi Jessica Li"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1038/s41588-026-02813-6",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.2139/ssrn.6733039",
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41588-026-02813-6",
-      "openalex_id": "https://openalex.org/W7171688668",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Distinct extraembryonic transcription factors converge on a shared DNA methylation-Polycomb state",
-      "authors": [
-        "Chuck Haggerty",
-        "Sebastian D. Mackowiak",
-        "Meiying Cui",
-        "Georg Pohl",
-        "Alexandra L. Mattei",
-        "Wolfgang Wagner",
-        "Zachary D. Smith",
-        "Alexander Meissner"
-      ],
-      "journal": "Cell Genomics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1016/j.xgen.2026.101421",
-      "abstract": "Extraembryonic tissues and many cancers share unusual DNA methylation landscapes, but how these states arise remains unclear. Here, we use GATA6- and CDX2-driven reprogramming of mouse embryonic stem cells to track genome-wide epigenetic remodeling during acquisition of extraembryonic cell fates. Despite activating distinct transcriptional programs from non-overlapping genomic targets, both transcription factors trigger rapid and genomically synchronized convergence to cancer-like DNA methylation patterns, including simultaneous global DNA methylation loss and de novo methylation of Polycomb-regulated CpG islands. We find that this wave of DNA methylation reprogramming co-occurs with global H3K27me3 redistribution alongside promoter H3K4 methylation loss. Experimental models of cellular senescence, as well as human aging and cancer cohorts, reveal related but progressively more extensive disruption of these same chromatin boundaries. Together, these data define a tractable system for studying coordinated genome-wide transitions between canonical and non-canonical epigenomic states.",
-      "oa_url": "https://doi.org/10.1016/j.xgen.2026.101421",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.xgen.2026.101421",
-      "openalex_id": "https://openalex.org/W7226025348",
-      "primary_topic": {
-        "id": "https://openalex.org/T10269",
-        "display_name": "Epigenetics and DNA Methylation",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "RNA sequencing reveals molecular subtypes across adenocarcinoma, squamous, and small cell lung cancer",
-      "authors": [
-        "Sonali Arora",
-        "Laavan Suresh",
-        "Nayanga H. Thirimanne",
-        "Gregory Glatzer",
-        "Matt Jensen",
-        "Jackson P. Fatherree",
-        "Eric Quentin Konnick",
-        "Kevin M. Levine",
-        "Angela Norie Brooks",
-        "McGarry A. Houghton",
-        "Colin C. Pritchard",
-        "David P MacPherson",
-        "Alice H. Berger",
-        "Eric C. Holland"
-      ],
-      "journal": "Cell Genomics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1016/j.xgen.2026.101426",
-      "abstract": "This study combines RNA sequencing data from 1,824 tumors across major lung cancer types to examine how tumor gene expression patterns relate to histologic diagnoses. The resulting reference landscape identifies nine transcriptional clusters, including a neuroendocrine-like adenocarcinoma group and regions with mixed histology. The clusters also show associations with clinical features, genetic alterations, immune characteristics, and survival. An interactive Oncoscape resource allows researchers to explore the integrated data and compare patient tumors with patient-derived xenograft models.",
-      "oa_url": "https://doi.org/10.1016/j.xgen.2026.101426",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1016/j.xgen.2026.101426",
-      "openalex_id": "https://openalex.org/W7226039582",
-      "primary_topic": {
-        "id": "https://openalex.org/T12334",
-        "display_name": "Lung Cancer Research Studies",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Microsatellite-stable colorectal cancer with low chromosomal instability responds to immunotherapy and is sensitized by proteasome inhibition",
-      "authors": [
-        "Mengyuan Shi",
-        "Zhuang Sun",
-        "Zhaoya Gao",
-        "Guo An",
-        "Pengju Chen",
-        "Jinying Jia",
-        "Peng Yang",
-        "Xunan Liu",
-        "Hongquan Zhang",
-        "Jin Gu",
-        "Dengbo Ji"
-      ],
-      "journal": "Genome Medicine",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1186/s13073-026-01827-3",
-      "abstract": "Microsatellite-stable (MSS) colorectal cancer (CRC) is typically considered poorly responsive to immunotherapy. This study aims to identify characteristics of MSS CRC patients who are likely to benefit from immunotherapy and to investigate effective agents that could improve immunotherapy efficacy for this subgroup. We performed an integrated analysis combining single-cell RNA sequencing, bulk RNA sequencing, and whole-exome sequencing data from patient-derived organoids and tumor tissues to identify a specific MSS subtype that potentially benefits from immunotherapy. To validate our findings, we employed a humanized mouse model to assess the effects of anti-programmed cell death protein 1 (PD-1) therapy in different CRC subtypes. Subsequently, we conducted drug screening to identify compounds that could inhibit mismatch repair capacity. In vivo models were developed for further validation. Western blot and co-immunoprecipitation were employed to investigate the molecular mechanisms by which bortezomib enhances immunotherapy efficacy. Our analysis revealed that MSS CRC with low chromosomal instability (CIN), characterized by a low fraction of genome altered (FGA) level, displayed heightened immunogenicity and a gene expression profile similar to CRC with microsatellite instability (MSI), indicating potential responsiveness to immunotherapy. In the humanized mouse model, anti-PD-1 therapy significantly increased immune cell activation within the FGA low MSS CRC subtype. Analysis of clinical single-cell RNA sequencing samples from patients undergoing anti-PD-1 therapy further indicated that FGA low MSS CRC patients were more likely to respond to immunotherapy. Furthermore, we identified bortezomib, a proteasome inhibitor, as a promising agent to potentiate immunotherapy in FGA low MSS CRC by promoting anti-tumor immunity in humanized mouse models. Mechanistically, bortezomib was found to inhibit tumor cells’ DNA mismatch repair by inducing autophagic degradation of mismatch repair proteins and activate the cyclic GMP-AMP synthase–stimulator of interferon genes (cGAS-STING) pathway to evoke an endogenous anti-tumor immune response. Our study identified MSS CRC with low CIN as potential candidates for immunotherapy and highlighted the proteasome inhibitor bortezomib as a strategic addition to augment immunotherapy efficacy for this specific subset.",
-      "oa_url": "https://doi.org/10.1186/s13073-026-01827-3",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13073-026-01827-3",
-      "openalex_id": "https://openalex.org/W7226011402",
-      "primary_topic": {
-        "id": "https://openalex.org/T10158",
-        "display_name": "Cancer Immunotherapy and Biomarkers",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mutations in antimicrobial peptides differently affect sleep and plasticity",
-      "authors": [
-        "Rahul Kumar",
-        "Gokul Madhav",
-        "Priyanka Balasubramanian",
-        "Ayur Tadimalla",
-        "Rhea Lakhiani",
-        "Mugdha Joshi",
-        "Vibhu Jaggi",
-        "Anushna Pal",
-        "Imroze Khan",
-        "Krishna V. Melnattur"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012363",
-      "abstract": "Molecules implicated in host defense can, independent of their roles as immune mediators, regulate sleep. In mammals, cytokines such as Tumor Necrosis Factor α (TNF α) and Interleukin1β (IL1β) promote sleep. In Drosophila, infection stimulates the systemic release of a battery of antimicrobial peptides (AMPs). These fly immune effectors have been understudied as sleep modulators. We obtained mutants in different AMPs and characterized their functions in sleep and plasticity. AMP mutants slept less with a longer sleep latency, and lowered arousal thresholds. Group C mutant flies, doubly mutant for the anti-fungal peptides Metchnikowin (Mtk) and Drosomycin (Drs), showed the greatest impairments. These Group C mutants also showed an exaggerated sleep rebound, sleep rebound was unaltered in other mutants. While many classes of AMPs showed sleep deficits, different sets of AMP mutants exhibited specific disruptions in socialization and rocking induced sleep. To determine whether sleep amount and sleep functions were dissociable, we evaluated memory and quantified synapse abundance. Group C mutants uniquely exhibited normal learning and memory, and lower synapse abundance, despite sleeping the least. Group C mutants are thus able to carry out some sleep functions without sleeping much. Glial knockdown of Metchnikowin and Drosomycin mimicked the sleep phenotypes of the null mutants, these genes thus act from glia. While Group C mutants retained normal cognitive function, other AMP mutants showed impairments in sleep and memory. Sleep and memory defects in these AMP mutants were reversible - enhancing sleep of Bomanin mutants pharmacologically or behaviorally improved learning and memory. Together, these data suggest that AMPs are potent sleep modulators and that different classes of AMPs differently affect sleep and sleep dependent outcomes.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012363",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012363",
-      "openalex_id": "https://openalex.org/W4414642982",
-      "primary_topic": {
-        "id": "https://openalex.org/T10423",
-        "display_name": "Neurobiology and Insect Physiology Research",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Species-rich and genomically diverse: Comparative genomics reveals how fusions, fissions, and sex chromosomes have shaped beetle evolution",
-      "authors": [
-        "Dwayne G. Tally",
-        "Charlie Pittman",
-        "Ryan Bracewell"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-11-13",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012371",
-      "abstract": "Chromosome evolution in animals reflects a balance between long-term conservation of ancestral linkage groups and lineage-specific chromosomal rearrangements that reshape genome structure. Beetles (Coleoptera), the most species-rich animal order, exhibit extensive diversity in karyotype, yet the extent to which their chromosomes retain deep ancestral structure remains unclear. Here, we analyzed 190 chromosome-level genome assemblies spanning 39 families and 16 superfamilies to characterize genome diversity, evaluate the conservation of ancestral linkage groups (Stevens elements), identify neo-sex chromosomes, and explore the role of repetitive elements in driving karyotypic change. Our results reveal that beetle genomes are highly diverse, varying substantially in genome size, chromosome number, GC content, and transposable element (TE) composition. Despite this diversity, Stevens elements appear conserved across much of the radiation, with several superfamilies maintaining strong chromosome synteny over more than 200 million years of evolution. In contrast, some clades, and specifically the leaf beetles (Chrysomelidae), have undergone extensive genomic changes including numerous chromosomal fusions and fissions and changes in genome size. Using synteny-based approaches across beetles, we identified 37 species (approximately 19.5%) having patterns consistent with neo-sex chromosomes, a substantially higher frequency than previous estimates. These putative X-autosome fusions vary in complexity and age, often clustered within lineages that are prone to chromosomal instability. The ancestral X chromosome appears conserved for over 300 million years, with stable gene content and reduced TEs relative to autosomes. These findings help establish beetles as a promising system to uncover the evolutionary forces that maintain and disrupt ancestral linkage groups and drive the formation of neo-sex chromosomes.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012371",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012371",
-      "openalex_id": "https://openalex.org/W7161625014",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
