@@ -1,17 +1,17 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-16T14:11:36.159434+00:00",
+  "fetched_at": "2026-12-17T07:02:51.339399+00:00",
   "period": {
-    "from": "2026-11-16",
-    "to": "2026-12-16"
+    "from": "2026-11-17",
+    "to": "2026-12-17"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 33,
-    "Metabolic Engineering": 14,
+    "ACS Synthetic Biology": 31,
+    "Metabolic Engineering": 13,
     "Nature Chemical Biology": 27,
-    "Nature Biotechnology": 25,
-    "Synthetic Biology": 1,
+    "Nature Biotechnology": 24,
+    "Synthetic Biology": 0,
     "Cell Systems": 7,
     "Molecular Systems Biology": 8,
     "Journal of Biological Engineering": 10,
@@ -19,7 +19,7 @@
     "Current Opinion in Biotechnology": 13,
     "Biotechnology Journal": 10,
     "Trends in biotechnology": 17,
-    "ACS Chemical Biology": 28,
+    "ACS Chemical Biology": 26,
     "Nature Reviews Bioengineering": 5,
     "Microbial Biotechnology": 7
   },
@@ -7295,268 +7295,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2403",
           "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Low-Cost, High-Throughput Design-Build-Test Pipeline for Engineering Genetic Systems: Stress Testing with Complex Structural Proteins",
-      "authors": [
-        "Harry E. Adamson",
-        "James R. McLellan",
-        "Khushank Singhal",
-        "Melik C. Demirel",
-        "Howard M. Salis"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00684",
-      "abstract": "Genetic systems engineering is constrained by high DNA synthesis costs, assembly inefficiencies, and challenges in expressing complex proteins. To address these limitations, we developed a highly parallel, low-cost pipeline for the design, assembly, and functional screening of genetic systems, which we stress-tested on highly repetitive structural proteins, including spider silk, biocements, reflectins, and talins. The integrated pipeline combines computational genetic systems design, low-cost many-plasmid DNA assembly from oligopools, automated many-to-many mapping using nanopore sequencing data, and a label-free biosensor to measure single-cell protein expression levels. We applied this pipeline to build 240 plasmids, achieving an 88% success rate (up to 2000 bp) using standard clonal isolation and 58% average assembly efficiency (700 bp to 5600 bp) without selective DNA purification, while lowering material costs by up to 24-fold. We applied the biosensor to identify genetic factors that create distinct cellular subpopulations with varying protein expression levels. Overall, the integrated pipeline will dramatically lower the cost of high-throughput synthetic biology, while demonstrating how designing genetic systems to improve build efficiency (\"design for build\") and directly incorporating biosensors into genetic systems (\"design for test\") will greatly accelerate design-build-test workflows.",
-      "oa_url": "https://doi.org/10.64898/2026.06.08.729977",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00684",
-      "openalex_id": "https://openalex.org/W7163996917",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Coordinating Redox Homeostasis and Carbon Utilization Enables High-Yield 5-Aminolevulinic Acid Production in Escherichia coli",
-      "authors": [
-        "Chih-Chi Hou",
-        "Yu‐Chieh Lin",
-        "Sefli Sri Wahyu Effendi",
-        "I‐Son Ng"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00829",
-      "abstract": "5-Aminolevulinic acid (5-ALA) is an important tetrapyrrole precursor with broad application potential. However, high-level microbial production can impose oxidative stress and disrupt redox homeostasis, undermining production robustness and productivity. To address this challenge, this study developed a redox-guided engineering strategy in Escherichia coli that coordinates oxidative stress control, NADPH regeneration, product export, and carbon flux reinforcement. Chromosomal integration of ALA synthase (ALAS) with acnA improved biomass accumulation by strengthening central metabolism. Further the co-expression of redox genes katG and grxA enhanced oxidative stress tolerance, which raised 5-ALA titers to 11.8 g/L. Further engineering with pos5 for NADPH regeneration, eamA for 5-ALA export, and ppc for anaplerotic oxaloacetate replenishment increased the 5-ALA titer to 21.8 g/L and the yield to 0.51 g/g glucose. Process optimization through glucose-glycerol balancing, pantothenic acid supplementation, and staged ferric citrate feeding further elevated production to 24.8 g/L. In a 5-L fed-batch bioreactor, controlled substrate feeding combined with staged ferric citrate addition successfully boosted 5-ALA titer up to 44.6 g/L with a yield of 0.655 g 5-ALA/g carbon source. In summary, this work demonstrates that integrating antioxidant defense, redox balance, metabolite export, and anaplerotic flux enable high-yield 5-ALA synthesis and provide a versatile strategy for a robust microbial platform.",
-      "oa_url": "https://doi.org/10.1021/acssynbio.6c00829",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00829",
-      "openalex_id": "https://openalex.org/W7234594933",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Construction of an engineered Salvia miltiorrhiza hairy root line for heterologous biosynthesis of ginsenosides F1 and Rg1 via multi-gene co-expression",
-      "authors": [
-        "Wei Li",
-        "Junjie Lin",
-        "Jiahui Zhao",
-        "Youran Zeng",
-        "Zongqi Yang",
-        "Juan Guo",
-        "Dongfeng Yang"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102589",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102589",
-      "openalex_id": "https://openalex.org/W7234127614",
-      "primary_topic": {
-        "id": "https://openalex.org/T10240",
-        "display_name": "Plant tissue culture and regeneration",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
-      "authors": [
-        "Lingjuan Hong",
-        "Gennong Chen",
-        "Yongjun Liu",
-        "Yuanfang Cao",
-        "Xueting Li",
-        "Weijie Li",
-        "Yumu Pan",
-        "Huahe Wang",
-        "Gaomeng Ru",
-        "Siyu Yang",
-        "Ming Cheng",
-        "Tongtong Lv",
-        "Yunfan Zhu",
-        "Shan Huang",
-        "Xiaoxiao Nian",
-        "Hongling Ou",
-        "Chengkun Wang",
-        "Sean X. Gu",
-        "Monkol Lek",
-        "Lupeng Ye"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1038/s41587-026-03344-5",
-      "abstract": "Adeno-associated virus (AAV) vectors have been applied for precise genome engineering in human T cells but poor tropism restricts their efficiency and translational potential. Here, through directed evolution of the AAV6 capsid in primary human T cells, we identified a family of variants containing an APR motif at residues 455-457. The lead candidate, AAV.APR31, enabled robust transduction of primary T and NK cells at nearly 100-1,000-fold lower doses than AAV6 and outperformed the human T cell-tropic capsid AAV-hT7. CRISPR screening identified CD7 as a lineage-specific entry enhancer alongside the canonical AAVR pathway and structural analysis suggested that the APR motif facilitates CD7 engagement. Unlike existing delivery systems confined to one engineering mode, AAV.APR31 enabled transient transgene delivery, site-specific knock-in and transposon integration in human T and NK cells, generating CAR-T cells functionally equivalent to lentiviral vector-manufactured products. Systemic administration of AAV.APR31-generated CAR-T cells in vivo resulted in potent tumor control in hematologic and solid tumor mouse models.",
-      "oa_url": "https://doi.org/10.1038/s41587-026-03344-5",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41587-026-03344-5",
-      "openalex_id": "https://openalex.org/W7234262353",
-      "primary_topic": {
-        "id": "https://openalex.org/T10613",
-        "display_name": "Virus-based gene therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mechanistic Insights into Antithetic Integral Feedback Controller and Its Design Constraints",
-      "authors": [
-        "Syeda Simra Shoaib",
-        "Seongho Hong",
-        "Jongmin Kim",
-        "Xun Tang",
-        "Mathias Fui Lin Foo"
-      ],
-      "journal": "Synthetic Biology",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1093/synbio/ysag013",
-      "abstract": "Antithetic integral feedback (AIF) controllers have emerged as a promising design for achieving perfect adaptation in synthetic biological systems. Analysis of simplified mathematical models that present only the essential structure of the AIF controllers suggests its capability of achieving perfect adaptation is independent of the kinetic parameters involved in the system. However, these models normally neglect biochemical processes that are native to the host cells, such as transcription and translation, and to what extent do these biochemical processes compromise the adaptation capability remains an open question. In this study, we probe this question by analyzing a set of AIF controller models with increasing biochemical complexity, starting from a classical sigma factor-based AIF controller. We found that additional biochemical reactions and finite promoter availability can impose constraints on the existence of an adapted steady-state, even when the underlying integral feedback relationship is preserved. In the most detailed model, adaptation becomes strongly dependent on kinetic parameters and is no longer guaranteed by the controller architecture alone We further investigate two RNA-based implementations of AIF controllers that revealed similar findings, suggesting the kinetic parameter dependence of the controller performance as a potentially general property not confined by the specific realization of the controller. These findings further suggest that to ensure an AIF controller with adaptation in practical applications, the specific biochemical details of the system should be considered.",
-      "oa_url": "https://doi.org/10.1093/synbio/ysag013",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/synbio/ysag013",
-      "openalex_id": "https://openalex.org/W7234624414",
-      "primary_topic": {
-        "id": "https://openalex.org/T10621",
-        "display_name": "Gene Regulatory Network Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Chemical Synthesis of Thrombostasin: An Anticoagulant Protein Produced by the Horn Fly Haematobia irritans",
-      "authors": [
-        "Sameer S. Kulkarni",
-        "Daniel Ford",
-        "Lucas Kambanis",
-        "Chenming Tang",
-        "Nisharnthi M. Duggan",
-        "Mel Shishido",
-        "Joshua W. C. Maxwell",
-        "Jorge Ripoll‐Rozada",
-        "Pedro Jose Barbosa Pereira",
-        "Richard J. Payne"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1021/acschembio.6c00836",
-      "abstract": "Thrombostasin is a cysteine-free anticoagulant protein produced by the horn fly Haematobia irritans that features an unusual stretch of seven consecutive aspartate residues within the polypeptide sequence. Here, we report the first chemical synthesis of native thrombostasin and a hepta-glutamate analogue using one-pot, kinetically controlled peptide ligations. Both variants exhibited nanomolar inhibitory activity against α-thrombin, with the hepta-glutamate analogue 9-fold more active than the native protein. The hepta-glutamate analogue of thrombostasin also possessed potent anticoagulant activity in an activated partial thromboplastin time (aPTT) assay, with notable prolongation of clotting time observed down at a concentration of 300 nM.",
-      "oa_url": "https://doi.org/10.64898/2026.09.24.754047",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00836",
-      "openalex_id": "https://openalex.org/W7214275681",
-      "primary_topic": {
-        "id": "https://openalex.org/T10911",
-        "display_name": "Chemical Synthesis and Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells",
-      "authors": [
-        "Xu Guo",
-        "Yingxiang Ma",
-        "Jade M. McDaniel",
-        "Srujan Vadlamudi",
-        "Caitlin M. Butt",
-        "Maureen R Fieldhouse",
-        "Celia M. Rava",
-        "Allison S. Walker"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-16",
-      "doi": "https://doi.org/10.1021/acschembio.6c00553",
-      "abstract": "Artificial intelligence is rapidly changing how scientists, including chemical biologists, conduct research. This review is intended to serve as an introduction for chemical biologists to applications of artificial intelligence in chemical biology. We review how chemical and biological data are featurized, the types of models commonly used in chemical biology applications, challenges in assessing accuracy of artificial intelligence models, and recent developments in agentic artificial intelligence for autonomous research. The applications we will cover include protein structure prediction, ligand discovery, peptide and protein design, prediction of mutational effects, interactomics and gene regulation, and virtual cells.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00553",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00553",
-      "openalex_id": "https://openalex.org/W7234130480",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
