@@ -1,29 +1,971 @@
 {
   "subject": "Pharma and biomedical",
   "subject_slug": "pharma-and-biomedical",
-  "fetched_at": "2026-12-17T07:00:12.492372+00:00",
+  "fetched_at": "2026-12-18T06:20:15.870823+00:00",
   "period": {
-    "from": "2026-11-17",
-    "to": "2026-12-17"
+    "from": "2026-11-18",
+    "to": "2026-12-18"
   },
   "counts_by_journal": {
-    "Nature Reviews Drug Discovery": 21,
-    "Nature Medicine": 45,
-    "Nature Biotechnology": 24,
-    "Science Translational Medicine": 27,
+    "Nature Reviews Drug Discovery": 22,
+    "Nature Medicine": 44,
+    "Nature Biotechnology": 23,
+    "Science Translational Medicine": 33,
     "Journal of Controlled Release": 50,
-    "Advanced Drug Delivery Reviews": 13,
-    "Molecular Therapy": 23,
+    "Advanced Drug Delivery Reviews": 12,
+    "Molecular Therapy": 24,
     "Molecular Pharmaceutics": 50,
     "Journal of Medicinal Chemistry": 50,
     "Drug Discovery Today": 20,
-    "Trends in Pharmacological Sciences": 11,
-    "Nature Biomedical Engineering": 20,
-    "British Journal of Pharmacology": 34,
-    "npj Vaccines": 14,
+    "Trends in Pharmacological Sciences": 10,
+    "Nature Biomedical Engineering": 21,
+    "British Journal of Pharmacology": 36,
+    "npj Vaccines": 15,
     "mAbs": 11
   },
   "works": [
+    {
+      "title": "AI platform designs dual-target peptides",
+      "authors": [
+        "Katie Kingwell"
+      ],
+      "journal": "Nature Reviews Drug Discovery",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1038/d41573-026-00202-6",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/d41573-026-00202-6",
+      "openalex_id": "https://openalex.org/W7252593804",
+      "primary_topic": {
+        "id": "https://openalex.org/T10211",
+        "display_name": "Computational Drug Discovery Methods",
+        "field": {
+          "id": "https://openalex.org/fields/30",
+          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3002",
+          "display_name": "Drug Discovery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application",
+      "authors": [
+        "Sandra Laternser",
+        "Sarah C. Brüningk",
+        "Andrea Joseph De Micheli",
+        "Elizabeth McDonough",
+        "Antonela Petrović",
+        "Elisabeth Jane Rushing",
+        "Christine Surrette",
+        "Julia Bugajska",
+        "Augustine Eze",
+        "Caroline Ann Kopsidas",
+        "Lindsay Baker Kilburn",
+        "Luisa Machado",
+        "Susanne Dettwiler",
+        "Fabiola Prutek",
+        "Noëlia Casares",
+        "Daniel de la Nava",
+        "Vincenzo Mazza",
+        "Denise Morinigo",
+        "Fiona Ginty",
+        "Calixto‐Hope G. Lucas",
+        "Sridevi Yadavilli",
+        "Matthew D. Dun",
+        "Michael Andreas Grotzer",
+        "Ana Guerreiro Stücklin",
+        "Roger J. Packer",
+        "Miriam Bornhorst",
+        "Heather Gordish‐Dressman",
+        "Marta María Alonso",
+        "Itay Raphael",
+        "Sabine Mueller",
+        "Gary Kohanbash",
+        "Javad Nazarian"
+      ],
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1126/scitranslmed.aeh6358",
+      "abstract": "Despite success in some nonsolid tumors, immunotherapy has shown limited benefit in brain tumors, including diffuse midline glioma (DMG), where median overall survival remains 9 to 12 months. A better understanding of immune suppression in the DMG tumor microenvironment, particularly in late-stage and treated disease, is needed. Postmortem whole brains were collected from 49 individuals with DMG, 20 individuals with non-DMG brain cancers, and 10 nonpathological controls. A tissue microarray including primary, disseminated, and adjacent healthy regions was generated. Twenty-two cell-type markers were assessed by multiplex imaging and evaluated in patient plasma and patient-derived xenograft samples. In parallel, a spatial digital pathology model was developed to predict immune and cellular features from hematoxylin and eosin (H&E) slides. We found primary and disseminated DMG tissues enriched for M1-like activated microglia. B7H3 was present in one-third of primary DMG sites, expressed mainly by nontumor cells and a small subpopulation of tumor cells. PDL1-positive cells were significantly increased in primary DMG compared with nontumor control tissue. Patients treated with ONC201 showed reduced progenitor markers and increased macrophage/microglial cells, whereas ONC201 immunotherapy was associated with increased myeloid and lymphoid cells and significantly higher M1-like microglial abundance. Plasma and animal model data, generated in a limited feasibility study, supported enhanced immune engagement after treatment. Artificial intelligence (AI)–based pathology successfully predicted 15 markers from H&E slides. DMG remains immunologically cold but dynamically therapy responsive, supporting further study of combination treatments. AI-assisted marker detection may serve as a research-grade triage tool pending external validation.",
+      "oa_url": "https://doi.org/10.1101/2025.03.23.644698",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1126/scitranslmed.aeh6358",
+      "openalex_id": "https://openalex.org/W4408841028",
+      "primary_topic": {
+        "id": "https://openalex.org/T10129",
+        "display_name": "Glioma Diagnosis and Treatment",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity",
+      "authors": [
+        "Michelle Z. Dion",
+        "Daniel Dahis",
+        "Alexander M. Cryer",
+        "Pere Dosta",
+        "Andrea Li",
+        "Maria Poley",
+        "Núria Puigmal",
+        "Ivana Ling",
+        "Sonsoles Carrasco",
+        "Alexa Hinojosa",
+        "Yael Soria",
+        "Betty Tyler",
+        "Charles G. Eberhart",
+        "Magalie Boucher",
+        "Gonzalo Muñoz Taboada",
+        "Henry Brem",
+        "Natalie Artzi"
+      ],
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1126/scitranslmed.adz4963",
+      "abstract": "Glioblastoma is an aggressive primary brain tumor that has a dismal median survival of 15 months despite current multimodal therapy and the emergence of new modalities, such as immunotherapy. Glioblastoma therapy remains limited by an immunosuppressive, monotherapy-resistant tumor microenvironment and by a paucity of technologies capable of sustaining therapy delivery to the tumor. Here, we describe tissue-adhesive hydrogel-drug complexes (HDCs) for the sustained and sequential release of chemoimmunotherapy to orchestrate innate and adaptive immune responses after intracranial administration. HDCs formed in situ after intracranial injection and prolonged the delivery of multiple payloads to brain tumors with minimal distribution to off-target systemic organs. Payloads included immunogenic cell death–inducing doxorubicin chemotherapy, stimulator of interferon genes agonist cyclic dinucleotide nanoparticles, and immune checkpoint blockade anti–programmed death 1 antibodies. HDC triple therapy treatment led to local tumor control, enhanced long-term mouse survival (≥80%), and induced durable immune protection from contralateral hemisphere rechallenge after a single dose in multiple syngeneic orthotopic glioblastoma mouse models (GL261 and CT-2A). Mechanistic studies in CT-2A tumor–bearing mice revealed that tumor rejection is a consequence of tumor microenvironment reprogramming, driven acutely by proinflammatory myeloid cell polarization and cytokine expression and followed by the recruitment and sustained activation of antigen-presenting and effector cells facilitated by the hydrogel’s extended delivery period. Our findings demonstrate the translational potential of tissue-adhesive HDCs as an effective local delivery system for safely realizing robust combination therapy–mediated immune activation in glioblastoma through controlled drug release kinetics.",
+      "oa_url": "https://doi.org/10.1101/2025.03.31.646388",
+      "license": null,
+      "journal_url": "https://doi.org/10.1126/scitranslmed.adz4963",
+      "openalex_id": "https://openalex.org/W4409194966",
+      "primary_topic": {
+        "id": "https://openalex.org/T10129",
+        "display_name": "Glioma Diagnosis and Treatment",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Immune activation occurs during broadly neutralizing antibody–mediated HIV suppression before postintervention control",
+      "authors": [
+        "Julia A. Wagner",
+        "Demi A. Sandel",
+        "Ravi K. Patel",
+        "George W. Gruenhagen",
+        "Rafael Tibúrcio",
+        "Shalyeen S. Singh",
+        "Kaiti Schwartz",
+        "Michela Traglia",
+        "Pamela Milani",
+        "Clara Di Germanio",
+        "Shlomi Ilan",
+        "Thomas Dalhuisen",
+        "Rebecca Hoh",
+        "Meghann C. Williams",
+        "Michiko Shimoda",
+        "Reuben Thomas",
+        "Boris Juelg",
+        "Matthew H. Spitzer",
+        "Amelia N. Deitchman",
+        "Michael P. Busch",
+        "Gabriela K. Fragiadakis",
+        "Peter W. Hunt",
+        "Michael J. Peluso",
+        "Steven G. Deeks",
+        "Rachel Lena Rutishauser"
+      ],
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1126/scitranslmed.aej2385",
+      "abstract": "Broadly neutralizing antibodies (bNAbs) have been associated with enhancement of HIV-specific T or B cell responses and sustained partial control of HIV replication in some people living with HIV (PLWH). The mechanisms through which bNAbs may potentiate host immunity in this context are not known. We previously reported the outcomes of a clinical trial in which 10 PLWH on antiretroviral therapy (ART) received a combination of immunotherapies including two bNAbs administered immediately preceding an analytic treatment interruption (ATI). After bNAb levels waned, seven participants exhibited varying degrees of postintervention control of HIV linked to expansion of activated CD8 + T cells in response to rebounding virus. To investigate the role of the bNAbs in enhancing endogenous immune responses, we looked for evidence of HIV-specific or broader immune activation during the period after ART was paused and before rebound when bNAbs were controlling HIV replication. At a time point early post-ART interruption and at least 1 month before virus emerged in plasma, we detected an increase in plasma inflammatory proteins as well as phenotypic and transcriptional activation of innate and adaptive immune cells; postintervention controllers in particular demonstrated unique transcriptional activation patterns and differential plasma inflammatory protein dynamics. No enhancement of HIV-specific T cell or antibody responses was observed in this window. This study identifies activated cell types and inflammatory pathways that are recruited early during bNAb-mediated HIV suppression and that may play a role in potentiating long-lasting HIV immune control after bNAb therapy.",
+      "oa_url": "https://doi.org/10.64898/2026.05.29.728863",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1126/scitranslmed.aej2385",
+      "openalex_id": "https://openalex.org/W7163171653",
+      "primary_topic": {
+        "id": "https://openalex.org/T10112",
+        "display_name": "HIV Research and Treatment",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2406",
+          "display_name": "Virology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Glutamatergic neuron–associated adenosine deficits are a feature of human epilepsy and targetable by deep brain stimulation in mice",
+      "authors": [
+        "Kun Song",
+        "Xiaoshuai Ji",
+        "Sihan Ju",
+        "Zehan Wu",
+        "Lingzhao Min",
+        "Fangzhou Li",
+        "Ming Chen",
+        "Shuhao Mei",
+        "Liyi Qian",
+        "Jieming Li",
+        "Yuhao Xu",
+        "Shasha Yang",
+        "Ziyang Lin",
+        "Yijun Huang",
+        "Siheng Feng",
+        "Xiang Zou",
+        "Le Chen",
+        "Ying Qing Mao"
+      ],
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1126/scitranslmed.aed4744",
+      "abstract": "Adenosine signaling couples the cellular energy state to neuronal excitability through energy-sensitive purine metabolism and inhibitory adenosine A1 receptor signaling. Although adenosine augmentation and A1 receptor–dependent mechanisms have shown antiseizure effects in preclinical models, the cellular basis of adenosine dysregulation in human drug-resistant epilepsy (DRE) and whether anterior thalamic deep brain stimulation (ANT-DBS) engages this pathway across acute and prolonged timescales remain unclear. Multiomic profiling of the human cortex, hippocampus, and amygdala identified a conserved adenosine-related deficit in glutamatergic neurons across major DRE subtypes, marked by ADORA1 down-regulation. Patch-clamp sequencing (Patch-seq) revealed that ADORA1 Low glutamatergic neurons exhibited transcriptional signatures of metabolic stress, altered action-potential waveform properties, and up-regulation of certain markers of intrinsic hyperexcitability. Lower ADORA1 expression in these neurons was associated with greater cumulative seizure duration in 10 patients with DRE. In a mouse model of chronic kainic acid (KA)–induced epilepsy, quantitative polymerase chain reaction revealed dysregulation of adenosine metabolism genes in the hippocampus, cortex, and anterior thalamic nucleus (ANT), indicating extension of adenosine-related abnormalities into thalamocortical circuitry. In a repeated pentylenetetrazol (PTZ) kindling model, ANT-DBS evoked rapid neuron-associated adenosine release and reduced seizure severity, whereas prolonged ANT-DBS in chronic KA–induced epilepsy increased Adora1 expression and reshaped disease-associated excitatory neuronal transcriptional programs related to metabolism and excitability. These findings identify a conserved glutamatergic neuron–associated adenosine deficit in DRE and suggest that this pathway can be targeted by DBS.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1126/scitranslmed.aed4744",
+      "openalex_id": "https://openalex.org/W7252537566",
+      "primary_topic": {
+        "id": "https://openalex.org/T10094",
+        "display_name": "Epilepsy research and treatment",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2728",
+          "display_name": "Clinical Neurology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "A dual-targeting peptide polymer targets anthrax by acting on multiple life stages and inhibiting toxin-mediated immune evasion",
+      "authors": [
+        "Ximian Xiao",
+        "Yueming Wu",
+        "Min Zhou",
+        "Lei Jiao",
+        "Xingqing Xiao",
+        "Zihao Cong",
+        "Jiangzhou Wang",
+        "Chen Luhang",
+        "Zhiyuan Wu",
+        "Tianhua Sun",
+        "Xuebin Zhao",
+        "Kang Chen",
+        "Junyu Zhang",
+        "Longqiang Liu",
+        "Kangjun Yan",
+        "Minzhang Chen",
+        "Haowen Yu",
+        "Jiayang Xie",
+        "Jingcheng Zou",
+        "Weinan Jiang",
+        "Runhui Liu"
+      ],
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1126/scitranslmed.aei5629",
+      "abstract": "Anthrax caused by Bacillus anthracis poses a substantial threat due to high infectivity and mortality. Although conventional antibiotics are effective upon prompt administration, their therapeutic aim is largely restricted to vegetative cells, leaving the host vulnerable to toxins and dormant spores. Here, we present a one-stone-for-four-birds strategy using host defense peptide-mimicking peptide polymers to combat anthrax by attacking both multiple life stages and virulence. We examined a series of peptide polymers using in vitro antibacterial cytotoxicity tests and identified the optimal peptide polymer DLL 90 BLG 10. DLL 90 BLG 10 triggered lethal reactive oxygen species (ROS) via dual-target action on DNA and the respiratory chain. The resulting ROS-mediated intracellular stress not only eradicated vegetative cells and germinated spores but also suppressed sporulation and anthrax toxin production, thereby simultaneously attenuating multiple pathogenic traits of B. anthracis without causing antimicrobial resistance. This peptide polymer exhibited excellent biocompatibility, preserved microbiota homeostasis, and showed potent therapeutic efficacy across cutaneous, inhaled, and systemic in vivo infection models. This therapeutic strategy provides a promising complementary therapeutic strategy that combines pathogen eradication with virulence attenuation for anthrax treatment.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1126/scitranslmed.aei5629",
+      "openalex_id": "https://openalex.org/W7252563103",
+      "primary_topic": {
+        "id": "https://openalex.org/T11515",
+        "display_name": "Bacillus and Francisella bacterial research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "SARS-CoV-2 spike protein impairs CD4 + T cell function in the lungs of patients with severe COVID-19",
+      "authors": [
+        "Anna Onnis",
+        "Emanuele Andreano",
+        "Chiara Della Bella",
+        "Samuele Montano",
+        "Giulia Realini",
+        "Federico Mele",
+        "Oskar Staufer",
+        "Francesca Finetti",
+        "Giuseppe Marotta",
+        "Federica Sallusto",
+        "Antonio Lanzavecchia",
+        "Mario Milco D’Elios",
+        "Rino Rappuoli",
+        "Cosima T. Baldari"
+      ],
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1126/scitranslmed.aej6232",
+      "abstract": "Severe coronavirus disease 2019 (COVID-19), caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, is characterized by immune dysfunction including depletion of Bcl-6 + T follicular helper cells, almost complete absence of germinal centers, and suboptimal antibody responses. Here, we found that this is associated with the inability of CD4 + T cells, isolated from bronchoalveolar lavages (BALs) of patients with severe COVID-19, to form the immune synapse and help B cells to produce antibodies, as assessed by confocal microscopy and cocultures of patient-derived activated CD4 + T cells with haplocompatible B cells. In vitro, CD4 + T cell exposure to SARS-CoV-2 spike protein, whether soluble or associated with liposomes or pseudoviruses, is sufficient to inhibit immune synapse formation and reproduce the dysfunctional response. The immune evasion is conserved among angiotensin-converting enzyme 2 (ACE2)–binding coronaviruses and can be neutralized by an antibody that prevents the binding of the spike protein to the CD4 + T cell ACE2 receptor. Preexposure of CD4 + T cells from healthy individuals to cell-free BAL fluids recapitulated the inhibitory effects of spike on their ability to form functional immune synapses and to provide B cell help, which were reversed by a spike-specific antibody. In conclusion, we describe a generalizable type of viral immune evasion, mediated by the binding of the spike protein to the ACE2 receptor, which offers a mechanistic explanation for the dysfunctional immune response linked to the severe disease observed during the COVID-19 pandemic.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1126/scitranslmed.aej6232",
+      "openalex_id": "https://openalex.org/W7252629431",
+      "primary_topic": {
+        "id": "https://openalex.org/T10118",
+        "display_name": "SARS-CoV-2 and COVID-19 Research",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2725",
+          "display_name": "Infectious Diseases"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Outside Front Cover_K. Ma et.al",
+      "authors": [],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1016/s0168-3659(26)01041-2",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/s0168-3659(26)01041-2",
+      "openalex_id": "https://openalex.org/W7252564116",
+      "primary_topic": {}
+    },
+    {
+      "title": "Outside Back Cover_G. Leng et. al",
+      "authors": [],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1016/s0168-3659(26)01047-3",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/s0168-3659(26)01047-3",
+      "openalex_id": "https://openalex.org/W7252579055",
+      "primary_topic": {}
+    },
+    {
+      "title": "Corrigendum to “Tacrolimus nanocrystal-loaded glycyrrhizic acid hydrogel for the treatment of corneal alkali burn” [J. Control. Release 397 (2026) 115149]",
+      "authors": [
+        "Wen Ran",
+        "Yang Yang",
+        "Jiawei Li",
+        "Ruiping Huang",
+        "Yang Qin",
+        "Junjie Zhou",
+        "Chengke Ding",
+        "Yan Zhao",
+        "Fan Yang",
+        "Yongjun Wang"
+      ],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1016/j.jconrel.2026.115626",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115626",
+      "openalex_id": "https://openalex.org/W7252604309",
+      "primary_topic": {
+        "id": "https://openalex.org/T10920",
+        "display_name": "Advanced Drug Delivery Systems",
+        "field": {
+          "id": "https://openalex.org/fields/30",
+          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3003",
+          "display_name": "Pharmaceutical Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Content list including Graphical Abstract",
+      "authors": [],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1016/s0168-3659(26)01045-x",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/s0168-3659(26)01045-x",
+      "openalex_id": "https://openalex.org/W7252618833",
+      "primary_topic": {}
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1016/s0168-3659(26)01044-8",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/s0168-3659(26)01044-8",
+      "openalex_id": "https://openalex.org/W7252627752",
+      "primary_topic": {}
+    },
+    {
+      "title": "Characterization of the Peptide−Preservative Interaction: Effect of Excipients on the Phase Separation of Semaglutide by Small-Angle X-ray Scattering, Small-Angle Neutron Scattering, and Fractal Analysis",
+      "authors": [
+        "Benjamin R. Thompson",
+        "Qi Li",
+        "Kiet G. Pham",
+        "Vasudev Tangry",
+        "Lila Hintz",
+        "Norman J. Wagner",
+        "Ken K. Qian"
+      ],
+      "journal": "Molecular Pharmaceutics",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01050",
+      "abstract": "The self-assembly of therapeutic acylated peptides via non-covalent interactions determines their physical stability, phase behavior, and performance in pharmaceutical formulations. This self-assembly process depends both on the peptide's chemical structure and on the surrounding environment, such as buffer and excipient conditions. Due to the addition of a hydrophobic fatty acid side chain, acylated peptides exhibit amphiphilic properties, which impact their self-assembly and stability in formulation. In this work, the self-assembly of a model acylated peptide, semaglutide (SMG) in buffer, is investigated by light scattering, small-angle X-ray scattering (SAXS), and contrast variation small-angle neutron scattering (SANS). By varying phenol and sodium chloride (NaCl) concentrations, we probed how formulation changes influence SMG phase behavior, hypothesized to be driven by a combination of hydrophobic, hydrogen bonding, and electrostatic interactions. Notably, salt or phenol addition alone does not induce aggregation, suggesting a more complex aggregation mechanism. From visual observations and light scattering characterization, at a fixed SMG concentration (2 mg/mL), SMG solutions show distinct oligomer, mixed oligomer and aggregate, and cloudy and/or sedimentation regimes in a SMG-phenol-NaCl state diagram with increasing phenol concentration. With increasing NaCl concentration, the state boundaries shift to a higher temperature and lower phenol concentration. These observations are consistent with prior studies of poloxamer 188 (P188) and polysorbate 80 (PS80) surfactants in similar formulation, supporting the amphiphilicity of the SMG. SAXS measurements show the growth in complex size and asymmetry with added phenol in the stable state. Contrast variation SANS provides molecular-level insight into the mechanism of phase separation driven by phenol addition.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01050",
+      "openalex_id": "https://openalex.org/W7252538997",
+      "primary_topic": {
+        "id": "https://openalex.org/T11124",
+        "display_name": "Protein purification and stability",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Structural Plasticity of In Vitro Reconstituted Virus-like Particles Enables the Packaging of Functional Precursor MicroRNA",
+      "authors": [
+        "Ana Luisa Duran-Meza",
+        "David Silverio Moreno Gutierrez",
+        "Daniel K. Taylor",
+        "Nina M. Harpell",
+        "Charles M. Knobler",
+        "Feng Guo",
+        "William M. Gelbart"
+      ],
+      "journal": "Molecular Pharmaceutics",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c00979",
+      "abstract": "Virus-like particles (VLPs) derived from plant virus capsid protein (CP) provide a versatile platform for RNA delivery owing to their biocompatibility, stability, defined nanostructure, and scalable production. Among them, the capsid proteins of Cowpea Chlorotic Mottle Virus (CCMV) and Brome Mosaic Virus (BMV) have been widely employed as model systems for encapsidating single-stranded (ss) nucleic acids through controlled in vitro self-assembly. Most applications to date have focused on packaging ssRNAs comparable in length (∼3000 nucleotides, nt) to the CCMV and BMV genome molecules. These RNAs assemble into T = 3 (triangulation number 3) icosahedral capsids approximately 28 nm in diameter, composed of 180 capsid protein subunits arranged as 12 pentamers and 20 hexamers. However, packaging of shorter functional RNAs, such as precursor microRNAs (pre-miRs), is highly desirable for therapeutic gene regulation. Here we demonstrate and characterize the in vitro self-assembly of BMV and CCMV VLPs encapsidating the tumor-suppressor pre-miR-34a (64 nt). Electron microscopy reconstructions reveal that CCMV CP assembles this microRNA into relatively uniform ∼18 nm T = 1-sized particles containing ∼7 copies of pre-miR-34a, whereas BMV CP produces a mixture of capsid sizes but predominantly assembles into ∼25 nm T = 2-like particles containing ∼16 copies of pre-miR-34a. In both cases, the VLPs are resistant to RNase degradation and can deliver their RNA cargo to mammalian cells without a transfection reagent. Functional assays, using a luciferase reporter mRNA engineered with a target sequence complementary to miR-34a, confirmed that encapsidated pre-miR-34a is processed by Dicer into mature micro-RNA, resulting in significant target mRNA knockdown. These findings highlight the potential of plant VLPs as modular and thermodynamically stable nanocarriers for therapeutic pre-miRs.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c00979",
+      "openalex_id": "https://openalex.org/W7252559912",
+      "primary_topic": {
+        "id": "https://openalex.org/T10725",
+        "display_name": "RNA Interference and Gene Delivery",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Correction: Development of a Specifically Labeled 89Zr Antibody for the Noninvasive Imaging of Tumors Overexpressing B7−H3",
+      "authors": [
+        "Meng Zheng",
+        "Qingfeng Liu",
+        "Hua Zhang",
+        "Yanan Wang",
+        "Kaijie Zhang",
+        "Huiwen Mu",
+        "Fengqing Fu",
+        "Xueguang Zhang",
+        "Yan Wang",
+        "Liyan Miao"
+      ],
+      "journal": "Molecular Pharmaceutics",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01618",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01618",
+      "openalex_id": "https://openalex.org/W7252620565",
+      "primary_topic": {
+        "id": "https://openalex.org/T11395",
+        "display_name": "Radiopharmaceutical Chemistry and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2741",
+          "display_name": "Radiology, Nuclear Medicine and Imaging"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Competitive Antagonists of the Parathyroid Hormone Receptor 1 Identified through Docking Calculations to an Inactive Receptor Conformation",
+      "authors": [
+        "Jonas Kammertöns",
+        "Stefania Monteleone",
+        "Andreas M. Kany",
+        "Hannes Schihada",
+        "Anna K. H. Hirsch",
+        "Andreas Plückthun",
+        "Christoph Klenk",
+        "Peter Kolb"
+      ],
+      "journal": "Journal of Medicinal Chemistry",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02418",
+      "abstract": "Making use of the first published X-ray structure of the parathyroid hormone 1 receptor (PTH1R), we employed small-molecule docking calculations in order to identify novel ligands. Besides directly using the experimental structure, we also generated several models through homology modeling or by reverting stabilizing mutations present in the experimental structure to wild-type. Our calculations yielded three ligands, two of which we further developed into two series of compounds through similarity searches and docking calculations. The set of ligands presented here enriches the landscape of PTH1R ligands, and introduces novel starting points for further development of compounds targeting disorders of calcium homeostasis and bone metabolism.",
+      "oa_url": "https://doi.org/10.1021/acs.jmedchem.6c02418",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02418",
+      "openalex_id": "https://openalex.org/W7172019295",
+      "primary_topic": {
+        "id": "https://openalex.org/T10211",
+        "display_name": "Computational Drug Discovery Methods",
+        "field": {
+          "id": "https://openalex.org/fields/30",
+          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3002",
+          "display_name": "Drug Discovery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Novel Benzylidene-Containing Donepezil Analogs as Photomodulable Highly Potent Dual Inhibitors of AChE and MAO-B",
+      "authors": [
+        "Marco Paolino",
+        "Modesto de Candia",
+        "Federica Poggialini",
+        "Rosa Purgatorio",
+        "Caterina Deruvo",
+        "Chiara Vagaggini",
+        "Samuele Maramai",
+        "Anna Rita Tondo",
+        "M. Saletti",
+        "Matteo Lami",
+        "Maria Frosini",
+        "Federica Pessina",
+        "Marco Catto",
+        "Orazio Nicolotti",
+        "Claudia Mugnaini",
+        "Antonella Brizzi",
+        "Elena Dreassi",
+        "Stefania Lamponi",
+        "Andrea Cappelli",
+        "Federico Corelli",
+        "Cosimo Altomare"
+      ],
+      "journal": "Journal of Medicinal Chemistry",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02659",
+      "abstract": "Targeting the complex multitarget etiology of neurodegenerative diseases like Alzheimer's and Parkinson's requires innovative pharmacological approaches. Here, we report potent donepezil-like multitarget directed ligands (MTDLs) targeting AChE and MAO-B, based on a 2-benzylindenindanone scaffold. The exocyclic C=C double bond allows reversible trans-/cis-photoinduced interconversion. E diastereoisomers exhibited potent inhibition, achieving excellent hAChE inhibition potency in the picomolar concentration range (E-5a) and sub-micromolar potencies against hMAO-B. Light-induced photostationary states containing 75% of Z isomers showed varying on/off pharmacological behaviors depending on the substituent position. Docking calculation rationalized these differences, highlighting altered interactions for Z isomers within the enzymatic binding sites. In vitro ADME-Tox profiling predicted high metabolic stability and strong plasma protein binding. Finally, ex vivo experiments in rat brain homogenates and intact slices confirmed that the dual-inhibitory profile is successfully maintained in native tissues, with the biological response remaining strictly dependent on the light-inducible E/Z isomeric composition.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02659",
+      "openalex_id": "https://openalex.org/W7252559292",
+      "primary_topic": {
+        "id": "https://openalex.org/T12023",
+        "display_name": "Cholinesterase and Neurodegenerative Diseases",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2736",
+          "display_name": "Pharmacology (medical)"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Fragment-Based Discovery and Multiparameter Optimization of Potent, Selective, and Orally Bioavailable DHX9 Inhibitors for Microsatellite Instability-High Cancers",
+      "authors": [
+        "Faridoon",
+        "Jiyue Zheng",
+        "Shuilong Tong",
+        "Yan Mei",
+        "Xu Haojie",
+        "Chen Wang",
+        "Di Hu",
+        "Tao Liu",
+        "Hui Wang",
+        "Jiapeng Li",
+        "Guiping Zhang"
+      ],
+      "journal": "Journal of Medicinal Chemistry",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.jmedchem.6c03209",
+      "abstract": "DExH-box helicase 9 (DHX9) has emerged as a therapeutic vulnerability in microsatellite instability-high/deficient mismatch repair (MSI-H/dMMR) cancers. Here, we report the fragment-based discovery and structure-guided optimization of a novel series of allosteric DHX9 inhibitors. Fragment screening identified 5 as a hit occupying an allosteric pocket distal to the ATP-binding site. Structure-guided optimization of biochemical and cellular potency, selectivity, metabolic stability, hERG liability, and pharmacokinetic properties led to compound 34. This candidate compound demonstrated low-nanomolar DHX9 inhibition, selective antiproliferative activity in MSI-H/dMMR cancer cells, hERG IC50 > 30 μM, and good oral pharmacokinetic properties. Oral administration of 34 achieved robust antitumor activity, including tumor regression, in MSI-H/dMMR xenograft models with good tolerability. These findings identify 34 as a potent, selective, and orally bioavailable DHX9 inhibitor with favorable pharmacokinetic and safety properties, suitable for further investigation of DHX9-directed cancer therapy.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c03209",
+      "openalex_id": "https://openalex.org/W7252561709",
+      "primary_topic": {
+        "id": "https://openalex.org/T10211",
+        "display_name": "Computational Drug Discovery Methods",
+        "field": {
+          "id": "https://openalex.org/fields/30",
+          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3002",
+          "display_name": "Drug Discovery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Discovery and Mechanistic Characterization of Pentacyclic Triterpenoids as SARS-Related Coronavirus Spike Fusion Inhibitors Targeting the FP−HR1 Interface",
+      "authors": [
+        "Xingxing Zhu",
+        "Mu Yu",
+        "Xinyuan Ma",
+        "Honggao Duan",
+        "Liwen Hua",
+        "Yiming Wang",
+        "Jiayi Zhang",
+        "E. V. Tret’yakova",
+        "Oxana B. Kazakova",
+        "Bo Zhang",
+        "Mingyong Huang",
+        "Yongmin Zhang",
+        "Demin Zhou",
+        "Sulong Xiao"
+      ],
+      "journal": "Journal of Medicinal Chemistry",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02614",
+      "abstract": "Coronavirus entry relies on spike-mediated membrane fusion, yet chemically accessible vulnerabilities within the S2 fusion machinery remain poorly defined. Here, we use pentacyclic triterpenoids as chemical probes to interrogate the SARS-related coronavirus spike fusion apparatus and identify the fusion peptide−heptad repeat 1 (FP−HR1) junction as a small-molecule-accessible vulnerability. Screening of 241 triterpenoid derivatives identified compound 230 as a representative fusion inhibitor active against SARS-CoV-2 variants and SARS-CoV. Photoaffinity probe-based chemical proteomics, LC−MS/MS mapping, and mutational analysis localized compound engagement to the conserved S816−K825 region within the FP−HR1 interface. Biophysical and biochemical studies demonstrated that triterpenoid binding disrupts HR1 organization and six-helix bundle assembly, thereby blocking membrane fusion. These findings establish the FP−HR1 junction as a chemically accessible fusion hotspot and provide a framework for targeting SARS-related coronavirus entry.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02614",
+      "openalex_id": "https://openalex.org/W7252568486",
+      "primary_topic": {
+        "id": "https://openalex.org/T10118",
+        "display_name": "SARS-CoV-2 and COVID-19 Research",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2725",
+          "display_name": "Infectious Diseases"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Capsid Assembly Modulation Comes of Age: XT1061 Marks a Maturing Chapter for CAM-E Therapeutics in Chronic Hepatitis B",
+      "authors": [
+        "Xiankai Li",
+        "Wu-Bin Zhi",
+        "Peng Qi",
+        "Heng Song",
+        "Kun Zhang",
+        "Peng Liu",
+        "Shuai Wang"
+      ],
+      "journal": "Journal of Medicinal Chemistry",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1021/acs.jmedchem.6c03708",
+      "abstract": "Guo et al. report XT1061, a CAM-E capsid assembly modulator obtained from GLP-26 by pharmacophore-guided scaffold hopping. In one molecule, it combines low-nanomolar potency (EC50 1.0 nM), essentially complete oral bioavailability in rats (98.8%), preferential hepatic exposure, HBV DNA reduced to the limit of quantification in the AAV/HBV model, additive activity with a nucleotide analogue, and a clean preclinical and Phase I safety profile. The result is a coherent, well-executed translational package.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c03708",
+      "openalex_id": "https://openalex.org/W7252607730",
+      "primary_topic": {
+        "id": "https://openalex.org/T10340",
+        "display_name": "Hepatitis B Virus Studies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2713",
+          "display_name": "Epidemiology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Current validation practice undermines surgical AI development",
+      "authors": [
+        "Annika Reinke",
+        "Z. Li",
+        "Minu D. Tizabi",
+        "Pascaline André",
+        "Marcel Knopp",
+        "Mika M. Rother",
+        "Ines Prata Machado",
+        "Maria S. Altieri",
+        "Deepak Alapatt",
+        "Sophia Bano",
+        "Sebastian Bodenstedt",
+        "Oliver Burgert",
+        "Elvis C. S. Chen",
+        "Justin William Collins",
+        "Olivier Colliot",
+        "Evangelia Christodoulou",
+        "Tobias Czempiel",
+        "Adrito Das",
+        "Reuben Docea",
+        "Daniel A. Donoho",
+        "Qi Dou",
+        "Jennifer Aylin Eckhoff",
+        "Sandy Engelhardt",
+        "Gabor Fichtinger",
+        "Philipp Fuernstahl",
+        "Pablo Garcia Kilroy",
+        "Stamatia Giannarou",
+        "Stephen Gilbert",
+        "Ines Gockel",
+        "Patrick Godau",
+        "Jan Gödeke",
+        "Teodor Grantcharov",
+        "Tamás P. Haidegger",
+        "Alexander Hann",
+        "Makoto Hashizume",
+        "Charles Heitz",
+        "Rebecca J. Hisey",
+        "Hanna Hoffmann",
+        "Arnaud Huaulmé",
+        "Paul F. Jäger",
+        "Pierre Jannin",
+        "Anthony Jarc",
+        "Rohit Jena",
+        "Yueming Jin",
+        "Leo Joskowicz",
+        "Luc Joyeux",
+        "Max Kirchner",
+        "Axel Krieger",
+        "Gernot Kronreif",
+        "Kyle Lam",
+        "Shlomi Laufer",
+        "Joël L. Lavanchy",
+        "Gyusung I. Lee",
+        "Robert Lim",
+        "Peng Liu",
+        "Lucas Luttner",
+        "Hani Joseph Marcus",
+        "Pietro Mascagni",
+        "Leon Mayer",
+        "Ozanan R. Meireles",
+        "Beat P. Mueller",
+        "Lars Mündermann",
+        "Hirenkumar Nakawala",
+        "Nassir Navab",
+        "Abdourahmane Ndong",
+        "Juliane Neumann",
+        "Felix Nickel",
+        "Marco Nolden",
+        "Chinedu Nwoye",
+        "Namkee Oh",
+        "Nicolas Padoy",
+        "Thomas Pausch",
+        "Micha Pfeiffer",
+        "Tim Rädsch",
+        "Hongliang Ren",
+        "Nicola Rieke",
+        "Dominik Rivoir",
+        "Duygu Sarıkaya",
+        "Samuel Schmidgall",
+        "Matthias Seibold",
+        "Silvia Seidlitz",
+        "Alexander Seitel",
+        "Lalith Sharan",
+        "Jeffrey H. Siewerdsen",
+        "Vinkle Srivastav",
+        "Raphael Sznitman",
+        "Russ Taylor",
+        "Thuy N. Tran",
+        "Matthias Unberath",
+        "Fons van der Sommen",
+        "Martin Wagner",
+        "Amine Yamlahi",
+        "Shaohua K. Zhou",
+        "Aneeq Zia",
+        "Amin Madani",
+        "Danail V. Stoyanov",
+        "Stefanie Speidel",
+        "Daniel A. Hashimoto",
+        "Fiona R. Kolbinger",
+        "Lena Maier‐Hein"
+      ],
+      "journal": "Nature Biomedical Engineering",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1038/s41551-026-01841-1",
+      "abstract": "Surgical data science (SDS) is rapidly advancing, yet clinical adoption of artificial intelligence (AI) in surgery remains limited, with inadequate validation as an important contributing factor. Existing validation practices often neglect the temporal and hierarchical structure of intraoperative videos, yielding misleading or clinically irrelevant results. We introduce a comprehensive catalogue of validation pitfalls in AI-based surgical video analysis, derived from a multistage Delphi process with 92 international experts. Pitfalls span three categories: (1) data, (2) metric selection/configuration and (3) aggregation and reporting. A systematic review of surgical AI papers reveals that these pitfalls are widespread. Experiments on surgical video datasets show that ignoring temporal and hierarchical data structures can understate uncertainty, obscure critical failure modes and alter algorithm rankings. To address these shortcomings, we provide compiled consensus-based best practices. Together, this work provides an evidence-based framework for rigorous validation of surgical video analysis algorithms, guiding benchmarking, reporting, regulatory review and clinical translation.",
+      "oa_url": "https://doi.org/10.1038/s41551-026-01841-1",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41551-026-01841-1",
+      "openalex_id": "https://openalex.org/W4416021902",
+      "primary_topic": {
+        "id": "https://openalex.org/T10916",
+        "display_name": "Surgical Simulation and Training",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2746",
+          "display_name": "Surgery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "G proteins rather than arrestin drive ERK phosphorylation downstream of the cannabinoid CB 1 receptor",
+      "authors": [
+        "Jamie J. Manning",
+        "Monica Patel",
+        "David B. Finlay",
+        "Michelle Glass"
+      ],
+      "journal": "British Journal of Pharmacology",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1111/bph.70763",
+      "abstract": "BACKGROUND AND PURPOSE: The cannabinoid CB1 receptor is a promising candidate for biased ligands based on the range of expression and signalling partners it possesses. The utility of arrestin bias of the CB1 receptor is poorly characterized. We investigated the arrestin-dependence of pERK signalling through CB1 receptors, using a range of cannabinoid ligands. EXPERIMENTAL APPROACH: Bioluminescence resonance energy transfer (BRET) was used to quantify pERK activity, arrestin translocation and G protein activation of CB1 receptors in HEK293 cells. Site-directed mutagenesis was performed to mutate CB1 receptors and alter their interaction strength with arrestin to explore the association between arrestin interaction and pERK activity. KEY RESULTS: Subtypes of GPCR kinases negatively regulated pERK activity downstream of CB1. Reduction of the ability of arrestin to interact with CB1 receptors via site-directed mutagenesis potentiated pERK activity. The pERK activity of an 'arrestin-2-biased' CB1 receptor mutant was reduced despite enhanced arrestin-2 interaction. CONCLUSIONS AND IMPLICATIONS: Arrestin translocation to the CB1 receptor was associated with negative regulation of pERK signalling, congruent with the effects of arrestin on G protein activity. Arrestin is unlikely to potentiate pERK signalling of CB1 receptors, via scaffolding ERK for phosphorylation.",
+      "oa_url": "https://doi.org/10.1111/bph.70763",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1111/bph.70763",
+      "openalex_id": "https://openalex.org/W7160900576",
+      "primary_topic": {
+        "id": "https://openalex.org/T11178",
+        "display_name": "Receptor Mechanisms and Signaling",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Divergence between lesion reduction and M. bovis clearance in goats vaccinated with recombinant BCG derivatives",
+      "authors": [
+        "Heike Köhler",
+        "Elisabeth Liebler–Tenorio",
+        "Nadine Wedlich",
+        "Julia Figl",
+        "Melanie Rissmann",
+        "Svenja Mamerow",
+        "Reiner Ulrich",
+        "Charlotte Schröder",
+        "Gopinath Krishnamoorthy",
+        "Natalie Eva Nieuwenhuizen",
+        "Stefan H. E. Kaufmann",
+        "Christian Menge"
+      ],
+      "journal": "npj Vaccines",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1038/s41541-026-01624-4",
+      "abstract": "New vaccines against human and animal tuberculosis are urgently needed, because Bacille Calmette-Guérin (BCG) provides insufficient protection. In mouse models, the BCG-derived recombinant live vaccine strain BCG Δ ureC::hly (VPM1002) has proved to be more efficacious than the parental strain. To further improve the efficacy or the safety profile, two derivatives have been generated, BCG Δ ureC:: hly ∆ nuoG (NUOG) and BCG Δ ureC:: hly Δ pdx1 (PDX), respectively and extensively tested in mice. Goats, as natural hosts of Mycobacterium (M.) bovis, are valuable models for human tuberculosis due to similarities in the course of the disease and the nature of the lesions. In this study, the protective efficacies of VPM1002 and its derivatives NUOG and PDX were assessed in comparison to parental BCG and unvaccinated controls in an endobronchial M. bovis infection model in juvenile goats. All vaccinated goats had less lesions and load of M. bovis compared to unvaccinated controls. A dissociation between reduction of lesions and M. bovis clearance was observed after vaccination with BCG and its next generation derivatives. TB tissue lesions were more frequent in goats vaccinated with the recombinant derivatives compared to BCG. However, two of the derivative vaccines, NUOG and VPM1002, were more effective than BCG in the elimination of culturable bacteria from tissues of the inoculated goats, reducing the isolation by 81% and 67%, respectively. When load of M. bovis and occurrence of characteristic lesions per animal were considered together, BCG reduced the risk of bovine tuberculosis by 43% outperforming the recombinant vaccine candidates. Positive culture results and the presence of tuberculous lesions were associated with a higher intensity of the PPD-B-induced interferon-γ response of blood cells after M. bovis challenge. In conclusion, a diverse range of animal models should be harnessed to obtain a comprehensive understanding of the protective potential of vaccine candidates.",
+      "oa_url": "https://doi.org/10.1038/s41541-026-01624-4",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41541-026-01624-4",
+      "openalex_id": "https://openalex.org/W7252585945",
+      "primary_topic": {
+        "id": "https://openalex.org/T10038",
+        "display_name": "Tuberculosis Research and Epidemiology",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2725",
+          "display_name": "Infectious Diseases"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
     {
       "title": "Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy",
       "authors": [
@@ -47,7 +989,7 @@
       "date": "2026-12-15",
       "doi": "https://doi.org/10.1038/s41573-026-01610-4",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41573-026-01610-4",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41573-026-01610-4",
       "openalex_id": "https://openalex.org/W7252398830",
@@ -79,7 +1021,7 @@
       "date": "2026-12-15",
       "doi": "https://doi.org/10.1038/s41573-026-01611-3",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41573-026-01611-3",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41573-026-01611-3",
       "openalex_id": "https://openalex.org/W7252456406",
@@ -239,6 +1181,46 @@
       }
     },
     {
+      "title": "Self-activating ROS-amplifying nanoassemblies for endosomal escape and efficient gene delivery",
+      "authors": [
+        "Huijuan Song",
+        "Feifei Ma",
+        "Siyu Xie",
+        "Yi Ren",
+        "Xiaoxuan Fan",
+        "Xiang Liu",
+        "Li Feng",
+        "Shengbin Shi",
+        "Changrong Wang",
+        "Weiwei Wang",
+        "Qiang Liu"
+      ],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-15",
+      "doi": "https://doi.org/10.1016/j.jconrel.2026.115636",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115636",
+      "openalex_id": "https://openalex.org/W7251740608",
+      "primary_topic": {
+        "id": "https://openalex.org/T10725",
+        "display_name": "RNA Interference and Gene Delivery",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Beyond Binding Basics: Dual-Target Chelator Efficacy against Monoclonal Antibody Oxidation and Polysorbate 80 Oxidation",
       "authors": [
         "Poulami Majumder",
@@ -250,7 +1232,7 @@
       "journal": "Molecular Pharmaceutics",
       "date": "2026-12-15",
       "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c00881",
-      "abstract": "Trace metal-catalyzed oxidation simultaneously threatens monoclonal antibody (mAb) integrity and polysorbate 80 (PS80) stability. Yet, chelator evaluation in biopharmaceutical formulations has largely focused on protein protection alone, with limited systematic data across both degradation targets and the full range of clinically relevant storage conditions. Here, we report the first head-to-head comparison of ethylenediaminetetraacetic acid (EDTA), ethylene glycol-bis(β-aminoethyl ether)-N,N,N′,N′-tetraacetic acid (EGTA), and diethylenetriaminepentaacetic acid (DTPA) against Fe(III)-driven mAb oxidation, charge variant formation, and PS80 loss evaluated in parallel under both refrigerated and accelerated storage conditions. The chelators performed indistinguishably under the Fe(III) excess stoichiometry initially tested. Upon reduction of the Fe(III) challenge to more chelator-favorable, formulation-representative levels, EDTA and DTPA consistently outperformed EGTA in suppressing both mAb oxidation and PS80 loss, a trend confirmed by an orthogonal, more sensitive hydrolysis-based PS80 assay. The PS80 loss was due to oxidation, as confirmed by LC−MS analysis. These findings indicate that chelator/Fe(III) stoichiometry, rather than chelator identity or binding affinity alone, is the primary determinant of protective efficacy and that conclusions of chelator equivalence should not be generalized across stoichiometric regimes. As biopharmaceutical development moves toward increasingly complex formulations, this dual-target, stoichiometry-aware framework offers a more rigorous foundation for evidence-based chelator selection.",
+      "abstract": "Trace metal-catalyzed oxidation simultaneously threatens monoclonal antibody (mAb) integrity and polysorbate 80 (PS80) stability. Yet, chelator evaluation in biopharmaceutical formulations has largely focused on protein protection alone, with limited systematic data across both degradation targets and the full range of clinically relevant storage conditions. Here, we report the first head-to-head comparison of ethylenediaminetetraacetic acid (EDTA), ethylene glycol-bis(β-aminoethyl ether)-N,N,N',N'-tetraacetic acid (EGTA), and diethylenetriaminepentaacetic acid (DTPA) against Fe(III)-driven mAb oxidation, charge variant formation, and PS80 loss evaluated in parallel under both refrigerated and accelerated storage conditions. The chelators performed indistinguishably under the Fe(III) excess stoichiometry initially tested. Upon reduction of the Fe(III) challenge to more chelator-favorable, formulation-representative levels, EDTA and DTPA consistently outperformed EGTA in suppressing both mAb oxidation and PS80 loss, a trend confirmed by an orthogonal, more sensitive hydrolysis-based PS80 assay. The PS80 loss was due to oxidation, as confirmed by LC-MS analysis. These findings indicate that chelator/Fe(III) stoichiometry, rather than chelator identity or binding affinity alone, is the primary determinant of protective efficacy and that conclusions of chelator equivalence should not be generalized across stoichiometric regimes. As biopharmaceutical development moves toward increasingly complex formulations, this dual-target, stoichiometry-aware framework offers a more rigorous foundation for evidence-based chelator selection.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c00881",
@@ -289,8 +1271,8 @@
       "journal": "Molecular Pharmaceutics",
       "date": "2026-12-15",
       "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01619",
-      "abstract": "",
-      "oa_url": null,
+      "abstract": "I n the Table of Contents Graphic and Figure 1 of the published article, the chemical structure of [ 89 Zr]Zr-DFO-HS-20093 was incorrectly depicted. The corrected Table of Contents Graphic and Figure 1 are shown below. Section 2.1 of the original article reports the correct chelator precursor, p-SCN-Bn-DFO, and all experiments were performed using the intended materials and procedures. This error is limited to the graphical representation and does not affect the experimental procedures, data, results, interpretation, or conclusions of the article. The authors regret the error.",
+      "oa_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01619",
       "license": null,
       "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01619",
       "openalex_id": "https://openalex.org/W7252453166",
@@ -330,7 +1312,7 @@
       "journal": "Molecular Pharmaceutics",
       "date": "2026-12-15",
       "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c00840",
-      "abstract": "Excipients are frequently used in dermal formulations to increase the active pharmaceutical ingredient (API)’s permeability through the stratum corneum (SC), the skin’s main physical barrier to permeation. Empirical quantitative structure−activity relationships (QSARs) predicting API permeation changes from an excipient’s molecular descriptors are useful in formulation design. QSARs are, however, dependent on the quality of their training and test datasets. We investigated the use of dermal physiologically based pharmacokinetic (PBPK) modeling to predict skin permeation changes due to propylene glycol (PG). In vitro permeation tests (IVPTs) were performed to quantify the permeation of PG and the API clobetasol propionate (CbP) from the commercial Dermovate cream and from in-house Dermovate cream-matched, in composition, formulations of varying PG content. Measured formulation characteristics were used to develop PBPK models simulating the IVPT experiments. The impact of PG on CbP permeation was further captured through an SC permeability scalar, a nonmechanistic multiplier of the rate of permeation across the SC, built into the PBPK models. Predicted CbP cumulative receptor amounts increased with the predicted extent of PG permeation in the SC, in agreement with PG-dose-dependent permeation enhancement reported in the literature. Overall, PG and CbP permeation predictions met predefined acceptance criteria of model performance, with most predicted cumulative receptor amounts within twofold of the observed values. However, the observed CbP skin retention amounts were overpredicted. Improving those predictions may require mechanistically modeling the SC intercellular lipid disorder reportedly caused by PG. Overall, this work paves the way for more mechanistic investigations of excipient-mediated skin permeation modifications through the integration of IVPT and PBPK modeling.",
+      "abstract": "Excipients are frequently used in dermal formulations to increase the active pharmaceutical ingredient (API)'s permeability through the stratum corneum (SC), the skin's main physical barrier to permeation. Empirical quantitative structure-activity relationships (QSARs) predicting API permeation changes from an excipient's molecular descriptors are useful in formulation design. QSARs are, however, dependent on the quality of their training and test datasets. We investigated the use of dermal physiologically based pharmacokinetic (PBPK) modeling to predict skin permeation changes due to propylene glycol (PG). In vitro permeation tests (IVPTs) were performed to quantify the permeation of PG and the API clobetasol propionate (CbP) from the commercial Dermovate cream and from in-house Dermovate cream-matched, in composition, formulations of varying PG content. Measured formulation characteristics were used to develop PBPK models simulating the IVPT experiments. The impact of PG on CbP permeation was further captured through an SC permeability scalar, a nonmechanistic multiplier of the rate of permeation across the SC, built into the PBPK models. Predicted CbP cumulative receptor amounts increased with the predicted extent of PG permeation in the SC, in agreement with PG-dose-dependent permeation enhancement reported in the literature. Overall, PG and CbP permeation predictions met predefined acceptance criteria of model performance, with most predicted cumulative receptor amounts within twofold of the observed values. However, the observed CbP skin retention amounts were overpredicted. Improving those predictions may require mechanistically modeling the SC intercellular lipid disorder reportedly caused by PG. Overall, this work paves the way for more mechanistic investigations of excipient-mediated skin permeation modifications through the integration of IVPT and PBPK modeling.",
       "oa_url": "https://doi.org/10.1021/acs.molpharmaceut.6c00840",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c00840",
@@ -486,7 +1468,7 @@
       "journal": "British Journal of Pharmacology",
       "date": "2026-12-15",
       "doi": "https://doi.org/10.1111/bph.70779",
-      "abstract": "Background and Purpose Acute heart failure (AHF) in type 2 diabetes mellitus (T2D) is characterised by abrupt energetic collapse, driven by impaired metabolic flexibility and an inability to increase glucose oxidation during sudden increases in workload. Conventional inotropes increase cardiac work but do not improve metabolic efficiency. However, continuous dual glucagon/glucagon‐like peptide‐1 (GluGLP‐1) receptor activation is known to increase cardiac work and glucose oxidation, whilst preserving energetic stability in insulin‐resistant myocardium, suggesting a potential rescue strategy for AHF in T2D. Experimental Approach This mechanistic concept paper integrates experimental findings from a working‐heart preparation with pharmacokinetic modelling of short‐, intermediate‐ and long‐acting dual GluGLP‐1 agonists. Energetic trajectory analysis was used to explore the exposure pattern potentially suited to reproducing the ‘force‐with‐fuel’ response observed experimentally. Key Results Dual GluGLP‐1 agonism produced a distinct energetic rescue phenotype in the insulin‐resistant myocardium, by combining increased cardiac work with improved substrate efficiency. This favourable energetic response was observed during continuous dual GluGLP‐1 receptor exposure. Pharmacokinetic modelling suggests that intermediate‐acting dual GluGLP‐1 agonists may provide rapid onset and sustained receptor engagement over an acute treatment window, potentially matching the experimental conditions more closely than short‐ or long‐acting dual GluGLP‐1 agonists. Conclusions and Implications Intermediate‐acting dual GluGLP‐1 agonists may provide a pharmacokinetic profile suited to the energetic requirements of AHF in T2D. This mechanistic and temporal rationale supports prospective evaluation of dual GluGLP‐1 agonism as targeted metabolic support in acute care settings.",
+      "abstract": "BACKGROUND AND PURPOSE: Acute heart failure (AHF) in type 2 diabetes mellitus (T2D) is characterised by abrupt energetic collapse, driven by impaired metabolic flexibility and an inability to increase glucose oxidation during sudden increases in workload. Conventional inotropes increase cardiac work but do not improve metabolic efficiency. However, continuous dual glucagon/glucagon-like peptide-1 (GluGLP-1) receptor activation is known to increase cardiac work and glucose oxidation, whilst preserving energetic stability in insulin-resistant myocardium, suggesting a potential rescue strategy for AHF in T2D. EXPERIMENTAL APPROACH: This mechanistic concept paper integrates experimental findings from a working-heart preparation with pharmacokinetic modelling of short-, intermediate- and long-acting dual GluGLP-1 agonists. Energetic trajectory analysis was used to explore the exposure pattern potentially suited to reproducing the 'force-with-fuel' response observed experimentally. KEY RESULTS: Dual GluGLP-1 agonism produced a distinct energetic rescue phenotype in the insulin-resistant myocardium, by combining increased cardiac work with improved substrate efficiency. This favourable energetic response was observed during continuous dual GluGLP-1 receptor exposure. Pharmacokinetic modelling suggests that intermediate-acting dual GluGLP-1 agonists may provide rapid onset and sustained receptor engagement over an acute treatment window, potentially matching the experimental conditions more closely than short- or long-acting dual GluGLP-1 agonists. CONCLUSIONS AND IMPLICATIONS: Intermediate-acting dual GluGLP-1 agonists may provide a pharmacokinetic profile suited to the energetic requirements of AHF in T2D. This mechanistic and temporal rationale supports prospective evaluation of dual GluGLP-1 agonism as targeted metabolic support in acute care settings.",
       "oa_url": "https://doi.org/10.1111/bph.70779",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1111/bph.70779",
@@ -548,6 +1530,87 @@
       }
     },
     {
+      "title": "Erchen decoction rewires gut–microbiota–host signalling to counteract glucose‐induced lipotoxicity in Caenorhabditis elegans",
+      "authors": [
+        "Qiong Liu",
+        "Jia Zhang",
+        "Weixin Yan",
+        "Yantao Zheng",
+        "Yuxin Liao",
+        "Jiajie Lin",
+        "Wanqiao He",
+        "Ziyuan Wang",
+        "Haiyan Lin",
+        "Zhaoyang Dong",
+        "Shu Xu",
+        "Lei Gao"
+      ],
+      "journal": "British Journal of Pharmacology",
+      "date": "2026-12-15",
+      "doi": "https://doi.org/10.1111/bph.70768",
+      "abstract": "BACKGROUND AND PURPOSE: Obesity and related complications like diabetes mellitus have reached pandemic levels, largely driven by excessive dietary sugar intake. Erchen decoction (ECD), a classical traditional Chinese medicine formula, is considered to possess therapeutic potential against obesity and metabolic dysregulation, yet its precise mechanisms remain to be elucidated. This study aims to elucidate the anti-obesity effects and underlying mechanisms of ECD in Caenorhabditis elegans (C. elegans). EXPERIMENTAL APPROACH: We assessed the efficacy of ECD through lifespan and locomotor assays, while quantifying lipid accumulation via Nile Red staining and a dhs-3::GFP reporter. Oxidative stress and key defence pathways were monitored using specific GFP reporter strains or corresponding mutant strains. Intestinal barrier integrity was evaluated by Smurf assay. Gut microbiota composition was analysed by 16S rRNA gene sequencing, and the chemical profile of ECD was characterized using LC-MS analysis. KEY RESULTS: Our study identified that ECD treatment mitigated the adverse effects of high glucose on lifespan and locomotion in C. elegans. It also reduced lipid accumulation and oxidative stress, improved intestinal barrier integrity and modulated microbiota composition. Furthermore, we identified that these protective effects required intestinal p38 MAPK signalling and converged on AMPK (aak-2) and DAF-16/FOXO (daf-16) activation. CONCLUSION AND IMPLICATIONS: Overall, this work demonstrated that ECD ameliorated glucose-induced lipotoxicity in C. elegans through a gut-mediated signalling pathway and the regulation of systemic immunity.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1111/bph.70768",
+      "openalex_id": "https://openalex.org/W7252561377",
+      "primary_topic": {
+        "id": "https://openalex.org/T10676",
+        "display_name": "Genetics, Aging, and Longevity in Model Organisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1302",
+          "display_name": "Aging"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Individual and combined nebivolol and valsartan therapy modify mitochondrial function in the aorta and liver during hypertension",
+      "authors": [
+        "Sofia‐Lizbet Muñoz‐Muñoz",
+        "Ignacio Valencia‐Hernández",
+        "Jazmín Flores‐Monroy",
+        "Diana Ramírez‐Hernández",
+        "Patricia Ramírez‐Noguera",
+        "German Isauro Garrido Fariña",
+        "Andrés Aragón Martínez",
+        "Salvador Fonseca-Coronado",
+        "Víctor‐Manuel Macías‐Muro",
+        "Carla Guadarrama‐Rodríguez",
+        "Diego Lezama‐Martínez"
+      ],
+      "journal": "British Journal of Pharmacology",
+      "date": "2026-12-15",
+      "doi": "https://doi.org/10.1111/bph.70775",
+      "abstract": "BACKGROUND AND PURPOSE: Mitochondrial dysfunction has been identified as a key factor in the pathophysiology of hypertension. This study evaluates the effects of antihypertensive combined therapy with nebivolol and valsartan on mitochondrial function in a hypertension model. EXPERIMENTAL APPROACH: Experimental animals were randomly distributed into five groups (n = 6): Wistar Kyoto; spontaneously hypertensive rat (SHR); SHR with nebivolol (5 mg kg-1 day-1); SHR with valsartan 30 mg kg-1 day-1; SHR with nebivolol-valsartan combination (1.5 + 15 mg kg-1 day-1). Administration lasted 5 weeks. Vascular function was assessed by blood pressure and concentration-response curves to sodium nitroprusside (SNP) in presence of L-NAME, and sodium thiosulfate. Antioxidant capacity was assessed by relative expression of superoxide dismutase 1, catalase, and glutathione peroxidase mRNA, and by quantifying glutathione and thiobarbituric acid levels. Mitochondrial function was associated with the relative mRNA expression of mitochondrial calcium uniporter, uncoupling protein, NADPH oxidase 2 and 4, NADH production, and activity of mitochondrial complexes I and II. KEY RESULTS: Pharmacological treatments reduced systolic and diastolic blood pressure by approximately 40 and 30 mm Hg, respectively. SNP-induced vasorelaxation was impaired in SHR, improved by nebivolol and nebivolol-valsartan treatment, and normalised across experimental groups by sodium thiosulfate (STS) pre-incubation, even in the presence of L-NAME. Furthermore, antioxidant capacity and mitochondrial function were enhanced by nebivolol and nebivolol-valsartan treatment. CONCLUSIONS AND IMPLICATIONS: These findings suggest that antihypertensive effects of nebivolol-valsartan combination therapy are accompanied by improved vascular function, antioxidant capacity and hepatic mitochondrial function.",
+      "oa_url": "https://doi.org/10.1111/bph.70775",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1111/bph.70775",
+      "openalex_id": "https://openalex.org/W7252564404",
+      "primary_topic": {
+        "id": "https://openalex.org/T10144",
+        "display_name": "Blood Pressure and Hypertension Studies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2705",
+          "display_name": "Cardiology and Cardiovascular Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
       "title": "A single-dose recombinant VSV-based vaccine protects against lethal Guanarito virus challenge in guinea pigs",
       "authors": [
         "Gavriella Siman-Tov",
@@ -582,6 +1645,41 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Asymmetric flow field-flow fractionation with fluorescence detection for assessing drug–target complexes of therapeutic monoclonal antibodies in serum",
+      "authors": [
+        "Glynn O’Grady",
+        "Sophia Liu",
+        "Eric Ong",
+        "Erica A. Pyles",
+        "Nina Liu",
+        "Michael P. Rosconi"
+      ],
+      "journal": "mAbs",
+      "date": "2026-12-15",
+      "doi": "https://doi.org/10.1080/19420862.2026.2775837",
+      "abstract": "Therapeutic monoclonal antibodies (mAbs) form non-covalent complexes with their targets, with stoichiometry and size distribution influenced by binding characteristics, absolute concentrations, relative molar ratios, and the surrounding biological environment. Characterization of these drug-target complexes in serum matrices is analytically challenging due to the high concentration of background proteins and endogenous immunoglobulins. Here, we describe an asymmetric flow field-flow fractionation method coupled with fluorescence detection (AF4-Flr) that enables size-resolved analysis of drug-target complexes in neat serum. Using human complement component C5 (hC5) as a model target and a fluorescently labeled therapeutic mAb (mAb1) or fluorescently labeled antitherapeutic mAb antigen-binding fragment (Fab) as an immunodetection reagent, we demonstrate specific detection of therapeutic mAb-containing complexes across a broad size range in buffer, mouse serum, and human serum. Complex size distributions observed in serum matrices were comparable to those formed in buffer across clinically relevant molar ratios, including a condition that models a drug-switch scenario. These results establish AF4-Flr as a qualitative proof-of-concept method for assessing drug-target complex size distributions in biologically relevant matrices. Additional studies will be required to determine its applicability to other therapeutic mAb and target systems, as part of a broader candidate assessment during therapeutic antibody development.",
+      "oa_url": "https://doi.org/10.1080/19420862.2026.2775837",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1080/19420862.2026.2775837",
+      "openalex_id": "https://openalex.org/W7252588211",
+      "primary_topic": {
+        "id": "https://openalex.org/T12850",
+        "display_name": "Field-Flow Fractionation Techniques",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1602",
+          "display_name": "Analytical Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
         }
       }
     },
@@ -1278,6 +2376,46 @@
       }
     },
     {
+      "title": "Hyaluronic acid-functionalized redox-responsive miR-26a-5p nanoplatform potentiates anti-PD-L1 therapy via PTGS2/COX-2 suppression in HBV-related HCC",
+      "authors": [
+        "Ze‐Bang Du",
+        "Jie He",
+        "Xin-Xin He",
+        "Xin-Yu Ma",
+        "Yuan Lu",
+        "Xia Li",
+        "Han-Ying Zheng",
+        "Xiao-Xuan Chen",
+        "Wen-Gang Li",
+        "Zhong‐Ning Lin",
+        "Yu-Chun Lin"
+      ],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-13",
+      "doi": "https://doi.org/10.1016/j.jconrel.2026.115632",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115632",
+      "openalex_id": "https://openalex.org/W7251342466",
+      "primary_topic": {
+        "id": "https://openalex.org/T10725",
+        "display_name": "RNA Interference and Gene Delivery",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Issue Information",
       "authors": [],
       "journal": "British Journal of Pharmacology",
@@ -1600,6 +2738,47 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "\"Eat-Me\" nanoreactors: rewiring macrophage metabolism to tame atherosclerosis",
+      "authors": [
+        "Zhiwen Zhang",
+        "Yang Gao",
+        "Honghai Li",
+        "Qingyan Li",
+        "Keke Liu",
+        "Qingbo Shi",
+        "Quan Guo",
+        "BingChuan Geng",
+        "Zhikang Mo",
+        "Muwei Li",
+        "Min Wei",
+        "Lu Yuan"
+      ],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-12",
+      "doi": "https://doi.org/10.1016/j.jconrel.2026.115625",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115625",
+      "openalex_id": "https://openalex.org/W7250369745",
+      "primary_topic": {
+        "id": "https://openalex.org/T12302",
+        "display_name": "Advanced Nanomaterials in Catalysis",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
         }
       }
     },
@@ -3938,6 +5117,41 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2741",
           "display_name": "Radiology, Nuclear Medicine and Imaging"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Targeting the emerging immune checkpoint VISTA with small-molecule agents for tumor immunotherapy",
+      "authors": [
+        "Xiaoyue Liu",
+        "Ying Gu",
+        "Jingchao Han",
+        "Jiahao Guo",
+        "Shuai Lü",
+        "Yanle Zhi"
+      ],
+      "journal": "Drug Discovery Today",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1016/j.drudis.2026.104873",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.drudis.2026.104873",
+      "openalex_id": "https://openalex.org/W7250076652",
+      "primary_topic": {
+        "id": "https://openalex.org/T10158",
+        "display_name": "Cancer Immunotherapy and Biomarkers",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
         },
         "domain": {
           "id": "https://openalex.org/domains/4",
@@ -7104,131 +8318,6 @@
       }
     },
     {
-      "title": "Photocaged Versions of Bedaquiline for Visible Light-Dependent Control of Mycobacterium tuberculosis Growth",
-      "authors": [
-        "Edoardo Armano",
-        "Anna Griego",
-        "Andrea Spitaleri",
-        "Ilaria Dagrada",
-        "Stefano Muzzioli",
-        "Diego Rondelli",
-        "Laura Clara Grandi",
-        "Andrea Becchetti",
-        "Claudio Gardana",
-        "Marco Pallavicini",
-        "Loris Rizzello",
-        "Cristiano Bolchi"
-      ],
-      "journal": "Journal of Medicinal Chemistry",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02486",
-      "abstract": "In the search for new and safer antitubercular agents, made increasingly urgent by the rising threat of (multidrug) antimicrobial resistance (AMR), photoresponsive antimicrobials may offer unique advantages, including spatiotemporal-controlled activation, reduced dosage and adverse effects, and decreased environmental bacterial exposure to the active drug. Here, we report derivatives of bedaquiline (BDQ), one of the most recently approved antitubercular drugs, caged with quinolinylmethyl-based photoremovable protecting groups (PPGs). These derivatives, when tested against axenic cultures of Mycobacterium tuberculosis, display no antimycobacterial activity in the dark, whereas, upon activation by visible-light irradiation, they exhibit activity comparable to or identical to BDQ. Preliminary experiments performed without irradiation on M. tuberculosis-infected macrophages show that caging results in a loss of activity depending on the structure of the quinolinylmethyl-based PPG, particularly on its degree of PEGylation. Furthermore, this caging strategy mitigates several unfavorable properties of BDQ, including poor aqueous solubility, excessive lipophilicity, and hERG channel inhibition.",
-      "oa_url": "https://doi.org/10.1021/acs.jmedchem.6c02486",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02486",
-      "openalex_id": "https://openalex.org/W7242499509",
-      "primary_topic": {
-        "id": "https://openalex.org/T10038",
-        "display_name": "Tuberculosis Research and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2725",
-          "display_name": "Infectious Diseases"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Optimization of Lipoprotein Trafficking Inhibitors with Multi-Species Gram-Negative Antibiotic Activities",
-      "authors": [
-        "Haley B. Gartrell",
-        "Carter U. Brzezinski",
-        "Taryn Trigler",
-        "Amelia Heppe",
-        "Nikola Kovacova",
-        "M.G. Clerici",
-        "Julianna Marotta",
-        "Terrence-Thang H. Nguyen",
-        "Ziyi Chen",
-        "Huw M. L. Davies",
-        "Marcin Grabowicz",
-        "William M. Wuest"
-      ],
-      "journal": "Journal of Medicinal Chemistry",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1021/acs.jmedchem.6c01776",
-      "abstract": "Antimicrobial resistance (AMR) continues to threaten public health and treatment options are dwindling. Herein, we disclose a five-generation structure activity relationship (SAR) campaign that builds on our initial discovery of fendiline as a lipoprotein trafficking pathway (Lol) inhibitor. The SAR campaign was guided by molecular docking studies of these inhibitors using an AlphaFold2 Multimer structure of the Lol complex in A. baumannii (AB). From this campaign, 42 analogs were developed and showed improvement in water solubility and potency with a 16-fold increase in potency when tested in AB with the antibiotic adjuvant, SPR741. Three of our best-in-class compounds displayed activity against AB, E. coli, and P. aeruginosa when treated in combination with SPR741, a first for LolD2F2 inhibitors.",
-      "oa_url": "https://doi.org/10.1021/acs.jmedchem.6c01776",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c01776",
-      "openalex_id": "https://openalex.org/W7242519016",
-      "primary_topic": {
-        "id": "https://openalex.org/T10147",
-        "display_name": "Antibiotic Resistance in Bacteria",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2726",
-          "display_name": "Microbiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Picolinic Acid Derivatives Interact with Macrophage Migration Inhibitory Factor (MIF) by Binding to the Canonical Pocket as Well as an Adjacent Cryptic Region",
-      "authors": [
-        "Zhengyang Wu",
-        "Mel Bazuin",
-        "Marcel Ursu",
-        "Alvan Febrian Shalas",
-        "Jesse J. H. van der Velde",
-        "Jianqiu Zhang",
-        "Abdelrahman A. F. Elsayed",
-        "Angelina Osipyan",
-        "Robbert H. Cool",
-        "Petra E. van der Wouden",
-        "Ahmed Shemy",
-        "Gerrit J. Poelarends",
-        "Arnout R. D. Voet",
-        "Frank J. Dekker"
-      ],
-      "journal": "Journal of Medicinal Chemistry",
-      "date": "2026-12-03",
-      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02645",
-      "abstract": "Macrophage migration inhibitory factor-1 (MIF-1) is a cytokine critical to inflammation and cancer, and small-molecule inhibition offers a promising therapeutic strategy, yet the structural diversity of known MIF-1 inhibitor scaffolds remains limited. Here, we expand this chemical space by investigating novel MIF-1-binding chemotypes. Towards this aim, a focused compound collection was designed and screened for the inhibition of MIF-1. SAR optimization yielded compound 10m, the most potent compound with an IC50 value of 0.21 ± 0.04 μM. The crystal structure of human MIF-1 in complex with 10m was determined by X-ray crystallography, revealing a novel interaction mode spanning the active site and an allosteric binding site. Cellular activity of 10m was confirmed in a proliferation assay against H1299 cells and on MIF1-induced ERK phosphorylation. Taken together, 10m is a potent MIF-1 inhibitor with a new scaffold. Its crystal structure provides a new starting point for MIF-targeted drug design.",
-      "oa_url": "https://doi.org/10.1021/acs.jmedchem.6c02645",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02645",
-      "openalex_id": "https://openalex.org/W7242521688",
-      "primary_topic": {
-        "id": "https://openalex.org/T13254",
-        "display_name": "Macrophage Migration Inhibitory Factor",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Long-acting PTH beyond sustained release: designing the suppression–rebound pulse",
       "authors": [
         "Hongcan Ren",
@@ -7926,81 +9015,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Allosteric PROTAC Design Enables Paralogue-Selective AKT1 Degradation",
-      "authors": [
-        "Marco Serafini",
-        "Isabella S. Del Priore",
-        "Oliwia N Mruk",
-        "Ilaria Puoti",
-        "Aitana de la Cuadra Basté",
-        "Rui Moreira",
-        "Alex Toker",
-        "Ralitsa Radostinova Madsen",
-        "Alessio Ciulli"
-      ],
-      "journal": "Journal of Medicinal Chemistry",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02172",
-      "abstract": "AKT/PKB is a key effector of the PI3K signaling pathway, whose aberrant activation drives oncogenesis in over half of human tumors. Despite existing potent AKT inhibitors, including the FDA-approved ATP-competitive inhibitor capivasertib (Truqap), and emerging PROTAC degraders, achieving paralogue selectivity among AKT1, AKT2, and AKT3 remains challenging. We designed and generated 22 PROTACs linking the allosteric AKT ligand ARQ-092 to CRBN or VHL ligands to drive paralogue-selective degradation. High-throughput imaging-based screening, followed by paralogue-selective immunoblotting, unbiased mass spectrometry-based proteomics, and proliferation assays, identified the VHL-based PROTAC SMM391 as a potent, rapid, AKT1-selective degrader. SMM391 robustly suppressed downstream AKT signaling and inhibited growth across multiple breast cancer cell lines. We propose SMM391 as a novel chemical probe for studying AKT1 biology with selectivity over AKT2 and AKT3. SMM391 offers a starting point for further optimization toward lead compounds capable of sparing AKT2 and thereby avoiding its on-target metabolic toxicities.",
-      "oa_url": "https://doi.org/10.1021/acs.jmedchem.6c02172",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02172",
-      "openalex_id": "https://openalex.org/W7165559842",
-      "primary_topic": {
-        "id": "https://openalex.org/T12534",
-        "display_name": "Protein Degradation and Inhibitors",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Discovery of 1,2,4-Trisubstituted Benzene Derivatives as USP25 Inhibitors to Ameliorate Cognitive Impairment",
-      "authors": [
-        "Tingting Zhang",
-        "Xinyu Han",
-        "Yilin Gao",
-        "Chuhan Zhao",
-        "Yi Huang",
-        "Qiuyang Zheng",
-        "Xin Wang",
-        "Lei Ma"
-      ],
-      "journal": "Journal of Medicinal Chemistry",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1021/acs.jmedchem.6c02551",
-      "abstract": "Alzheimer's disease (AD) is a multifactorial neurodegenerative disorder with no effective curative treatment. Ubiquitin-specific protease 25 (USP25), a deubiquitinase implicated in AD pathogenesis, is a prospective therapeutic target. Herein, we developed a series of 1,2,4-trisubstituted benzene derivatives as USP25 inhibitors through structure-guided optimization based on AZ1. Compound 30 exhibited preferential USP25 inhibition (IC50 = 1.82 μM), significantly suppressed proinflammatory cytokine expression in microglial cells, and showed favorable stability in human liver microsomes. Chronic administration of compound 30 reduced amyloid plaque deposition and improved cognitive performance in 5× FAD mice. These findings identify compound 30 as a promising USP25 inhibitor to alleviate amyloid pathology and ameliorate cognitive impairment, supporting its further preclinical development for AD treatment.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.jmedchem.6c02551",
-      "openalex_id": "https://openalex.org/W7242209071",
-      "primary_topic": {
-        "id": "https://openalex.org/T10086",
-        "display_name": "Alzheimer's disease research and treatments",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -9928,127 +10942,6 @@
       }
     },
     {
-      "title": "Macrophage-targeting nanozyme reprograms metabolism and inflammation for atherosclerosis therapy",
-      "authors": [
-        "Zhiwen Zhang",
-        "Yang Gao",
-        "Honghai Li",
-        "Qingyan Li",
-        "Keke Liu",
-        "Qingbo Shi",
-        "Quan Guo",
-        "BingChuan Geng",
-        "Zhikang Mo",
-        "Muwei Li",
-        "Min Wei",
-        "Lu Yuan"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115625",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115625",
-      "openalex_id": "https://openalex.org/W7250369745",
-      "primary_topic": {
-        "id": "https://openalex.org/T12302",
-        "display_name": "Advanced Nanomaterials in Catalysis",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2505",
-          "display_name": "Materials Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Hyaluronic acid-functionalized redox-responsive miR-26a-5p nanoplatform potentiates anti-PD-L1 therapy via PTGS2/COX-2 suppression in HBV-related HCC",
-      "authors": [
-        "Ze‐Bang Du",
-        "Jie He",
-        "Xin-Xin He",
-        "Xin-Yu Ma",
-        "Yuan Lu",
-        "Xia Li",
-        "Han-Ying Zheng",
-        "Xiao-Xuan Chen",
-        "Wen-Gang Li",
-        "Zhong‐Ning Lin",
-        "Yu-Chun Lin"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115632",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115632",
-      "openalex_id": "https://openalex.org/W7251342466",
-      "primary_topic": {
-        "id": "https://openalex.org/T10725",
-        "display_name": "RNA Interference and Gene Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Self-activating ROS-amplifying nanoassemblies for endosomal escape and efficient gene delivery",
-      "authors": [
-        "Huijuan Song",
-        "Feifei Ma",
-        "Siyu Xie",
-        "Yi Ren",
-        "Xiaoxuan Fan",
-        "Xiang Liu",
-        "Li Feng",
-        "Shengbin Shi",
-        "Changrong Wang",
-        "Weiwei Wang",
-        "Qiang Liu"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115636",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115636",
-      "openalex_id": "https://openalex.org/W7251740608",
-      "primary_topic": {
-        "id": "https://openalex.org/T10725",
-        "display_name": "RNA Interference and Gene Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Advancing the journal of controlled release: Honoring our outgoing editors and welcoming a renewed editorial team",
       "authors": [
         "Yoon Yeo",
@@ -10078,6 +10971,70 @@
         "domain": {
           "id": "https://openalex.org/domains/2",
           "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "Combining liposomal dexamethasone with CD47 checkpoint blockade converts immunosuppression into potent antitumor immunity in multiple myeloma",
+      "authors": [
+        "Jelena Lazarevic",
+        "Fabio Johannes Testaquadra",
+        "Sara El Safy",
+        "Marcelo Szymanski de Toledo",
+        "Anita Schulz",
+        "Mirna Barsoum",
+        "Julian Baumeister",
+        "Federica De Lorenzi",
+        "Margherita Vieri",
+        "Katja Klausz",
+        "Alessia Nucci",
+        "Nathalie Steinke",
+        "Siddharth Gupta",
+        "Nicolas Chatain",
+        "Milena Kalmer",
+        "Maria Jimena Rodriguez",
+        "Henrike Jacobi",
+        "Dorothee Winterberg",
+        "Svenja Andreas",
+        "Patrick Weiand",
+        "Maximilian Ackermann",
+        "Jochen Maurer",
+        "Christian Preisinger",
+        "Fabian Beier",
+        "Deniz Nogueira Gezer",
+        "Julia Franzen",
+        "Steffen Koschmieder",
+        "Josbert Metselaar",
+        "Fabian M. Kiessling",
+        "Wolfgang Wagner",
+        "Twan Lammers",
+        "Matthias Peipp",
+        "Tim H. Brümmendorf",
+        "Alexandros Marios Sofias",
+        "Mirle Schemionek"
+      ],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.jconrel.2026.115648",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115648",
+      "openalex_id": "https://openalex.org/W7252577130",
+      "primary_topic": {
+        "id": "https://openalex.org/T10649",
+        "display_name": "Multiple Myeloma Research and Treatments",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2720",
+          "display_name": "Hematology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
         }
       }
     },
@@ -10586,6 +11543,34 @@
       }
     },
     {
+      "title": "News from Biotech",
+      "authors": [],
+      "journal": "Molecular Therapy",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.ymthe.2026.12.014",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymthe.2026.12.014",
+      "openalex_id": "https://openalex.org/W7252595392",
+      "primary_topic": {
+        "id": "https://openalex.org/T10613",
+        "display_name": "Virus-based gene therapy research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Sequence Engineering of Penetratin Enhances Intracellular Delivery of Enzymatically Active Human Copper/Zinc Superoxide Dismutase 1",
       "authors": [
         "Yongmei Huang",
@@ -10907,41 +11892,6 @@
       }
     },
     {
-      "title": "Targeting the emerging immune checkpoint VISTA with small-molecule agents for tumor immunotherapy",
-      "authors": [
-        "Xiaoyue Liu",
-        "Ying Gu",
-        "Jingchao Han",
-        "Jiahao Guo",
-        "Shuai Lü",
-        "Yanle Zhi"
-      ],
-      "journal": "Drug Discovery Today",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.drudis.2026.104873",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.drudis.2026.104873",
-      "openalex_id": "https://openalex.org/W7250076652",
-      "primary_topic": {
-        "id": "https://openalex.org/T10158",
-        "display_name": "Cancer Immunotherapy and Biomarkers",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
       "title": "Prespecifying when AI advice should change in drug development",
       "authors": [
         "Chen Xu",
@@ -11087,7 +12037,7 @@
       "journal": "Drug Discovery Today",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.drudis.2026.104877",
-      "abstract": "Initiating new cross-border collaborations with academia poses significant challenges for biopharmaceutical companies. This feature examines how the intermediary role of technology transfer offices can support the formation of such collaborations and how their role evolves as the collaboration matures. AstraZeneca’s External Virtual Innovation Center serves as a case study of a virtual collaboration with academic researchers in France facilitated by Inserm Transfert. We conceptualize the dynamic evolution of this intermediary role by defining three insights for virtual collaboration—match, mediate and move on (MVC). Dynamics matter, as our three MVCs illustrate the shift from an active matchmaking phase to reducing reliance on intermediaries, but only once trust-based relationships between industry and academic partners have evolved.",
+      "abstract": "Initiating new cross-border collaborations with academia poses significant challenges for biopharmaceutical companies. This feature examines how the intermediary role of technology transfer offices can support the formation of such collaborations and how their role evolves as the collaboration matures. AstraZeneca's External Virtual Innovation Center serves as a case study of a virtual collaboration with academic researchers in France facilitated by Inserm Transfert. We conceptualize the dynamic evolution of this intermediary role by defining three insights for virtual collaboration-match, mediate and move on (MVC). Dynamics matter, as our three MVCs illustrate the shift from an active matchmaking phase to reducing reliance on intermediaries, but only once trust-based relationships between industry and academic partners have evolved.",
       "oa_url": "https://doi.org/10.1016/j.drudis.2026.104877",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.drudis.2026.104877",
@@ -11571,6 +12521,47 @@
       }
     },
     {
+      "title": "Angiopep-2-guided brain delivery of paclitaxel mitigates Alzheimer's-related pathology and cognitive decline in 3xTg-AD mice",
+      "authors": [
+        "Shannuo Li",
+        "Ashton D. Jensen",
+        "Hasan Al Faruque",
+        "Sára Pytlíková",
+        "Monika Sima",
+        "Jimena Aguilar Medina",
+        "David G. Cook",
+        "Jonathan Schmidt",
+        "Satoshi Minoshima",
+        "Jindŕich Kopec̆ek",
+        "Jiyuan Yang",
+        "Donna J. Cross"
+      ],
+      "journal": "Journal of Controlled Release",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1016/j.jconrel.2026.115592",
+      "abstract": "Alzheimer's disease (AD) is characterized by progressive cognitive decline, tau-associated microtubule dysfunction, neuroinflammation, and amyloid-beta plaques. Tau aggregation into neurofibrillary tangles disrupts axonal transport and contributes to cognitive decline. Microtubule-stabilizing agents such as paclitaxel (PTX) can mitigate tau-associated neuronal dysfunction, but poor blood-brain barrier (BBB) penetration limits their therapeutic application in AD. We developed P-PTX-AP2, a N-(2-hydroxypropyl)methacrylamide (HPMA) copolymer-paclitaxel conjugate containing a lysosomally cleavable GFLG linker and Angiopep-2 (AP2) designed to facilitate low-density lipoprotein receptor-related protein 1 (LRP1)-mediated BBB transcytosis. Cytotoxicity was evaluated in mouse and human brain endothelial cells and human neuroblastoma cells. AP2 binding, cellular uptake, and transcytosis were examined using flow cytometry, confocal microscopy, and an in vitro BBB model. Pharmacokinetics, biodistribution, safety, cognitive performance, and neuropathology were assessed in aged 3xTg-AD mice following repeated intravenous administration. P-PTX-AP2 exhibited lower cytotoxicity than free PTX and efficiently crossed the endothelial barrier, with an intermediate AP2 valency producing the greatest transcytosis. In vivo studies demonstrated prolonged systemic circulation, enhanced brain accumulation, and no observable histopathological toxicity in major organs. Treatment significantly improved spatial learning and memory in the Radial Water Tread maze, with performance approaching that of wild-type controls. These findings support AP2-guided HPMA copolymer delivery of low-dose PTX as a promising strategy for overcoming BBB limitations and mitigating cognitive and neuropathological features of AD.",
+      "oa_url": "https://doi.org/10.1016/j.jconrel.2026.115592",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115592",
+      "openalex_id": "https://openalex.org/W7241586374",
+      "primary_topic": {
+        "id": "https://openalex.org/T10086",
+        "display_name": "Alzheimer's disease research and treatments",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Outside Front Cover_P. Li et al.",
       "authors": [],
       "journal": "Journal of Controlled Release",
@@ -11581,159 +12572,6 @@
       "license": null,
       "journal_url": "https://doi.org/10.1016/s0168-3659(26)00983-1",
       "openalex_id": "https://openalex.org/W7241598903",
-      "primary_topic": {}
-    },
-    {
-      "title": "Retraction notice to \"Delivery of thymoquinone through hyaluronic acid-decorated mixed Pluronic® nanoparticles to attenuate angiogenesis and metastasis of triple-negative breast cancer\" [J. Control. Release 322 (2020) 357–374]",
-      "authors": [
-        "Saurav Bhattacharya",
-        "Avijit Ghosh",
-        "Santanu Maiti",
-        "Manisha Ahir",
-        "Gouranga H. Debnath",
-        "Payal Gupta",
-        "Mousumi Bhattacharjee",
-        "Swatilekha Ghosh",
-        "Sreya Chattopadhyay",
-        "Prasun Mukherjee",
-        "Arghya Adhikary"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115532",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115532",
-      "openalex_id": "https://openalex.org/W7241603242",
-      "primary_topic": {
-        "id": "https://openalex.org/T10063",
-        "display_name": "Nanoparticle-Based Drug Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2502",
-          "display_name": "Biomaterials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Content list including Graphical Abstract",
-      "authors": [],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1016/s0168-3659(26)00988-0",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/s0168-3659(26)00988-0",
-      "openalex_id": "https://openalex.org/W7241621737",
-      "primary_topic": {}
-    },
-    {
-      "title": "Lipid nanoparticle-mediated mRNA delivery to immune cells for functional reprogramming in therapeutic applications",
-      "authors": [
-        "Jingsi Wang",
-        "Hanle Li",
-        "Ming Li",
-        "Hong Liu",
-        "Mingxue Li",
-        "Taiyu Liu",
-        "Yeqin Hu",
-        "Yongming Chen"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115577",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115577",
-      "openalex_id": "https://openalex.org/W7241630850",
-      "primary_topic": {
-        "id": "https://openalex.org/T10725",
-        "display_name": "RNA Interference and Gene Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Make β cells unable to be mistakenly attacked by the immune system: preventing or delaying type 1 diabetes with vaccines loading whole β-cell lysates",
-      "authors": [
-        "Lin Ma",
-        "Zainab Suleman",
-        "Xuanling Zhu",
-        "Yan Zheng",
-        "赵荣荣",
-        "Haiyang Chi",
-        "Olga Piskareva",
-        "Mi Liu"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115598",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115598",
-      "openalex_id": "https://openalex.org/W7241635355",
-      "primary_topic": {
-        "id": "https://openalex.org/T11171",
-        "display_name": "Diabetes and associated disorders",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Outside Back Cover_H. Chen et al.",
-      "authors": [],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1016/s0168-3659(26)00991-0",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/s0168-3659(26)00991-0",
-      "openalex_id": "https://openalex.org/W7241645711",
-      "primary_topic": {}
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1016/s0168-3659(26)00986-7",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/s0168-3659(26)00986-7",
-      "openalex_id": "https://openalex.org/W7241648267",
       "primary_topic": {}
     },
     {
@@ -12009,45 +12847,6 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Brain-targeted polymeric nanomedicine of multitarget inhibitor SRX3305 for medulloblastoma",
-      "authors": [
-        "Tanvi Patil",
-        "Raghu Ramanathan",
-        "Zalak Sheth",
-        "Ajaykumar Chittipolu",
-        "Sohan Mahto",
-        "Yashwardhan Ghanwatkar",
-        "Donald R. Ronning",
-        "Yuxiang Dong",
-        "Donald W. Coulter",
-        "Ram I. Mahato"
-      ],
-      "journal": "Journal of Controlled Release",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1016/j.jconrel.2026.115591",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jconrel.2026.115591",
-      "openalex_id": "https://openalex.org/W7240535838",
-      "primary_topic": {
-        "id": "https://openalex.org/T10063",
-        "display_name": "Nanoparticle-Based Drug Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2502",
-          "display_name": "Biomaterials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     },
@@ -13250,79 +14049,6 @@
       }
     },
     {
-      "title": "Histidine Buffer Protects Human Insulin against AAPH-Induced Oxidation but Exacerbates t -BHP-mediated Degradation",
-      "authors": [
-        "Rui Wang",
-        "Huan-Fang Xie",
-        "Shang-Yin Wu",
-        "Zi-Ting Xu",
-        "Jia-Yi Lv",
-        "Ding Zhao-lin",
-        "You-Fu Xu",
-        "Wei‐Jie Fang"
-      ],
-      "journal": "Molecular Pharmaceutics",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01464",
-      "abstract": "Recombinant therapeutic proteins and peptides are highly susceptible to physicochemical instability during manufacturing and long-term storage, with oxidative stress presenting a major challenge. Histidine (His) is widely used as a buffer in biopharmaceutical formulations and may provide antioxidant protection; however, its effect on product stability can depend on the specific nature of the oxidative stress. In this study, human insulin formulations containing 20 mM His or phosphate buffer (pH 7.0) were exposed to oxidative stress induced by 2,2'-azobis(2-amidinopropane) dihydrochloride (AAPH) or tert-butyl hydroperoxide (t-BHP). Physical instability was evaluated using micro-flow imaging and size-exclusion chromatography, while chemical degradation was characterized by reversed-phase high-performance liquid chromatography (RP-HPLC), liquid chromatography-mass spectrometry peptide mapping, and electron paramagnetic resonance spectroscopy. The results showed that under AAPH stress, His markedly reduced particle and soluble aggregate formation and preserved insulin main-peak purity. After 2 weeks at 40 °C, RP-HPLC purity was 91.28% in His formulations compared with 78.85% in phosphate formulations, and an oxidation-associated impurity localized to the B1-B13 region was detected only in the phosphate formulation. Furthermore, an AAPH-associated 5,5-dimethyl-1-pyrroline N-oxide (DMPO) radical-adduct signal was detected in phosphate formulations but not in His formulations. In contrast, under t-BHP stress, His exacerbated both aggregation and chemical degradation, with main-peak purity decreasing to 89.45% compared with 92.16% in phosphate, and no comparable DMPO-detectable signal was observed under t-BHP conditions. These findings demonstrate that the effect of His on insulin stability is oxidant-dependent and highlight the importance of matching excipient selection to the relevant oxidative stress pathway rather than assuming universal antioxidant protection.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01464",
-      "openalex_id": "https://openalex.org/W7239750117",
-      "primary_topic": {
-        "id": "https://openalex.org/T11124",
-        "display_name": "Protein purification and stability",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction to “Dual-Pathway Sequential Transcytosis Unlocks Enhanced Tumor Penetration and Efficacy of Mitochondria-Targeted Nanodrugs”",
-      "authors": [
-        "Fen Zheng",
-        "Yitong Chen",
-        "Bo Song",
-        "Xinping Niu",
-        "Dongxuan Liu",
-        "Yun Bai",
-        "Long Xu"
-      ],
-      "journal": "Molecular Pharmaceutics",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01592",
-      "abstract": "results of 4T1 cells treated with Cou6-loaded P1, P2, P3, and P4 micelles for 2 h and 6 h.Semiquantitative Cou6 fluorescence intensity of 4T1 cells after treatment with Cou6-loaded P1, P2, P3, and P4 micelles for 2 h (E) and 6 h (F).",
-      "oa_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01592",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01592",
-      "openalex_id": "https://openalex.org/W7239871877",
-      "primary_topic": {
-        "id": "https://openalex.org/T10063",
-        "display_name": "Nanoparticle-Based Drug Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2502",
-          "display_name": "Biomaterials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
       "title": "A cross-jurisdictional analysis of non-oncologic orphan drug approvals: Success factors and trends",
       "authors": [
         "Marco Rizzi",
@@ -13502,40 +14228,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1311",
           "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A TME-Selective PEGylated Anti-Mesothelin Nanobody Unmasked by Single-Cell Antigen-Specificity Profiling in Pancreatic Ductal Adenocarcinoma",
-      "authors": [
-        "Tiandi Chen",
-        "Yuting Zhang",
-        "Xiaokai Wang",
-        "Yingnan Zhao",
-        "Ming Quan"
-      ],
-      "journal": "Molecular Pharmaceutics",
-      "date": "2026-11-24",
-      "doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01054",
-      "abstract": "Mesothelin (MSLN) is an attractive antibody target in pancreatic ductal adenocarcinoma (PDAC), yet its therapeutic utility is constrained by expression on normal ductal epithelium. Using single-cell RNA sequencing across three independent, treatment-naive PDAC cohorts, we demonstrate that MSLN is confined to the ductal lineage and is expressed by both malignant and adjacent normal ductal cells at comparable per-cell frequencies (tumour ductal 46-68%; normal ductal 29-58%). Apparent tumour enrichment in bulk data reflects ductal-compartment expansion rather than cell-intrinsic tumour specificity, defining an inherent on-target/off-tumour liability for conventional anti-MSLN antibodies. To decouple tumour engagement from normal-tissue binding, we engineered a conditionally activatable, polyethylene glycol (PEG)-masked anti-MSLN single-domain antibody (VHH) via structure-guided, site-specific conjugation of a 30 kDa maleimide-PEG to a paratope-proximal cysteine. Surface plasmon resonance confirmed that masking attenuates target binding ∼9-fold (KD 5.12 nM vs 0.568 nM for the de-masked VHH), predominantly through a reduced association rate. The masked conjugate exhibits attenuated binding in plasma-mimicking conditions and is preferentially de-masked by the glutathione-rich tumour interstitial fluid (TIF; 340.0 ± 65.0 μM versus plasma 3.58 ± 2.95 μM). After systemic administration to tumour-bearing mice, Ni-NTA-enriched antibody recovered from tumour displayed a de-masked fraction of 64.1 ± 13.2% versus 12.1 ± 5.9% in matched plasma. These findings provide proof of concept for a single-cell-informed, microenvironment-activated design paradigm for lineage-restricted tumour antigens.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.molpharmaceut.6c01054",
-      "openalex_id": "https://openalex.org/W7239375567",
-      "primary_topic": {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -15736,213 +16428,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Generational gains in cognitive capacity and dementia incidence rates in Western countries",
-      "authors": [
-        "Anders M. Fjell",
-        "Edvard Grødem",
-        "Gabriela Lunansky",
-        "Dídac Vidal-piñeiro A",
-        "Ole Jørgen Røgeberg",
-        "Kristine Beate Walhovd"
-      ],
-      "journal": "Nature Medicine",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1038/s41591-026-04759-y",
-      "abstract": "Dementia incidence has been declining in Western societies for decades, but whether this reflects higher cognitive capacity entering old age, slower cognitive decline, or both remains unresolved. Analysing ~783,000 episodic memory assessments from ~219,000 individuals across five longitudinal cohorts, we find that later-born cohorts benefit from a double dividend: higher memory levels entering old age and slower rates of decline. The projected 20-year cohort advantage at age 80 is of sufficient magnitude to plausibly account for the observed 13% per-decade decline in dementia incidence reported in meta-analyses. Generational gains are disproportionately concentrated among the fastest-declining individuals, and are reflected in lower hippocampal atrophy rates in an independent sample. A formal bounding analysis shows that the double dividend is robust across a range of plausible period assumptions, consistent with environmental conditions operating across the lifespan having reshaped the architecture of human cognitive aging.",
-      "oa_url": "https://doi.org/10.21203/rs.3.rs-9418188/v1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41591-026-04759-y",
-      "openalex_id": "https://openalex.org/W7154454518",
-      "primary_topic": {
-        "id": "https://openalex.org/T10009",
-        "display_name": "Dementia and Cognitive Impairment Research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2738",
-          "display_name": "Psychiatry and Mental health"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Author Correction: The global patent landscape of bispecific antibodies: technological innovations and therapeutic applications",
-      "authors": [
-        "Yongjian Chen",
-        "Yujie Tan",
-        "Wei Zhang",
-        "Jingze Liu",
-        "Qian Wang",
-        "Tian Tian",
-        "Herui Yao",
-        "Yunfang Yu"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1038/s41587-026-03405-9",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1038/s41587-026-03405-9",
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03405-9",
-      "openalex_id": "https://openalex.org/W7236073180",
-      "primary_topic": {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Smart nanofiber scaffolds for wound healing: Integrating biomimicry, drug delivery, and intelligent therapeutics",
-      "authors": [
-        "Drishya Prakashan",
-        "Sonu Gandhi"
-      ],
-      "journal": "Advanced Drug Delivery Reviews",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1016/j.addr.2026.116000",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.addr.2026.116000",
-      "openalex_id": "https://openalex.org/W7234307381",
-      "primary_topic": {
-        "id": "https://openalex.org/T10729",
-        "display_name": "Electrospun Nanofibers in Biomedical Applications",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2502",
-          "display_name": "Biomaterials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "December 2026 issue first authors",
-      "authors": [
-        "Kailey N. Jackett",
-        "Javier Espino",
-        "Nofer I. Tadros"
-      ],
-      "journal": "Trends in Pharmacological Sciences",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1016/j.tips.2026.11.001",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.tips.2026.11.001",
-      "openalex_id": "https://openalex.org/W7234822706",
-      "primary_topic": {}
-    },
-    {
-      "title": "Model‐informed characterisation of the target therapeutic window for dexamethasone by quantitatively balancing foetal lung maturation and neurotoxicity in pregnant rats",
-      "authors": [
-        "Ling Song",
-        "Xiaoqi Zhao",
-        "Ruihu Du",
-        "L. P. Zhang",
-        "Mengxi Lu",
-        "Jie Song",
-        "Song Li",
-        "Q L Wang",
-        "Dan Xu",
-        "Hui Wang",
-        "Dongyang Liu"
-      ],
-      "journal": "British Journal of Pharmacology",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1111/bph.70737",
-      "abstract": "BACKGROUND AND PURPOSE: Dexamethasone, a first-line treatment for neonatal respiratory distress syndrome (NRDS), promotes foetal lung maturation whilst simultaneously inducing neurotoxicity in offspring. We aimed to define the therapeutic window of dexamethasone for the treatment of NRDS. EXPERIMENTAL APPROACH: Pregnant rats were given dexamethasone at 0.1 or 0.4 mg·kg-1 to simulate clinically equivalent prenatal dexamethasone exposure. Half of the rats were anaesthetised, and surfactant proteins A and B in foetal lungs quantified. A pharmacokinetic/pharmacodynamics (PK/PD) model was developed to determine the minimum effective concentration. The remaining rats, delivered naturally, and their offspring underwent open-field testing. Messenger RNA sequencing of the foetal hippocampus was performed, and concentration-toxicity assays were conducted using H19-7/IGF-IR cells. Data were integrated with a maternal-foetal physiologically based pharmacokinetic (PBPK) model to determine the maximum tolerated concentration. A clinical PBPK for dexamethasone in pregnant women was used to simulate a potentially optimal dosing regimen. KEY RESULTS: The PK/PD model adequately characterised dexamethasone-induced foetal lung maturation and indicated a minimal effective concentration of 1.63 ng·ml-1. The offspring of PDE rats exhibited significant behavioural changes. mRNA sequencing analysis suggested that neurotoxicity was mediated via the Wnt pathway and renin-angiotensin system, with BDNF and CMA1 identified as potential biomarkers of neurotoxicity. Cell-based assays suggested a neurotoxic threshold concentration of 17 ng·ml-1. For a therapeutic window of 1.63-17 ng·ml-1, PBPK model simulations indicated that a reduced dose regimen of 2.5 or 3 mg every 8 h for six doses may represent an optimised therapeutic strategy. CONCLUSION AND IMPLICATIONS: This model-informed precision dosing strategy provides a rational approach to optimising clinical dexamethasone dosing regimens.",
-      "oa_url": "https://doi.org/10.1111/bph.70737",
-      "license": null,
-      "journal_url": "https://doi.org/10.1111/bph.70737",
-      "openalex_id": "https://openalex.org/W7140284247",
-      "primary_topic": {
-        "id": "https://openalex.org/T10549",
-        "display_name": "Neonatal Respiratory Health Research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2740",
-          "display_name": "Pulmonary and Respiratory Medicine"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "A rapidly internalizing, tetravalent antibody-drug conjugate leads to high selectivity in T-ALL cell lines due to surface antigen depletion",
-      "authors": [
-        "Mustafa Abdellatif",
-        "M Rauschmayer",
-        "Semjon Manuel Willier",
-        "Jonathan Schwach",
-        "Sandra M. Kydd",
-        "Dhruv Mehra",
-        "Daniel Nixdorf",
-        "Luis Fonseca‐Ornelas",
-        "Sophie Brameyer",
-        "Jyotirmoy Rajurkar",
-        "Heinrich Flaswinkel",
-        "Elisabeth Kremmer",
-        "Ralf Strasser",
-        "Marion S. Subklewe",
-        "Carolin Daniel",
-        "Tobias F. Feuchtinger",
-        "Heinrich Leonhardt",
-        "Andreas Stengl"
-      ],
-      "journal": "mAbs",
-      "date": "2026-11-17",
-      "doi": "https://doi.org/10.1080/19420862.2026.2764025",
-      "abstract": "A key concern with the use of antibody-drug conjugates (ADCs) is the presence of tumor-associated antigens (TAAs) on non-diseased tissue. While ADCs leverage the upregulation of TAAs on diseased cells to create the therapeutic window, basal expression on healthy cells underlies on-target, off-tumor side effects. Engineering ADCs to further increase specificity is thus a major consideration in next-generation drug development. A promising strategy is the use of multivalent antibodies with low monovalent affinity to specifically target high-expressing cells that can be avidly bound. This, however, does not rule out multivalent binding on cells with low expression but high-density antigen patches, ultimately limiting selectivity. Addressing this, we introduce an alternative selectivity mechanism based on surface antigen depletion. Specifically, we generated a tetravalent, rapidly internalizing ADC specific to the T-cell acute lymphoblastic leukemia (T-ALL) target CD7. We show that this format can bind CD7high and CD7low cells with similar strength due to the avidity effect, while also inducing total antigen depletion due to fast internalization kinetics. Thus, total ADC uptake is limited by available surface antigen levels, resulting in extreme selectivity toward CD7high cells. CD7low cells are conversely spared, due to complete depletion of surface antigen before a lethal ADC dose can be internalized. Ultimately, this provides a method to potentially reduce on-target, off-tumor side effects, consequently improving ADC specificity even when low-expressing cells are susceptible to avid binding.",
-      "oa_url": "https://doi.org/10.1080/19420862.2026.2764025",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1080/19420862.2026.2764025",
-      "openalex_id": "https://openalex.org/W7235262629",
-      "primary_topic": {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }
