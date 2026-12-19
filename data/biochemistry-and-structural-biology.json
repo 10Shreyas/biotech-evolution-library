@@ -1,29 +1,253 @@
 {
   "subject": "Biochemistry and structural biology",
   "subject_slug": "biochemistry-and-structural-biology",
-  "fetched_at": "2026-12-18T05:57:22.835761+00:00",
+  "fetched_at": "2026-12-19T06:21:16.619475+00:00",
   "period": {
-    "from": "2026-11-18",
-    "to": "2026-12-18"
+    "from": "2026-11-19",
+    "to": "2026-12-19"
   },
   "counts_by_journal": {
     "Annual Review of Biochemistry": 0,
     "Nature Chemical Biology": 32,
     "Nature Structural & Molecular Biology": 36,
     "Journal of Biological Chemistry": 50,
-    "Cell chemical biology": 2,
-    "Trends in Biochemical Sciences": 12,
-    "ACS Chemical Biology": 29,
-    "Biochemistry": 24,
-    "FEBS Journal": 26,
-    "Biochemical Journal": 20,
-    "Molecular & Cellular Proteomics": 11,
+    "Cell chemical biology": 6,
+    "Trends in Biochemical Sciences": 13,
+    "ACS Chemical Biology": 27,
+    "Biochemistry": 23,
+    "FEBS Journal": 24,
+    "Biochemical Journal": 19,
+    "Molecular & Cellular Proteomics": 12,
     "Protein Science": 25,
-    "Structure": 12,
-    "Current Opinion in Structural Biology": 15,
-    "ChemBioChem": 33
+    "Structure": 13,
+    "Current Opinion in Structural Biology": 13,
+    "ChemBioChem": 29
   },
   "works": [
+    {
+      "title": "Beyond the Thiol: Empowering Phage Display through Chemical, Enzymatic, and Genetic Alterations of Diverse Functional Groups",
+      "authors": [
+        "Brittney Chau",
+        "Jianmin Gao"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1021/acschembio.6c00892",
+      "abstract": "Peptide drug discovery is vastly dominated by high-throughput screening platforms. By taking advantage of directed evolution, genetically encoded peptide libraries with millions to quadrillion members can be rapidly screened to identify peptide ligands for diverse biological targets. Phage display is a widely used directed evolution screening system and has seen a new wave of advances over the past 10−15 years. From simple linear or disulfide-cyclized peptides to non-natural peptide structures, these new developments in peptide phage library generation have enhanced chemical and structural diversity, also providing favorable druglike properties, like enhanced metabolic stability, greater potency, and resistance to reducing conditions. Chemical phage modifications have heretofore largely relied on chemistries of cysteine thiols, although a number of new methods have emerged in recent literature to allow phage library alteration at noncysteine residues. This expanded capacity for phage library engineering results from the clever use of chemoselective reactions, enzyme-mediated ligation and macrocyclization chemistries, and noncanonical amino acid incorporations. This contribution seeks to review these novel methods that allow phage library alteration at diverse functional groups beyond thiol. Special focus is placed on the design principles as well as potential limitations of pertinent methods to best advise their applications by nonexpert groups.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00892",
+      "openalex_id": "https://openalex.org/W7252728476",
+      "primary_topic": {
+        "id": "https://openalex.org/T10911",
+        "display_name": "Chemical Synthesis and Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Multimodal large language model enables protein function prediction",
+      "authors": [
+        "Han Guo",
+        "Mingjia Huo",
+        "Xingyi Cheng",
+        "Digvijay Singh",
+        "Hamidreza Rahmani",
+        "Ruiyi Zhang",
+        "Youwei Liang",
+        "Li Zhang",
+        "Shen Li",
+        "Philipp Gerlof",
+        "Trey Ideker",
+        "Danielle Ann Grotjahn",
+        "Elizabeth Villa",
+        "Le Song",
+        "Pengtao Xie"
+      ],
+      "journal": "Nature Structural & Molecular Biology",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1038/s41594-026-01943-z",
+      "abstract": "Predicting the functions of proteins can greatly accelerate biological discovery and applications, where deep learning methods have recently shown great potential. However, these methods predominantly predict protein functions as discrete categories, which fails to capture the nuanced and complex nature of protein functions. Furthermore, existing methods require the development of separate models for each prediction task, a process that can be both resource-heavy and time-consuming. Here, we present ProteinChat, a versatile, multi-modal large language model that takes a protein's amino acid sequence as input and generates comprehensive narratives describing its function. ProteinChat is trained using over 1,500,000 (protein, prompt, answer) triplets curated from the Swiss-Prot dataset, covering diverse functions. This novel model can universally predict a wide range of protein functions, all within a single, unified framework. Furthermore, ProteinChat supports interactive dialogues with human users, allowing for iterative refinement of predictions and deeper exploration of protein functions. Our experimental results, evaluated through both human expert assessment and automated metrics, demonstrate that ProteinChat outperforms general-purpose LLMs like GPT-4, one of the flagship LLMs, by over ten-fold. In addition, ProteinChat exceeds or matches the performance of task-specific prediction models.",
+      "oa_url": "https://doi.org/10.21203/rs.3.rs-4941886/v1",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41594-026-01943-z",
+      "openalex_id": "https://openalex.org/W4401834264",
+      "primary_topic": {
+        "id": "https://openalex.org/T12254",
+        "display_name": "Machine Learning in Bioinformatics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Early HIV-1 maturation drives Env clustering and fusion competence",
+      "authors": [
+        "Irene Carlón-Andrés",
+        "Victoria Garcia-Giner",
+        "David J. Williamson",
+        "Ravi Teja Ravi",
+        "Audrey Le Bas",
+        "James L. Daly",
+        "Cecilia Zaza",
+        "Philip N. Ward",
+        "Tobias Starling",
+        "Lina El Hajji",
+        "Arnaud Gautier",
+        "Sabrina Simoncelli",
+        "Michael H. Malim",
+        "Michael Grange",
+        "Maud Dumoux",
+        "Sergi Padilla‐Parra"
+      ],
+      "journal": "Nature Structural & Molecular Biology",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1038/s41594-026-01946-w",
+      "abstract": "Human immunodeficiency virus type 1 (HIV-1) particles are initially released from the cell in an immature state that cannot cause infection. The proteolytic processing of the Gag structural polyprotein into its individual components triggers a dramatic structural reorganization that produces fully mature and infectious virions. HIV-1 maturation remodels the Gag lattice to enable membrane fusion, but how early proteolytic steps regulate the envelope glycoprotein (Env) organization is unknown. Although cryo-electron tomography has defined structural intermediates of global maturation, it has not resolved how Env conformers relate to specific early maturation states. Here we show that partial Gag cleavage, before capsid formation, allosterically reorganizes the membrane-proximal lattice, promoting Env clustering and fusion-competent conformations. Using native virus preparations combined with cryogenic fluorescence-lifetime imaging correlated to cryo-electron tomography, we map Env conformational signatures onto defined Gag-processing intermediates. This reveals an early maturation stage in which incomplete Gag processing primes Env for entry, shifting current models by positioning functional Env activation upstream of core maturation. These results establish that early lattice remodeling is a key determinant of HIV-1 fusion competence and expose a previously inaccessible, intervention-sensitive step with implications for therapeutic and vaccine strategies targeting maturation–entry coupling.",
+      "oa_url": "https://doi.org/10.1038/s41594-026-01946-w",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41594-026-01946-w",
+      "openalex_id": "https://openalex.org/W4417261547",
+      "primary_topic": {
+        "id": "https://openalex.org/T10112",
+        "display_name": "HIV Research and Treatment",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2406",
+          "display_name": "Virology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Clickable Probe Derived from a Mitochondrion-Targeted Iron Chelator with Antiparasitic Activity",
+      "authors": [
+        "Colin Bertrand",
+        "Elise Tordeux",
+        "Yann Bordat",
+        "Róbert Šuťák",
+        "Suzanne Peyrottes",
+        "David Egron",
+        "Sébastien Besteiro"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1021/acschembio.6c00823",
+      "abstract": "Mitochondria are attracting considerable interest as therapeutic targets in a wide range of diseases, driving the development of strategies to selectively deliver bioactive molecules to this organelle. Among these, conjugation to lipophilic cations such as triphenylphosphonium (TPP) has emerged as one of the most widely used approaches for mitochondrial targeting. We previously showed that MitoDFX, a TPP-conjugated derivative of the iron chelator deferasirox (DFX), exhibits potent antiparasitic activity against apicomplexan parasites and trypanosomes. However, direct evidence that TPP-mediated delivery promotes mitochondrial accumulation in parasites has been lacking due to the absence of suitable chemical probes. Here, we report the synthesis of cMitoDFX, a bioorthogonally clickable analogue of MitoDFX that enables direct visualization of the mitochondria-targeted iron chelator while preserving its biological activity. Incorporation of an alkyne handle onto the TPP moiety generated a versatile probe compatible with click chemistry-based fluorescence labeling without compromising antiparasitic potency. Using a mammalian cell infection model of Toxoplasma gondii, we demonstrate that cMitoDFX retains nanomolar activity against intracellular parasites and can be selectively labeled in situ. Fluorescence imaging revealed that the probe accumulates within, or in close proximity to, the parasite mitochondrion, providing direct experimental validation of TPP-mediated mitochondrial targeting. Beyond confirming the intracellular localization of MitoDFX, cMitoDFX establishes a broadly applicable chemical platform for investigating the uptake, trafficking, and intracellular fate of TPP-conjugated molecules. This clickable TPP scaffold should facilitate mechanistic studies of mitochondria-targeted therapeutics and accelerate the development of organelle-directed compounds against parasitic diseases and other pathologies.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00823",
+      "openalex_id": "https://openalex.org/W7252715005",
+      "primary_topic": {
+        "id": "https://openalex.org/T11440",
+        "display_name": "Click Chemistry and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Yeast Nucleolar Chromatin during Transcription, UV-DNA Damage Transcription Arrest, and Nucleotide Excision Repair: Insights from Proteomes of Purified rRNA Genes",
+      "authors": [
+        "Alexia Muguet",
+        "Thomas Gardrat",
+        "Joachim Griesenbeck",
+        "Antonio Conconi"
+      ],
+      "journal": "Biochemistry",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1021/acs.biochem.6c00274",
+      "abstract": "Upon UV irradiation, yeast ribosomal RNA (rRNA) genes undergo chromatin transitions accompanied by transcription shutdown and nucleotide excision repair (NER), which removes pyrimidine dimers (PDs). The presence of PDs directly correlates with RNA polymerase I (RNAPI) transcription blockage and RNAPI dissociation from the transcribed strand. Downstream of the first encountered PD, RNAPI is replaced by nucleosomes (chromatin closing). At the 5'-end of the gene, RNAPI density increases, likely due to continuous transcription initiation followed by relatively short elongation and subsequent release at the first encountered PD. As NER progresses, full RNAPI transcription elongation resumes, and chromatin reopens because of nucleosome displacement. To gain insight into this chromatin rearrangement, the proteome of isolated rRNA genes was examined before irradiation (-UV), soon after irradiation (0), and at various post-UV time points during NER. Isolated rRNA genes were analyzed by mass spectrometry, revealing significant changes between proteomes before UV irradiation and during early, intermediate, and late NER. Affected proteins included components of rRNA gene transcription (transcription factors, ribosome biogenesis factors), histone modifiers (HDAC, HAT), chromatin remodelers (ISW1, RSC, ISW2, INO80, CHD1, SWI, SWR1), and histone chaperones (HIR, FACT). Following UV irradiation, the proteome also included Rad33 and Rad34, which are specifically required for removal of PDs at rRNA genes, as well as photolyase, which binds cyclobutane PDs tightly in the dark. Analysis of the chromatin composition of isolated rRNA genes could provide a basis for better understanding the coordination of transcription, NER, and chromatin remodeling at distinct loci.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.biochem.6c00274",
+      "openalex_id": "https://openalex.org/W7252737239",
+      "primary_topic": {
+        "id": "https://openalex.org/T10123",
+        "display_name": "DNA Repair Mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Ensemble models of flexibly linked Fab 2 antibody fragment from long‐distance electron paramagnetic resonance measurements and X‐ray solution scattering",
+      "authors": [
+        "Karndeep Singh",
+        "Thomas H. Schmidt",
+        "Xiaobing Zuo",
+        "Christina Bergonzo",
+        "Veronika A. Szalai",
+        "Alexander V. Grishaev"
+      ],
+      "journal": "Protein Science",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1002/pro.70893",
+      "abstract": "Conformational flexibility plays an important role in biomolecular function, enabling diverse allosteric and regulatory responses mediated through molecular interactions. These effects, particularly pronounced for multi-domain proteins with significant inter-domain flexibility such as monoclonal antibodies, are challenging to experimentally characterize due to the large numbers of requisite model parameters and the limited amount of accessible experimental data. We present the dynamic solution ensembles of Fab2, a fragment of two linked antigen-binding domains from the NISTmAb monoclonal antibody, determined via combined direct fits of multiple sets of double electron-electron resonance (DEER) and small-angle X-ray scattering data for both Fab2 and its complex with two copies of protein L. The ensembles were underpinned by complete experimental cross-validation throughout the model refinement, taking advantage of the synergy between the global structural information from solution scattering and the site-specific restraints from DEER. The fitted ensembles include multiple structural states that cluster into asymmetric extended and compact conformations, highlighting the interplay between the conformational preferences of the linker and the inter-domain interactions. Our approach enables investigation of long-ranged (11-13 nm inter-label mean distance) and broad (2-3 nm r.m.s.) distributions that define flexible arrangements in multi-domain proteins such as Fab2.",
+      "oa_url": "https://doi.org/10.64898/2026.12.10.773129",
+      "license": "public-domain",
+      "journal_url": "https://doi.org/10.1002/pro.70893",
+      "openalex_id": "https://openalex.org/W7252143701",
+      "primary_topic": {
+        "id": "https://openalex.org/T10044",
+        "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "FINDing your partners",
       "authors": [
@@ -121,7 +345,7 @@
         "Lu Hu",
         "Jinyu Lin",
         "Liping Sun",
-        "Alison Berezuk",
+        "Alison M. Berezuk",
         "Katharine S. Tuttle",
         "Xing Quan Zhu",
         "Hyuk‐Soo Seo",
@@ -144,7 +368,7 @@
       "date": "2026-12-16",
       "doi": "https://doi.org/10.1038/s41589-026-02429-1",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41589-026-02429-1",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41589-026-02429-1",
       "openalex_id": "https://openalex.org/W7252600926",
@@ -380,6 +604,41 @@
       }
     },
     {
+      "title": "Animal hibernation mechanisms inform preservation strategies for organ transplantation",
+      "authors": [
+        "Lanlan Peng",
+        "Yunkai Li",
+        "Xiuping Wang",
+        "Bangrui Yu",
+        "Liu Su",
+        "Haishui Huang"
+      ],
+      "journal": "FEBS Journal",
+      "date": "2026-12-16",
+      "doi": "https://doi.org/10.1111/febs.70812",
+      "abstract": "Preservation injury limits graft utilization and recovery as isolated organs undergo hypothermia, ischemia, rewarming, and reperfusion without systemic support. Mammalian hibernation offers a model of reversible metabolic suppression, regulated substrate use, and recovery of organ function. This review examines three physiological principles: suppression of metabolic demand, regulated fuel switching, and staged metabolic reactivation. The cellular responses underlying these principles are organized into five modules: reversible energy-demand suppression, metabolic substrate reprogramming, mitochondrial and redox protection, homeostatic stress tolerance, and regulation of cell survival and death. Their relevance to liver, kidney, lung, heart, and intestinal preservation is assessed using clinical, preclinical, and mechanistic evidence. An injury-based framework links these mechanisms to controllable preservation variables and organ-specific functional endpoints, providing a basis for evaluating preservation strategies according to both their clinical evidence and the validation status of their underlying mechanisms.",
+      "oa_url": "https://doi.org/10.1111/febs.70812",
+      "license": null,
+      "journal_url": "https://doi.org/10.1111/febs.70812",
+      "openalex_id": "https://openalex.org/W7252671212",
+      "primary_topic": {
+        "id": "https://openalex.org/T10999",
+        "display_name": "Organ Transplantation Techniques and Outcomes",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2746",
+          "display_name": "Surgery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
       "title": "A review on the mechanisms of phage communication via the arbitrium system and its evolutionary significance",
       "authors": [
         "Rebecca Woodhams",
@@ -452,7 +711,7 @@
       "authors": [
         "Jialing Song",
         "Cy Michael Jeffries",
-        "S.D. Chatziefthimiou",
+        "Spyros D. Chatziefthimiou",
         "Ronald Maitschke-Rajasekharan",
         "Philipp Lewe",
         "Janne Jänis",
@@ -499,7 +758,7 @@
       "journal": "Current Opinion in Structural Biology",
       "date": "2026-12-16",
       "doi": "https://doi.org/10.1016/j.sbi.2026.103450",
-      "abstract": "Protein function depends not only on stable structures but also on transient, sparsely populated intermediates that shape molecular recognition, conformational transitions, and biological activity. Their short lifetimes and low abundance have historically limited experimental characterisation. Recent advancements in time-resolved cryo-electron microscopy, serial crystallography, nuclear magnetic resonance, and hydrogen–deuterium exchange mass spectrometry are finally making these states increasingly accessible. Here, we review their roles in receptor–ligand recognition, protein folding and aggregation, enzymatic catalysis, and molecular machines. Across these systems, functional specificity depends not only on the initial and final structures but also on the intermediates connecting them. We discuss how integrating time-resolved experiments with computational modelling can improve the reconstruction and validation of conformational landscapes. Quantifying intermediate populations, lifetimes, and interconversion kinetics is essential for understanding protein function and biomolecular dynamics.",
+      "abstract": "Protein function depends not only on stable structures but also on transient, sparsely populated intermediates that shape molecular recognition, conformational transitions, and biological activity. Their short lifetimes and low abundance have historically limited experimental characterisation. Recent advancements in time-resolved cryo-electron microscopy, serial crystallography, nuclear magnetic resonance, and hydrogen-deuterium exchange mass spectrometry are finally making these states increasingly accessible. Here, we review their roles in receptor-ligand recognition, protein folding and aggregation, enzymatic catalysis, and molecular machines. Across these systems, functional specificity depends not only on the initial and final structures but also on the intermediates connecting them. We discuss how integrating time-resolved experiments with computational modelling can improve the reconstruction and validation of conformational landscapes. Quantifying intermediate populations, lifetimes, and interconversion kinetics is essential for understanding protein function and biomolecular dynamics.",
       "oa_url": "https://doi.org/10.1016/j.sbi.2026.103450",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.sbi.2026.103450",
@@ -567,7 +826,7 @@
         "Emma J. van Grinsven",
         "Timo L. G. van Veghel",
         "Amol Aher",
-        "Ellen Aarts",
+        "Ellen M. Aarts",
         "Eugene A. Katrukha",
         "Yixin Xu",
         "Pedro Beltrao",
@@ -745,7 +1004,7 @@
         "Tori Tappen",
         "Teresa Rodriguez",
         "Erik D. Layton",
-        "Thomas J. Scriba",
+        "Thomas Jens Scriba",
         "Chyung-Ru Wang",
         "Adriaan J. Minnaard",
         "Chetan Seshadri"
@@ -3201,7 +3460,7 @@
         "Fangjia Li",
         "Zhiwei Xu",
         "Ivo Díaz Ludovico",
-        "Panshak Dakup",
+        "Panshak P. Dakup",
         "Weijun Qian",
         "G C Clair",
         "Gina M. Many",
@@ -3417,7 +3676,7 @@
       "date": "2026-12-04",
       "doi": "https://doi.org/10.1002/cbic.70627",
       "abstract": "Aberrant glycosylation patterns are hallmarks of numerous diseases, including skeletal disorders, autoimmunity, and cancer. Increased core fucosylation of N-glycans is frequently associated with tumor progression, whereas the presence of a bisecting N-acetylglucosamine (GlcNAc) has been linked to suppression of metastasis. Despite their biological importance, detailed experimental insight into how these modifications influence the conformation and spatial presentation of complex multiantennary N-glycans remains limited. Here, we determine the conformational preferences of tetraantennary N-glycans bearing core fucose, bisecting GlcNAc, or both modifications, using paramagnetic NMR spectroscopy. The bisecting GlcNAc acts as a conformational switch, selectively modulating the presentation of the α1,6-arm. Notably, a unique long-range NOE between residues of the 1,6-arm and GlcNAc2 of the core detectable only under paramagnetic conditions reveals folded conformations inaccessible by conventional NMR. This strategy provides direct experimental access to the conformational consequences of biologically relevant glycan modifications and enables systematic structural analysis of complex N-glycans.",
-      "oa_url": null,
+      "oa_url": "http://hdl.handle.net/10261/453052",
       "license": null,
       "journal_url": "https://doi.org/10.1002/cbic.70627",
       "openalex_id": "https://openalex.org/W7242651806",
@@ -3842,7 +4101,7 @@
         "Tobias Hett",
         "Dinar Abdullin",
         "Olav Schiemann",
-        "Oliver P. Ernst"
+        "Oliver Peter Ernst"
       ],
       "journal": "Protein Science",
       "date": "2026-12-03",
@@ -4642,7 +4901,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113858",
-      "abstract": "Histone H3 is a copper reductase enzyme that generates Cu 1+ ions for intracellular copper trafficking and metalation of copper-dependent proteins. Whether this activity operates within native nucleosomes, and how it is regulated, has remained unclear. Here, we show that native yeast nucleosomes possess robust copper reductase activity that depends on the histone H3 catalytic site and is strongly influenced by zinc. Zinc acts at two levels, acutely stimulating Cu 2+ reduction in vitro while also establishing a catalytically competent nucleosome state during cell growth. Consistently, impaired zinc uptake lowers cellular Cu 1+ bioavailability, whereas genetically enhancing nucleosome copper reductase activity partially restores Cu 1+ availability, improves growth under zinc limitation, and suppresses transcriptional signatures of disrupted zinc homeostasis. These findings reveal the nucleosome as an enzyme complex, identify zinc as a regulator of nucleosome-mediated copper reduction, and support a broader view of chromatin as a metabolic organelle linking metal availability to cellular physiology.",
+      "abstract": "Histone H3 is a copper reductase enzyme that generates Cu1+ ions for intracellular copper trafficking and metalation of copper-dependent proteins. Whether this activity operates within native nucleosomes, and how it is regulated, has remained unclear. Here, we show that native yeast nucleosomes possess robust copper reductase activity that depends on the histone H3 catalytic site and is strongly influenced by zinc. Zinc acts at two levels, acutely stimulating Cu2+ reduction in vitro while also establishing a catalytically competent nucleosome state during cell growth. Consistently, impaired zinc uptake lowers cellular Cu1+ bioavailability, whereas genetically enhancing nucleosome copper reductase activity partially restores Cu1+ availability, improves growth under zinc limitation, and suppresses transcriptional signatures of disrupted zinc homeostasis. These findings reveal the nucleosome as an enzyme complex, identify zinc as a regulator of nucleosome-mediated copper reduction, and support a broader view of chromatin as a metabolic organelle linking metal availability to cellular physiology.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113858",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113858",
@@ -4865,7 +5124,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113856",
-      "abstract": "Bacteriophage-derived endolysins represent a promising class of next-generation antimicrobials. Here, we isolated the lytic Pseudomonas aeruginosa bacteriophage PA_Ganga_001 and characterised its endolysin, LysPH, a zinc-dependent M15 metalloendopeptidase that cleaves the L-alanyl–D-glutamate bond of the peptidoglycan stem peptide, releasing GlcNAc-MurNAc-L-Ala, identified by mass spectrometry. LysPH lyses P. aeruginosa , Acinetobacter baumannii and Klebsiella pneumoniae under outer-membrane-permeabilised conditions. Although the M15 catalytic architecture is conserved, how the active site accommodates cross-linked peptidoglycan remains unclear. Crystal structures of apo-LysPH (1.8 Å) and catalytically attenuated LysPH_D156A (1.6 Å) revealed closed and open states: in the D156A crystal, a symmetry-related molecule's non-native affinity tag occupies the cleft, stabilising the open conformation by displacing the Thr42–Ser75 flap and increasing cleft volume approximately sixfold. This contact is not physiological; in molecular dynamics simulations, substrate-bound wild-type LysPH sampled open-like conformations, suggesting flap opening is accessible in solution. Soaking untagged D156A crystals with the L-alanyl–D-glutamate dipeptide yielded a 2.0 Å D-glutamate product complex in the closed conformation, excluding the D156A substitution as the cause of the open state. Mutational analysis established His77, Asp84 and His159 as the zinc-coordinating triad and Arg41 as essential for activity; alanine substitutions within a C-terminal element conserved across phage M15 endolysins yet lacking a complete structural counterpart in previously determined M15 structures markedly impaired lytic activity while leaving the catalytic core intact in molecular dynamics simulations. Together, these findings identify a conserved C-terminal element required for efficient LysPH-mediated lysis, with no apparent membrane-active role, and support a model of flap-gated substrate access.",
+      "abstract": "Bacteriophage-derived endolysins represent a promising class of next-generation antimicrobials. Here, we isolated the lytic Pseudomonas aeruginosa bacteriophage PA_Ganga_001 and characterised its endolysin, LysPH, a zinc-dependent M15 metalloendopeptidase that cleaves the L-alanyl-D-glutamate bond of the peptidoglycan stem peptide, releasing GlcNAc-MurNAc-L-Ala, identified by mass spectrometry. LysPH lyses P. aeruginosa, Acinetobacter baumannii and Klebsiella pneumoniae under outer-membrane-permeabilised conditions. Although the M15 catalytic architecture is conserved, how the active site accommodates cross-linked peptidoglycan remains unclear. Crystal structures of apo-LysPH (1.8 Å) and catalytically attenuated LysPH_D156A (1.6 Å) revealed closed and open states: in the D156A crystal, a symmetry-related molecule's non-native affinity tag occupies the cleft, stabilising the open conformation by displacing the Thr42-Ser75 flap and increasing cleft volume approximately sixfold. This contact is not physiological; in molecular dynamics simulations, substrate-bound wild-type LysPH sampled open-like conformations, suggesting flap opening is accessible in solution. Soaking untagged D156A crystals with the L-alanyl-D-glutamate dipeptide yielded a 2.0 Å D-glutamate product complex in the closed conformation, excluding the D156A substitution as the cause of the open state. Mutational analysis established His77, Asp84 and His159 as the zinc-coordinating triad and Arg41 as essential for activity; alanine substitutions within a C-terminal element conserved across phage M15 endolysins yet lacking a complete structural counterpart in previously determined M15 structures markedly impaired lytic activity while leaving the catalytic core intact in molecular dynamics simulations. Together, these findings identify a conserved C-terminal element required for efficient LysPH-mediated lysis, with no apparent membrane-active role, and support a model of flap-gated substrate access.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113856",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113856",
@@ -4939,7 +5198,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113855",
-      "abstract": "1. Abstract We recently reported that we could find no evidence of the biochemically-defined super relaxed (SRX) state in tissue-isolated HMM, as defined in the original mant-ATP displacement assay. This is consistent with theoretical predictions that any SRX state would have to be in thermal equilibrium with the disordered-relaxed (DRX) form of myosin heads. We repeat the assay here for isolated myosin, from different sources, in its monomeric form or in synthetic myosin filaments. No slow component of the displacement assay was observed, and we again conclude that there is no evidence for the SRX state for isolated myosins. This does not mean that there are no myosins in the ATPase-inhibiting Interacting Heads Motif (IHM) in our assays, just that any IHM is in rapid equilibrium with DRX heads. Mant-ATP displacement assays in the presence of the inhibitor Mavacamten or the activator 2'-deoxyATP (dATP) do provide evidence of an interaction between the two heads of myosin. In contrast, assays with myofibrils do provide evidence of two components in the mant-ATP displacement assay. We propose that these two components result from distinct populations of myosin within the sarcomere thick filament with different fractions of myosin in the IHM structural state.",
+      "abstract": "We recently reported that we could find no evidence of the biochemically-defined super relaxed (SRX) state in tissue-isolated HMM, as defined in the original mant-ATP displacement assay. This is consistent with theoretical predictions that any SRX state would have to be in thermal equilibrium with the disordered-relaxed (DRX) form of myosin heads. We repeat the assay here for isolated myosin, from different sources, in its monomeric form or in synthetic myosin filaments. No slow component of the displacement assay was observed, and we again conclude that there is no evidence for the SRX state for isolated myosins. This does not mean that there are no myosins in the ATPase-inhibiting Interacting Heads Motif (IHM) in our assays, just that any IHM is in rapid equilibrium with DRX heads. Mant-ATP displacement assays in the presence of the inhibitor Mavacamten or the activator 2'-deoxyATP (dATP) do provide evidence of an interaction between the two heads of myosin. In contrast, assays with myofibrils do provide evidence of two components in the mant-ATP displacement assay. We propose that these two components result from distinct populations of myosin within the sarcomere thick filament with different fractions of myosin in the IHM structural state.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113855",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113855",
@@ -5003,7 +5262,7 @@
         "Ruby Sharma",
         "Agnidipta Ghosh",
         "John Sidney",
-        "S. Garforth",
+        "Scott J. Garforth",
         "Alessandro Sette",
         "Steven C. Almo",
         "Teresa P. DiLorenzo"
@@ -5039,7 +5298,7 @@
         "Logan D. Robeck",
         "J.C. Grigg",
         "Michael Zahn",
-        "J.E. McGeehan",
+        "John E. McGeehan",
         "Lindsay D. Eltis"
       ],
       "journal": "Journal of Biological Chemistry",
@@ -6059,7 +6318,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113859",
-      "abstract": "The Saccharomyces cerevisiae PAH1 gene encodes a Mg 2+ -dependent phosphatidate phosphatase, which plays a central role in lipid metabolism by regulating phosphatidate and diacylglycerol that serve as the precursors of membrane phospholipids and triacylglycerol, respectively. By controlling cellular phosphatidate levels, Pah1 also regulates the transcription of genes involved in phospholipid synthesis. This monomeric enzyme contains two conserved domains for catalytic activity, the haloacid dehalogenase-like domain containing a catalytic motif and the NLIP (N-terminal lipin) domain whose function remains poorly understood. Here, we examined the role of the conserved NLIP residues Asn-19, Pro-20, Ala-21, Phe-48, and Gly-80 through alanine/valine and arginine substitutions. These mutations altered the enzyme activity of Pah1 and its phosphorylation state and cellular abundance. The Pah1 mutant proteins complemented the pah1 Δ phenotypes to varying extents, including defects in triacylglycerol synthesis, abnormal expansion of the nuclear/endoplasmic reticulum membrane, temperature sensitivity, and growth on non-fermentable glycerol medium. Arginine substitutions at Asn-19, Phe-48, and Gly-80 produced the most severe defects, markedly decreasing phosphatidate phosphatase activity and abolishing the normal positive cooperative kinetics with respect to phosphatidate. Despite their effects on catalysis, the NLIP mutations did not cause a major alteration in the enzyme structure or disrupt the enzyme-membrane interaction. Collectively, these findings identify the NLIP domain as an important determinant of Pah1 function and demonstrate its requirement for the catalytic competence of the conserved phosphatidate phosphatase.",
+      "abstract": "The Saccharomyces cerevisiae PAH1 gene encodes a Mg2+-dependent phosphatidate phosphatase, which plays a central role in lipid metabolism by regulating phosphatidate and diacylglycerol that serve as the precursors of membrane phospholipids and triacylglycerol, respectively. By controlling cellular phosphatidate levels, Pah1 also regulates the transcription of genes involved in phospholipid synthesis. This monomeric enzyme contains two conserved domains for catalytic activity, the haloacid dehalogenase-like domain containing a catalytic motif and the NLIP (N-terminal lipin) domain whose function remains poorly understood. Here, we examined the role of the conserved NLIP residues Asn-19, Pro-20, Ala-21, Phe-48, and Gly-80 through alanine/valine and arginine substitutions. These mutations altered the enzyme activity of Pah1 and its phosphorylation state and cellular abundance. The Pah1 mutant proteins complemented the pah1Δ phenotypes to varying extents, including defects in triacylglycerol synthesis, abnormal expansion of the nuclear/endoplasmic reticulum membrane, temperature sensitivity, and growth on non-fermentable glycerol medium. Arginine substitutions at Asn-19, Phe-48, and Gly-80 produced the most severe defects, markedly decreasing phosphatidate phosphatase activity and abolishing the normal positive cooperative kinetics with respect to phosphatidate. Despite their effects on catalysis, the NLIP mutations did not cause a major alteration in the enzyme structure or disrupt the enzyme-membrane interaction. Collectively, these findings identify the NLIP domain as an important determinant of Pah1 function and demonstrate its requirement for the catalytic competence of the conserved phosphatidate phosphatase.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113859",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113859",
@@ -6165,7 +6424,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113857",
-      "abstract": "",
+      "abstract": "In bacteria, signal transduction is dominated by histidine kinases (HKs) that regulate a diverse array of cellular processes that enable bacteria to adapt to their environments, withstand stressors, invade hosts, and activate virulence. Beyond the HKs, many bacteria also possess histidine kinase-like serine/threonine kinases (commonly known as anti-sigma factors) that structurally resemble the kinase domain of a histidine kinase but phosphorylate serine residues. Unlike HKs, anti-sigma factors are single-domain kinases that lack a separate substrate specificity domain. Intriguingly, the genomes of many bacterial species encode multiple anti-sigma factor paralogs with distinct physiological functions. In this study, we investigated the evolutionary relationships and substrate specificity of the anti-sigma factors. We conducted computational studies of both the anti-sigma factors and their substrates and found that the anti-sigma factors diverge into two major distinct lineages. We selected the model organism Bacillus subtilis as an experimental test case, as it includes two anti-sigma factors, one from each lineage. Although we initially hypothesized that the anti-sigma factors SpoIIAB and RsbW would exhibit strict substrate specificity for their cognate anti-anti-sigma factors SpoIIAA and RsbV, binding assays revealed that they can also interact with non-cognate substrates, albeit with weaker affinity. Furthermore, we find that both SpoIIAB and RsbW can phosphorylate their cognate and non-cognate substrates in vitro. Bioinformatic analysis identified a pair of differentially conserved amino acid residues in the substrates that in vitro experiments revealed to be critical for tuning the anti-sigma factor binding preferences. This study provides insights into the evolutionary relationship among anti-sigma factors.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113857",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113857",
@@ -6201,7 +6460,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113854",
-      "abstract": "",
+      "abstract": "C-mannosylation is a type of protein glycosylation in which a mannose is attached via a carbon-carbon bond to the C2 position of the indole ring of a tryptophan residue. Substrate proteins identified so far can be classified into the \"thrombospondin type I repeat (TSR) superfamily,\" the \"type I cytokine receptor family,\" and the \"others\". Previous studies have shown that some substrates containing TSR domains are C-mannosylated by DPY19L1 and/or DPY19L3. However, C-mannosyltransferases remain unidentified for substrates lacking TSR domains. In this study, we utilized receptor activity-modifying protein 1 (RAMP1), which belongs to the others group, and sought to identify novel C-mannosyltransferases using a proximity labeling approach with TurboID-based mass spectrometry. Unexpectedly, DPY19L1 was enriched nearly eightfold in RAMP1-TurboID fusion protein samples compared with controls. To further validate this, we co-expressed RAMP1 with zebrafish Dpy19l1l in Drosophila S2 cells, which lack endogenous C-mannosyltransferase activity, and confirmed that RAMP1 was C-mannosylated by DPY19L1. Similarly, granulocyte colony-stimulating factor receptor (G-CSFR), which is classified as type I cytokine receptor family was also C-mannosylated by DPY19L1. Moreover, CRISPR/Cas9-mediated knockout of Dpy19l1 in CHO-K1 cells abolished C-mannosylation of transgenically-expressed extracellular domain constructs of RAMP1 and G-CSFR, and reexpression of DPY19L1 rescued the C-mannosylation. Taken together, our data demonstrate that DPY19L1 can catalyze C-mannosylation of substrate proteins lacking TSR domains.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113854",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113854",
@@ -6209,6 +6468,171 @@
       "primary_topic": {
         "id": "https://openalex.org/T10602",
         "display_name": "Glycosylation and Glycoproteins Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Structural insights into the distinct toxic properties of Vibrio parahaemolyticus TDH-family toxins",
+      "authors": [
+        "Hiroya Oki",
+        "Kazuki Kawahara",
+        "Eiji Ishii",
+        "Andre Pratama",
+        "Asmaa Alzoubi",
+        "Christoph Gerle",
+        "Hideki Shigematsu",
+        "Toshio Kodama",
+        "Tetsuya Iida",
+        "Shota Nakamura",
+        "Shigeaki Matsuda"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113865",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113865",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113865",
+      "openalex_id": "https://openalex.org/W7252682389",
+      "primary_topic": {
+        "id": "https://openalex.org/T11684",
+        "display_name": "Vibrio bacteria research studies",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2404",
+          "display_name": "Microbiology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Widespread PsbO lipidation confers photosystem II stress-resilience",
+      "authors": [
+        "Mayuko Oshiumi",
+        "Fumihiro Kawai",
+        "Hideki Shigematsu",
+        "Yudai Shishido",
+        "Kenta Katayama",
+        "Atsushi Higashitani",
+        "Nahoko Higashitani",
+        "Naohiko Nakamura",
+        "Hiroyuki Mino",
+        "Alexandra-Emiko Ikko",
+        "Mami Nomura",
+        "Manabu Ishizaki",
+        "Rikako Kuramochi",
+        "Sayaka NAKAJI",
+        "Toshiyuki Shinoda",
+        "Rimi Koyama",
+        "Asako Ishii",
+        "Takaya Hirayama",
+        "Mamoru Suzuki",
+        "Jun Minagawa",
+        "Hajime Wada",
+        "Mitsunori Katayama",
+        "Naoki Mizusawa",
+        "Hisako Kubota-Kawai"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113864",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113864",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113864",
+      "openalex_id": "https://openalex.org/W7252687950",
+      "primary_topic": {
+        "id": "https://openalex.org/T10303",
+        "display_name": "Photosynthetic Processes and Mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "MARK1 regulates GluA2 trafficking via phosphorylation of RalGAPα1",
+      "authors": [
+        "Rebecca Shear",
+        "Hanna Caiola",
+        "Ruizhe Tang",
+        "Emily C. Kelly-Castro",
+        "Miao Sun",
+        "Isabelle Mietus",
+        "Loren Warren Runnels",
+        "Ping‐Yue Pan",
+        "Huaye Zhang"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113863",
+      "abstract": "Microtubule affinity regulating kinase 1 (MARK1) is a Ser/Thr kinase implicated in cognitive functions and neurodevelopmental disorders. Our previous studies show that forebrain loss of MARK1 leads to reduced dendritic spine morphogenesis, impaired spatial learning, and an unexpected increase in synaptic GluA2, an AMPA receptor (AMPAR) subunit. However, whether and how MARK1 regulates GluA2 trafficking is unknown. Here we show that loss of MARK1 increases surface GluA2 trafficking. Quantitative phosphoproteomic analysis of MARK1 cKO hippocampi revealed that 10 of 17 top dysregulated proteins are associated with vesicular trafficking, including a significant downregulation of RalGAPα1 phosphorylation at serine 843. We further confirmed that RalGAPα1 S843 is a novel substrate for MARK1. Moreover, we found that a nonphosphorylatable RalGAPα1 S843A mutant significantly increases surface GluA2, while a phosphomimetic RalGAPα1 S843D mutant significantly decreases surface GluA2 in neurons depleted of MARK1, suggesting that RalGAPα1 S843 phosphorylation is downstream of MARK1 in regulating GluA2 trafficking. Together, our data provide a novel mechanism by which MARK1 regulates AMPAR trafficking through phosphorylating RalGAPα1 and limiting GluA2 surface expression in hippocampal neurons.",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113863",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113863",
+      "openalex_id": "https://openalex.org/W7252721395",
+      "primary_topic": {
+        "id": "https://openalex.org/T10077",
+        "display_name": "Neuroscience and Neuropharmacology Research",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Topoisomerase IIα/IIβ heterodimers are fully functional and comparable in activity and drug sensitivity to their homodimeric counterparts",
+      "authors": [
+        "Qianyun Yan",
+        "Fahad Rashid",
+        "Ila Marathe",
+        "Vicki Hopper Wysocki",
+        "James M. Berger"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113866",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113866",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113866",
+      "openalex_id": "https://openalex.org/W7252744890",
+      "primary_topic": {
+        "id": "https://openalex.org/T11845",
+        "display_name": "Cancer therapeutics and mechanisms",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -6309,6 +6733,133 @@
       "primary_topic": {
         "id": "https://openalex.org/T10432",
         "display_name": "DNA and Nucleic Acid Chemistry",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A mitochondrial rheostat tunes cancer immunogenicity",
+      "authors": [
+        "Lorenzo Galluzzi",
+        "Kristopher A. Sarosiek",
+        "Emma Guilbaud"
+      ],
+      "journal": "Cell chemical biology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.chembiol.2026.11.005",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.chembiol.2026.11.005",
+      "openalex_id": "https://openalex.org/W7252667797",
+      "primary_topic": {
+        "id": "https://openalex.org/T10294",
+        "display_name": "Cell death mechanisms and regulation",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Cutting new paths: Expanding the reach of SNARE cleaving endopeptidases",
+      "authors": [
+        "Sabine Pellett",
+        "Joseph T. Barbieri"
+      ],
+      "journal": "Cell chemical biology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.chembiol.2026.11.003",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.chembiol.2026.11.003",
+      "openalex_id": "https://openalex.org/W7252714420",
+      "primary_topic": {
+        "id": "https://openalex.org/T11274",
+        "display_name": "Botulinum Toxin and Related Neurological Disorders",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2728",
+          "display_name": "Clinical Neurology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Jon Clardy (1944–2026)",
+      "authors": [
+        "Mohammad R. Seyedsayamdost",
+        "Michael Andrew Fischbach",
+        "Roberto Kolter",
+        "Ramnik J. Xavier"
+      ],
+      "journal": "Cell chemical biology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.chembiol.2026.11.007",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.chembiol.2026.11.007",
+      "openalex_id": "https://openalex.org/W7252719120",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A firebreak for inflammation: PEBP1 cleavage restrains caspase-4/11",
+      "authors": [
+        "Davey Kneafsey",
+        "Dave Boucher"
+      ],
+      "journal": "Cell chemical biology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.chembiol.2026.11.006",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.chembiol.2026.11.006",
+      "openalex_id": "https://openalex.org/W7252736834",
+      "primary_topic": {
+        "id": "https://openalex.org/T11078",
+        "display_name": "Inflammasome and immune disorders",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -6637,7 +7188,7 @@
       "journal": "Trends in Biochemical Sciences",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.tibs.2026.12.001",
-      "abstract": "Phosphate's chemistry explains its ubiquity in life but not its primordial entry into metabolism. Traditional prebiotic phosphorylation involves wet–dry cycles or non-physiological activating reagents. Hydrothermal, metal-catalyzed phosphorylation by phosphite presents a novel, biomimetic alternative that challenges traditional routes. Prebiotic phosphorylation must have been compatible with translation and enzymatic metabolism.",
+      "abstract": "Phosphate's chemistry explains its ubiquity in life but not its primordial entry into metabolism. Traditional prebiotic phosphorylation involves wet-dry cycles or non-physiological activating reagents. Hydrothermal, metal-catalyzed phosphorylation by phosphite presents a novel, biomimetic alternative that challenges traditional routes. Prebiotic phosphorylation must have been compatible with translation and enzymatic metabolism.",
       "oa_url": "https://doi.org/10.1016/j.tibs.2026.12.001",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.tibs.2026.12.001",
@@ -6656,6 +7207,36 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Glia-mediated synaptic pruning: from refinement to loss",
+      "authors": [
+        "Jun Seo Park"
+      ],
+      "journal": "Trends in Biochemical Sciences",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibs.2026.09.003",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibs.2026.09.003",
+      "openalex_id": "https://openalex.org/W7252706613",
+      "primary_topic": {
+        "id": "https://openalex.org/T11266",
+        "display_name": "Neuroinflammation and Neurodegeneration Mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2808",
+          "display_name": "Neurology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -6827,12 +7408,27 @@
       "journal": "FEBS Journal",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1111/febs.70816",
-      "abstract": "",
-      "oa_url": null,
+      "abstract": "Cover Illustration tCDK/Cyclin-dependent regulation of RNA Polymerase II transcription cycles. Image courtesy of Jennifer R. Devlin, Salla Kyheröinen and Ricky W. Johnstone, co-authors of the A Guide to included in this issue, pages 7653–7705.",
+      "oa_url": "https://doi.org/10.1111/febs.70816",
       "license": null,
       "journal_url": "https://doi.org/10.1111/febs.70816",
       "openalex_id": "https://openalex.org/W7252552822",
-      "primary_topic": {}
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
     },
     {
       "title": "Searching Post-translational Modifications in Cross-linking Mass Spectrometry Data",
@@ -7073,7 +7669,7 @@
         "Exuperio Díez‐Tejedor",
         "Blanca Fuentes",
         "Carmen Pena",
-        "Susana B. Bravo",
+        "Susana Belén Bravo",
         "Susana Arias",
         "María Santamaría-Cadavid",
         "Manuel Rodríguez‐Yáñez",
@@ -7215,6 +7811,90 @@
       }
     },
     {
+      "title": "Cross-Biofluid Lectin-Based Glycoprofiling Reveals Shared and Biofluid-Specific Glycan Remodeling in Lung Adenocarcinoma",
+      "authors": [
+        "Fan Zhang",
+        "Zhen Tang",
+        "Xinyu Zhang",
+        "Biyue Ma",
+        "Mingyuan Xie",
+        "Jinying Wang",
+        "Baixuan Li",
+        "Changchang Zhang",
+        "Yanqiang Liu",
+        "Xiaocheng Li",
+        "Mingwei Chen",
+        "Lina Liu",
+        "Haoqi Du",
+        "Zheng Li"
+      ],
+      "journal": "Molecular & Cellular Proteomics",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.mcpro.2026.101731",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101731",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101731",
+      "openalex_id": "https://openalex.org/W7252710226",
+      "primary_topic": {
+        "id": "https://openalex.org/T10602",
+        "display_name": "Glycosylation and Glycoproteins Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Plasma Proteomics and Machine Learning Enable Noninvasive Stratification of Colorectal Cancer and Liver Metastasis",
+      "authors": [
+        "Xi Zheng",
+        "Yingrui Wang",
+        "He Wang",
+        "Wanmao Ni",
+        "Wei Dai",
+        "Jiatong Wang",
+        "Yaoting Sun",
+        "Shu Zheng",
+        "Kefeng Ding",
+        "Yeting Hu",
+        "Tiannan Guo",
+        "Ting Chen"
+      ],
+      "journal": "Molecular & Cellular Proteomics",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.mcpro.2026.101730",
+      "abstract": "Screening for colorectal cancer (CRC) in a noninvasive and low global burden manner remains a significant diagnostic challenge. Here, we present the development of a machine-learning-defined plasma protein biomarker panel for CRC diagnosis and evaluation of its liver metastasis. In Phase I, we analyzed 300 plasma samples from healthy controls, colorectal patients with and without liver metastasis, using data-independent acquisition (DIA) mass spectrometry (MS), and selected candidate proteins. In Phase II, we introduced an independent validation MRM HR dataset of 150 individuals, statistically similar to those in Phase I, which was assessed using high-resolution multiple-reaction-monitoring (MRM HR ) targeted mass spectrometry. In Phase III, we constructed machine-learning models for CRC diagnosis (utilizing nine proteins with and without age) and its liver metastasis assessment (utilizing six proteins with and without age and tumor markers). In the validation MRM HR dataset, a 10-feature CRC classifier achieved an AUC of 0.908 (sensitivity 78.3%, specificity 85.2%) and maintained performance in stage I–II disease (AUC 0.878) and CEA-negative cases (AUC 0.876). A 9-feature liver metastasis classifier yielded an AUC of 0.904 (sensitivity 80.0%, specificity 77.8%), outperforming CEA (AUC 0.782) and CA19-9 (AUC 0.681) alone. These findings suggest that integrating plasma proteomics with machine learning may complement current noninvasive screening and surveillance strategies for CRC.",
+      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101730",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101730",
+      "openalex_id": "https://openalex.org/W7252727473",
+      "primary_topic": {
+        "id": "https://openalex.org/T10519",
+        "display_name": "Advanced Proteomics Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1607",
+          "display_name": "Spectroscopy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "40th Anniversary Symposium of the Protein Society",
       "authors": [],
       "journal": "Protein Science",
@@ -7262,7 +7942,7 @@
       "journal": "Structure",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.str.2026.11.012",
-      "abstract": "Most variant effect predictors (VEPs) are less effective at identifying disease variants that act through gain-of-function (GOF) or dominant-negative mechanisms than loss-of-function variants. We apply two structure-derived metrics, extent of disease clustering (EDC) and spatial proximity to disease variants (SPDV( k )), across thousands of human disease genes using AlphaFold2 models. SPDV( k ), a direct measure of how close a residue lies to known disease positions rather than a trained model, performs comparably to many of 72 established VEPs. Its performance varies systematically with molecular mechanism and is greatest for GOF genes, where most VEPs perform at or below this distance-based baseline. This highlights genes where methods capturing spatial context within protein structures could improve prediction. Neither metric retains its mechanism-discriminating signal when derived from predicted functional sites instead of known disease positions, indicating that the predicted functional and destabilizing sites tested here do not fully account for which variants cause disease.",
+      "abstract": "Most variant effect predictors (VEPs) are less effective at identifying disease variants that act through gain-of-function (GOF) or dominant-negative mechanisms than loss-of-function variants. We apply two structure-derived metrics, extent of disease clustering (EDC) and spatial proximity to disease variants (SPDV(k)), across thousands of human disease genes using AlphaFold2 models. SPDV(k), a direct measure of how close a residue lies to known disease positions rather than a trained model, performs comparably to many of 72 established VEPs. Its performance varies systematically with molecular mechanism and is greatest for GOF genes, where most VEPs perform at or below this distance-based baseline. This highlights genes where methods capturing spatial context within protein structures could improve prediction. Neither metric retains its mechanism-discriminating signal when derived from predicted functional sites instead of known disease positions, indicating that the predicted functional and destabilizing sites tested here do not fully account for which variants cause disease.",
       "oa_url": "https://doi.org/10.1016/j.str.2026.11.012",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.str.2026.11.012",
@@ -7277,6 +7957,42 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1311",
           "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Capsid flexibility during Ty1 virus-like particle assembly",
+      "authors": [
+        "Bryan S. Sibert",
+        "J. Adam Hannon-Hatfield",
+        "Giuseppe Nicastro",
+        "Matthew A. Cottee",
+        "Ian A. Taylor",
+        "David J Garfinkel",
+        "Elizabeth Wright"
+      ],
+      "journal": "Structure",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.str.2026.11.013",
+      "abstract": "The Ty1/Copia family ( Pseudoviridae ) of long terminal repeat (LTR)-retrotransposons is present in diverse eukaryotes, and the founding member Ty1 of Saccharomyces , assembles into heterogeneous virus-like particles (VLPs) composed of Gag and Gag-Pol proteins. We used cryo-electron tomography (cryo-ET) to determine the organization and interactions of Gag in Ty1 VLPs, observed unique capsomere structures, obtained density maps for pentagonal (7.5 Å) and hexagonal (7.9 Å) capsomeres, and showed the diverse capsomere organizations of Ty1 VLPs, unlike true icosahedral virions. We modeled the capsid C-terminal domain structure (CA-CTD), previously determined using X-ray crystallography, into the capsomeric arrangements, and identified roles for the Dimer-1 interface and Interface-2 in capsomere assembly. We determined the structure of the capsid N-terminal domain (CA-NTD) using solution NMR and fitted the CA-NTD into the cryo-ET density maps. Our results indicate the heterogeneity of VLP size and morphology arises, at least in part, from capsomere assembly in diverse organizations.",
+      "oa_url": "https://doi.org/10.1016/j.str.2026.11.013",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.str.2026.11.013",
+      "openalex_id": "https://openalex.org/W4417482634",
+      "primary_topic": {
+        "id": "https://openalex.org/T10857",
+        "display_name": "Advanced Electron Microscopy Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1315",
+          "display_name": "Structural Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -7507,7 +8223,7 @@
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.str.2026.11.007",
       "abstract": "",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873319/",
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13873319",
       "license": null,
       "journal_url": "https://doi.org/10.1016/j.str.2026.11.007",
       "openalex_id": "https://openalex.org/W7242409925",
@@ -7597,7 +8313,7 @@
         "Naasson M. Mbenza",
         "Jeffrey E. Lee",
         "Olav Schiemann",
-        "Oliver P. Ernst",
+        "Oliver Peter Ernst",
         "Jessica E. Besaw"
       ],
       "journal": "Structure",
@@ -7733,7 +8449,7 @@
       "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
       "authors": [
         "Nicole V. DelRosso",
-        "Peter Suzuki",
+        "Peter H. Suzuki",
         "Daniel Griffith",
         "Jeffrey M. Lotthammer",
         "Borna Novak",
@@ -8342,7 +9058,7 @@
         "Irene Rodríguez‐Hernández",
         "Joseph Tuersley",
         "Thilo Werner",
-        "H. Christian Eberl",
+        "Hans Christian Eberl",
         "David House",
         "Andrew J. Powell",
         "Jacob T. Bush",
@@ -8471,6 +9187,43 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Hepatitis B virus induces lysyl hydroxylase PLOD1 to promote hepatic stellate cell activation and liver cancer progression",
+      "authors": [
+        "Gao Zhi-cheng",
+        "Hui Wan",
+        "Yuxin Zhang",
+        "Guan-Yue Shan",
+        "Zi-Jun Sun",
+        "Wenna Shi",
+        "Lei Lv",
+        "Hai-Jun Li"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113803",
+      "abstract": "Chronic hepatitis B virus (HBV) infection promotes hepatocellular carcinoma (HCC) development, yet how HBV reshapes hepatic stellate cells (HSCs) to facilitate tumor progression remains poorly understood. Here, we identified PLOD1 as a key mediator of HBV induced stromal remodeling. PLOD1 was elevated in HBV associated HCC tissues, predominantly expressed in activated HSCs, and associated with poor prognosis. HBV stimulation markedly increased PLOD1 expression and promoted the acquisition of a cancer-associated fibroblast (CAF) like phenotype, whereas PLOD1 depletion substantially attenuated these effects. Mechanistically, HBV stimulation increased RELA (p65) activation and nuclear accumulation, and our findings suggest that RELA may contribute to the transcriptional upregulation of PLOD1 through its binding to the PLOD1 promoter. PLOD1 subsequently promoted extracellular matrix remodeling and ITGB1 and FAK signaling, leading to activation of the PI3K/AKT pathway and acquisition of CAF associated phenotypes. Importantly, conditioned medium from PLOD1 overexpressing HSCs enhanced the proliferation, migration, and invasion of HCC cells. Proteomic and functional analyses identified CXCL1 as a key paracrine effector downstream of PLOD1. Neutralization of CXCL1 or inhibition of its receptor CXCR2 markedly attenuated the tumor-promoting effects of PLOD1 high CAF derived conditioned medium. Collectively, our findings reveal that HBV drives HSC reprogramming through the PLOD1 and promotes HCC progression through a CXCL1/CXCR2 dependent paracrine mechanism, highlighting PLOD1 as a potential molecular link between HBV associated stromal remodeling and HCC aggressiveness.",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113803",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113803",
+      "openalex_id": "https://openalex.org/W7240104582",
+      "primary_topic": {
+        "id": "https://openalex.org/T10966",
+        "display_name": "Liver physiology and pathology",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2721",
+          "display_name": "Hepatology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
         }
       }
     },
@@ -8805,7 +9558,7 @@
         "Takaaki A. Kobayashi",
         "Kosuke Onishi",
         "Kira S. Makarova",
-        "Sergey Shmakov",
+        "Sergey A. Shmakov",
         "Gabrielle Munoz",
         "Anthony J. Garrity",
         "Tia DiTommaso",
@@ -9014,7 +9767,7 @@
       "title": "Cell–cell interactions in neuronal clusters: Chemical, electrical, and emerging mechanical signaling",
       "authors": [
         "Giovanni Longo",
-        "M. Girasole"
+        "Marco Girasole"
       ],
       "journal": "Current Opinion in Structural Biology",
       "date": "2026-11-26",
@@ -9089,149 +9842,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10570",
         "display_name": "Drug Transport and Resistance Mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Serotonin receptor signaling promotes amoeboid migration of melanoma cells through cAMP/PKA activation",
-      "authors": [
-        "Alleah G. Abrenica",
-        "Sylvia H. Kuang",
-        "Neelakshi Kar",
-        "Jeremy S. Logue"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113790",
-      "abstract": "Melanoma cells frequently utilize bleb-driven amoeboid migration to navigate confined microenvironments during metastasis. Through a morphology-based drug repurposing screen, we identified the anti-migraine medication dihydroergotamine (DHE) as a potent inhibitor of this behavior. We show that DHE suppresses amoeboid motility by targeting serotonin receptors, primarily 5-HTR7. Trace levels of peripheral serotonin activate 5-HTR7, which in turn stimulates cAMP/PKA and ROCK signaling. This signaling cascade increases the cortical contractility necessary to sustain bleb-driven motility. Accordingly, DHE treatment or PKA inhibition significantly impairs confined migration without altering cell proliferation. Clinically, elevated levels of serotonin-degrading enzymes, such as MAOB, correlate with favorable patient prognoses and are reduced in metastatic lesions. Ultimately, these findings reveal an unanticipated role for peripheral serotonin in melanoma biomechanics and highlight serotonin receptors as highly actionable targets to limit metastatic dissemination.",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113790",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113790",
-      "openalex_id": "https://openalex.org/W7171546309",
-      "primary_topic": {
-        "id": "https://openalex.org/T10379",
-        "display_name": "Cellular Mechanics and Interactions",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1307",
-          "display_name": "Cell Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SUMOylation in adipose tissue formation and plasticity",
-      "authors": [
-        "Patrizia Maria Christiane Nothnagel",
-        "D. Dufour",
-        "Pierre Chymkowitch"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113789",
-      "abstract": "The inability of the adipose tissue to properly handle the release and storage of fatty acids increases the risk of metabolic syndrome, cardiovascular diseases, and cancer, indicating a need to strengthen knowledge about the biologic functions of adipose tissue in mediating physiological processes and disease development. This review investigates the contribution of posttranslational modifications of target proteins by small ubiquitin-like modifier (SUMO) peptides, the process known as SUMOylation, to adipogenesis and adipose tissue identity. SUMOylation is essential to maintain cellular homeostasis, especially through nuclear activities like transcription and epigenetic mechanisms. We propose a model depicting how the SUMOylation pathway supports adipocyte differentiation from mesenchymal stem cells into adipocytes, and thus how it contributes to adipocyte identity and fate. In addition, the model illustrates how SUMOylation regulates key adipogenic transcription factors, including CCAAT/enhancer-binding proteins (CEBPs) and peroxisome proliferator-activated receptor γ (PPARG), acting to safeguard physiologic lipid storage. Understanding SUMOylation's role in adipocyte formation, function and fate may offer novel perspectives for metabolic disease therapeutics.",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113789",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113789",
-      "openalex_id": "https://openalex.org/W7239409249",
-      "primary_topic": {
-        "id": "https://openalex.org/T11457",
-        "display_name": "Adipose Tissue and Metabolism",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2737",
-          "display_name": "Physiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction: Functional analysis of human cytochrome P450 21A2 variants involved in congenital adrenal hyperplasia",
-      "authors": [
-        "Chunxue Wang",
-        "Pradeep S. Pallan",
-        "Wei Zhang",
-        "Li Lei",
-        "Francis K. Yoshimoto",
-        "Michael R. Waterman",
-        "Martin Egli",
-        "Frederick Peter Guengerich"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113732",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113732",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113732",
-      "openalex_id": "https://openalex.org/W7239725230",
-      "primary_topic": {
-        "id": "https://openalex.org/T11956",
-        "display_name": "Sexual Differentiation and Disorders",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2712",
-          "display_name": "Endocrinology, Diabetes and Metabolism"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction: G protein–coupled receptor kinase 3 regulates CCR7 signaling, trafficking, and T cell responses to CCL19 and CCL21",
-      "authors": [
-        "Anahi Sanchez",
-        "Cesar I. Cardona",
-        "Brian L Kaiser",
-        "Charles Bill",
-        "Mary Ellen Miller",
-        "Daniel W. Bassuk",
-        "Brant M. Wagener",
-        "Michael Abraham Brissette",
-        "Dalilia Ibanez",
-        "Manuel Llano",
-        "Colin A. Bill",
-        "Charlotte M. Vines"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113733",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113733",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113733",
-      "openalex_id": "https://openalex.org/W7239906511",
-      "primary_topic": {
-        "id": "https://openalex.org/T11532",
-        "display_name": "Chemokine receptors and signaling",
         "field": {
           "id": "https://openalex.org/fields/27",
           "display_name": "Medicine"
@@ -9398,7 +10008,7 @@
         "Niklas Ehlenz",
         "Farzaneh Gholamhossein Zadeh",
         "Till Opatz",
-        "Louis P. Sandjo",
+        "Louis Pergaud Sandjo",
         "Ingo Lieberwirth",
         "Gunnar Glaßer",
         "Kapil Bharti",
@@ -9738,46 +10348,6 @@
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41589-026-02368-x",
       "openalex_id": "https://openalex.org/W7239442854",
-      "primary_topic": {
-        "id": "https://openalex.org/T10169",
-        "display_name": "Protein Kinase Regulation and GTPase Signaling",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Non-canonical anchoring of protein kinase A regulatory subunits by MYPT1",
-      "authors": [
-        "Jawad S. Khalil",
-        "Paulo Saldanha",
-        "Attila Munkacsi",
-        "Connor M. Blair",
-        "Jiayue Ling",
-        "Behnoosh Bahadori",
-        "Wei Ji",
-        "George S. Baillie",
-        "Khalid M. Naseem",
-        "Leonid L. Nikitenko",
-        "Francisco Rivero"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-11-24",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113792",
-      "abstract": "Regulation of actomyosin contractility relies on the phosphorylation state of the myosin II regulatory light chain (MLC), controlled by myosin light chain kinase and myosin light chain phosphatase (MLCP). The MLCP scaffold subunit MYPT1 brings phosphatase activity in proximity of MLC and other substrates and constitutes a signaling hub by also recruiting kinases and other signaling molecules. PKA regulates the phosphatase activity of MLCP through MYPT1 phosphorylation, and several MYPT1-interacting proteins are known PKA substrates. Because of its capacity to assemble signalosomes and interact with PKA substrates, here we hypothesized that MYPT1 binds PKA regulatory (PKA-R) subunits and therefore might function as a PKA anchoring protein (AKAP). Using affinity pulldown, co-immunoprecipitation and in situ proximity ligation assay in human platelets and endothelial cells, we found that MYPT1 forms complexes with PKA holoenzymes and directly binds all four PKA-R subunits. Mapping experiments identified a central MYPT1 region (amino acids 501-706), containing the R693-T696 phosphorylation motif, as the primary binding site. Binding does not require the docking and dimerization domain of PKA-R, and mutational and peptide-array analyses revealed critical MYPT1 residues (K595, E676, R693/R694) and sensitivity to phosphorylation at S695/T696. These data suggest that MYPT1 might function as a non-canonical AKAP capable of recruiting PKA to the MLCP signaling node.",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113792",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113792",
-      "openalex_id": "https://openalex.org/W4367187086",
       "primary_topic": {
         "id": "https://openalex.org/T10169",
         "display_name": "Protein Kinase Regulation and GTPase Signaling",
@@ -10628,725 +11198,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1303",
           "display_name": "Biochemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Structural basis of electron transfer by the human nitric oxide synthase holoenzyme complex",
-      "authors": [
-        "Kanghyun Lee",
-        "Cristian Martinez-Ramos",
-        "Ting Jiang",
-        "Thomas H. Pospiech",
-        "Eric Tse",
-        "Miranda Lau",
-        "Changjian Feng",
-        "Yoichi Osawa",
-        "Daniel R. Southworth"
-      ],
-      "journal": "Nature Structural & Molecular Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1038/s41594-026-01939-9",
-      "abstract": "Mammalian nitric oxide synthase (NOS) generates nitric oxide (NO), an essential signaling molecule in neurotransmission, inflammation and cardiovascular regulation. NOS dysregulation contributes to neurodegeneration, septic shock and ischemia. The structural basis of NOS function remains unclear, likely because of its dynamic, multicomponent architecture. Catalysis requires electron transfer across five cofactors, with the oxygenase (Oxy) domain converting L-arginine to NO after receiving electrons from the reductase (Red) domain through calmodulin (CaM) activation. Here, we report cryo-electron microscopy structures of the human inducible NOS:CaM holoenzyme, revealing an architecture in which the Red:CaM arm spans the Oxy dimer in an apparent active state for cross-monomer electron transfer. The flavin mononucleotide subdomain is rotated ~90° relative to the Red core, positioning its cofactor ~9 Å from the heme, adjacent to a conserved tryptophan residue within a narrow Oxy domain tunnel. Red-Oxy flexibility in the active state may facilitate electron shuttling among cofactors, defining how NOS cofactors are transiently aligned to enable catalysis.",
-      "oa_url": "https://doi.org/10.1038/s41594-026-01939-9",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41594-026-01939-9",
-      "openalex_id": "https://openalex.org/W7152058506",
-      "primary_topic": {
-        "id": "https://openalex.org/T10155",
-        "display_name": "Nitric Oxide and Endothelin Effects",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2737",
-          "display_name": "Physiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "PIC-NIC reveals that DNA mechanical strain impacts transcription factor recognition",
-      "authors": [
-        "Yumi Minyi Yao",
-        "Michael O’Hagan",
-        "Karn Onoon",
-        "Lihee Givon",
-        "Shelly Hamer-Rogotner",
-        "Raul Salinas",
-        "Raj V. Nithun",
-        "Naama Kessler",
-        "Muhammad Jbara",
-        "Orly Dym",
-        "Tanadet Pipatpolkai",
-        "Maria Schumacher",
-        "Ariel Afek"
-      ],
-      "journal": "Nature Structural & Molecular Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1038/s41594-026-01919-z",
-      "abstract": "DNA is not merely a linear code of bases, but a mechanically constrained polymer whose backbone continuity restricts the conformations accessible during protein recognition. Yet, although base-sequence preferences have been extensively mapped across human transcription factor (TF) families, we lack comparable maps of how TFs read backbone continuity and DNA mechanics, leaving these layers of recognition poorly understood. Here we introduce PIC-NIC, a high-throughput platform that uses site-specific backbone nicks to perturb DNA mechanics while preserving base identity and minimizing accompanying chemical changes. Across 15 TFs spanning eight structural families, PIC-NIC reveals a highly position-dependent response to backbone disruption: most positions are permissive, whereas nicking at mechanically sensitive sites can substantially reshape binding. Mechanistic analyses integrating PIC-NIC maps with freshly determined TF-DNA structures, structural comparisons, binding kinetics and molecular simulations show that sensitive positions often coincide with strain-adapted DNA geometries, including Hoogsteen conformations, whose relaxation can enhance binding or rewire sequence specificity. Genomic single-strand breaks and repair maps further suggest that TF retention at nicked DNA may influence local repair-factor accessibility. Together, these findings systematically map DNA backbone mechanics as a position-resolved layer of TF recognition across diverse protein families, showing how this layer can reshape binding specificity and may influence repair-factor accessibility.",
-      "oa_url": "https://doi.org/10.1038/s41594-026-01919-z",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41594-026-01919-z",
-      "openalex_id": "https://openalex.org/W7160902233",
-      "primary_topic": {
-        "id": "https://openalex.org/T10432",
-        "display_name": "DNA and Nucleic Acid Chemistry",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Inhibitors of Gut Bacterial l -Dopa Decarboxylation with Reduced Susceptibility to Host Metabolism",
-      "authors": [
-        "Rohan Narayan",
-        "Chi \"Chip\" Le",
-        "Jai Krishan Khurana",
-        "Vincent Nieto",
-        "C. Anders Olson",
-        "Peter James Turnbaugh",
-        "Emily P. Balskus"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00480",
-      "abstract": "Microorganisms in the human gut influence the efficacy and metabolism of host-targeted small molecule therapeutics, including the frontline Parkinson's disease drug levodopa (l-dopa). Previous work has identified a mechanism-based inhibitor of gut bacterial decarboxylases that degrade l-dopa, α-fluoromethyltyrosine (AFMT). However, early experiments with AFMT in rodent models suggested undesirable in vivo metabolism by host tyrosine hydroxylase, producing α-fluoromethyldopa, a metabolite likely to worsen Parkinson's phenotypes and prevent application as an l-dopa cotreatment. Here, we demonstrate oxidation of AFMT to α-fluoromethyldopa in vitro by recombinant human tyrosine hydroxylase. We then develop AFMT analogues that retain activity against bacterial decarboxylases but have reduced susceptibility to host hydroxylation. Suitable arenes for inhibitor design were identified using assays with commercially available noncanonical amino acids, which revealed aryl difluorination as a promising modification. Difluoroaryl AFMT derivatives are less prone to degradation by tyrosine hydroxylase in vitro yet still inhibit l-dopa metabolism by bacterial decarboxylases. This work exemplifies how substrate reactivity can streamline design of mechanism-based enzyme inhibitors, as well as how constraints posed by the host can be incorporated during development of microbiome-targeted therapeutics. The compounds reported here are promising starting points for future studies in animal models and further exploration of gut bacterial effects on l-dopa treatment efficacy.",
-      "oa_url": "https://doi.org/10.64898/2026.04.08.717077",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00480",
-      "openalex_id": "https://openalex.org/W7153110249",
-      "primary_topic": {
-        "id": "https://openalex.org/T10085",
-        "display_name": "Parkinson's Disease Mechanisms and Treatments",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2728",
-          "display_name": "Clinical Neurology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Conformational Plasticity of Orthosteric Pocket Enables the Discovery of a Novel PAD4-Selective Inhibitor",
-      "authors": [
-        "Masaya Yamaguchi",
-        "Won Young Choi",
-        "Jeanne S. Chang",
-        "Parag V. Sahasrabudhe",
-        "Chulho Choi",
-        "Gary M. Chinigo",
-        "Paul Balbo",
-        "Christopher L. McClendon",
-        "Ian Perry",
-        "Li Xing",
-        "Leslie A. Dakin",
-        "Jennifer E. Davoren",
-        "John I. Trujillo",
-        "Stephen W. Wright",
-        "Mihir D. Parikh",
-        "Frank Lovering",
-        "Kentaro Futatsugi",
-        "Rubben Torella",
-        "Mary Ellen Banker",
-        "Fabien Vincent",
-        "Reto Horst",
-        "Huixian Wu",
-        "Mark E. Schnute"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00655",
-      "abstract": "Peptidyl-arginine deiminase (PAD) family enzymes are pivotal enzymes that catalyze the citrullination of arginine in substrate proteins. Elevated levels of citrullinated proteins are tightly linked to the incidence of rheumatoid arthritis, neurodegenerative diseases, and cancers, thus highlighting PAD enzymes as important therapeutic targets. Although several PAD isozyme-selective and non-selective small molecule inhibitors have been reported over the last decade, it remains important to identify distinct ligands that may offer differentiated therapeutic potential or selectivity. Herein, we present a PAD4-selective inhibitor identified through a structure-based virtual screen, which binds to a distinct site from known inhibitors. Biochemical and biophysical characterizations show that the inhibitor is selective for PAD4 over PAD1/PAD2/PAD3 via targeting the orthosteric site preferably at low calcium concentrations. A co-crystal structure of the inhibitor-bound PAD4 shows that the inhibitor binds to an unprecedented pocket near the catalytic site present at low calcium concentrations and stabilizes the catalytically inactive conformation. Owing to its distinctive binding site, this inhibitor series is designated as \"Orthosteric B inhibitors\". Structural analysis suggests a unique conformational plasticity of the PAD4 catalytic module, which may help rationalize the PAD4 selectivity of Orthosteric B inhibitors. Further structure-based drug design and computational approaches enabled optimization of the hit to afford a potent PAD4 inhibitor capable of blocking PAD4-mediated protein citrullination in human neutrophils.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00655",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00655",
-      "openalex_id": "https://openalex.org/W7236147999",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Linker Optimization Enhances Wash-Free Imaging of Escherichia coli Dihydrofolate Reductase-Tagged Proteins",
-      "authors": [
-        "Shun Ito",
-        "Tomoki Miyazaki",
-        "Moeka Ajiki",
-        "Masaru Yoshikawa",
-        "Keita Tsutsui",
-        "Shinya Tsukiji"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00686",
-      "abstract": "Protein tagging based on the trimethoprim (TMP)-Escherichia coli dihydrofolate reductase (eDHFR) pair enables selective fluorescence imaging through high-affinity, noncovalent ligand binding. Here, we systematically investigated how linker structure, linker amide chemistry, and fluorophore identity influence the performance of TMP-based fluorescent probes. A library of 15 probes based on TMR, MaP555, and JF526 was synthesized and evaluated in vitro and in cells. Linker optimization markedly affected probe lipophilicity, intracellular labeling efficiency, image contrast, and labeling kinetics. Increasing linker hydrophobicity generally promoted efficient intracellular labeling, whereas excessive hydrophobicity increased intracellular background fluorescence. Amide N-methylation emerged as an effective strategy for improving cellular probe performance and was incorporated into the best-performing probes in all three fluorophore series. In vitro fluorogenicity was not necessarily predictive of live-cell imaging performance. The optimized probes enabled efficient wash-free imaging of diverse eDHFR-tagged intracellular structures. These findings provide practical design principles for improving TMP-based fluorescent probes and may guide the development of probes for other protein-tagging systems.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00686",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00686",
-      "openalex_id": "https://openalex.org/W7236219129",
-      "primary_topic": {
-        "id": "https://openalex.org/T10540",
-        "display_name": "Advanced Fluorescence Microscopy Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1304",
-          "display_name": "Biophysics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Thermodynamic Evaluation of the Extracellular Zinc Chelator ZX1 Reveals Irving–Williams Selectivity and Preferential Sequestration of Cellular Copper",
-      "authors": [
-        "Abigail H. Wright",
-        "Christoph J. Fahrni"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00784",
-      "abstract": "Synthetic chelators are essential tools for investigating the physiological roles of metal ions. The interpretation of their biological effects critically depends on the in vitro characterization of their metal-binding selectivity under biologically relevant conditions together with direct validation of their cellular activity. In this study, we evaluated the coordination mode, solution dynamics, and binding selectivity of the widely used extracellular Zn(II) chelator ZX1. Titration of ZX1 with Zn(II) confirmed exclusive formation of a complex with 1:1 binding stoichiometry, with line broadening in the 1H NMR spectrum of the ZX1-Zn(II) complex indicating fluxional intraligand exchange dynamics. Spectrophotometric competition titrations across the first-row transition metal series revealed that the thermodynamic affinity of ZX1 strictly adheres to the Irving-Williams series, with affinities progressively increasing from Mn(II) to Cu(II) before decreasing sharply for Zn(II). Consequently, ZX1 binds Cu(II) with more than five orders of magnitude greater affinity than Zn(II). Consistent with these findings, ICP-MS elemental quantification revealed that incubation of 3T3 fibroblasts with ZX1 resulted in up to 70% depletion of total cellular copper, while cellular zinc levels remained statistically unaltered. In addition, cyclic voltammetry studies and binding competition assays with BCS demonstrated that ZX1 can access attomolar buffered Cu(I) through an oxygen-dependent redox-trapping mechanism that closely parallels TPEN-induced copper sequestration. Together, these results demonstrate that ZX1 preferentially coordinates Cu(II) over Zn(II) and acts in cell culture primarily as an extracellular copper sink. These findings not only provide a basis for interpreting the biological effects of ZX1 but also highlight the importance of directly evaluating the metal-binding selectivity and cellular metal levels when applying metal-selective chelators in biological systems.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00784",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00784",
-      "openalex_id": "https://openalex.org/W7236399978",
-      "primary_topic": {
-        "id": "https://openalex.org/T10915",
-        "display_name": "Trace Elements in Health",
-        "field": {
-          "id": "https://openalex.org/fields/29",
-          "display_name": "Nursing"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2916",
-          "display_name": "Nutrition and Dietetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Investigating the Domain Selectivity of Dual Inhibitors of Angiotensin I-Converting Enzyme and Neprilysin",
-      "authors": [
-        "Joanna Żukowska",
-        "Gyles E. Cozier",
-        "Lauren B. Coulson",
-        "Charles J. Eyermann",
-        "Gregory S. Basarab",
-        "Sylva L. U. Schwager",
-        "Kelly Chibale",
-        "Edward D. Sturrock",
-        "K. Ravi Acharya"
-      ],
-      "journal": "Biochemistry",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acs.biochem.6c00635",
-      "abstract": "Cardiovascular diseases, driven primarily by hypertension, depend on blood pressure regulation through the renin-angiotensin-aldosterone system (RAAS), endothelin system (ES), and natriuretic peptide and kinin system (NPKS). These pathways require balanced peptide processing by enzymes such as angiotensin-converting enzyme (ACE) and neprilysin (NEP). Current antihypertensive therapies inhibit both the N-domain (nACE) and C-domain (cACE) of ACE, often causing undesirable side effects. To address this, cACE-selective inhibitors have been developed, while simultaneous inhibition of cACE and NEP has demonstrated improved pharmacological efficacy in hypertensive mice. Enzyme kinetic analyses and X-ray crystallography identified three dual cACE/NEP inhibitors (AD017, AD018, and AD019), each exhibiting approximately 10-fold selectivity for cACE over nACE. Notably, AD019 combined this cACE selectivity with low-nanomolar NEP inhibition, making it the most promising lead. These findings demonstrate that hydrophobic P1/P1' residues and a bulky aromatic P2' group optimally exploit the hydrophobic subsites of cACE and NEP for drug design.",
-      "oa_url": "https://doi.org/10.1021/acs.biochem.6c00635",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acs.biochem.6c00635",
-      "openalex_id": "https://openalex.org/W7235911556",
-      "primary_topic": {
-        "id": "https://openalex.org/T11001",
-        "display_name": "Renin-Angiotensin System Studies",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2705",
-          "display_name": "Cardiology and Cardiovascular Medicine"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Persistent, Hidden Ensemble of Coding Sequence Structures Facilitates Translation of the SERPINA1 mRNA",
-      "authors": [
-        "J. Winston Arney",
-        "Pascale D. Paul",
-        "Alain Laederach",
-        "Kevin M. Weeks"
-      ],
-      "journal": "Biochemistry",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acs.biochem.6c00453",
-      "abstract": "Messenger RNAs fold into complex structures that regulate translation by imposing energetic barriers to ribosome scanning and elongation. While individual stem-loop motifs are well-established to modulate translation, cellular RNAs often populate heterogeneous structural ensembles whose impact on protein synthesis remains unexplored. Here, we use single-molecule correlated chemical probing (smCCP) to reveal that the early coding sequence of the human SERPINA1 mRNA forms a three-state structural ensemble that is hidden to conventional population-average analysis. During translation, structures within this ensemble are unfolded to accommodate ribosome binding. By coupling structure analysis of the native sequence and structure-modulating point mutants with translational readout, we find that the ensemble-averaged unfolding energy, not the stability of any single state, is the strongest predictor of translational efficiency. Critically, collapsing the ensemble to a single dominant state substantially represses translation, revealing that structural heterogeneity supports translation. Our findings indicate that even a highly translated mRNA is not simply unfolded during translation but instead forms a persistent structural ensemble that facilitates protein expression. This work identifies structural heterogeneity as a regulatory layer in SERPINA1 translation and suggests that ensemble dynamics, not just individual structures, broadly govern mRNA function.",
-      "oa_url": "https://doi.org/10.1021/acs.biochem.6c00453",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acs.biochem.6c00453",
-      "openalex_id": "https://openalex.org/W7236352545",
-      "primary_topic": {
-        "id": "https://openalex.org/T10521",
-        "display_name": "RNA and protein synthesis mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Disturbed proteostasis is the key event that triggers the induction of cellular senescence through the regulation of chromatin organization and genome stability",
-      "authors": [
-        "Yuki Takauji",
-        "Keisuke Tanabe",
-        "Haruna Miyashita",
-        "Takuma Katakawa",
-        "Saeri Fujii",
-        "Mami Sugimoto",
-        "Atsuki En",
-        "Dai Ayusawa",
-        "Michihiko Fujii"
-      ],
-      "journal": "FEBS Journal",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1111/febs.70789",
-      "abstract": "Mammalian cells undergo irreversible proliferation arrest when exposed to stresses, a phenomenon termed cellular senescence. Various types of stress induce cellular senescence; nonetheless, senescent cells show similar phenotypes overall. Cells undergo cellular senescence through similar mechanisms, regardless of the type of stress encountered. Here, we aimed to reveal the mechanisms underlying cellular senescence. We have previously shown that lamin B receptor (LBR), which is a protein that regulates heterochromatin organization, was downregulated in senescent cells, and downregulation of LBR induced cellular senescence. Additionally, we have shown that downregulation of protein synthesis effectively suppressed cellular senescence. Accordingly, chromatin organization and protein synthesis are implicated in the regulation of this process. We examined their roles and revealed that protein synthesis was upregulated during the induction of cellular senescence, and upregulated protein synthesis caused disturbed proteostasis that led to the decreased LBR protein levels. Furthermore, we showed that decreased LBR protein levels induced cellular senescence through altered chromatin organization and increased genome instability. Importantly, these findings revealed a link between protein synthesis and chromatin organization, and accounted for the phenotypes of senescent cells showing disturbed proteostasis, altered chromatin organization and increased genome instability. Our findings provide novel insights into the mechanisms of cellular senescence.",
-      "oa_url": "https://doi.org/10.1111/febs.70789",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/febs.70789",
-      "openalex_id": "https://openalex.org/W4408153382",
-      "primary_topic": {
-        "id": "https://openalex.org/T10937",
-        "display_name": "Telomeres, Telomerase, and Senescence",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1307",
-          "display_name": "Cell Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "The non‐canonical inflammasome: Complexity transcending a mouse vs. human distinction",
-      "authors": [
-        "Musa Çelik",
-        "Elif Eren"
-      ],
-      "journal": "FEBS Journal",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1111/febs.70795",
-      "abstract": "The non-canonical inflammasome is a cytosolic innate immune complex that plays a central role in the recognition of lipopolysaccharide (LPS) from Gram-negative bacteria. Mediated by Caspase-11 in mice and Caspase-4 and Caspase-5 in humans, this pathway triggers IL-1β and IL-18 secretion as well as Gasdermin D-mediated pyroptosis. Cleaved Gasdermin D forms membrane pores that facilitate cytokine release and promote clearance of infected cells. Over the past decade, emerging findings have revealed that this pathway is far more intricate than initially appreciated. In this viewpoint, we reassess discoveries that have reshaped our understanding of immunity against Gram-negative bacteria. Species-specific differences in LPS recognition, guanylate binding protein (GBP) involvement, and downstream effector activation are examined. We highlight key questions regarding the divergent roles of Caspase-4 and Caspase-5 in this pathway. In addition, we discuss immune escape strategies that hijack the non-canonical inflammasome. Inflammasome-independent functions extending beyond bacterial recognition are considered, and their broader implications are evaluated. Overall, this viewpoint revisits the classical inflammasome framework and reframes the non-canonical pathway as a complex, dynamic, and context-dependent signaling system.",
-      "oa_url": "https://doi.org/10.1111/febs.70795",
-      "license": null,
-      "journal_url": "https://doi.org/10.1111/febs.70795",
-      "openalex_id": "https://openalex.org/W7236117236",
-      "primary_topic": {
-        "id": "https://openalex.org/T11078",
-        "display_name": "Inflammasome and immune disorders",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Structural insights into Bifidobacterium bifidum blood group B α‐1,3‐galactosidase and its flexible carbohydrate‐binding domain",
-      "authors": [
-        "Qing Weng",
-        "Zengwei Liao",
-        "Toma Kashima",
-        "Ruigeng Ji",
-        "Yosuke Teshirogi",
-        "Akimasa Miyanaga",
-        "Tohru Terada",
-        "Hisashi Ashida",
-        "Shinya Fushinobu"
-      ],
-      "journal": "FEBS Journal",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1111/febs.70793",
-      "abstract": "Bifidobacterium bifidum α-1,3-galactosidase (AgaBb) is a multidomain extracellular enzyme that specifically cleaves the blood group B antigen via its glycoside hydrolase family 110 (GH110) domain to produce the H antigen. While AgaBb possesses a carbohydrate-binding module (CBM) family 51 domain (BbCBM51) that binds the B antigen, the structural basis of its interaction with the catalytic domain remains unknown. Here, we determined the near full-length structure of AgaBb using cryogenic electron microscopy (cryo-EM), revealing that the glycan-binding site of BbCBM51 is oriented toward the GH110 catalytic site. Furthermore, we determined the crystal structure of the isolated BbCBM51 domain. The ligand-binding site of BbCBM51 shows low sequence and structural conservation compared with other CBM51 homologs, suggesting a distinct mode of B trisaccharide recognition. Three-dimensional variability analysis of the cryo-EM data captured three conformational states (minor open and closed states, and a major intermediate state), highlighting significant flexibility in which the distance between the catalytic and CBM sites ranges from 30 to 47 Å. Principal component analysis of molecular dynamics simulations demonstrated that the rotational motion of BbCBM51 is the most prominent structural displacement. Based on these structural insights and the observed domain flexibility, we propose that BbCBM51 contributes to efficient capture and processing of the B antigen presented on the flexible host intestinal mucin glycoproteins.",
-      "oa_url": "https://doi.org/10.1111/febs.70793",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/febs.70793",
-      "openalex_id": "https://openalex.org/W7236425970",
-      "primary_topic": {
-        "id": "https://openalex.org/T10602",
-        "display_name": "Glycosylation and Glycoproteins Research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Retraction: Peroxide-mediated chromatin remodelling of a nuclear factor kappaB site in the mouse inducible nitric oxide synthase promoter",
-      "authors": [
-        "Junping Wei",
-        "Hongtao Guo",
-        "Chengjiang Gao",
-        "Paul C. Kuo"
-      ],
-      "journal": "Biochemical Journal",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1042/bj20031235_ret",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1042/bj20031235_ret",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1042/bj20031235_ret",
-      "openalex_id": "https://openalex.org/W7235959495",
-      "primary_topic": {
-        "id": "https://openalex.org/T10222",
-        "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Structural and Functional Proteomics Reveal the Molecular Response of Human Lung Cells to Paraoxon Exposure",
-      "authors": [
-        "Tong Zhang",
-        "Snigdha Sarkar",
-        "Victoria N. Prozapas",
-        "Chathuri J. Kombala",
-        "Abdullah Shouaib",
-        "Madelyn R. Berger",
-        "Chelsea Hutchinson-Bunch",
-        "William Chrisler",
-        "Kristin M. Engbrecht",
-        "Josie Eder",
-        "Jennifer E. Kyle",
-        "Isaac Kwame Attah",
-        "Rosalie Chu",
-        "Song Feng",
-        "Ivo Díaz Ludovico",
-        "Vivian Lin",
-        "John Melchior"
-      ],
-      "journal": "Molecular & Cellular Proteomics",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1016/j.mcpro.2026.101705",
-      "abstract": "Technologies that facilitate rapid and comprehensive assessment of emerging chemicals of concern will enable toxicologists to respond promptly and effectively to mitigate their harmful effects. In this study, we demonstrate the utility of integrating advanced proteomics techniques including activity-based protein profiling (ABPP), thermal proteome profiling (TPP), and limited proteolysis-coupled mass spectrometry (LiP-MS) in uncovering how xenobiotic agents influence biological pathways. Using paraoxon, a well-studied organophosphate (OP), we found that treatment of human lung epithelial cells inhibited enzymes involved in lipid metabolism and induced corresponding changes in the lipidome. Activity-based protein profiling revealed selective inhibition of hydrolases by paraoxon, whereas TPP uncovered dose-dependent thermal stability changes in specific proteins, including stabilization of protein phosphatase methylesterase (PPME1) and destabilization of its substrate protein phosphatase 2A (PP2A). Using LiP-MS combined with molecular docking, we identified multiple putative paraoxon binding sites on the large, multifunctional enzyme fatty acid synthase (FASN), including unexpected interactions at the ketoacyl synthase and dehydratase domains. These paraoxon-induced perturbations suggest cellular toxicity may be related to the disruption of critical biomolecular interactions orchestrating G2/M transition, leading to delayed entry into mitosis, and the regulation on lipid metabolism. This work demonstrates how integration of chemoproteomic and structural proteomic techniques can provide complementary insights into mechanisms contributing to chemical toxicity.",
-      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101705",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101705",
-      "openalex_id": "https://openalex.org/W7235483632",
-      "primary_topic": {
-        "id": "https://openalex.org/T10519",
-        "display_name": "Advanced Proteomics Techniques and Applications",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1607",
-          "display_name": "Spectroscopy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Proteome‐wide intrinsic disorder is associated with adaptability and interaction complexity in parasitic flukes",
-      "authors": [
-        "Anjelika Duarah",
-        "Vladimir N. Uversky",
-        "Timir Tripathi"
-      ],
-      "journal": "Protein Science",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1002/pro.70877",
-      "abstract": "Intrinsic disorder is an important structural feature of proteins involved in regulation, molecular recognition, and dynamic interactions. Here, we performed a proteome-wide comparative analysis of intrinsic disorder across 14 parasitic fluke species and the free-living flatworm Schmidtea mediterranea. Proteomes were analyzed using six disorder predictors, with PONDR® VSL2B used for comparative classification and an independent analysis with ESpritz to assess the robustness of predicted disorder patterns. Charge-hydropathy versus cumulative distribution function (CH-CDF) analysis was further used to characterize the overall structural organization of the proteomes. Disorder-enriched proteins were functionally annotated using InterProScan and classified according to Gene Ontology (GO) terms. Parasitic fluke proteomes showed moderate-to-high levels of predicted intrinsic disorder, with a greater representation of highly disordered proteins than S. mediterranea. Segment-level analysis similarly indicated a higher occurrence of extended disordered regions in parasitic flukes. Despite the widespread occurrence of disorder, CH-CDF analysis showed that most proteins retained predominantly structured frameworks, with mixed and highly disordered proteins constituting smaller fractions of the proteomes. Functional classification revealed consistent associations of disorder-enriched proteins with binding, biological regulation, developmental processes, and protein-containing complexes. GO terms related to interspecies interaction and immune system processes were also detected in several parasitic species. Overall, these findings establish a comparative proteome-wide framework showing that intrinsic disorder is widespread across parasitic flukes and is associated with functional categories relevant to regulatory and interaction-driven biology. The results provide a basis for further investigation of intrinsically disordered proteins in parasite adaptation and host-associated biology.",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13782835/",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/pro.70877",
-      "openalex_id": "https://openalex.org/W7236603188",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Bind me if you can: Transcription factor target search in condensed chromatin",
-      "authors": [
-        "Jan Huertas",
-        "Job A. Huxford",
-        "Maria Julia Maristany",
-        "Rosana Collepardo‐Guevara",
-        "Bryan A. Gibson"
-      ],
-      "journal": "Current Opinion in Structural Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1016/j.sbi.2026.103436",
-      "abstract": "",
-      "oa_url": "https://www.repository.cam.ac.uk/handle/1810/411625",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.sbi.2026.103436",
-      "openalex_id": "https://openalex.org/W7236061035",
-      "primary_topic": {
-        "id": "https://openalex.org/T13187",
-        "display_name": "Diffusion and Search Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "RNA ensembles: From sequence to cellular function",
-      "authors": [
-        "Minh Chau Nguyen",
-        "Ethan A. Chen",
-        "Hashim M. Al‐Hashimi"
-      ],
-      "journal": "Current Opinion in Structural Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1016/j.sbi.2026.103437",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.sbi.2026.103437",
-      "openalex_id": "https://openalex.org/W7236143182",
-      "primary_topic": {
-        "id": "https://openalex.org/T10521",
-        "display_name": "RNA and protein synthesis mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Glioblastoma–Neuroblastoma Cocultured Multicellular Spheroid Model for Evaluating Temozolomide Response",
-      "authors": [
-        "Sivasubramanian Murugappan",
-        "Ajay K. Mali",
-        "Puja Sandbhor",
-        "Nanasaheb D. Thorat"
-      ],
-      "journal": "ChemBioChem",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1002/cbic.70606",
-      "abstract": "Glioblastoma is the most lethal primary brain tumor, and its resistance to therapy is increasingly understood to arise not from tumor cells alone but also from their integration into the surrounding neural circuitry. However, no existing preclinical spheroid model isolates the direct effect of neuronal-lineage cells on glioblastoma's drug response within a rapid, scalable 3D system. We developed a heterotypic 3D coculture spheroid combining glioblastoma (U87-MG) with a neuronal-lineage surrogate population (SH-SY5Y) via the agarose liquid overlay method to directly understand this gap. Subsequently, growth, morphology, hypoxia, and temozolomide (TMZ) response over 14 days against glioblastoma only and neuroblastoma only spheroids were characterized. The coculture adopted a glioblastoma like compact, chemoresistant architecture yet, contrary to what this architecture alone would predict, it showed measurable chemosensitivity at every TMZ concentration tested, including 10 µM, a dose at which neither monoculture responded at all. This indicates that the neuronal-lineage surrogate population alters the overall TMZ response of the coculture spheroids. Drug-response data from glioblastoma only models may therefore not reflect true tumor behavior in the presence of neuronal-lineage cells, supporting the inclusion of neuronal-lineage surrogate components in preclinical glioblastoma drug screening.",
-      "oa_url": "https://doi.org/10.1002/cbic.70606",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/cbic.70606",
-      "openalex_id": "https://openalex.org/W4404261193",
-      "primary_topic": {
-        "id": "https://openalex.org/T10129",
-        "display_name": "Glioma Diagnosis and Treatment",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Heparin Trigger Peptide‐Dependent Circular Dichroism and Microscale Thermophoresis Responses",
-      "authors": [
-        "Tünde Juhász",
-        "Mayra Quemé‐Peña",
-        "Tamás Beke‐Somfai"
-      ],
-      "journal": "ChemBioChem",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1002/cbic.70605",
-      "abstract": "The highly anionic oligosaccharide heparin can readily interact with cationic compounds involving antimicrobial peptides (AMPs), affecting their activities. To characterize their interactions, we tested the performance of microscale thermophoresis (MST) in comparison with circular dichroism (CD). The four selected cationic, helical AMPs displayed characteristic differences. Highly similar CD patterns and MST responses were found with low molecular weight pharmaceutical heparins, while the ultra-short fondaparinux induced reduced effects. CD and MST responses were found to be defined primarily by the peptide sequence. MST signal variations range from low amplitude or noisy responses to high amplitude changes fitting to single sigmoid function or showing complex pattern. Including long-chain heparins, the effective concentration of the peculiar MST responses could vary with the length. We conclude that the MST method can discriminate among peptides of the same structural class, likely due to the combination of several factors determining the response. From the conformational view, peptide-dependent structural variations related to helicity and oligomeric state in the complex can be derived from CD spectral features. Our study highlights method-dependent response variations that can readily result in several orders of magnitude differences in the apparent binding constant, the potential reasons for which are also discussed.",
-      "oa_url": "https://doi.org/10.1002/cbic.70605",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/cbic.70605",
-      "openalex_id": "https://openalex.org/W7236090708",
-      "primary_topic": {
-        "id": "https://openalex.org/T11103",
-        "display_name": "Antimicrobial Peptides and Activities",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2404",
-          "display_name": "Microbiology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Identification and Characterization of a Novel Priestia aryabhattai Phenolic Acid Decarboxylase for 4‍‐‍Vinylphenol Derivatives Production",
-      "authors": [
-        "Boris A. Tran",
-        "Justine Chau",
-        "Florent Allais",
-        "Nabila Imatoukene",
-        "Louis M. M. Mouterde"
-      ],
-      "journal": "ChemBioChem",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1002/cbic.70607",
-      "abstract": "Phenolic acid decarboxylases (PADs) catalyze the nonoxidative decarboxylation of hydroxycinnamic acids into vinyl derivatives. In this study, a PAD cofactor-independent from Priestia aryabhattai (PaPAD) was identified using the basic alignment search tool (BLAST) with the DNA sequence of the PAD from Bacillus subtilis as parent sequence. Sequence analysis revealed a high identity with PADs from B. subtilis (89%) and Bacillus licheniformis (84%), consistent with the phylogenetic affiliation of Priestia within the Bacillus genus. Key catalytic residues were found to be highly conserved, suggesting functional conservation of the decarboxylation mechanism. The corresponding enzyme was heterologously expressed and Michaelis-Menten kinetic parameters were determined using fluorescence spectroscopy indicating, in the conditions tested, Vmax values for p-coumaric acid, ferulic acid, and caffeic acid were respectively 0.129, 0.077 and 0.023 µM.s-1 and Km values were respectively 0.162, 0.109 and 0.206 mM. The enzyme showed optimal activity at pH 5.4 and 45 °C, and retained up to 80% of its activity over 7 days under mild conditions (pH 6.5, 25 °C). Coupled with a good overexpression yield (200 ± 25 mg.L-1), these results highlight the application potential of PaPAD for the biosynthesis of renewable vinylphenol derivatives.",
-      "oa_url": "https://doi.org/10.1002/cbic.70607",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/cbic.70607",
-      "openalex_id": "https://openalex.org/W7236237236",
-      "primary_topic": {
-        "id": "https://openalex.org/T14150",
-        "display_name": "Biochemical and biochemical processes",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1305",
-          "display_name": "Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Domain‐Swapped Self‐Peptide Modulated Protein ‍Folding",
-      "authors": [
-        "Koushik Chalki",
-        "Sri Rama Koti Ainavarapu"
-      ],
-      "journal": "ChemBioChem",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1002/cbic.70613",
-      "abstract": "Designing self-peptides that modulate the folding behavior of their parent proteins has emerged as a promising strategy for controlling protein folding and function. Existing approaches derive such peptides from regions involved in early folding events requiring prior identification of the folding nucleus and limiting their applicability. Here, we introduce an alternative strategy based on three-dimensional domain swapping, hypothesizing that the domain-swapped segment can function as an external folding modifier. Using domain-swapped azurin as a model system, we engineered a nonenzymatic hydroxylamine-cleavable site into the hinge region, enabling selective cleavage and isolation of the swapped segment as a self-peptide. Kinetic folding experiments revealed a concentration-dependent effect on azurin refolding: low peptide concentrations inhibited folding, whereas higher concentrations accelerated it. Biophysical characterization showed that the isolated peptide spontaneously self-associates into oligomers through hydrophobic interactions. Changes in peptide concentration shift the monomer-oligomer equilibrium, altering how the peptide interacts with the parent protein during refolding and thereby producing opposite effects on folding kinetics. Our findings establish domain-swapped structural elements as self-peptides for modulating protein folding, providing a general strategy to engineer folding modifiers without prior knowledge of the folding nucleus and offering new opportunities to probe and manipulate protein-folding energy landscapes.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/cbic.70613",
-      "openalex_id": "https://openalex.org/W7236631231",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",

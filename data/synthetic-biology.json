@@ -1,13 +1,13 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-18T06:21:42.978936+00:00",
+  "fetched_at": "2026-12-19T07:28:49.898194+00:00",
   "period": {
-    "from": "2026-11-18",
-    "to": "2026-12-18"
+    "from": "2026-11-19",
+    "to": "2026-12-19"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 30,
+    "ACS Synthetic Biology": 28,
     "Metabolic Engineering": 11,
     "Nature Chemical Biology": 32,
     "Nature Biotechnology": 23,
@@ -18,12 +18,117 @@
     "Synthetic and Systems Biotechnology": 10,
     "Current Opinion in Biotechnology": 13,
     "Biotechnology Journal": 10,
-    "Trends in biotechnology": 18,
-    "ACS Chemical Biology": 29,
+    "Trends in biotechnology": 20,
+    "ACS Chemical Biology": 27,
     "Nature Reviews Bioengineering": 5,
     "Microbial Biotechnology": 7
   },
   "works": [
+    {
+      "title": "Beyond the Thiol: Empowering Phage Display through Chemical, Enzymatic, and Genetic Alterations of Diverse Functional Groups",
+      "authors": [
+        "Brittney Chau",
+        "Jianmin Gao"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1021/acschembio.6c00892",
+      "abstract": "Peptide drug discovery is vastly dominated by high-throughput screening platforms. By taking advantage of directed evolution, genetically encoded peptide libraries with millions to quadrillion members can be rapidly screened to identify peptide ligands for diverse biological targets. Phage display is a widely used directed evolution screening system and has seen a new wave of advances over the past 10−15 years. From simple linear or disulfide-cyclized peptides to non-natural peptide structures, these new developments in peptide phage library generation have enhanced chemical and structural diversity, also providing favorable druglike properties, like enhanced metabolic stability, greater potency, and resistance to reducing conditions. Chemical phage modifications have heretofore largely relied on chemistries of cysteine thiols, although a number of new methods have emerged in recent literature to allow phage library alteration at noncysteine residues. This expanded capacity for phage library engineering results from the clever use of chemoselective reactions, enzyme-mediated ligation and macrocyclization chemistries, and noncanonical amino acid incorporations. This contribution seeks to review these novel methods that allow phage library alteration at diverse functional groups beyond thiol. Special focus is placed on the design principles as well as potential limitations of pertinent methods to best advise their applications by nonexpert groups.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00892",
+      "openalex_id": "https://openalex.org/W7252728476",
+      "primary_topic": {
+        "id": "https://openalex.org/T10911",
+        "display_name": "Chemical Synthesis and Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Transcription-Translation Array Platform for Spatially Resolved Analysis of Interfacial Enzyme Activity",
+      "authors": [
+        "Layla R. Goddard",
+        "Victoria L. Bemmer",
+        "Siobhan A. Patel",
+        "Alexandra H. Rodger",
+        "Helen A. Vincent",
+        "Samuel C. Robson",
+        "Garry P. Scarlett",
+        "Daniela Lopes Cardoso",
+        "Anastasia J. Callaghan"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00682",
+      "abstract": "Methods that directly link nucleic acid encoded expression to measurable enzyme activity at material interfaces remain limited. Here, we extend our RNA array platform into a transcription-translation array system (TTAS) that couples spatially resolved cell-free expression to activity on a solid substrate. Biotinylated DNA templates encoding the polyethylene terephthalate (PET) depolymerase LCC^ICCG were transcribed and captured as RNA arrays through a 3' streptavidin-binding aptamer. Translation was then performed opposite a PET surface within individual isolator-defined reaction wells, enabling enzymatic activity to be assessed at positions corresponding to the original RNA array features. Unpurified cell-free expressed LCC^ICCG generated detectable PET surface etching, and TTAS-generated activity increased with template concentration, as assessed by both scanning electron microscopy and atomic force microscopy. This proof-of-concept links spatially programmed gene expression to measurable interfacial enzyme activity, establishing a foundation for future multiplexed analysis of enzymes and variants acting on solid-phase substrates.",
+      "oa_url": "https://doi.org/10.1021/acssynbio.6c00682",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00682",
+      "openalex_id": "https://openalex.org/W7252695012",
+      "primary_topic": {
+        "id": "https://openalex.org/T10521",
+        "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Clickable Probe Derived from a Mitochondrion-Targeted Iron Chelator with Antiparasitic Activity",
+      "authors": [
+        "Colin Bertrand",
+        "Elise Tordeux",
+        "Yann Bordat",
+        "Róbert Šuťák",
+        "Suzanne Peyrottes",
+        "David Egron",
+        "Sébastien Besteiro"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1021/acschembio.6c00823",
+      "abstract": "Mitochondria are attracting considerable interest as therapeutic targets in a wide range of diseases, driving the development of strategies to selectively deliver bioactive molecules to this organelle. Among these, conjugation to lipophilic cations such as triphenylphosphonium (TPP) has emerged as one of the most widely used approaches for mitochondrial targeting. We previously showed that MitoDFX, a TPP-conjugated derivative of the iron chelator deferasirox (DFX), exhibits potent antiparasitic activity against apicomplexan parasites and trypanosomes. However, direct evidence that TPP-mediated delivery promotes mitochondrial accumulation in parasites has been lacking due to the absence of suitable chemical probes. Here, we report the synthesis of cMitoDFX, a bioorthogonally clickable analogue of MitoDFX that enables direct visualization of the mitochondria-targeted iron chelator while preserving its biological activity. Incorporation of an alkyne handle onto the TPP moiety generated a versatile probe compatible with click chemistry-based fluorescence labeling without compromising antiparasitic potency. Using a mammalian cell infection model of Toxoplasma gondii, we demonstrate that cMitoDFX retains nanomolar activity against intracellular parasites and can be selectively labeled in situ. Fluorescence imaging revealed that the probe accumulates within, or in close proximity to, the parasite mitochondrion, providing direct experimental validation of TPP-mediated mitochondrial targeting. Beyond confirming the intracellular localization of MitoDFX, cMitoDFX establishes a broadly applicable chemical platform for investigating the uptake, trafficking, and intracellular fate of TPP-conjugated molecules. This clickable TPP scaffold should facilitate mechanistic studies of mitochondria-targeted therapeutics and accelerate the development of organelle-directed compounds against parasitic diseases and other pathologies.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00823",
+      "openalex_id": "https://openalex.org/W7252715005",
+      "primary_topic": {
+        "id": "https://openalex.org/T11440",
+        "display_name": "Click Chemistry and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1605",
+          "display_name": "Organic Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
     {
       "title": "FINDing your partners",
       "authors": [
@@ -121,7 +226,7 @@
         "Lu Hu",
         "Jinyu Lin",
         "Liping Sun",
-        "Alison Berezuk",
+        "Alison M. Berezuk",
         "Katharine S. Tuttle",
         "Xing Quan Zhu",
         "Hyuk‐Soo Seo",
@@ -144,7 +249,7 @@
       "date": "2026-12-16",
       "doi": "https://doi.org/10.1038/s41589-026-02429-1",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41589-026-02429-1",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41589-026-02429-1",
       "openalex_id": "https://openalex.org/W7252600926",
@@ -527,7 +632,7 @@
         "Tori Tappen",
         "Teresa Rodriguez",
         "Erik D. Layton",
-        "Thomas J. Scriba",
+        "Thomas Jens Scriba",
         "Chyung-Ru Wang",
         "Adriaan J. Minnaard",
         "Chetan Seshadri"
@@ -2758,7 +2863,7 @@
         "Paula Teucher",
         "Christian Rückert",
         "Tobias Busche",
-        "Lars M. Blank",
+        "Lars Mathias Blank",
         "Till Tiso"
       ],
       "journal": "Metabolic Engineering",
@@ -2770,8 +2875,8 @@
       "journal_url": "https://doi.org/10.1016/j.ymben.2026.102603",
       "openalex_id": "https://openalex.org/W7252628138",
       "primary_topic": {
-        "id": "https://openalex.org/T10497",
-        "display_name": "Fungal and yeast genetics research",
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -3848,7 +3953,7 @@
         "Pavlos Kotidis",
         "Gary B. Finka",
         "Eleftherios Terry Papoutsakis",
-        "Marianthi Ierapetritou"
+        "Marianthi G. Ierapetritou"
       ],
       "journal": "Biotechnology Journal",
       "date": "2026-12-01",
@@ -3905,6 +4010,37 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Research security needs actionable transparency",
+      "authors": [
+        "Ge Wang",
+        "Mengzhou Li"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.11.015",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.2139/ssrn.7589858",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.015",
+      "openalex_id": "https://openalex.org/W7220952386",
+      "primary_topic": {
+        "id": "https://openalex.org/T13055",
+        "display_name": "Global Security and Public Health",
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3312",
+          "display_name": "Sociology and Political Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
         }
       }
     },
@@ -4092,7 +4228,7 @@
       "authors": [
         "Weigao Wang",
         "Vivian Yu",
-        "Mark Blenner",
+        "Mark A. Blenner",
         "Christopher D. Nelson"
       ],
       "journal": "Trends in biotechnology",
@@ -4517,6 +4653,40 @@
       }
     },
     {
+      "title": "Engineered Lactococcus cremoris as a living probe for multimodal gastrointestinal imaging",
+      "authors": [
+        "Martin Rech RAMOS",
+        "Néstor Rubio‐Infante",
+        "Dana M. Burris",
+        "James M Amos-Landgraf",
+        "Jorge G. Gómez-Gutiérrez"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.11.018",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.018",
+      "openalex_id": "https://openalex.org/W7252705188",
+      "primary_topic": {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1106",
+          "display_name": "Food Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "A Chemoinformatics-Guided Platform for Efficient Discovery of RNA-Binding Small Molecules: Proof-of-Concept for Myotonic Dystrophy Type 1",
       "authors": [
         "Amirhossein Taghavi",
@@ -4764,7 +4934,7 @@
       "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
       "authors": [
         "Nicole V. DelRosso",
-        "Peter Suzuki",
+        "Peter H. Suzuki",
         "Daniel Griffith",
         "Jeffrey M. Lotthammer",
         "Borna Novak",
@@ -5249,7 +5419,7 @@
         "Irene Rodríguez‐Hernández",
         "Joseph Tuersley",
         "Thilo Werner",
-        "H. Christian Eberl",
+        "Hans Christian Eberl",
         "David House",
         "Andrew J. Powell",
         "Jacob T. Bush",
@@ -5623,7 +5793,7 @@
         "Vijayalakshmi Kandasamy",
         "Adam M. Feist",
         "Enrico Orsi",
-        "Pablo I. Nikel"
+        "Pablo Ivan Nikel"
       ],
       "journal": "Metabolic Engineering",
       "date": "2026-11-26",
@@ -5773,7 +5943,7 @@
         "Takaaki A. Kobayashi",
         "Kosuke Onishi",
         "Kira S. Makarova",
-        "Sergey Shmakov",
+        "Sergey A. Shmakov",
         "Gabrielle Munoz",
         "Anthony J. Garrity",
         "Tia DiTommaso",
@@ -5998,7 +6168,7 @@
       "authors": [
         "Gokul R. Kannan",
         "Chu Zheng",
-        "Brian Hie",
+        "Brian L. Hie",
         "Peter S. Kim"
       ],
       "journal": "Cell Systems",
@@ -7348,264 +7518,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Accelerating Iterative Data-Driven Hotspot Protein Engineering Using Annealed Oligos and Cell-Free Expression",
-      "authors": [
-        "Ryan Godin",
-        "Sepehr Hejazi",
-        "Bret Lange",
-        "Basmala Aldamak",
-        "Nigel Forest Reuel"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00446",
-      "abstract": "Protein engineering increasingly leverages data-driven strategies to navigate complex fitness landscapes, but conventional high-throughput screening workflows mainly capture sequence-function data for only high-performing variants, producing limited datasets for learning. Recent approaches retaining full sequence-function information frequently rely on laborious cell-based cloning and expression or broad sequencing, which slows iterative design. This problem has been partly addressed through the rapid cell-free assembly and expression of predefined variants from gene fragments. However, gene fragments present limitations for hotspot engineering, where their size can prevent closely spaced mutations from being independently swapped, and the limited quantities typically supplied do not readily support multiple screening rounds. We extend this approach to hotspot engineering using short (∼20-40 bp) annealed oligo fragments to rapidly screen predefined variants in <9 h while preserving complete sequence-function data. Bulk-prepared oligos provide sufficient material for repeated screening rounds without cloning or amplification. Their small size also facilitates the independent swapping of hotspot mutations. This workflow is validated by screening 3 to 10 fragment assemblies for two proteins. Its utility for high-iteration protein engineering is demonstrated with an additive model-guided screening campaign, which identified variants with >100% increase in fitness.",
-      "oa_url": "https://doi.org/10.1101/2025.06.18.660386",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00446",
-      "openalex_id": "https://openalex.org/W4411592795",
-      "primary_topic": {
-        "id": "https://openalex.org/T10404",
-        "display_name": "Enzyme Catalysis and Immobilization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Identification of Type III Polyketide Synthases from Ginger for Dehydrogingerdione and Curcumin Biosynthesis by Engineered Escherichia coli",
-      "authors": [
-        "Eliana L. Peña",
-        "Sunyoung Kang",
-        "François Gaascht",
-        "Claudia Schmidt‐Dannert"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00659",
-      "abstract": "Many valuable plant metabolites are synthesized by type III polyketide synthases (PKS) that have become targets for the engineering of microbial production systems of these compounds. The rhizomes of turmeric (Curcuma longa) and ginger (Zingiber officinale) are highly regarded for medicinal and culinary purposes and are the sources of bioactive curcuminoid and gingeroid polyketides. The fast-growing demand for these compounds has sparked efforts to identify their biosynthetic pathways to facilitate their heterologous production. In turmeric, a collaborative diketide synthase (DCS) and PKS (CURS) pair synthesizes curcumin from feruloyl- and malonyl-CoA. Yet, bona fide genes for the biosynthesis of gingeroids in Ginger are not known. Here, we report the identification of two DCS/PKS pairs in Ginger that have different activity profiles in Escherichia coli engineered to provide feruloyl- and hexanoyl-CoA as substrates. We show that one PKS (ZoPKS2) makes 6-dehydrogingerdione (6-DHG) as its major product, while the other PKS (ZoPKS1) is a curcumin synthase. We found that ZoPKS2 becomes an efficient curcumin synthase when hexanoyl-CoA is not available, making it a dual-function enzyme that can be used to easily switch heterologous productions toward either of these two valuable products. Precursor feeding studies show that the substrate promiscuity of the collaborative DCS/PKSs may be exploited to access different dehydrogingerdione derivatives, while structural models of the Ginger PKSs offer insights for future engineering of product profiles. We believe that this work will add to the type III PKS toolbox and enable the development of efficient production platforms for gingeroids.",
-      "oa_url": "https://doi.org/10.64898/2026.07.16.739013",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00659",
-      "openalex_id": "https://openalex.org/W7169570903",
-      "primary_topic": {
-        "id": "https://openalex.org/T10252",
-        "display_name": "Microbial Natural Products and Biosynthesis",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Light-Induced RNAi Activation through Intein-Based Split RDE-1 Reconstitution in Caenorhabditis elegans",
-      "authors": [
-        "Ziqing Gao",
-        "Pei Peng",
-        "Qian Zhou",
-        "Cheng Tang",
-        "Guotong Zhao",
-        "Zuojun Liu",
-        "Shunqing Xu",
-        "Hanzeng Li"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00219",
-      "abstract": "RNA interference (RNAi) is a widely used tool for gene knockdown in Caenorhabditis elegans, but its systemic spread mediated by dsRNA-specific transporters limits spatial precision. More conditional RNAi approaches in C. elegans are therefore needed to expand the genetic toolbox. Here, we develop an intein-based strategy for conditional reconstitution of the essential RNAi component RDE-1, enabling conditional RNAi. Using split inteins (gp41-1 and NrdJ), we demonstrated robust tissue-specific RNAi rescue via an AND-gate logic with overlapping promoters in the body wall muscles of rde-1 null mutants while preserving RNAi resistance in non-targeted tissues. Both ectopically expressed mCherry and endogenous genes (pat-10 in muscles and dpy-13 in hypodermis) were knocked down in transgenic worms with tissue-specific RDE-1 reconstitution. Furthermore, by coupling a non-self-associating split gp41-1 variant to the optogenetic oligomerizer CRY2clust, we achieved light-inducible RNAi activation. This intein-mediated platform is a proof-of-concept route to intersectional and light-triggered RNAi in C. elegans, facilitating studies of dynamic processes in development, physiology, and behavior.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00219",
-      "openalex_id": "https://openalex.org/W7235944240",
-      "primary_topic": {
-        "id": "https://openalex.org/T10725",
-        "display_name": "RNA Interference and Gene Delivery",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Inhibitors of Gut Bacterial l -Dopa Decarboxylation with Reduced Susceptibility to Host Metabolism",
-      "authors": [
-        "Rohan Narayan",
-        "Chi \"Chip\" Le",
-        "Jai Krishan Khurana",
-        "Vincent Nieto",
-        "C. Anders Olson",
-        "Peter James Turnbaugh",
-        "Emily P. Balskus"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00480",
-      "abstract": "Microorganisms in the human gut influence the efficacy and metabolism of host-targeted small molecule therapeutics, including the frontline Parkinson's disease drug levodopa (l-dopa). Previous work has identified a mechanism-based inhibitor of gut bacterial decarboxylases that degrade l-dopa, α-fluoromethyltyrosine (AFMT). However, early experiments with AFMT in rodent models suggested undesirable in vivo metabolism by host tyrosine hydroxylase, producing α-fluoromethyldopa, a metabolite likely to worsen Parkinson's phenotypes and prevent application as an l-dopa cotreatment. Here, we demonstrate oxidation of AFMT to α-fluoromethyldopa in vitro by recombinant human tyrosine hydroxylase. We then develop AFMT analogues that retain activity against bacterial decarboxylases but have reduced susceptibility to host hydroxylation. Suitable arenes for inhibitor design were identified using assays with commercially available noncanonical amino acids, which revealed aryl difluorination as a promising modification. Difluoroaryl AFMT derivatives are less prone to degradation by tyrosine hydroxylase in vitro yet still inhibit l-dopa metabolism by bacterial decarboxylases. This work exemplifies how substrate reactivity can streamline design of mechanism-based enzyme inhibitors, as well as how constraints posed by the host can be incorporated during development of microbiome-targeted therapeutics. The compounds reported here are promising starting points for future studies in animal models and further exploration of gut bacterial effects on l-dopa treatment efficacy.",
-      "oa_url": "https://doi.org/10.64898/2026.04.08.717077",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00480",
-      "openalex_id": "https://openalex.org/W7153110249",
-      "primary_topic": {
-        "id": "https://openalex.org/T10085",
-        "display_name": "Parkinson's Disease Mechanisms and Treatments",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2728",
-          "display_name": "Clinical Neurology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Conformational Plasticity of Orthosteric Pocket Enables the Discovery of a Novel PAD4-Selective Inhibitor",
-      "authors": [
-        "Masaya Yamaguchi",
-        "Won Young Choi",
-        "Jeanne S. Chang",
-        "Parag V. Sahasrabudhe",
-        "Chulho Choi",
-        "Gary M. Chinigo",
-        "Paul Balbo",
-        "Christopher L. McClendon",
-        "Ian Perry",
-        "Li Xing",
-        "Leslie A. Dakin",
-        "Jennifer E. Davoren",
-        "John I. Trujillo",
-        "Stephen W. Wright",
-        "Mihir D. Parikh",
-        "Frank Lovering",
-        "Kentaro Futatsugi",
-        "Rubben Torella",
-        "Mary Ellen Banker",
-        "Fabien Vincent",
-        "Reto Horst",
-        "Huixian Wu",
-        "Mark E. Schnute"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00655",
-      "abstract": "Peptidyl-arginine deiminase (PAD) family enzymes are pivotal enzymes that catalyze the citrullination of arginine in substrate proteins. Elevated levels of citrullinated proteins are tightly linked to the incidence of rheumatoid arthritis, neurodegenerative diseases, and cancers, thus highlighting PAD enzymes as important therapeutic targets. Although several PAD isozyme-selective and non-selective small molecule inhibitors have been reported over the last decade, it remains important to identify distinct ligands that may offer differentiated therapeutic potential or selectivity. Herein, we present a PAD4-selective inhibitor identified through a structure-based virtual screen, which binds to a distinct site from known inhibitors. Biochemical and biophysical characterizations show that the inhibitor is selective for PAD4 over PAD1/PAD2/PAD3 via targeting the orthosteric site preferably at low calcium concentrations. A co-crystal structure of the inhibitor-bound PAD4 shows that the inhibitor binds to an unprecedented pocket near the catalytic site present at low calcium concentrations and stabilizes the catalytically inactive conformation. Owing to its distinctive binding site, this inhibitor series is designated as \"Orthosteric B inhibitors\". Structural analysis suggests a unique conformational plasticity of the PAD4 catalytic module, which may help rationalize the PAD4 selectivity of Orthosteric B inhibitors. Further structure-based drug design and computational approaches enabled optimization of the hit to afford a potent PAD4 inhibitor capable of blocking PAD4-mediated protein citrullination in human neutrophils.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00655",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00655",
-      "openalex_id": "https://openalex.org/W7236147999",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Linker Optimization Enhances Wash-Free Imaging of Escherichia coli Dihydrofolate Reductase-Tagged Proteins",
-      "authors": [
-        "Shun Ito",
-        "Tomoki Miyazaki",
-        "Moeka Ajiki",
-        "Masaru Yoshikawa",
-        "Keita Tsutsui",
-        "Shinya Tsukiji"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00686",
-      "abstract": "Protein tagging based on the trimethoprim (TMP)-Escherichia coli dihydrofolate reductase (eDHFR) pair enables selective fluorescence imaging through high-affinity, noncovalent ligand binding. Here, we systematically investigated how linker structure, linker amide chemistry, and fluorophore identity influence the performance of TMP-based fluorescent probes. A library of 15 probes based on TMR, MaP555, and JF526 was synthesized and evaluated in vitro and in cells. Linker optimization markedly affected probe lipophilicity, intracellular labeling efficiency, image contrast, and labeling kinetics. Increasing linker hydrophobicity generally promoted efficient intracellular labeling, whereas excessive hydrophobicity increased intracellular background fluorescence. Amide N-methylation emerged as an effective strategy for improving cellular probe performance and was incorporated into the best-performing probes in all three fluorophore series. In vitro fluorogenicity was not necessarily predictive of live-cell imaging performance. The optimized probes enabled efficient wash-free imaging of diverse eDHFR-tagged intracellular structures. These findings provide practical design principles for improving TMP-based fluorescent probes and may guide the development of probes for other protein-tagging systems.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00686",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00686",
-      "openalex_id": "https://openalex.org/W7236219129",
-      "primary_topic": {
-        "id": "https://openalex.org/T10540",
-        "display_name": "Advanced Fluorescence Microscopy Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1304",
-          "display_name": "Biophysics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Thermodynamic Evaluation of the Extracellular Zinc Chelator ZX1 Reveals Irving–Williams Selectivity and Preferential Sequestration of Cellular Copper",
-      "authors": [
-        "Abigail H. Wright",
-        "Christoph J. Fahrni"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-18",
-      "doi": "https://doi.org/10.1021/acschembio.6c00784",
-      "abstract": "Synthetic chelators are essential tools for investigating the physiological roles of metal ions. The interpretation of their biological effects critically depends on the in vitro characterization of their metal-binding selectivity under biologically relevant conditions together with direct validation of their cellular activity. In this study, we evaluated the coordination mode, solution dynamics, and binding selectivity of the widely used extracellular Zn(II) chelator ZX1. Titration of ZX1 with Zn(II) confirmed exclusive formation of a complex with 1:1 binding stoichiometry, with line broadening in the 1H NMR spectrum of the ZX1-Zn(II) complex indicating fluxional intraligand exchange dynamics. Spectrophotometric competition titrations across the first-row transition metal series revealed that the thermodynamic affinity of ZX1 strictly adheres to the Irving-Williams series, with affinities progressively increasing from Mn(II) to Cu(II) before decreasing sharply for Zn(II). Consequently, ZX1 binds Cu(II) with more than five orders of magnitude greater affinity than Zn(II). Consistent with these findings, ICP-MS elemental quantification revealed that incubation of 3T3 fibroblasts with ZX1 resulted in up to 70% depletion of total cellular copper, while cellular zinc levels remained statistically unaltered. In addition, cyclic voltammetry studies and binding competition assays with BCS demonstrated that ZX1 can access attomolar buffered Cu(I) through an oxygen-dependent redox-trapping mechanism that closely parallels TPEN-induced copper sequestration. Together, these results demonstrate that ZX1 preferentially coordinates Cu(II) over Zn(II) and acts in cell culture primarily as an extracellular copper sink. These findings not only provide a basis for interpreting the biological effects of ZX1 but also highlight the importance of directly evaluating the metal-binding selectivity and cellular metal levels when applying metal-selective chelators in biological systems.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00784",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00784",
-      "openalex_id": "https://openalex.org/W7236399978",
-      "primary_topic": {
-        "id": "https://openalex.org/T10915",
-        "display_name": "Trace Elements in Health",
-        "field": {
-          "id": "https://openalex.org/fields/29",
-          "display_name": "Nursing"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2916",
-          "display_name": "Nutrition and Dietetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     }
