@@ -1,30 +1,30 @@
 {
   "subject": "Genetics and genomics",
   "subject_slug": "genetics-and-genomics",
-  "fetched_at": "2026-12-19T06:54:36.272927+00:00",
+  "fetched_at": "2026-12-20T05:49:12.117907+00:00",
   "period": {
-    "from": "2026-11-19",
-    "to": "2026-12-19"
+    "from": "2026-11-20",
+    "to": "2026-12-20"
   },
   "counts_by_journal": {
-    "Nature Genetics": 42,
+    "Nature Genetics": 43,
     "Nature Reviews Genetics": 0,
-    "Nature Reviews Molecular Cell Biology": 9,
-    "Molecular Cell": 28,
-    "Genes & Development": 11,
-    "Genome Research": 19,
-    "Genome biology": 49,
+    "Nature Reviews Molecular Cell Biology": 8,
+    "Molecular Cell": 29,
+    "Genes & Development": 12,
+    "Genome Research": 20,
+    "Genome biology": 39,
     "Nucleic Acids Research": 50,
     "Trends in Genetics": 8,
     "Annual Review of Genetics": 5,
-    "The EMBO Journal": 29,
-    "PLoS Genetics": 27,
-    "Molecular Biology and Evolution": 29,
+    "The EMBO Journal": 31,
+    "PLoS Genetics": 25,
+    "Molecular Biology and Evolution": 33,
     "Genetics": 31,
     "RNA": 11,
-    "Cell Genomics": 14,
-    "Cell Systems": 11,
-    "Molecular Systems Biology": 8,
+    "Cell Genomics": 15,
+    "Cell Systems": 12,
+    "Molecular Systems Biology": 7,
     "Annual Review of Genomics and Human Genetics": 0,
     "Genome Medicine": 22,
     "GigaScience": 3,
@@ -33,6 +33,320 @@
     "Genomics Proteomics & Bioinformatics": 10
   },
   "works": [
+    {
+      "title": "Powerful mapping of cis-genetic effects on gene expression across diverse populations identifies disease-critical genes",
+      "authors": [
+        "Kai Akamatsu",
+        "Stephen Golzari",
+        "Tiffany Amariuta"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1038/s41588-026-02864-9",
+      "abstract": "Expression quantitative trait loci (eQTLs) are key to linking disease-associated variants from genome-wide association studies (GWASs) to target genes, but functional data from non-European populations remain limited. While previous work has leveraged data from multiple populations to improve GWAS power and polygenic risk score (PRS) accuracy, multi-ancestry data have not yet been used to better estimate cis -genetic effects on gene expression. Here we present a method, Multi-Ancestry Gene Expression Prediction Regularized Optimization (MAGEPRO), that constructs robust genetic models of gene expression in understudied populations or cell types by fitting a regularized linear combination of eQTL summary data across diverse cohorts. In simulations and across eight real-world eQTL cohorts representing three ancestries (average $$n=355$$ n = 355), MAGEPRO consistently outperformed existing tools in gene expression prediction tasks. Integration with GWAS summary statistics across 66 complex traits (representing 22 phenotypes and 3 ancestries) resulted in 2,331 previously unreported gene–trait associations, many replicating across ancestries and offering biological insights into traits like white blood cell count and heart failure. Overall, MAGEPRO is a powerful tool to enhance inference of gene regulatory effects in underpowered datasets and has improved our understanding of population-specific and shared genetic effects on complex traits.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02864-9",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02864-9",
+      "openalex_id": "https://openalex.org/W4402879952",
+      "primary_topic": {
+        "id": "https://openalex.org/T10261",
+        "display_name": "Genetic Associations and Epidemiology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Author Correction: Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
+      "authors": [
+        "Yuwei Hao",
+        "Alexis Maillard",
+        "Cindy Eunhee Lee",
+        "Allison Lewis",
+        "Jalila Alshekaili",
+        "Xueyan Liu",
+        "Jacob C. Phillips",
+        "Kristy Kwong",
+        "Bahar Miraghazadeh",
+        "Min Ku Kang",
+        "Fangrui Liu",
+        "Brittany Fraser",
+        "Sneha Suresh",
+        "Nicola A. M. Wright",
+        "Victor Lewis",
+        "Luigi Boccuto",
+        "Lauren Cascio",
+        "Rini Pauly",
+        "Christine Walker",
+        "Rhonda Owens",
+        "Andrew L Muranyi",
+        "Poonam Dharmani",
+        "Rebecca Brasington",
+        "Julinor T. C. Bacani",
+        "Leo Spyracopoulos",
+        "Mahmood A. Al Kindi",
+        "Hamad Al Balushi",
+        "Mohammed S. Al Balushi",
+        "Clarisse Lemattre",
+        "Xiang Zhang",
+        "Cuixi Wu",
+        "Ashley Smith",
+        "David Thomas",
+        "Shen Ying Zhang",
+        "Bertrand Boisson",
+        "David D. Eisenstat",
+        "Edan Foley",
+        "Daniele Merico",
+        "Linda Vong",
+        "Khwater Ahmed Rahman",
+        "Nasser Al Rahbi",
+        "Adil Al Hinai",
+        "Aliya Al Hosni",
+        "Ashwaq Al Maimani",
+        "Zafer Bıçakçı",
+        "Anne Puel",
+        "Emily Farrow",
+        "Sean Li",
+        "Zhiping Feng",
+        "Philip Hei Li",
+        "Marcus J. Hinchcliffe",
+        "Chaim M. Roifman",
+        "Tariq Al Farsi",
+        "Jean-Laurent Casanova",
+        "Serdar Ceylaner",
+        "Nashat Al Sukaiti",
+        "Oana Caluseriu",
+        "Tom Le Voyer",
+        "Matthew C. Cook"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1038/s41588-026-02896-1",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02896-1",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02896-1",
+      "openalex_id": "https://openalex.org/W7252886121",
+      "primary_topic": {
+        "id": "https://openalex.org/T11725",
+        "display_name": "Immunodeficiency and Autoimmune Disorders",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
+      "authors": [
+        "Hellen Lesmann",
+        "Alexander Hustinx",
+        "Shahida Moosa",
+        "Hannah Klinkhammer",
+        "Elaine J. Marchi",
+        "Pilar Caro",
+        "Ibrahim M. Abdelrazek",
+        "Jean Tori Pantel",
+        "Merle ten Hagen",
+        "Meow‐Keong Thong",
+        "Rifhan Azwani Mazlan",
+        "Sok-Kun Tae",
+        "Tom Kamphans",
+        "Wolfgang Meiswinkel",
+        "Jing-Mei Li",
+        "Behnam Javanmardi",
+        "Alexej Knaus",
+        "Annette Uwineza",
+        "Cordula Knopp",
+        "Tinatin Tkemaladze",
+        "Miriam Elbracht",
+        "Larissa Mattern",
+        "Rami Abou Jamra",
+        "Clara Velmans",
+        "Vincent Strehlow",
+        "Maureen Jacob",
+        "Angela Peron",
+        "Cristina Dias",
+        "Beatriz Carvalho Nunes",
+        "Thainá Vilella",
+        "Isabel Furquim Pinheiro",
+        "Chong Ae Kim",
+        "Maria Isabel Melaragno",
+        "Hannah Weiland",
+        "Sophia Kaptain",
+        "Karolina Chwiałkowska",
+        "Mirosław Kwaśniewski",
+        "Ramy Saad",
+        "Sarah Wiethoff",
+        "Himanshu Goel",
+        "Clara S. Tang",
+        "Anna Hau",
+        "Tahsin Stefan Barakat",
+        "Przemysław Panek",
+        "Amira Nabil",
+        "Dongsun Julia Suh",
+        "Frederik Braun",
+        "Israel Gomy",
+        "Luisa Averdunk",
+        "Ekanem Nsikak Ekure",
+        "Gaber Bergant",
+        "Borut Peterlin",
+        "Claudio Graziano",
+        "Nagwa E. A. Gaboon",
+        "Moisés Ó. Fiesco-Roa",
+        "Alessandro Mauro Spinelli",
+        "Nina‐Maria Wilpert",
+        "Prasit Phowthongkum",
+        "Nergis Güzel",
+        "Tobias B. Haack",
+        "Rana Bitar",
+        "Andreas Tzschach",
+        "Agustí Rodríguez‐Palmero",
+        "Theresa Brunet",
+        "Sabine Rudnik‐Schöneborn",
+        "Silvina Contreras‐Capetillo",
+        "Ava Oberlack",
+        "Carole A. Samango‐Sprouse",
+        "Teresa Sadeghin",
+        "Margaret Olaya",
+        "Konrad Platzer",
+        "Artem O. Borovikov",
+        "Franziska Schnabel",
+        "Lara Heuft",
+        "Vera Herrmann",
+        "Renske Oegema",
+        "Nour M. Elkhateeb",
+        "Sheetal Kumar",
+        "Katalin Komlósi",
+        "Khoshoua Mohamed",
+        "Silvia Kalantari",
+        "Fabio Sirchia",
+        "Ho‐Ming Luk",
+        "Antonio Federico Martínez‐Monseny",
+        "Matthias Höller",
+        "Louiza Toutouna",
+        "Amal Mohamed",
+        "Amaia Lasa‐Aranzasti",
+        "John Andrew Sayer",
+        "Nadja Ehmke",
+        "Magdalena Danyel",
+        "Henrike Lisa Sczakiel",
+        "Sarina Schwartzmann",
+        "Felix Boschann",
+        "Max Xiaohang Zhao",
+        "R. Adam",
+        "Lara Einicke",
+        "Denise Horn",
+        "Kee Seang Chew",
+        "Choy Chen KAM"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1038/s41588-026-02868-5",
+      "abstract": "Facial dysmorphism is a key diagnostic cue in rare diseases, yet most artificial intelligence-based next-generation phenotyping (NGP) tools are trained predominantly on European populations. Here we established the GestaltMatcher Database (GMDB), a global resource, to investigate how ancestry-associated facial variability affects NGP performance and whether diversifying data improves diagnostic accuracy across populations. We focused on the FAIR (findable, accessible, interoperable, reusable) subset of the GMDB, comprising 10,980 frontal portraits of 8,346 patients across 581 disorders, including 1,493 unpublished images. By diversifying the training data and reference gallery with non-European cases, we quantified the impact of ancestry on diagnostic performance. Incorporation of diverse ancestral data enhanced diagnostic accuracy for underrepresented populations, increasing top-1 accuracy among patients of non-European ancestries by 17.1 percentage points without compromising performance for European patients. These findings demonstrate that globally inclusive datasets are essential for equitable diagnostics. The GMDB serves as a reference for clinicians and a transparent training set for advancing NGP technology.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02868-5",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02868-5",
+      "openalex_id": "https://openalex.org/W7252922338",
+      "primary_topic": {
+        "id": "https://openalex.org/T11636",
+        "display_name": "Artificial Intelligence in Healthcare and Education",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2718",
+          "display_name": "Health Informatics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "TGF-β and SMAD transcriptional programs",
+      "authors": [
+        "Jun Ho Lee",
+        "Joan Massagué"
+      ],
+      "journal": "Genes & Development",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1101/gad.354201.126",
+      "abstract": "TGF-β signaling maintains tissue integrity, homeostasis, and repair by eliciting diverse responses in different cell types through a common set of SMAD transcription factors. Receptor-activated SMADs (R-SMADs) function as classical signal transducers, which are directly activated by TGF-β receptors at the membrane to regulate gene expression in the nucleus. Although this signaling mechanism is common to all cell types, the resulting transcriptional activation and repression responses vary. Cell-specific TGF-β transcriptional programs are shaped by cell-specific DNA-binding partners that direct R-SMADs to distinct sets of targets, chromatin landscapes intrinsic to each cell lineage and developmental stage, and various environmental cues. A crucial player in this system is SMAD4, which recruits chromatin-remodeling complexes for activation of a special class of enhancers by TGF-β signals, but also recruits repressors to silence certain genes in the absence of TGF-β signals. Recent insights illuminate how the TGF-β system orchestrates transcriptional programs in different cell types to generate appropriate responses during tissue development, homeostasis, and regeneration and how disruptions of this system cause disease.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gad.354201.126",
+      "openalex_id": "https://openalex.org/W7252913623",
+      "primary_topic": {
+        "id": "https://openalex.org/T11501",
+        "display_name": "TGF-β signaling in diseases",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Genomic signatures of terrestrial adaptation in air-breathing catfishes",
+      "authors": [
+        "Gopi Krishnan",
+        "Shivakumara Manu",
+        "Sreenivasu Ara",
+        "Rajeev Raghavan",
+        "Govindhaswamy Umapathy"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1101/gr.282550.126",
+      "abstract": "Air-breathing catfishes of the family Clariidae display extraordinary adaptations that enable them to survive outside water for extended periods. However, the genetic and genomic bases of these adaptations remain poorly understood. Here, we have generated high-quality genomes of Clarias gariepinus and Clarias dussumieri and conducted comparative genomic analyses across 17 additional catfish species and eight other terrestrial or semiterrestrial teleosts, including mudskippers and snakeheads. Among catfishes, the highest number of positively selected genes occur in Clariidae that play critical roles in terrestrial adaptation such as hypoxia tolerance, angiogenesis and blood production, DNA damage response, immunity, homeostasis, muscle physiology, and metabolism. Clariidae also display the highest gene family turnover rate, with massive expansions in gene families, including myoglobin (involved in oxygen transport), immunity-related genes, and xenobiotic degradation pathways. Although positive selection occurs in multiple clades for some of the genes, most of the genes under selection are lineage specific. Notably, clariids and mudskippers, despite having similar adaptations to terrestrial environments, show largely distinct positively selected genes and expanded gene families, suggesting similar ecological pressures can lead to convergent phenotypes through selection on different genetic mechanisms. Together, these findings improve our understanding of the genomic changes associated with the terrestrial adaptation of clariids. This study also highlights the contribution of genome evolution to their resilience, adaptability to novel environments, and invasiveness, offering valuable insights into the genetic basis of ecological niche diversification.",
+      "oa_url": "https://doi.org/10.1101/2025.03.20.644309",
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.282550.126",
+      "openalex_id": "https://openalex.org/W4408839361",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "PrimalScheme: open-source community resources for low-cost viral genome sequencing",
       "authors": [
@@ -73,6 +387,356 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species",
+      "authors": [
+        "Yumei Xian",
+        "Zhigang Xia",
+        "Yingmei Li",
+        "Jian Wu",
+        "Zilong Zheng",
+        "Yazhou Sun",
+        "Jing Cheng Shi",
+        "Wei Dong Song",
+        "Haifang Liang",
+        "Ming Shi",
+        "Peng Yang",
+        "Yi Zhu",
+        "Chengming Zhu",
+        "Zexian Liu",
+        "Hongman Xue",
+        "Chenjie Hou",
+        "Qi Zhou",
+        "Tianshun Gao"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1093/nar/gkag1277",
+      "abstract": "Enhancers are core noncoding cis-regulatory elements governing tissue/cell type specific gene expression and development, yet systematic identification at the genome-wide level remains constrained by limited integration of data from diverse technologies and species. We constructed EnhancerAtlas 3.0 (http://singlecelldb.com/EnhancerAtlas3/indexv3.php), a substantially expanded resource integrating enhancer annotation, and target gene prediction, and systematically benchmarked integration strategies. A Dice coefficient-based weighted integration of multi-track enhancer evidence was developed, reaching the competitive AUROC of 0.8078 for mouse forebrain and 0.8922 for human fetal heart. Integrating 45 664 datasets from 26 species and 1627 tissue/cell types via 23 high-throughput experimental technologies, we generated 40 364 393 consensus enhancers, predicted 30 301 147 enhancer-gene interactions across 602 tissue/cell types, and added 17 species and 11 new technologies relative to EnhancerAtlas 2.0. For enhancer-gene prediction, evaluation of 17 machine learning algorithms led to selection of LightGBM (human/mouse) and Random Forest (fly) as top-performing models in self-validation and cross-sample testing, generating 16 963 998, 12 418 492, and 918 657 enhancer-gene interactions in human, mouse, and fly, respectively. A web database with search, analysis, and visualization modules was implemented. The integration of multi-track enhancer evidence with systematic benchmarking establishes EnhancerAtlas 3.0 as a comprehensive resource of unprecedented scale, facilitating enhancer discovery, functional prioritization, and interpretation of disease-associated variants.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1277",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1277",
+      "openalex_id": "https://openalex.org/W7252913305",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "AcylationDB: a disease-centred, AI-ready database for site-resolved human protein acylation",
+      "authors": [
+        "Bing Yang",
+        "Zhi-Zhi Yang",
+        "Qi Qin",
+        "Hao Huang",
+        "Jien Wang",
+        "Qiaoling Liang",
+        "Jingyuan Zhang",
+        "Kaishun Hu",
+        "Ziling Zhan",
+        "Jinsi Deng",
+        "Yushan Ye",
+        "Le-Xin Xiao",
+        "Bing-Qi Zheng",
+        "Yi-Ming Dong",
+        "Yang Li",
+        "Jian‐You Liao",
+        "Dong Yin"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1093/nar/gkag1028",
+      "abstract": "Protein acylation comprises a chemically diverse class of post-translational modifications (PTMs), yet data on individual acylation sites remain fragmented across proteomic datasets, publications, and existing resources. Here, we present AcylationDB (https://research.gzsys.org.cn/epa), a freely accessible, disease-centred, and site-resolved knowledgebase for human protein acylation. AcylationDB integrates acylation sites identified from 254 mass spectrometry-based proteomic datasets spanning 32 tissues and 40 cell types, together with curated evidence from publications and established PTMs resources. Following sequence-based validation, identifier harmonisation, and coordinate deduplication, AcylationDB contains 314 037 distinct acylation records across 14 145 proteins and 25 acylation types. Comparison with five established PTM resources showed that 220 133 records were not represented in any of the comparators. It also includes disease associations, variant annotations, and curated information on 180 writers, 35 erasers, and 21 readers. Each record retains its provenance and is linked to sequence features, structural annotations, evolutionary conservation, regulatory information, disease associations, and relevant publications. Interactive search and visualisation modules support exploration by protein or site. An AI agent grounded in AcylationDB converts questions in natural language into structured queries and returns records together with their sources. AcylationDB therefore provides an integrated and traceable resource for systematic analysis and computational reuse of human protein acylation data.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1028",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1028",
+      "openalex_id": "https://openalex.org/W7252916263",
+      "primary_topic": {
+        "id": "https://openalex.org/T10519",
+        "display_name": "Advanced Proteomics Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1607",
+          "display_name": "Spectroscopy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "PigBiobank 2.0: an expanded multi-omics genetic regulatory knowledgebase for pig complex traits",
+      "authors": [
+        "Haonan Zeng",
+        "Qing Lin",
+        "Xiaodian Cai",
+        "Wencai Wang",
+        "Tianle Zhou",
+        "Junxiong Huang",
+        "Zhanming Zhong",
+        "Jinyan Teng",
+        "Yahui Gao",
+        "Canela-Xandri Oriol",
+        "Jiaqi Li",
+        "Zhe Zhang"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1093/nar/gkag1196",
+      "abstract": "Domestic pigs are globally important livestock and valuable large-animal models for human biology and disease. However, translating genotype-phenotype associations into biological function remains a key challenge. Within the Farm Animal Genotype-Tissue Expression project, we present PigBiobank 2.0 (https://pigbiobank.farmgtex.org), featuring major enhancements over PigBiobank 1.0. First, the resource expands substantially by integrating genotype-to-phenotype (G2P) associations across 617 pig traits from 171 941 individuals, pig molecular QTL (molQTL) data across 66 tissues, and G2P associations across over 290 human traits. Together, these multi-omics datasets bridge the mechanistic gap between genotypes and phenotypes in pigs, providing actionable insights for human translational research. Second, a completely re-engineered frontend and backend deliver a user-friendly interface and system-wide speed improvements, most prominently enabling rapid queries such as PheWAS across 13.3 billion association records. Third, new features include a database-grounded AI assistant, a curated community submission workflow, programmatic and bulk data access, global result overview, and a responsive, multilingual user interface. As the most comprehensive open-access multi-omics genetic regulatory knowledgebase for pig complex traits to date, PigBiobank 2.0 provides an essential resource for evolutionary, functional, and applied research in both pig and human community.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1196",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1196",
+      "openalex_id": "https://openalex.org/W7252939920",
+      "primary_topic": {
+        "id": "https://openalex.org/T10594",
+        "display_name": "Genetic and phenotypic traits in livestock",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "sRNA-riboswitch crosstalk regulates a manganese pump essential for Staphylococcus aureus infection",
+      "authors": [
+        "Gabriela González-Espinoza",
+        "Samuel Probst-Lotze",
+        "Karine Prévost",
+        "Fayyaz Hussain",
+        "Jana N. Radin",
+        "Rafał Mazgaj",
+        "Jasmine K McKeel",
+        "Carlos Daniel Vega Valle",
+        "Julie Maucotel",
+        "Marina Valente Barroso",
+        "Benoît Marteyn",
+        "Éric Massé",
+        "Pascale Romby",
+        "Stefano Marzi",
+        "Kevin John Waldron",
+        "Thomas E. Kehl‐Fie",
+        "Jens Georg",
+        "David Lalaouna"
+      ],
+      "journal": "The EMBO Journal",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1038/s44318-026-00996-6",
+      "abstract": "Maintaining manganese and iron homeostasis is critical for the human pathogen Staphylococcus aureus. S. aureus employs a combination of metal-sensing transcription factors and regulatory RNAs to maintain metal homeostasis and counteract metal-based host defense strategies. Here, we uncover an unprecedented interaction between cis - and trans -acting regulatory RNAs controlling the conditionally essential gene mntY, which encodes a broad-spectrum metal efflux pump that notably transports Mn. This conserved RNA-RNA interaction between an Fe-responsive sRNA and a Mn-sensing riboswitch integrates Fe- and Mn-related stresses to fine-tune mntY expression. We demonstrate a dual role for MntY in the metalation of Mn-dependent exoenzymes and Mn detoxification, which is critical for S. aureus adaptation to low- and high-Mn environments. Deletion of mntY has strong pleiotropic effects, causing growth defects and altering virulence factor expression, immune evasion and survival during infection. These findings point to MntY as a promising new therapeutic target to combat multidrug-resistant staphylococcal infections.",
+      "oa_url": "https://doi.org/10.1038/s44318-026-00996-6",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s44318-026-00996-6",
+      "openalex_id": "https://openalex.org/W4403047125",
+      "primary_topic": {
+        "id": "https://openalex.org/T10120",
+        "display_name": "Bacterial Genetics and Biotechnology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Structural basis of biofilm formation mediated by the Pseudomonas aeruginosa fibrillar adhesin CdrA",
+      "authors": [
+        "Olivia E. R. Smith",
+        "Camila Mara Clemente",
+        "Antonina E. Andreeva",
+        "Zhexin Wang",
+        "Aaron Weimann",
+        "Adam M. Dinan",
+        "Callum Houghton‐Flory",
+        "Abul K. Tarafder",
+        "Jan Böhning",
+        "George A. O’Toole",
+        "Rodrigo Andres Floto",
+        "Juan Carlos Mobarec",
+        "Alex G. Bateman",
+        "Tanmay A. M. Bharat"
+      ],
+      "journal": "The EMBO Journal",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1038/s44318-026-01011-8",
+      "abstract": "Many bacteria, including the important human pathogen Pseudomonas aeruginosa, are naturally found in biofilms. Cell–cell interactions within P. aeruginosa biofilms are mediated by a large fibrillar adhesin called CdrA in an extracellular polysaccharide-dependent manner. Here, we report a cryo-electron microscopy structure of the 57 kDa CdrA adhesive N-terminus, which, combined with cryo-electron tomography of focused-ion beam milled specimens, allows us to derive a complete model of the native adhesin. Our structure reveals a small adhesive domain exhibiting permuted topology (hence termed ADEPT) at the distal tip of CdrA that is nearly perfectly conserved across the P. aeruginosa pangenome, with structural similarity to previously reported sugar-binding domains in multiple bacterial species. Inhibitory nanobodies targeting CdrA that reduce biofilm formation bind to epitopes in the ADEPT domain on bacterial cells. Furthermore, structure-guided mutagenesis of residues within the ADEPT abolishes bacterial aggregation, and genomic deletion of the ADEPT domain leads to strong attenuation of biofilm formation. Our data form a rational basis for future, targeted inhibition of P. aeruginosa biofilms and elucidate the mechanism of biofilm formation mediated by fibrillar adhesins that are widespread in bacteria.",
+      "oa_url": "https://doi.org/10.1038/s44318-026-01011-8",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s44318-026-01011-8",
+      "openalex_id": "https://openalex.org/W7168283635",
+      "primary_topic": {
+        "id": "https://openalex.org/T10593",
+        "display_name": "Bacterial biofilms and quorum sensing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Comparative multi-omics reveals shared transcriptional mechanisms underlying solitary behavior in myomorph rodents",
+      "authors": [
+        "Wei Qian",
+        "Kaizhe Huang",
+        "Peng Yang",
+        "白育庭",
+        "Lizi Zhang",
+        "Lu Li",
+        "Jiayu Xiao",
+        "Zhenghao Xu",
+        "Qin An",
+        "Wenbo Cheng",
+        "Zhixiong He",
+        "Gang Li",
+        "Fadao Tai"
+      ],
+      "journal": "Molecular Biology and Evolution",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1093/molbev/msag327",
+      "abstract": "Phenotypic convergence provides a powerful natural framework for understanding the repeated evolution of specific traits, yet the molecular mechanisms underlying many convergent phenotypes remain unclear. Social behavior, particularly solitary and social living, represents one of the most repeatedly and independently evolved convergent traits. Here, using rodent species with extensive variation in social organization, we combined comparative genomics and transcriptomics to investigate the convergent mechanisms underlying the evolution of solitary behavior. Our results revealed only limited genomic convergence among solitary rodents, including convergent amino acid substitutions in Pitpna and Csmd3 and pseudogenization events associated with neural functions. In contrast, transcriptomic analyses of three brain regions linked to social behavior (mPFC, mPOA, and NAc) identified significant convergent downregulation among solitary species, particularly in genes enriched for dopamine receptor and glutamate receptor signaling pathways. Integrative analyses using WGCNA, RRHO, and PGLMM further suggested that coordinated downregulation of specific gene sets is associated with the solitary phenotype and identified two candidate genes, Igfbp5 and Necab2, specifically in mPFC. Functional RNA interference experiments showed that reduced Igfbp5 expression increased aggression and decreased nest-sharing, whereas Necab2 knockdown specifically reduced social interaction. Together, these findings suggest that solitary behavior in rodents arises from a multilayered molecular architecture involving limited genomic convergence but substantial transcriptomic parallelism, with the mPFC potentially serving as a key regulatory hub. Our study provides insights into the molecular mechanisms associated with the evolution of solitary social organization and identifies candidate genes that may contribute to the regulation of social behavior.",
+      "oa_url": "https://doi.org/10.1093/molbev/msag327",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/molbev/msag327",
+      "openalex_id": "https://openalex.org/W7252912792",
+      "primary_topic": {
+        "id": "https://openalex.org/T11541",
+        "display_name": "Neuroendocrine regulation and behavior",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2807",
+          "display_name": "Endocrine and Autonomic Systems"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A multi-tissue regulatory atlas reveals population-differentiated noncoding variation in cattle",
+      "authors": [
+        "Fuwen Wang",
+        "AiXin Li",
+        "Weixuan Xiang",
+        "Lulan Zeng",
+        "Wenwen Fang",
+        "Ran Liu",
+        "Lijing Tang",
+        "Xiaoyu Luo",
+        "Yiwu Chen",
+        "Jiaman Zhang",
+        "Chuang Tang",
+        "Chengyuan Liu",
+        "Yuanpeng Gao",
+        "Johannes Arjen Lenstra",
+        "Huaijun Zhou",
+        "Chuzhao Lei",
+        "Ningbo Chen",
+        "Xiaoting Xia"
+      ],
+      "journal": "Molecular Biology and Evolution",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1093/molbev/msag315",
+      "abstract": "Cattle harbor extensive genetic diversity shaped by domestication, complex demographic history, and environmental adaptation, but most variants lie in noncoding regions whose functions remain poorly understood. Here, we generated a multi-tissue bovine regulatory atlas from 208 profiles generated by the assay for transposase-accessible chromatin using sequencing (ATAC-seq), 112 histone modification datasets, and 8 promoter capture Hi-C datasets, defining 499,326 cis-regulatory elements (CREs) that cover 10.05% of the autosomal genome. Tissue-specific CREs were mainly distal enhancers associated with tissue-specific transcription factor repertoires and gene expression programs. Transposable elements preferentially contributed to enhancer-associated regulatory regions. Integrating this atlas with global cattle population genomics revealed that differentiated variants are enriched in regulatory regions and highlighted the potential importance of structural variations (SVs) in reshaping regulatory architecture. We further prioritized differentiated regulatory variants, including an ANTXR2 enhancer haplotype in indicine cattle that may contribute to anthrax resistance, European taurine-specific variants near DDIT4 and GHR that are linked to growth and metabolism, and a conserved HMGA2 promoter variant that may be associated with reduced body size in Qinghai-Tibetan Plateau (QTP) cattle. These results establish a functional framework for interpreting noncoding regulatory variation associated with population differentiation and phenotypic variation in cattle.",
+      "oa_url": "https://doi.org/10.1093/molbev/msag315",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/molbev/msag315",
+      "openalex_id": "https://openalex.org/W7252943846",
+      "primary_topic": {
+        "id": "https://openalex.org/T10594",
+        "display_name": "Genetic and phenotypic traits in livestock",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Rethinking human genetic variation: from categories to continuums",
+      "authors": [
+        "Yuridia S. Posadas‐García",
+        "María J. Palma-Martínez",
+        "Brenda E. López-Ángeles",
+        "Jaison Jeevan Sequeira",
+        "Marta Ciccarella",
+        "Hussein Mohsen",
+        "Luke Anderson-Trocmé",
+        "Mashaal Sohail"
+      ],
+      "journal": "Genetics",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1093/genetics/iyag354",
+      "abstract": "The study of human genetic variation has long relied on discrete population categories, yet advances in genomic methods reveal that human diversity is more accurately represented as continuous, relational, and historically contingent. In this perspective, we explore emerging noncategorical approaches in population genetics through a synthesis that bridges historical, conceptual, and methodological insights. We consider how language shapes scientific practice, how demographic and geometric models reveal the continuity of variation, and how data-driven approaches challenge the use of discrete categories. We highlight methodological innovation, fine-scale analyses, and interdisciplinary collaboration and propose concrete steps to mainstream continuous-ancestry methods. Together, these reflections invite a shift from static typologies toward dynamic narratives that better capture the complexity of the human evolutionary past.",
+      "oa_url": "https://doi.org/10.1093/genetics/iyag354",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1093/genetics/iyag354",
+      "openalex_id": "https://openalex.org/W7252837566",
+      "primary_topic": {
+        "id": "https://openalex.org/T10751",
+        "display_name": "Forensic and Genetic Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -141,7 +805,7 @@
       "journal": "Genome Medicine",
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1186/s13073-026-01835-3",
-      "abstract": "",
+      "abstract": "BACKGROUND: Obesity is a leading risk factor for cardiometabolic diseases and highly heritable. Polygenic risk scores (PRS) for obesity have shown promise for risk prediction but are largely based on common variants alone and show reduced performance in non-European populations. Rare variants, which often have larger effect sizes and are more prevalent in non-Europeans, remain underutilized. We investigated whether integrating rare and ultra-rare variants into PRS construction could improve obesity risk prediction across diverse populations. METHODS: We conducted population-specific genome-wide association studies of body mass index (BMI) using whole-genome sequencing data from the UK Biobank and TOPMed, followed by meta-analyses within population groups. The combined discovery sample included 494,577 European (EUR), 30,827 African (AFR), 15,148 Hispanic/Latino (HIS), 9,738 South Asian (SAS) and 7,678 East Asian (EAS) participants. We constructed common variant PRSs (PRSscommon) using PRS-CSx, rare variant PRSs (PRSsrare) using lassosum, and ultra-rare variant gene burden scores (PRSsrare-burden). PRSs were trained in a randomly selected 50% of unrelated BioMe participants (N = 30,434) and evaluated in the remaining independent subset. RESULTS: PRScommon explained 2.2-8.0% of BMI variance across populations, with the highest R2 observed in EUR and the lowest in AFR. PRSrare explained 0.2-1.0% of variance. Although the absolute R2 of PRSrare was modest, its contribution relative to PRScommon was greater in AFR and HIS participants than in EUR participants (R2rare/R2common = 31.5% and 22.4% vs. 12.5%, respectively). Individuals in the top decile of both PRScommon and PRSrare had substantially higher risk of class III obesity than those with high PRScommon alone, with odds ratios increasing from 5.23 to 9.68 in EUR and from 2.70 to 5.30 in AFR participants. Adding PRSrare to PRScommon modestly improved prediction accuracy, with the largest improvement observed for class III obesity in HIS participants, for whom inclusion rare variants significantly increased AUC from 0.758 to 0.772 (ΔAUC = 0.014, PDeLong = 1.0 × 10-4). CONCLUSIONS: Incorporating PRSrare provides modest absolute gains in prediction but a greater relative contribution in populations where PRScommon performance is poor. These findings highlight both the promise and current limitations of integrating rare variants into polygenic prediction and underscore the need to expand sequencing studies in non-EUR populations.",
       "oa_url": "https://doi.org/10.1186/s13073-026-01835-3",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1186/s13073-026-01835-3",
@@ -414,7 +1078,7 @@
       "journal": "PLoS Genetics",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.1371/journal.pgen.1012354",
-      "abstract": "The mutagenic effects of tobacco smoke are well-reported. However, tobacco smoke also likely alters the somatic selective pressures that drive lung cancer evolution, and these altered pressures have never been quantified nor compared to the oncogenic effects of tobacco-induced mutagenesis. This comparison is necessary for prediction of targeted therapy efficacy given exposure history. Here, we estimated background mutation rates, somatic selection, and selective epistasis for 21 driver genes in ever- and never-smoker lung adenocarcinoma (ES- and NS-LUAD). As expected, mutation rates were gene-specifically elevated in ES-LUAD. However, variant prevalence differences between ES- and NS- LUAD could not be explained by differential mutagenesis alone. KRAS, KEAP1, and STK11 mutations were more strongly selected in ES-LUAD. EGFR, PIK3CA, and SMAD4 mutations were more strongly selected in NS-LUAD, wherein EGFR mutations were associated with upregulation of epithelial-mesenchymal transition—a functional consequence specific to exposure history. Epistasis was pervasive and context-dependent: several epistatic interactions were unique to either ES-LUAD or NS-LUAD. We also performed the first systematic quantification of higher-order-than-pairwise epistasis, revealing sub-additive and emergent synergies that shape cancer evolution. Our results disambiguate the mutagenic and selective effects of tobacco smoke, demonstrating how environmental insults reshape cancer evolution and enabling prediction of therapeutic efficacy based on smoking history and somatic genotype.",
+      "abstract": "The mutagenic effects of tobacco smoke are well-reported. However, tobacco smoke also likely alters the somatic selective pressures that drive lung cancer evolution, and these altered pressures have never been quantified nor compared to the oncogenic effects of tobacco-induced mutagenesis. This comparison is necessary for prediction of targeted therapy efficacy given exposure history. Here, we estimated background mutation rates, somatic selection, and selective epistasis for 21 driver genes in ever- and never-smoker lung adenocarcinoma (ES- and NS-LUAD). As expected, mutation rates were gene-specifically elevated in ES-LUAD. However, variant prevalence differences between ES- and NS- LUAD could not be explained by differential mutagenesis alone. KRAS, KEAP1, and STK11 mutations were more strongly selected in ES-LUAD. EGFR, PIK3CA, and SMAD4 mutations were more strongly selected in NS-LUAD, wherein EGFR mutations were associated with upregulation of epithelial-mesenchymal transition-a functional consequence specific to exposure history. Epistasis was pervasive and context-dependent: several epistatic interactions were unique to either ES-LUAD or NS-LUAD. We also performed the first systematic quantification of higher-order-than-pairwise epistasis, revealing sub-additive and emergent synergies that shape cancer evolution. Our results disambiguate the mutagenic and selective effects of tobacco smoke, demonstrating how environmental insults reshape cancer evolution and enabling prediction of therapeutic efficacy based on smoking history and somatic genotype.",
       "oa_url": "https://doi.org/10.1371/journal.pgen.1012354",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pgen.1012354",
@@ -450,7 +1114,7 @@
       "journal": "PLoS Genetics",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.1371/journal.pgen.1012113",
-      "abstract": "The bacterial peptidoglycan (PG) cell wall, a polymer made of amino-acid-bearing glycan strands, maintains cell shape, provides structural integrity, and protects against osmotic lysis. PG maintenance is an active process that requires regulated PG breakdown to make space for insertion of new PG strands. PG breakdown is accomplished by ‘autolysins’, i.e., endogenous enzymes with cell wall cleavage activity. The lytic transglycosylases (LTGs), a class of autolysins, for example, cleave glycan strands during PG remodeling. LTGs are broadly conserved and are highly redundant in bacteria, but their physiological role is poorly-defined. In this study, we interrogated physiological consequences of LTG insufficiency in Vibrio cholerae using TnSeq to gain insights about roles of these enzymes. We identify an uncharacterized transcription factor, Vca0578 (renamed to DsvR), which alleviates defects associated with deletion of multiple LTGs, specifically in a ∆ 6 LTG mutant (missing six out of the eight LTGs encoded by V. cholerae). We demonstrate that DsvR positively regulates the expression of ZapC, a typically non-essential protein with a poorly-characterized role in cell division. In the absence of zapC, cell division is impaired during perturbations of cell envelope homeostasis caused by absence of LTGs, or by exposure to antibiotics inhibiting cell elongation; either condition rendered zapC conditionally essential. This essentiality could be overcome by increasing levels of FtsZ, the tubulin homolog that serves as the central organizer of the division septum. Lastly, we found that ZapC contributes to length homeostasis during normal growth. This work thus uncovers a novel transcriptional circuit that contributes to effective cell division in ∆ 6 LTG cells, and suggests an essential role for ZapC in cell division under stress conditions that cause perturbation of cell length-width homeostasis.",
+      "abstract": "The bacterial peptidoglycan (PG) cell wall, a polymer made of amino-acid-bearing glycan strands, maintains cell shape, provides structural integrity, and protects against osmotic lysis. PG maintenance is an active process that requires regulated PG breakdown to make space for insertion of new PG strands. PG breakdown is accomplished by 'autolysins', i.e., endogenous enzymes with cell wall cleavage activity. The lytic transglycosylases (LTGs), a class of autolysins, for example, cleave glycan strands during PG remodeling. LTGs are broadly conserved and are highly redundant in bacteria, but their physiological role is poorly-defined. In this study, we interrogated physiological consequences of LTG insufficiency in Vibrio cholerae using TnSeq to gain insights about roles of these enzymes. We identify an uncharacterized transcription factor, Vca0578 (renamed to DsvR), which alleviates defects associated with deletion of multiple LTGs, specifically in a ∆6LTG mutant (missing six out of the eight LTGs encoded by V. cholerae). We demonstrate that DsvR positively regulates the expression of ZapC, a typically non-essential protein with a poorly-characterized role in cell division. In the absence of zapC, cell division is impaired during perturbations of cell envelope homeostasis caused by absence of LTGs, or by exposure to antibiotics inhibiting cell elongation; either condition rendered zapC conditionally essential. This essentiality could be overcome by increasing levels of FtsZ, the tubulin homolog that serves as the central organizer of the division septum. Lastly, we found that ZapC contributes to length homeostasis during normal growth. This work thus uncovers a novel transcriptional circuit that contributes to effective cell division in ∆6LTG cells, and suggests an essential role for ZapC in cell division under stress conditions that cause perturbation of cell length-width homeostasis.",
       "oa_url": "https://doi.org/10.1371/journal.pgen.1012113",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pgen.1012113",
@@ -622,6 +1286,77 @@
       }
     },
     {
+      "title": "Drosophila melanogaster lactate dehydrogenase deficiency recapitulates the exercise intolerance of human glycogen storage disease type XI",
+      "authors": [
+        "Madhulika Rai",
+        "Shefali A. Shefali",
+        "Jason P. Tourigny",
+        "Minseo Kim",
+        "Travis G. Nemkov",
+        "Angelo D’Alessandro",
+        "Jason M. Tennessen"
+      ],
+      "journal": "Genetics",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1093/genetics/iyag367",
+      "abstract": "Lactate dehydrogenase A (LDHA) is a key glycolytic enzyme that commonly exhibits altered expression in human diseases such as cancers and neurodegeneration, making it a valuable disease biomarker and putative therapeutic target. However, any treatment targeting LDHA will also disrupt normal metabolism, underscoring the need to investigate physiological consequences of inhibiting this enzyme. We previously established the fruit fly Drosophila melanogaster as a genetic model for studying LDH function in the context of growth, metabolism, and development. Here we expand upon those studies by investigating a serendipitous observation that Ldh mutant larvae exhibit diet-dependent lethality. Using a multiomic approach, we discovered this diet-dependent phenotype is independent of nutritional composition. Instead, Ldh mutant larvae are exercise intolerant and display reduced mobility, rendering mutant larvae sensitive to food consistency. Moreover, tissue-specific analysis reveals that Ldh activity is required within the muscle and glia for larval viability on solid food. Intriguingly, these phenotypes mirror the pathophysiology of LDHA deficiency (Glycogen Storage Disease Type XI; GSD Type XI) in humans, where mild symptoms are exacerbated by physical exertion and environmental stress. Together, our findings further highlight the value of using Drosophila to explore the developmental and physiological consequences of Ldh inhibition.",
+      "oa_url": "https://doi.org/10.1093/genetics/iyag367",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/genetics/iyag367",
+      "openalex_id": "https://openalex.org/W7167944236",
+      "primary_topic": {
+        "id": "https://openalex.org/T12604",
+        "display_name": "Glycogen Storage Diseases and Myoclonus",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1303",
+          "display_name": "Biochemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Boundaries are critical for the ability of enhancers in the iab domains to efficiently activate the Abd-B promoter in the Drosophila Bithorax complex",
+      "authors": [
+        "Olga Kyrchanova",
+        "Ksenia Kudryashova",
+        "Maria Lukyanova",
+        "Airat N. Ibragimov",
+        "Galya Manukyan",
+        "Pavel G Georgiev"
+      ],
+      "journal": "Genetics",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1093/genetics/iyag368",
+      "abstract": "The Drosophila Hox Abdominal-B (Abd-B) gene is controlled by regulatory domains, iab-5-iab-9, which respectively determine the differentiation of abdominal segments A5-A9. The activity of enhancers in these domains is regulated by initiators and Polycomb response elements (PREs). The autonomy of the iab domains is maintained by three boundaries, Fab-6, Fab-7, and Fab-8, which contain bypass modules facilitating the interaction of the iab enhancers with the Abd-B promoter. In this study, we examined the functional role of these boundaries and the adjacent part of the iab-8 domain (iab-8p), located immediately downstream of the 3' end of the Abd-B gene. Deletion analysis showed that iab-8p is required for proper regulation of iab-8 long non-coding RNA (lncRNA) in PS13 and PS14. We demonstrated that the Fab-8 boundary not only ensures the autonomy of the iab-7 and iab-8 domains but also- using a bypass module located within it-maintains the long-range contacts between iab-7 enhancers and the Abd-B promoter. Deletion of the PRE in the iab-8 domain results in ectopic activation of the iab-8 lncRNA in PS12, which reduces Abd-B activation by iab-7 enhancers. When all three boundaries were removed simultaneously, the A5, A6, and A7 segments in mutant flies acquired a mixed phenotype. These results indicate that boundaries play a key role not only in the formation of independent regulatory domains but also in the organization of proper long-distance contacts between iab enhancers and the Abd-B promoter.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1093/genetics/iyag368",
+      "openalex_id": "https://openalex.org/W7252842175",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Acute EIF4G1 depletion reveals transcript-wide determinants of initiation factor dependence and activates initiation-specific ribosome quality control",
       "authors": [
         "Zachary Knotts",
@@ -630,7 +1365,7 @@
       "journal": "RNA",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.1261/rna.081115.126",
-      "abstract": "Canonical cap-dependent translation initiation requires the eIF4F complex, in which the scaffold protein EIF4G1 bridges cap-bound EIF4E, the RNA helicase EIF4A, and ribosome-associated EIF3. Using an inducible degron to acutely deplete EIF4G1 in human cells, we combined polysome profiling with mRNA-seq to quantify transcript-specific relative polysome association (RPA) and identify transcript features associated with EIF4G1 dependence and independence. EIF4G1 depletion causes heavy polysome collapse with reciprocal 80S monosome accumulation and activates initiation-specific ribosome quality control (iRQC), evidenced by RPS3 mono-ubiquitination enriched on 80S monosomes. Using RPA analysis we find the ribosome association of most transcripts is unaffected. However, we identify 1,250 mRNAs that are sensitive to EIF4G1 loss and 1,663 mRNAs that are translationally enhanced under the same conditions. As a class, the enhanced transcripts tend to be longer and have a higher GC content in the coding sequence relative to sensitive or unaffected transcripts. A synthetic reporter confirms that elevated CDS GC content can promote translation upon EIF4G1 depletion. These results suggest that the architecture of the entire transcript, beyond the 5′UTR, affects EIF4G1 usage and that removing EIF4G1 triggers iRQC consistent with an altered initiation architecture.",
+      "abstract": "Canonical cap-dependent translation initiation requires the eIF4F complex, in which the scaffold protein EIF4G1 bridges cap-bound EIF4E, the RNA helicase EIF4A, and ribosome-associated EIF3. Using an inducible degron to acutely deplete EIF4G1 in human cells, we combined polysome profiling with mRNA-seq to quantify transcript-specific relative polysome association (RPA) and identify transcript features associated with EIF4G1 dependence and independence. EIF4G1 depletion causes heavy polysome collapse with reciprocal 80S monosome accumulation and activates initiation-specific ribosome quality control (iRQC), evidenced by RPS3 mono-ubiquitination enriched on 80S monosomes. Using RPA analysis we find the ribosome association of most transcripts is unaffected. However, we identify 1,250 mRNAs that are sensitive to EIF4G1 loss and 1,663 mRNAs that are translationally enhanced under the same conditions. As a class, the enhanced transcripts tend to be longer and have a higher GC content in the coding sequence relative to sensitive or unaffected transcripts. A synthetic reporter confirms that elevated CDS GC content can promote translation upon EIF4G1 depletion. These results suggest that the architecture of the entire transcript, beyond the 5'UTR, affects EIF4G1 usage and that removing EIF4G1 triggers iRQC consistent with an altered initiation architecture.",
       "oa_url": "https://doi.org/10.64898/2026.04.17.719311",
       "license": null,
       "journal_url": "https://doi.org/10.1261/rna.081115.126",
@@ -778,7 +1513,7 @@
       "journal": "Nature Methods",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.1038/s41592-026-03373-7",
-      "abstract": "Somatic structural variants (SVs) play a crucial role in tumor development and evolution, yet their identification remains challenging, partly due to limitations in current reference genomes. Here we present a systematic evaluation of diploid donor-specific assemblies (DSAs)—generated based on hybrid long-read sequencing data—as the reference genome for detecting somatic SVs. We analyzed six tumor-normal cell line pairs, using the EchoSV tool we developed to consolidate haplotype-based SVs into a single DSA-based set and to compare SVs across reference genomes. Across Illumina, PacBio HiFi and Oxford Nanopore Technologies data, DSA-based analysis improved read-mapping quality, identified at least 20% more SVs compared to GRCh38 and CHM13 and reduced germline artifacts. Most DSA-specific SVs were isolated deletions or insertions in repetitive elements, especially in satellite regions, where GRCh38/CHM13 often provided poor mapping context. These results highlight the value of integrating diploid DSAs into somatic SV analysis.",
+      "abstract": "Somatic structural variants (SVs) play a crucial role in tumor development and evolution, yet their identification remains challenging, partly due to limitations in current reference genomes. Here we present a systematic evaluation of diploid donor-specific assemblies (DSAs)-generated based on hybrid long-read sequencing data-as the reference genome for detecting somatic SVs. We analyzed six tumor-normal cell line pairs, using the EchoSV tool we developed to consolidate haplotype-based SVs into a single DSA-based set and to compare SVs across reference genomes. Across Illumina, PacBio HiFi and Oxford Nanopore Technologies data, DSA-based analysis improved read-mapping quality, identified at least 20% more SVs compared to GRCh38 and CHM13 and reduced germline artifacts. Most DSA-specific SVs were isolated deletions or insertions in repetitive elements, especially in satellite regions, where GRCh38/CHM13 often provided poor mapping context. These results highlight the value of integrating diploid DSAs into somatic SV analysis.",
       "oa_url": "https://doi.org/10.1038/s41592-026-03373-7",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41592-026-03373-7",
@@ -819,7 +1554,7 @@
       "journal": "Nature Methods",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.1038/s41592-026-03409-y",
-      "abstract": "Membrane segmentation is an essential task in the workflow for processing cryo-electron tomography data. Recently, machine learning algorithms have successfully been adopted to perform membrane segmentation; however, the performance of these approaches is limited by the training dataset, as models are trained from manual annotations, thereby hindering the models’ generalization and preventing the prediction of membranes that have vanished due to distortions. Here we address these limitations by generating training data with a simulator. To provide a representative and realistic dataset, we have developed a simulator for cryo-electron tomography that incorporates a biophysical model for membranes. We demonstrate that our machine learning model, trained solely from synthetic data and benefiting from physical inferences based on the simulator, outperforms alternative advanced models for membrane segmentation in a diverse set of experimental data. This performance is particularly notable in terms of predicting membranes lost due to imaging distortions.",
+      "abstract": "Membrane segmentation is an essential task in the workflow for processing cryo-electron tomography data. Recently, machine learning algorithms have successfully been adopted to perform membrane segmentation; however, the performance of these approaches is limited by the training dataset, as models are trained from manual annotations, thereby hindering the models' generalization and preventing the prediction of membranes that have vanished due to distortions. Here we address these limitations by generating training data with a simulator. To provide a representative and realistic dataset, we have developed a simulator for cryo-electron tomography that incorporates a biophysical model for membranes. We demonstrate that our machine learning model, trained solely from synthetic data and benefiting from physical inferences based on the simulator, outperforms alternative advanced models for membrane segmentation in a diverse set of experimental data. This performance is particularly notable in terms of predicting membranes lost due to imaging distortions.",
       "oa_url": "https://doi.org/10.1038/s41592-026-03409-y",
       "license": "cc-by-nc-nd",
       "journal_url": "https://doi.org/10.1038/s41592-026-03409-y",
@@ -921,6 +1656,42 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Resolving the Hidden Complexity of rAAV Integrations at CRISPR-induced Double-strand Breaks In Vivo",
+      "authors": [
+        "Martin Bilbao‐Arribas",
+        "Laura Torella",
+        "Julen Torrens-Baile",
+        "Nerea Santana‐Gonzalez",
+        "Andrea Llanos-Ardaiz",
+        "Nerea Zabaleta",
+        "Gloria González‐Aseguinolaza"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag123",
+      "abstract": "Recombinant adeno-associated viral (rAAV) vectors are highly efficient for in vivo CRISPR-Cas9 delivery, yet unintended integration of viral sequences at on-target double-strand breaks raises significant safety concerns. Evaluating these integrations remains analytically challenging. We have observed that standard short-read sequencing underestimates complex insertions and cannot capture large structural events, particularly when staggered ends are generated. Here, we establish a comprehensive dual-sequencing framework combining optimized alignment scoring parameters for amplicon sequencing (Amp-seq) with PCR-free long-read Nanopore Cas9-targeted sequencing (nCATS) to map the complete structural landscape of integrated rAAVs in the mouse liver. This approach revealed a previously underestimated prevalence of rearrangements, concatemers, and full-length rAAV integrations. Applying this pipeline, we demonstrate that staggered ends created by paired Cas9 nickases reduce both inverted terminal repeat (ITR) insertions and large rAAV genome integrations compared to nuclease-induced blunt-end cuts. Ultimately, this dual sequencing framework overcomes critical methodological biases, providing the rigorous genomic safety profiling required to advance clinical gene editing therapies.",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag123",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag123",
+      "openalex_id": "https://openalex.org/W7252844941",
+      "primary_topic": {
+        "id": "https://openalex.org/T10613",
+        "display_name": "Virus-based gene therapy research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -1353,7 +2124,7 @@
         "Jonathan M. Mudge",
         "Natalie L Willhoft",
         "Andrea Winterbottom",
-        "Bethany Flint",
+        "Bethany R Flint",
         "Adam Frankish",
         "Leanne S. Haggerty",
         "Sarah E Hunt",
@@ -4047,41 +4818,6 @@
       }
     },
     {
-      "title": "Local Structure and Haplotype Association of HPV16 Integration in Cervical Squamous Cell Carcinoma",
-      "authors": [
-        "Cheng Cheng",
-        "Feiyue Wang",
-        "Peizhong Guan",
-        "Yan Wu",
-        "Zicheng Zhao",
-        "Jun Myoung Yu"
-      ],
-      "journal": "Genomics Proteomics & Bioinformatics",
-      "date": "2026-12-12",
-      "doi": "https://doi.org/10.1093/gpbjnl/qzag118",
-      "abstract": "Human papillomavirus type 16 (HPV16) integration can reshape the host genome, but integration coordinates alone reveal little about the resulting architecture. We analyzed whole-genome sequencing data from tumors, matched blood, and blood from one offspring of each of four patients with cervical squamous cell carcinoma. HPV16 was detected in all four tumors, and ten host-virus junctions at five loci were identified in three tumors. Six assembled contigs supported seven junctions. At GTF2I, a 55-bp reverse-oriented host alignment accounted for 46 previously unassigned bases, revealing a local rearrangement adjacent to the viral sequence. At FHIT, 20 of 22 and two of 18 junction-supporting fragments at the two boundaries, respectively, supported local assignments to haplotype label H2. Offspring genotypes identified transmission-informative alleles at 47.8%-48.6% of qualified patient heterozygous sites. No junction-supporting fragment or eligible mate directly covered a qualifying transmission-informative allele, illustrating the importance of marker position and fragment coverage. These findings distinguish nucleotide-level junction architecture, local haplotype association, and direct transmission linkage. Sequence-defined tumor junctions represent candidate markers for future patient-specific molecular monitoring.",
-      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag118",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag118",
-      "openalex_id": "https://openalex.org/W7250713868",
-      "primary_topic": {
-        "id": "https://openalex.org/T10146",
-        "display_name": "Cervical Cancer and HPV Research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2713",
-          "display_name": "Epidemiology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
       "title": "Author Correction: A practical guide to studying genome function using single-molecule genomics",
       "authors": [
         "Arnaud Regis Krebs",
@@ -4484,6 +5220,41 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Local Structure and Haplotype Association of HPV16 Integration in Cervical Squamous Cell Carcinoma",
+      "authors": [
+        "Cheng Cheng",
+        "Feiyue Wang",
+        "Peizhong Guan",
+        "Yan Wu",
+        "Zicheng Zhao",
+        "Jun Myoung Yu"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag118",
+      "abstract": "Human papillomavirus type 16 (HPV16) integration can reshape the host genome, but integration coordinates alone reveal little about the resulting architecture. We analyzed whole-genome sequencing data from tumors, matched blood, and blood from one offspring of each of four patients with cervical squamous cell carcinoma. HPV16 was detected in all four tumors, and ten host-virus junctions at five loci were identified in three tumors. Six assembled contigs supported seven junctions. At GTF2I, a 55-bp reverse-oriented host alignment accounted for 46 previously unassigned bases, revealing a local rearrangement adjacent to the viral sequence. At FHIT, 20 of 22 and two of 18 junction-supporting fragments at the two boundaries, respectively, supported local assignments to haplotype label H2. Offspring genotypes identified transmission-informative alleles at 47.8%-48.6% of qualified patient heterozygous sites. No junction-supporting fragment or eligible mate directly covered a qualifying transmission-informative allele, illustrating the importance of marker position and fragment coverage. These findings distinguish nucleotide-level junction architecture, local haplotype association, and direct transmission linkage. Sequence-defined tumor junctions represent candidate markers for future patient-specific molecular monitoring.",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag118",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag118",
+      "openalex_id": "https://openalex.org/W7250713868",
+      "primary_topic": {
+        "id": "https://openalex.org/T10146",
+        "display_name": "Cervical Cancer and HPV Research",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2713",
+          "display_name": "Epidemiology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
         }
       }
     },
@@ -5837,7 +6608,7 @@
         "Marie‐Marthe Suner",
         "Andrea Tanzer",
         "Barbara Uszczyńska-Ratajczak",
-        "Cristian Valls",
+        "Cristian F Valls",
         "Nechama Wieder",
         "Yucheng T. Yang",
         "Xuezhu Yu",
@@ -9601,6 +10372,46 @@
       }
     },
     {
+      "title": "Stalling of elongating RNA Pol II triggers Ser7 phosphorylation on remote polymerases to drive transcription recovery",
+      "authors": [
+        "Iván Shlamovitz",
+        "Yu Bao",
+        "Tea Toteva",
+        "Alastair Crisp",
+        "Shutong Ye",
+        "Steven Wingett",
+        "Roberta Cacioppo",
+        "Anna Edmondson",
+        "Daniela Castiblanco",
+        "Michael A. Boemo",
+        "Ana Tufegdžić Vidaković"
+      ],
+      "journal": "Molecular Cell",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.molcel.2026.12.001",
+      "abstract": "DNA is scattered with obstacles that stall RNA polymerase II (RNA Pol II) and block the production of full-length transcripts. Two mechanisms are known to resolve stalled RNA Pol II: transcription-coupled nucleotide excision repair (TC-NER) and RNA Pol II ubiquitylation-degradation. Here, we uncover a third, distinct mechanism that alerts incoming RNA Pol II molecules to roadblocks ahead and primes them for efficient elongation. We show that transcription stalling triggers glycogen synthase kinase 3 (GSK3)-mediated phosphorylation of Ser7 residues (Ser7 P ) on the RNA Pol II C-terminal domain. Unexpectedly, this phosphorylation occurs in trans : obstacles in gene bodies induce Ser7 P on RNA Pol II complexes at gene beginnings. This modification enables processive transcription while restraining excessive RNA Pol II degradation. Our findings reveal an adaptive system that preserves transcriptional homeostasis by coordinating polymerase behavior across the gene in response to elongation stress.",
+      "oa_url": "https://doi.org/10.1016/j.molcel.2026.12.001",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.molcel.2026.12.001",
+      "openalex_id": "https://openalex.org/W4417117615",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Spliceosomes assemble on excised linear introns to protect them from degradation",
       "authors": [
         "Glenn Wei Li",
@@ -10920,6 +11731,38 @@
       }
     },
     {
+      "title": "The genetic architecture of local adaptation is historically contingent",
+      "authors": [
+        "Tianlin Duan",
+        "Michael C. Whitlock",
+        "Tom R. Booker"
+      ],
+      "journal": "Molecular Biology and Evolution",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1093/molbev/msag283",
+      "abstract": "Revealing the genetic basis of local adaptation is a common goal of evolutionary biology, but general expectations for the genetic architecture of local adaptation are still unclear, as theoretical analyses usually model simplified genetic and ecological scenarios. In this study, we use simulations to explore how the interplay of ecological and genetic parameters influences the genetic architecture of local adaptation. We ask: (i) what are the features of alleles that make the largest contribution to local adaptation, and how are they affected by polygenicity of traits under selection, migration level, demographic history, and the spatial pattern of the environment? And (ii) does allele age moderate the confounding effect of population structure in genotype-environmental associations (GEA)? We find that the distribution of locally adaptive alleles is particularly sensitive to a species' demographic history and the frequency and phenotypic effect size of new mutations. Population expansions led to long-lasting reductions in the number of adaptive alleles relative to models with constant and large population size, with alleles that arose around the time of environmental changes often making large contributions to local adaptation. Furthermore, allele age moderated the confounding effect of population structure and modified the causal effect of environmental variables on genotypes. We describe how incorporating allele age may increase the performance of GEA analysis. Overall, this work demonstrates the critical importance that a species' demographic history can have on its genetic architecture of local adaptation.",
+      "oa_url": "https://doi.org/10.1093/molbev/msag283",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1093/molbev/msag283",
+      "openalex_id": "https://openalex.org/W7127326101",
+      "primary_topic": {
+        "id": "https://openalex.org/T11764",
+        "display_name": "Evolution and Genetic Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Entrenchment of germline amino acid differences in antibody affinity maturation",
       "authors": [
         "Noam Harel",
@@ -11044,7 +11887,7 @@
       "journal": "Molecular Biology and Evolution",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1093/molbev/msag300",
-      "abstract": "Understanding how zoonotic pathogens diversify across reservoir hosts remains a central question in evolutionary biology and infectious disease research. Here, we address this challenge using Leptospira interrogans, a globally distributed bacterial pathogen with a wide range of animal reservoirs, as a model. After defining 13 genogroups that largely align with serogroups, we selected the rodent-associated serogroup Icterohaemorrhagiae (G4-Ict), which is more frequently associated with fatal outcomes in patients, and the cattle-associated serogroup Pomona (G13-Pom). Integrating multi-omics analyses and host-specific infection assays, we showed that these genogroups followed distinct evolutionary trajectories associated with host specialization. Genomics demonstrated that G4-Ict and G13-Pom are genetically less diverse, with variation in a subset of membrane and signaling genes under positive selection and associated with acquisition of host-adaptive functions. This variation includes the adhesins LigB and LenA, whose predicted binding the extracellular matrix components, differed according to host species. Changes in gene expression and protein production revealed distinct regulatory programs, predominantly affecting virulence pathways in G4-Ict and stress responses in G13-Pom. Consistently, G4-Ict causes greater disruption of human epithelial barrier integrity and elicits attenuated host-dependent macrophage responses relative to G13-Pom. These data suggest that G4-Ict combines immune evasion with disruption of cell-cell junctions, which may favor severe disease in humans. In contrast, G13-Pom appears to be more immunostimulatory in both human and murine models, triggering stress adaptation mechanisms. Collectively, these findings reveal distinct host-adaptive strategies and remarkable evolutionary plasticity in a major zoonotic bacterium, highlighting the central role of intraspecies heterogeneity in shaping host specialization.",
+      "abstract": "Understanding how zoonotic pathogens diversify across reservoir hosts remains a central question in evolutionary biology and infectious disease research. Here, we address this challenge using Leptospira interrogans, a globally distributed bacterial pathogen with a wide range of animal reservoirs, as a model. After defining 13 genogroups that largely align with serogroups, we selected the rodent-associated serogroup Icterohaemorrhagiae (G4-Ict), which is more frequently associated with fatal outcomes in patients, and the cattle-associated serogroup Pomona (G13-Pom). Integrating multiomics analyses and host-specific infection assays, we showed that these genogroups followed distinct evolutionary trajectories associated with host specialization. Genomics demonstrated that G4-Ict and G13-Pom are genetically less diverse, with variation in a subset of membrane and signaling genes under positive selection and associated with acquisition of host-adaptive functions. This variation includes the adhesins LigB and LenA, whose predicted binding the extracellular matrix components, differed according to host species. Changes in gene expression and protein production revealed distinct regulatory programs, predominantly affecting virulence pathways in G4-Ict and stress responses in G13-Pom. Consistently, G4-Ict causes greater disruption of human epithelial barrier integrity and elicits attenuated host-dependent macrophage responses relative to G13-Pom. These data suggest that G4-Ict combines immune evasion with disruption of cell-cell junctions, which may favor severe disease in humans. In contrast, G13-Pom appears to be more immunostimulatory in both human and murine models, triggering stress adaptation mechanisms. Collectively, these findings reveal distinct host-adaptive strategies and remarkable evolutionary plasticity in a major zoonotic bacterium, highlighting the central role of intraspecies heterogeneity in shaping host specialization.",
       "oa_url": "https://doi.org/10.1093/molbev/msag300",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1093/molbev/msag300",
@@ -11318,6 +12161,36 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "History leaves its mark on the genetics of local adaptation",
+      "authors": [
+        "Wen-Cong Huang"
+      ],
+      "journal": "Molecular Biology and Evolution",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1093/molbev/msag299",
+      "abstract": "Across western Canada, populations of conifer species, such as lodgepole pine and interior spruce, are adapted to their regional winter climates (Fig. 1). In these northern latitudes, trees grown from local seeds are more likely to survive harsh winter conditions than those grown from nonlocal seeds. This phenomenon is known as local adaptation—whereby a local population has higher fitness in its native environment than any introduced population (Kawecki and Ebert 2004). Yet, many locally adapted forest tree species inhabit regions that remained covered by ice until about 10,000 to 20,000 years ago, during glacial periods; this means that their populations spread into new environments and became locally adapted within a few hundred generations. Understanding how populations adapt to local conditions has been a central focus in evolutionary biology, one which has been hampered by unclear expectations about the number, effect size, frequency, and the age of adaptive alleles, i.e. the genetic architecture of local adaptation. Conifer populations in mist-covered mountains and cascading waters in western Canada. Image courtesy of Dr. Tom Booker, University of British Columbia, Canada. In a new article now published in Molecular Biology and Evolution (Duan et al. 2026), researchers Tianlin Duan, Michael Whitlock, and Tom Booker of Uppsala University (Sweden) and the University of British Columbia (Canada) conducted population genetics simulations to study the effects of common genetic and ecological factors on the genetic architecture of local adaptation. Their results shed light on how to improve the performance of genotype-environment association (GEA) analyses, which identify adaptive alleles whose frequency tracks environmental variables. “Most methods for identifying adaptive alleles have specific assumptions on the genetic architecture of local adaptation,” says Booker, a professor at the University of British Columbia, pointing out that “when these assumptions are violated, the accumulating investigations may add up to a biased view and prevent us from forming a comprehensive understanding of local adaptation.” For their study, Duan et al. (2026) simulated roughly 5,000 individuals mating and dispersing across a continuous two-dimensional landscape. Each individual carries a single trait subject to spatially heterogeneous stabilizing selection, meaning that individuals whose traits are tuned to the environment are more likely to survive. The authors then varied several genetic and ecological parameters across simulation runs. Among them was the degree of mutational polygenicity, i.e. whether the trait was influenced by many mutations of small effect (high mutational polygenicity) or fewer of larger effect (low mutational polygenicity). They also considered migration level, the spatial pattern of environmental variation (either a gradual gradient or a patchy landscape), and demographic history, including constant populations. The simulations recorded the full genealogy of every genome, so the authors could recover the age, frequency, and effect size of every allele. They measured local adaptation by virtually transplanting foreign individuals into each local patch and comparing their fitness with that of local individuals. For each allele, they quantified its contribution as the change in local adaptation after reshuffling the allele among existing individuals in space, with its frequency and all other alleles unchanged. Local adaptation emerged in all simulated scenarios, but the genetic basis differed greatly. The largest difference was attributed to mutational polygenicity. At a similar level of local adaptation, three alleles can account for 80% of the total adaptive contribution with low mutational polygenicity. By contrast, with high mutational polygenicity, about 190 alleles are needed, approximately 30% of which are low-frequency alleles that GEA analyses and population-specific selection scans often fail to detect. Among the genetic and ecological parameters investigated, a species' demographic history stood out as particularly important. Under high mutational polygenicity, a single population expansion cut the number of alleles accounting for 80% of the total adaptive contribution by about 40%, compared with a population of constant size, and recurrent cycles of population expansion and contraction lowered this number by about 30%. Environmental variation and migration rate, by comparison, appeared to matter less. “We were a bit surprised to see the relatively weak effect of migration, given that the two migration levels in the simulations already led to distinct levels of population differentiation”, explains Duan, a former postdoc in Booker's group and now a postdoc at Uppsala University, acknowledging that the simulations may not capture the full variation of migration levels found in nature. The result, Duan adds, “raises the caution that theoretical work with limited parameters may distort the relative importance of complex parameters in nature.” The authors also found that population expansion had a long-lasting impact on the genetic architecture. To reach this conclusion, they contrasted populations that have expanded with populations of constant size under high mutational polygenicity, sampling repeatedly over 100,000 simulated years after the last environmental change. Once the expansion was complete, the populations had the same size. In expanded populations, which had been much smaller in the past, local adaptation was quickly established within about 1,000 years of an environmental change and held steady, yet the genetic architecture beneath it kept changing. Notably, after a single population expansion, it took at least 60,000 simulated years for the number of alleles accounting for 80% of the total adaptive contribution to reach the level of a population that had never expanded. In constant-size populations, by contrast, this number fluctuated only mildly after an environmental change. In expanded populations, the total number of locally adapted alleles increased over time after an expansion, but the net allelic contribution to local adaptation stayed almost constant. Many of these changes stem from compensatory evolution. “As time goes by, new mutations arise that give their carriers a slightly better fit to their local conditions, and the initially advantageous alleles are made redundant,” explains Booker, adding that “as new deleterious mutations kept entering the population and drove phenotypes away from local optima, more mutations contributed to local adaptation by compensating for the effects of new deleterious mutations, until the population reached an equilibrium architecture as that in a population with constant large population size.” Shifts in allele frequency rather than phenotypic effect size could also drive the changes—a growing contribution to local adaptation came from low-frequency alleles, so each allele had less effect, and more were needed. An allele's age also mattered. A key question in local adaptation is whether adaptation draws primarily on preexisting genetic variation or new mutations, and because the authors could date every allele, they could explore it. They found that alleles arising around the time of environmental changes can contribute disproportionately to local adaptation, especially when traits are less polygenic, populations have expanded, or the environment changes. For example, when mutations are rare and have large effect sizes, new mutations arising around the time of a change were almost the only source of local adaptation. By contrast, when mutational polygenicity was high and a constant-size population with low migration had repeatedly adapted to the same environmental factor, allelic contribution to local adaptation declined smoothly with allele age. Any departure from these conditions could increase the contribution of alleles that arose around the time of a change. The simulations also have implications for a long-standing challenge in GEA analysis: true associations between adaptive alleles and environments are confounded with spurious ones arising from population structure. “We hypothesized this confounding effect is moderated by allele age,” adds Duan. Indeed, simulations showed that along an environmental gradient, young neutral alleles were the most likely to correlate with the environmental factors by chance. After a population expansion along the gradient, old alleles may also correlate spuriously with the environmental gradient. This is consistent with observations of “allele surfing,” in which population expansion stochastically increases the frequency of low-frequency alleles, forming gradients along the direction of expansion. “Developing new statistical methods to incorporate allele age, for example as an interaction term, or as a weighting or grouping factor, could help control the confounding effect of population structure,” says Booker. This seems especially valid when a species or population has experienced limited dispersal, recent population growth, or occurs along an environmental cline. Modeling the interaction between age and environmental variables would add power too, but that relationship varied so much across the scenarios tested by Duan et al. (2026) that it may be hard to capture in practice. These findings were based on simulations of a single trait in 10 Mb genomes, with parameter sets resembling real tree species. But real traits may be far more polygenic than even the most polygenic models tested by Duan et al. (2026). It is thus clear that, while the study sheds light on the genetic architecture of local adaptation, it has done so only partially. Broadly, the study shows that the associations that GEA analyses detect depend on a trait's mutational target size and the path a species has taken to reach its present range. Want to learn more? You can check out other articles on local adaptation recently published in Molecular Biology and Evolution: “Dynamic Phytomeric Growth Contributes to Local Adaptation in Barley.” (Huang et al. 2024) “Pan-Genome Analysis Reveals Local Adaptation to Climate Driven by Introgression in Oak Species.” (Liang et al. 2025) “Replicated Hybrid Zones Reveal Genomic Patterns of Local Adaptation and Introgression in Spruce.” (Nocchi et al. 2026) None declared.",
+      "oa_url": "https://doi.org/10.1093/molbev/msag299",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/molbev/msag299",
+      "openalex_id": "https://openalex.org/W7252927249",
+      "primary_topic": {
+        "id": "https://openalex.org/T10012",
+        "display_name": "Genetic diversity and population structure",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -11843,6 +12716,89 @@
       "primary_topic": {
         "id": "https://openalex.org/T10521",
         "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "RNA sequencing reveals molecular subtypes across adenocarcinoma, squamous, and small cell lung cancer",
+      "authors": [
+        "Sonali Arora",
+        "Laavan Suresh",
+        "Nayanga H. Thirimanne",
+        "Gregory Glatzer",
+        "Matt Jensen",
+        "Jackson P. Fatherree",
+        "Eric Quentin Konnick",
+        "Kevin M. Levine",
+        "Angela Norie Brooks",
+        "McGarry A. Houghton",
+        "Colin C. Pritchard",
+        "David P MacPherson",
+        "Alice H. Berger",
+        "Eric C. Holland"
+      ],
+      "journal": "Cell Genomics",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.xgen.2026.101491",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.xgen.2026.101491",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.xgen.2026.101491",
+      "openalex_id": "https://openalex.org/W7252831649",
+      "primary_topic": {
+        "id": "https://openalex.org/T12334",
+        "display_name": "Lung Cancer Research Studies",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "CMPortal: A data-driven resource for benchmarking and optimizing maturation of human pluripotent stem cell-derived cardiomyocytes",
+      "authors": [
+        "Chris Siu Yeung Chow",
+        "Sophie Shen",
+        "Amy D. Hanna",
+        "Sumedha Negi",
+        "Clarissa Tan",
+        "Shaine Chenxin Bao",
+        "Fang Chen",
+        "James E. Hudson",
+        "Woo Jun Shim",
+        "Yuanzhao Cao",
+        "Nathan J. Palpant"
+      ],
+      "journal": "Cell Systems",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.cels.2026.101816",
+      "abstract": "Human pluripotent stem cell-derived cardiomyocytes (hPSC-CMs) are widely used for cardiac modeling, but optimizing their maturation remains challenging due to heterogeneous protocol designs and terminologies across studies. Here, we present CMPortal, a data-driven resource that aggregates and analyzes protocol variables from hundreds of published studies by their individual associations with functional and physiological outcomes. The platform consolidates fragmented literature knowledge into a single platform, with tools for protocol benchmarking, variable-based search, and hypothesis generation, to support data-driven exploration of protocol design tailored to hPSC-CM differentiation and maturation. A record of this paper's transparent peer review process is included in the supplemental information.",
+      "oa_url": "https://doi.org/10.1016/j.cels.2026.101816",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.cels.2026.101816",
+      "openalex_id": "https://openalex.org/W4402335867",
+      "primary_topic": {
+        "id": "https://openalex.org/T10505",
+        "display_name": "Pluripotent Stem Cells Research",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -12476,7 +13432,7 @@
         "William E. Copeland Jr.",
         "Thalia Catherine Eley",
         "Laurie John Hannigan",
-        "Catharina A. Hartman",
+        "Catharina Annette Hartman",
         "Alexandra Havdahl",
         "Ian Bernard Hickie",
         "Golam Mohammed Khandaker",
@@ -15947,8 +16903,8 @@
       "date": "2026-11-23",
       "doi": "https://doi.org/10.1016/j.molcel.2026.11.004",
       "abstract": "",
-      "oa_url": "https://doi.org/10.1101/2025.09.10.675409",
-      "license": "cc-by",
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13871303",
+      "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.molcel.2026.11.004",
       "openalex_id": "https://openalex.org/W4414259189",
       "primary_topic": {
@@ -16206,6 +17162,79 @@
       "primary_topic": {
         "id": "https://openalex.org/T10015",
         "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "DDX6 regulates FUS condensate formation, size, and material properties",
+      "authors": [
+        "Gemechu Mekonnen",
+        "Kevin Rhine",
+        "Xincheng Yuan",
+        "Yingda Ge",
+        "Sophie K. Skanchy",
+        "Nilimesh Das",
+        "Sushil Pageni",
+        "Tapas Paul",
+        "Meera Joshi",
+        "Sandeep Rai",
+        "Sua Myong"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.1093/nar/gkag1361",
+      "abstract": "Biomolecular condensates are dynamic, membraneless organelles whose assembly and material properties are tightly regulated by multivalent interactions. The RNA-binding protein FUS is a well-characterized scaffold that undergoes liquid-liquid phase separation, yet the mechanisms that tune the size and material properties of FUS condensates remain poorly understood. Cellular screens suggest that the DEAD-box RNA helicase DDX6 influences FUS-associated stress granules, but its direct mechanistic role is difficult to isolate within the complex cellular milieu. Here, we used a reconstituted bipartite in vitro system to define the biophysical mechanisms by which DDX6 modulates FUS condensation. Using complementary single-molecule and mesoscale approaches, we found that DDX6 exhibits a concentration-dependent dual regulatory function. At sub-saturation FUS concentrations, DDX6 promotes nucleation of nano- to meso-scale FUS oligomers. Conversely, at concentrations driving phase separation, DDX6 potently limits growth of micron-scale FUS droplets by inhibiting coalescence and coarsening. Super-resolution imaging and fluorescence recovery assays reveal that DDX6 enhances FUS exchange across droplet interfaces while assembling into a stable, non-contiguous interfacial ring. This core-shell architecture reduces droplet surface tension, stabilizing their size. Together, these findings reveal a previously unrecognized surfactant-like mechanism by which a DEAD-box RNA helicase modulates the assembly, structural integrity, and material properties of biomolecular condensates.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1361",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1361",
+      "openalex_id": "https://openalex.org/W4405499134",
+      "primary_topic": {
+        "id": "https://openalex.org/T10604",
+        "display_name": "RNA Research and Splicing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps",
+      "authors": [
+        "Yusen Hou",
+        "Audrey Baguette",
+        "Mathieu Blanchette",
+        "Yanlin Zhang"
+      ],
+      "journal": "Nucleic Acids Research",
+      "date": "2026-11-23",
+      "doi": "https://doi.org/10.1093/nar/gkag1381",
+      "abstract": "Chromatin loops are fundamental units of the 3D genome that play essential roles in gene regulation, yet existing loop callers struggle to accurately annotate them from sparse or single-cell datasets. Most existing tools detect loops by examining localized, high-intensity interaction patterns centered within small contact-map windows, and therefore overlook broader kilo- to megabase-scale patterns that frequently co-occur with chromatin loops, including architectural stripes, domain boundaries, and other loops along the same contact-map axes. Here, we introduce Polaris, a chromatin loop caller designed to integrate local interaction patterns with broader axis-aligned chromosomal context. We demonstrate that Polaris effectively captures these broader structural patterns and shows strong performance across a wide range of sequencing depths, resolutions, cell types, species, and experimental assays. Polaris also recovers previously reported long-range interactions from data aggregated from as few as 25 cells. Using Polaris as a common loop caller across five H1-hESC chromatin conformation assays, we identified a shared core of loop anchors and complementary structural and transcription-associated interaction profiles. Together, Polaris provides an efficient and broadly applicable framework for consistent chromatin loop annotation across diverse 3D genome datasets.",
+      "oa_url": "https://doi.org/10.1093/nar/gkag1381",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/nar/gkag1381",
+      "openalex_id": "https://openalex.org/W4405757582",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -16857,187 +17886,6 @@
       }
     },
     {
-      "title": "mRNAfold: co-optimization of global stability, local structure, and codon choice via suboptimal folding",
-      "authors": [
-        "Max Ward",
-        "Mary O.G. Richardson",
-        "Hainin Lin",
-        "Michae Stamm",
-        "Kathryn Wright",
-        "Angie Kim",
-        "Alicia A. Bicknell",
-        "Nabeel Ahmed",
-        "Adriana K. Jones",
-        "J. Wade Davis",
-        "Mihir Metkar"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1255",
-      "abstract": "Abstract mRNA medicines hold great promise, but designing sequences with high translation efficiency, robust stability, and manufacturability remains challenging due to the vast combinatorial space of synonymous coding sequences. Computational approaches like mRNA folding algorithms have emerged as powerful tools for co-optimizing stability and translation efficiency, yet current methods face limitations. Here, we present “mRNAfold”, an improved mRNA folding algorithm and software package that addresses these gaps by enabling efficient exploration of diverse near-optimal solutions, incorporating untranslated regions, parallel execution, and control over local structural features. Thermodynamically optimized mRNAs from mRNAfold demonstrated 30%–40% lower degradation rates in-solution than those generated by simple GC maximization for the same encoded protein. Additionally, mRNAs designed to vary local structure near the start codon while maintaining consistent structure and codon optimality elsewhere revealed a complex relationship between local structure near the start codon and protein production in cells. We observed no impact of start codon region structure for mRNAs with high codon optimality, but it did impact protein production for mRNAs with lower codon optimality. Together, these results underscore the potential of structure-aware, multiobjective design to improve mRNA medicines and offer a framework for exploring how sequence, structure, and expression are interrelated.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1255",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1255",
-      "openalex_id": "https://openalex.org/W7125614284",
-      "primary_topic": {
-        "id": "https://openalex.org/T10521",
-        "display_name": "RNA and protein synthesis mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Change in DNA linking number during Xer recombination supports sequential antiparallel strand exchanges through a Holliday junction intermediate",
-      "authors": [
-        "James Iain Provan",
-        "Anna O. Tolmatcheva",
-        "David J. Sherratt",
-        "Sean D. Colloms"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1296",
-      "abstract": "The XerCD recombinase functions with accessory proteins PepA, ArcA, and ArgR at plasmid recombination sites such as psi and cer to ensure stable monomeric plasmid inheritance. Xer recombination acts only on directly repeated psi sites, and recombination produces a specific catenane of two product circles interlinked exactly four times. Here we measure the precise change in topological linkage that occurs during Xer recombination at psi. We use a DNA substrate with close-spaced psi sites that recombines to produce one circle of 398 bp and another of 3039 bp and demonstrate that the small circle is exclusively the -1 topoisomer. Using a purified topoisomer of the substrate, we show that Xer recombination proceeds with a linkage change (ΔLkrec) of +4. Similar experiments using a substrate with equally spaced psi sites agreed with this result. The measured linkage change is consistent with a reaction mechanism for tyrosine recombinases in which the sites align antiparallel prior to recombination and recombine via a Holliday junction intermediate. Four negative supercoils are converted to catenation nodes by strand exchange, providing an energetic driving force for the reaction. We compare this result to the mechanisms of serine recombinases and the recently discovered bridge RNA-guided recombinases.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1296",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1296",
-      "openalex_id": "https://openalex.org/W7131226666",
-      "primary_topic": {
-        "id": "https://openalex.org/T10120",
-        "display_name": "Bacterial Genetics and Biotechnology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Reprogramming mRNA localization by targeted RNA-protein interference reveals roles in oncogenesis",
-      "authors": [
-        "Devon E. Mason",
-        "Diptankar Bandyopadhyay",
-        "Neal Jiwnani",
-        "Brigitte Meyer",
-        "Irving Garcia Jimenez",
-        "Ramiro Iglesias‐Bartolomé",
-        "Stavroula Mili"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1287",
-      "abstract": "RNA binding proteins (RBPs) associate with RNAs in intricate ribonucleoprotein complexes and regulate various aspects of RNA life cycle and, by extension, cell functions. Despite their significance, elucidating the functional contributions of specific RNA-RBP binding events, particularly in long-term phenotypic assays, remains challenging. Here, we harness the specificity of CRISPR/dCas13 to interfere with specific RNA-RBP interactions. We apply this methodology to GA-rich mRNA localization elements which recruit the RNA-binding protein CNBP and serve as platforms for the assembly of mRNA trafficking complexes. We show that dCas13/gRNA binds to target transcripts in a highly specific manner and interferes with CNBP recruitment leading to altered target mRNA localization and cell motility, consistent with the function of the targeted mRNAs. We describe optimizations and considerations for the stable implementation of this system. We further use it to show that interfering with the localization of the GA-containing NET1 mRNA reduces cancer cell invasiveness and metastatic lung colonization. These data reveal a potential role for mRNA localization in oncogenic progression and illustrate how this CRISPR-based system can be used for long-term functional investigations of RNA-RBP interactions in vivo.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1287",
-      "license": "public-domain",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1287",
-      "openalex_id": "https://openalex.org/W7133216160",
-      "primary_topic": {
-        "id": "https://openalex.org/T10604",
-        "display_name": "RNA Research and Splicing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A sequence motif for DNA double-strand break and telomere healing during programmed DNA elimination",
-      "authors": [
-        "Jansirani Srinivasan",
-        "Marro Agbaga",
-        "Vincent Terta",
-        "Brandon Estrem",
-        "James R. Simmons",
-        "Ryan Oldridge",
-        "Mehwish Iftikhar",
-        "Abigail West",
-        "Hannah Bou-Lai Lam",
-        "Thomas C. Dockendorff",
-        "Jianbin Wang"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1281",
-      "abstract": "Programmed DNA elimination (PDE) is an exception to the paradigm of genome integrity, removing selected DNA sequences during development. PDE is observed in many metazoan species, but its molecular mechanisms and biological significance in most remain unknown. During PDE in the nematode Oscheius tipulae, DNA double-strand breaks (DSBs) are generated at subtelomeric regions, followed by the loss of DNA at chromosome ends and the healing of the DSBs by de novo telomere synthesis. DSBs occur at a 29-bp degenerate palindromic sequence for elimination (SFE) motif. Using genetics, we determined the sequence requirement for DSB generation and demonstrated that the conserved GGC/GCC sites are used for neotelomere formation. Introducing the SFE into a retained DNA region adjacent to a native SFE induces DNA cleavage, telomere healing, and loss of additional DNA between the two SFEs. Moreover, insertion of the SFE in the middle of the sex chromosome splits it into two functional somatic chromosomes, demonstrating that the function of the SFE is not necessarily constrained by its genomic location. Overall, our data show that the SFE motif is both necessary and sufficient for the generation of DSBs and healing of DSB ends via telomere addition, providing molecular insights into the mechanisms of metazoan PDE.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1281",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1281",
-      "openalex_id": "https://openalex.org/W7134810172",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "DNA motif composition shapes NANOG–SOX2–OCT4 condensates through emergent transcription factor interactions",
-      "authors": [
-        "Samuel Blazquez",
-        "Masataka Yamauchi",
-        "Tsuyoshi Terakawa"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1093/nar/gkag1266",
-      "abstract": "DNA transcription is a complex process involving numerous factors that can assemble into phase-separated transcriptional condensates. However, how multiple transcription factors (TFs) collectively determine condensate organization and DNA recruitment remains unclear. Here, we use large-scale molecular dynamics simulations to investigate how three core TFs regulating pluripotency and early embryonic development-NANOG, OCT4, and SOX2-organize condensates during transcriptional condensate formation, encompassing TF condensation, association with nonspecific DNA (nsDNA), and binding to sequence-specific DNA (spDNA). In the absence of DNA, OCT4 was poorly incorporated into ternary condensates formed predominantly by NANOG and SOX2. Comparisons with binary condensates revealed that NANOG preferentially associated with SOX2 in the ternary system, weakening OCT4-SOX2 interactions and thereby reducing OCT4 incorporation. In the presence of nsDNA, interactions between the C-terminal domains of NANOG and SOX2 limited DNA accessibility, causing nsDNA to be excluded from dense NANOG-SOX2 clusters and instead localize to surrounding OCT4-enriched regions. By contrast, when sequence-specific TF-DNA interactions were included, DNA molecules remained within the condensate and OCT4 adopted a less dispersed distribution. Together, these results suggest that TF-DNA condensates adopt distinct molecular organizations depending on the local composition of DNA motifs, shaped by nonadditive interactions among TFs.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1266",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1266",
-      "openalex_id": "https://openalex.org/W7135059760",
-      "primary_topic": {
-        "id": "https://openalex.org/T10222",
-        "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "The Genetics of Sleep Regulation in Mice",
       "authors": [
         "Hiromasa Funato",
@@ -17543,7 +18391,7 @@
         "Tom Marchant",
         "Hassan Shakeel",
         "Eamonn G. Sheridan",
-        "Cassandra Smith",
+        "Cassandra L Smith",
         "Ana Lisa Taylor Tavares",
         "Hilary C. Martin",
         "Matthew E. Hurles",
@@ -18114,712 +18962,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1311",
           "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Optimizing phenotype scale improves genetic analyses in large-scale biobanks",
-      "authors": [
-        "Zhenhong Huang",
-        "Manuela Costantino",
-        "Andy Dahl"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1038/s41588-026-02826-1",
-      "abstract": "Large-scale biobanks have enabled increasingly complicated genetic analyses across thousands of phenotypes. However, studies rarely consider the appropriateness of the phenotype scale, which can drastically affect inference on genetic architecture. Here we introduce SIQReg, which learns a data-driven phenotype scale by minimizing heterogeneity across phenotype quantiles. Across 25 UK Biobank complex traits, SIQReg rejects the default scale for 24. Generally, SIQReg scales lie between default and logarithmic, indicating that traits are neither purely additive nor purely multiplicative. SIQReg improves both nonadditive and additive genetic analyses. It eliminates most nonadditive signals, including 97% of variance quantitative trait loci, indicating that they may be scale-induced, while preserving biologically plausible nonadditive signals. It simultaneously improves power for additive signals, increasing identification of genome-wide association loci and transcriptome-wide association genes by 11% and 13%, respectively, improving polygenic prediction accuracy by 10%, and identifying 50% more high-risk individuals. These gains are replicated across ancestry groups. Our results establish SIQReg as a principled phenotype scale transformation approach that improves genetic analyses of complex traits.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02826-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02826-1",
-      "openalex_id": "https://openalex.org/W7160534229",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Tracing genetic risk of neurodegenerative disease through variants affecting microglial function",
-      "authors": [],
-      "journal": "Nature Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1038/s41588-026-02839-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41588-026-02839-w",
-      "openalex_id": "https://openalex.org/W7236563084",
-      "primary_topic": {
-        "id": "https://openalex.org/T11266",
-        "display_name": "Neuroinflammation and Neurodegeneration Mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2808",
-          "display_name": "Neurology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Writing and reading cell lineages in whole embryos with DNA Typewriter",
-      "authors": [
-        "Haedong Kim"
-      ],
-      "journal": "Nature Reviews Molecular Cell Biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1038/s41580-026-01054-z",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41580-026-01054-z",
-      "openalex_id": "https://openalex.org/W7236619685",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Naturally occurring variation in gene-associated transposable elements impacts gene expression and phenotypic diversity in woodland strawberry",
-      "authors": [
-        "Santiago Priego‐Cubero",
-        "Rocio Tolley",
-        "Julia Llinares-Gómez",
-        "Camila Zlauvinen",
-        "Tuomas Toivainen",
-        "Timo Hytönen",
-        "Carmen Martín‐Pizarro",
-        "Ileana Tossolini",
-        "Pablo Andrés Manavella"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04345-y",
-      "abstract": "Transposable elements (TEs) are major components of plant genomes and powerful drivers of regulatory and phenotypic diversity, yet their mechanistic contributions to gene regulation in non-model crops remain poorly understood. Here, we generate a comprehensive and curated TE annotation for woodland strawberry ( Fragaria vesca ), revealing an exceptional enrichment of gene-proximal miniature inverted-repeat transposable elements (MITEs) and inverted repeats (IRs). Integrating small RNA, DNA methylation and transcriptomic data across tissues and fruit developmental stages, we show that most gene-associated MITEs and IRs produce 24-nt siRNAs and display dynamic CHH methylation patterns during fruit ripening. As a mechanistic proof of concept, we demonstrate that a Mutator-like MITE located near FvAAT1 , a key alcohol acyltransferase required for aroma ester biosynthesis, modulates gene expression through siRNA-dependent DNA methylation and ripening-stage-specific chromatin reorganization. Notably, this regulatory MITE is conserved in commercial strawberry species, suggesting an evolutionarily preserved function in fruit quality traits. Extending these findings to natural variation, we characterize thousands of TE insertion and deletion polymorphisms across 210 European F. vesca accessions and show that TE-based variation recapitulates population structure. A TE-informed genome-wide association analysis identifies significant associations between MITE and IR polymorphisms and fruit volatile compounds, including key aroma determinants. Together, our results establish MITEs and IRs as widespread, epigenetically active regulatory elements that shape gene expression, chromatin architecture and phenotypic diversity in strawberry. This work provides a conceptual and methodological framework to integrate TE-driven regulatory variation into population genomics, breeding and genome-editing strategies aimed at improving fruit quality.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04345-y",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04345-y",
-      "openalex_id": "https://openalex.org/W4408741984",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins",
-      "authors": [
-        "Soon Yi",
-        "Shashi Shekhar Singh",
-        "Xuan Ye",
-        "Rohan Krishna",
-        "Vidusha Kothwela",
-        "Eckhard Jankowsky",
-        "Joseph M. Luna"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04352-z",
-      "abstract": "RNA-binding proteins (RBPs) regulate post-transcriptional gene expression by selectively recognizing RNA targets across the transcriptome. While binding affinity can be quantitatively compared across proteins using the dissociation constant (Kd), there is no equivalent measure for RNA-binding specificity, which limits systematic comparisons among RBPs and impedes mechanistic modeling of how they compete for RNA targets. We introduce two quantitative metrics of RNA-binding specificity: inherent specificity, which measures how strongly an RBP discriminates its preferred motif from all alternative motifs, and variation sensitivity, which quantifies tolerance to single-nucleotide substitutions within the preferred motif. Applying these metrics to in vitro and cellular datasets from 168 ENCODE RBPs reveals that intrinsic sequence specificity predicts cellular binding behavior for sequence-driven RBPs but not for proteins whose binding depends on RNA structural context. Domain-swap experiments between the low-specificity RBP RBM25 and the high-specificity RBP HNRNPC demonstrate that sequence specificity is partially transferable through RNA-recognition motifs, while remaining influenced by the broader protein context. Inherent specificity and variation sensitivity further uncover a competitive mechanism not apparent from affinity measurements alone: low-specificity RBPs can enhance the occupancy of high-specificity RBPs at preferred target sites by sequestering non-preferred binding sites. Computational modeling and competition cross-linking immunoprecipitation (CLIP) experiments confirm that RBM25 overexpression concentrates HNRNPC binding at its preferred motifs in cells. Inherent specificity and variation sensitivity provide a quantitative basis for comparing RNA-binding proteins and for modeling how they compete for RNA targets in cells, complementing affinity-based descriptions of RNA–protein interactions.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04352-z",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04352-z",
-      "openalex_id": "https://openalex.org/W4409055229",
-      "primary_topic": {
-        "id": "https://openalex.org/T10604",
-        "display_name": "RNA Research and Splicing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Joint-Cabernet enables scalable single-cell joint profiling of transcriptomes with DNA methylation and hydroxymethylation in the brain",
-      "authors": [
-        "Yali Bai",
-        "Tianjiao Yuan",
-        "Liuhao Ren",
-        "Yuhang Huan",
-        "Fa Yang",
-        "Yutong Li",
-        "Aicui Zhang",
-        "Yueyang Liu",
-        "Tian Tian",
-        "康宁霞",
-        "Xuchao Xie",
-        "谢绪超",
-        "Danni Chen",
-        "Wei Chen",
-        "Yinghui Zheng",
-        "Xiaoliang Sunney Xie",
-        "Yunlong Cao"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04351-0",
-      "abstract": "DNA methylation, particularly CpG methylation, is vital to brain development and function, yet conventional bisulfite-based detection cannot distinguish 5-methylcytosine (5mC) from 5-hydroxymethylcytosine (5hmC), which is enriched in neurons. We develop Joint-Cabernet, a bisulfite-free single-cell platform simultaneously profiling 5mC, 5hmC, and transcriptomes at scale. Applying Joint-Cabernet to 47,712 adult mouse brain nuclei, we resolve cell-type-specific hydroxymethylation landscapes and identify elevated 5hmC in active genes and regulatory elements. We further uncover two modes of methylation-associated gene activation: progressive demethylation linked to neurodevelopmental genes and stable hydroxymethylation associated with cellular maintenance. Joint-Cabernet enables high-resolution dissection of gene regulation by 5mC and 5hmC.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04351-0",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04351-0",
-      "openalex_id": "https://openalex.org/W4410933386",
-      "primary_topic": {
-        "id": "https://openalex.org/T10269",
-        "display_name": "Epigenetics and DNA Methylation",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Adding layers of information to scRNA-seq data using pre-trained language models",
-      "authors": [
-        "Sonia Maria Krissmer",
-        "Jasper Menger",
-        "Johan Rollin",
-        "Tanja Vogel",
-        "Harald Binder",
-        "Maren Hackenberg"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04353-y",
-      "abstract": "Pre-trained language models promise to enrich single-cell analyses with contextual information from large biomedical text corpora, but it remains unclear how to optimally align this knowledge with quantitative single-cell RNA sequencing (scRNA-seq) data. To address this, we construct text-based training datasets from both scRNA-seq data and biomedical literature targeted to the experimental setting at hand. We then fine-tune lightweight encoder-only biomedical language models to learn a shared, literature-enriched representation. Controlled evaluations across immune and developmental datasets show that this representation preserves cell identity while adding robust and interpretable contextual layers of functional, disease-associated, and developmental information to single-cell analysis workflows.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04353-y",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04353-y",
-      "openalex_id": "https://openalex.org/W4413798143",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SPiCe: integrative spatial modelling of cellular plasticity using graph neural networks and geostatistics",
-      "authors": [
-        "Eloise Withnell",
-        "Cenk Celik",
-        "Maria Secrier"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04350-1",
-      "abstract": "Cellular plasticity, the ability of cells to change phenotype in response to intrinsic and environmental cues, is central to development and disease, yet remains difficult to quantify. We present SPiCe, a framework that integrates graph neural networks and spatial regression models to predict and explain cell state variation in spatial transcriptomics data. Applied to epithelial-mesenchymal plasticity (EMP) in breast cancer, SPiCe shows that mesenchymal states are stabilised by copy number alterations and microenvironmental cues, whereas hybrid states remain unpredictable, and uncovers long-range myofibroblast influences on EMP. Together, these analyses provide a framework for quantifying cellular plasticity and its spatial determinants.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04350-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04350-1",
-      "openalex_id": "https://openalex.org/W4414524995",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Dynamic changes in mRNA isoform usage during human retinal organoid development",
-      "authors": [
-        "Casey J. Keuthan",
-        "Sowmya Parthiban",
-        "Yen-Yu Chang",
-        "Xiaoqian Shan",
-        "Xiaoli Chang",
-        "Ethan Yan",
-        "Sheridan Cavalier",
-        "Winston Timp",
-        "Stephanie C. Hicks",
-        "Donald J. Zack"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04354-x",
-      "abstract": "Alternative mRNA splicing is a key mechanism for generating isoform diversity in eukaryotic cells. However, the extent of the splicing changes that occur during complex regulatory processes like neurodevelopment are still incompletely characterized. We perform nanopore-based long-read RNA sequencing on differentiating human stem cell-derived retinal organoids to identify temporal patterns of isoform usage across developmental stages. We find that retinal organoids undergo dynamic shifts in isoform usage throughout differentiation, which are not necessarily accompanied with changes in overall gene expression, as is observed for many genes involved in the regulation of mRNA splicing itself. Further analysis of human stem cell-derived retinal ganglion cells uncovers neuron-specific splicing signatures. Additionally, allele-specific gene expression analysis reveals extensive allelic imbalance in induced pluripotent stem cell-derived organoid cultures. By combining direct long-read RNA sequencing with human stem cell retinal models we develop a comprehensive database of isoform-level changes in differentiating human retinal organoid cells during development. These results uncover dynamic shifts in transcript usage during retinal differentiation, adding to our knowledge base of post-transcriptional RNA processing in the developing central nervous system and human in vitro culture systems.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04354-x",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04354-x",
-      "openalex_id": "https://openalex.org/W4416720954",
-      "primary_topic": {
-        "id": "https://openalex.org/T10604",
-        "display_name": "RNA Research and Splicing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Benchmarking computational tools for locus-specific analysis of transposable elements in single-cell RNA-seq datasets",
-      "authors": [
-        "Veronica Finazzi",
-        "Catalina A. Vallejos",
-        "Antonio Scialdone"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04349-8",
-      "abstract": "Background Transposable elements (TEs) are increasingly recognized as regulators of gene expression and cellular identity. Single-cell RNA-sequencing (scRNA-seq) enables the analysis of their transcription at cellular resolution, but the repetitive nature of TEs and their frequent overlap with genes create substantial mapping ambiguity. Although several tools quantify TE expression, few support locus-specific analysis, and their performance in single-cell data has not been systematically evaluated. Results We present a comprehensive, scalable benchmarking framework written in Snakemake for locus-level TE quantification in short-read scRNA-seq data, combining real datasets with simulations that provide read-level ground truth. Our simulations show that sequence-diverged insertions can be quantified with relatively high accuracy, whereas young TEs remain difficult to resolve due to unreliable assignment of multi-mapping reads. We observe pronounced family-specific biases and identify gene-TE disambiguation as a major unresolved challenge. Across the evaluated methods, incorporating multi-mapping reads generally increased false-positive calls without substantially improving locus-level accuracy. When loci of all ages were analyzed together, SoloTE in unique-mapper mode achieved the highest detection accuracy. Conclusions Our benchmark delineates the fundamental limits imposed by short-read scRNA-seq on locus-specific TE quantification, providing practical guidance for prospective users. Suggested best practices include focusing locus-level analyses on older insertions, applying unique-mapper strategies to improve precision, aggregating counts at the subfamily level for young TEs, and explicitly checking for gene-TE overlaps. Our workflow is reproducible and extensible, providing a foundation for evaluating emerging methods aimed at resolving TE transcription at single-locus resolution.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04349-8",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04349-8",
-      "openalex_id": "https://openalex.org/W7132821003",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "FLORA-seq enables ultra-high throughput full-length single-cell RNA profiling",
-      "authors": [
-        "Mengmeng Liu",
-        "Qifei Wang",
-        "Yun Li",
-        "Yaxin Wang",
-        "Lisen Gao",
-        "Yangqing Xu",
-        "Shufen Wang",
-        "Xiaopeng Hao",
-        "Yingying Su",
-        "Qingfeng Wu",
-        "Lan Jiang"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04340-3",
-      "abstract": "Current high-throughput droplet single-cell RNA sequencing methods mainly profile transcript ends, limiting access to internal transcript features and splice junctions. We present FLORA-seq, a 10 × Genomics-compatible strategy combining droplet combinatorial indexing with random priming for scalable full-length single-cell RNA profiling. When applied to primary cancer-associated fibroblasts and mouse hypothalamus, FLORA-seq profiles over 45,000 cells with broad gene-body coverage and improved detection of splice junctions. Its compatibility with widely adopted platforms and low library-construction cost facilitate its application to studies of cellular heterogeneity and disease mechanisms.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04340-3",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04340-3",
-      "openalex_id": "https://openalex.org/W7236093578",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Evolution of plant genome architecture: a decade of progress",
-      "authors": [
-        "Jonathan F. Wendel",
-        "Scott A. Jackson",
-        "Blake C. Meyers",
-        "Robert J. Schmitz",
-        "Maojun Wang",
-        "Rod A. Wing"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04344-z",
-      "abstract": "Recent years have witnessed an explosion in our understanding of the evolution and structure of plant genomes. Plant genomes have an evolutionary history that includes cyclical, lineage-specific episodes of polyploidy followed by diploidization and lineage-specific proliferation and elimination of a diversity of transposable elements. Superimposed on these temporally saltational evolutionary genomic processes is an impressive array of mutational mechanisms that generate genomic content variation within species. Processes such as polyploidy, structural variation, and transposable element activity have expanded and rearranged genomic sequences, and are interpreted by regulatory systems that operate through small RNAs, chromatin state, cis-regulatory elements, and 3D organization.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04344-z",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04344-z",
-      "openalex_id": "https://openalex.org/W7236584548",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "scDCF: detecting disease-associated cells from scRNA-seq using GWAS findings and healthy reference panels",
-      "authors": [
-        "Caicai Zhang",
-        "Frank Qingyun Wang",
-        "Xiao Dang",
-        "Huidong Su",
-        "Xingtian Yang",
-        "Yao Lei",
-        "Youming Guo",
-        "Chen Xinxin",
-        "Wanling Yang"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1186/s13059-026-04347-w",
-      "abstract": "Genome-wide association studies identify disease-risk genes, but linking these signals to disease-relevant cells remains difficult. We present scDCF, a software framework that integrates disease-prioritized genes with single-cell RNA sequencing using library-size–matched healthy reference cells and expression-matched control genes. Across simulations and cohorts of systemic lupus erythematosus, Sjögren’s syndrome, and chronic kidney disease, scDCF localizes genetic risk to disease-enriched cell populations and transcriptional programs while controlling for baseline variation.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04347-w",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04347-w",
-      "openalex_id": "https://openalex.org/W7236825117",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "GPCR-Gαq signaling drives adaptive resistance to MEK inhibition in BRAF-mutant melanoma",
-      "authors": [
-        "Jingyi Ke",
-        "Zi Wang",
-        "Zhengyang Guo",
-        "Guangshuo Ou",
-        "Wei Li"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012373",
-      "abstract": "Oncogenic BRAFV600E mutations drive constitutive MAPK signaling across various cancers; however, resistance to MEK inhibitors such as trametinib undermines clinical benefits, and the mechanisms sustaining MAPK activity under treatment remain unclear. We developed a lin-45(V627E) Caenorhabditis elegans model to mimic oncogenic BRAF signaling and found that these animals exhibited high-dose trametinib resistance, as assessed by brood size. Transcriptomic analysis revealed increased egl-30 expression in worms resistant to high-dose trametinib. Genetic and pharmacological analyses implicated EGL-30/Gαq-PLC-PKC signaling in this high-dose resistance phenotype. In trametinib-resistant A375 melanoma cells, F2RL1, which encodes the Gαq-coupled GPCR PAR2, was upregulated compared with parental cells. Functional inhibition of PAR2 or downstream Gαq signaling reduced ERK phosphorylation and impaired the viability of trametinib-resistant melanoma cells. Furthermore, combined inhibition of MEK and Gαq-PLC-PKC signaling synergistically suppresses tumor growth and restores trametinib sensitivity in xenograft models. These findings uncover Gαq-associated signaling as a conserved contributor to trametinib resistance and a potential therapeutic vulnerability in BRAF-mutant melanoma.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012373",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012373",
-      "openalex_id": "https://openalex.org/W4416327269",
-      "primary_topic": {
-        "id": "https://openalex.org/T11533",
-        "display_name": "Melanoma and MAPK Pathways",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Müllerian duct maintenance is promoted by GATA2: Evidence from genetic mouse studies and two human cases of Müllerian duct agenesis",
-      "authors": [
-        "Shuai Jia",
-        "Margaret Woodward",
-        "Allyssa Fogarty",
-        "Jessica King",
-        "Janine R. Daub",
-        "Mary L. Fairbanks",
-        "Audrey M. Neale",
-        "Wenyan Bai",
-        "Emery H. Bresnick",
-        "Steven M. Holland",
-        "Veronica Gomez‐Lobo",
-        "Fei Zhao"
-      ],
-      "journal": "PLoS Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1371/journal.pgen.1012392",
-      "abstract": "The paradigm of sexual differentiation holds that female embryos retain the Müllerian ducts, the precursor of the female reproductive tract, by default in the absence of anti-Müllerian hormone (AMH). However, whether Müllerian duct maintenance requires active signaling remains unknown. Here, using mouse genetic models, we discover that deletion of mesenchymal Gata2 causes selective regression of the cranial Müllerian duct, the precursor of the oviduct. This regression is not driven by ectopic AMH signaling but may instead result from the loss of region-specific NRG1 signaling. Deletion of mesenchymal Gata2 also causes uterine hypoplasia and vaginal atresia, whereas epithelial Gata2 is specifically required for uterine gland differentiation. These genetic mouse studies reveal a Gata2-dependent, region-specific program that actively maintains the Müllerian duct and promotes female reproductive tract differentiation. Extending these findings to humans, we report two individuals with GATA2 deficiency who exhibit utero-vaginal agenesis or hypoplasia, consistent with Mayer-Rokitansky-Küster-Hauser syndrome. Collectively, our results identify Gata2/GATA2 as a critical regulator of Müllerian duct development, providing new insights into the molecular mechanisms underlying female reproductive tract development and Müllerian anomalies.",
-      "oa_url": "https://doi.org/10.1371/journal.pgen.1012392",
-      "license": "public-domain",
-      "journal_url": "https://doi.org/10.1371/journal.pgen.1012392",
-      "openalex_id": "https://openalex.org/W7135391360",
-      "primary_topic": {
-        "id": "https://openalex.org/T11077",
-        "display_name": "Genetic and Clinical Aspects of Sex Determination and Chromosomal Abnormalities",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Accounting for recurrent mutation in the frequency spectrum of rare alleles",
-      "authors": [
-        "Deepjyoti Ghosh",
-        "Kyle A Williams",
-        "Joshua G. Schraiber",
-        "Yuval B. Simons"
-      ],
-      "journal": "Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1093/genetics/iyag333",
-      "abstract": "As whole-genome and whole-exome datasets increase in size, they uncover alleles at lower and lower frequencies in the population. Samples of rare alleles often include recurrent mutations, where derived alleles are identical by state and not by descent. As a result, the site frequency spectrum (SFS) becomes challenging to analyze because it is strongly dependent on the mutation rate. To overcome this hurdle, we define the single mutation frequency spectrum (SMFS), which is the frequency spectrum of alleles descendant from a single mutational event. For rare alleles, the SFS with recurrent mutation is then a weighted sum of the convolutions of the SMFS with itself. This simple, yet powerful, model decouples recurrent mutation from the population genetic processes giving rise to the SMFS, such as genetic drift and selection. We show how both forward-in-time and backward-in-time models with recurrent mutations can be recast in terms of the SMFS. We then develop a method for combinatorial hierarchic estimation of the SMFS (which we name CHES). We apply this simple, yet robust, method to a human exome sequencing dataset to show that the SMFS with recurrent mutation can account for SFS differences between low and high mutation rate sites. The inferred SMFS shows an approximate scaling law with allele frequencies inconsistent with both a constant population size and an exponentially growing population model. Lastly, we use our model to compare the expected and observed proportions of missense and stop-gain mutations in the human exome, using this disparity to infer the strength of selection on these classes of mutations. Our combined results show how the SMFS can explain the dependency of the SFS on the mutation rate and how it reflects human demographic and evolutionary history.",
-      "oa_url": "https://doi.org/10.1093/genetics/iyag333",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1093/genetics/iyag333",
-      "openalex_id": "https://openalex.org/W7162952039",
-      "primary_topic": {
-        "id": "https://openalex.org/T11764",
-        "display_name": "Evolution and Genetic Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Identity Crisis, Stonewall, and Putzig control the installation of a locus-specific H3K9me3-silencing domain essential for female germ cell identity in Drosophila",
-      "authors": [
-        "Laura Shapiro-Kulnane",
-        "Helen K. Salz"
-      ],
-      "journal": "Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1093/genetics/iyag340",
-      "abstract": "Cell-type-specific gene silencing mediated by H3 lysine 9 trimethylation (H3K9me3)-marked chromatin is a conserved strategy for securing cell fate. In Drosophila germ cells, H3K9 methylation plays a crucial role in maintaining female identity by silencing testis-specific transcription of the PHD finger protein 7 (phf7) gene. However, the molecular mechanism underlying installation of this epigenetic mark remains poorly understood. Our prior work established that H3K9me3 installation requires the SETDB1 H3K9 methyltransferase and the DNA-binding protein Identity Crisis (IDC), a member of the ZAD-ZNF protein family. Here, we establish that the multifunctional DNA-binding protein Stonewall (STWL) is also essential for H3K9me3 deposition. Like IDC, STWL binds to chromatin within the first non-coding exon of phf7. To identify additional phf7 regulators, we leveraged mass spectrometry data on STWL- and IDC-associated proteins from ovarian lysates, prioritizing candidates enriched in both datasets. Notably, we observed enrichment of WINDEI (WDE), a required SETDB1 co-factor, suggesting that STWL and IDC may directly recruit SETDB1 to phf7 through their shared interaction with WDE. Another common interactor, the newly identified member of the ZAD-ZNF protein family called PUTZIG (PZG), also localizes to the first non-coding exon, where it promotes H3K9me3 deposition and silencing. Lastly, we show that PZG and IDC binding to the phf7 locus depends on the female sex-determination gene Sex-lethal. Collectively, our findings support a model in which IDC, STWL, and PZG, though individually insufficient, determine lineage choice by collectively producing a stable, locus-specific recruitment platform for H3K9me3 deposition in female but not male germ cells.",
-      "oa_url": "https://doi.org/10.1093/genetics/iyag340",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1093/genetics/iyag340",
-      "openalex_id": "https://openalex.org/W7236589548",
-      "primary_topic": {
-        "id": "https://openalex.org/T10269",
-        "display_name": "Epigenetics and DNA Methylation",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Notch-Src apoptotic synergy in Drosophila is modulated by disco and disco-r",
-      "authors": [
-        "Diana M. Ho",
-        "David Van Vactor",
-        "Spyros Artavanis‐Tsakonas"
-      ],
-      "journal": "Genetics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1093/genetics/iyag338",
-      "abstract": "The Notch signaling pathway is a central regulator of tissue morphogenesis, yet its output is profoundly context-dependent. We previously demonstrated that Notch coordinates with either the proto-oncogene Src (Notch-Src) or the transcription factor Mef2 (Notch-Mef2) to drive hyperplastic growth and cell proliferation in Drosophila wing imaginal discs via synergistic activation of the JNK pathway. Intriguingly, these two distinct genetic interactions manifest completely divergent apoptotic profiles: Notch-Src activation induces widespread, robust apoptosis, whereas Notch-Mef2 synergy yields minimal cell death, allowing unchecked tissue overgrowth. Because subverting the delicate homeostasis between cell proliferation and programmed cell death is a prerequisite for malignant transformation, we sought to determine the molecular mechanisms underlying this survival advantage. Comparative transcriptomic profiling of Notch-Mef2 versus Notch-Src tissues identified the zinc-finger transcription factors disconnected (disco) and disco-related (disco-r) as specific downstream targets of the Notch-Mef2 axis. We demonstrate that disco and disco-r function in a partially redundant manner as novel anti-apoptotic factors. Their specific induction by the Notch-Mef2-JNK cascade effectively shields hyperplastic tissues from JNK-mediated cell death, providing a novel paradigm for how cooperative transcriptional networks dictate oncogenic outcomes.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1093/genetics/iyag338",
-      "openalex_id": "https://openalex.org/W7236778899",
-      "primary_topic": {
-        "id": "https://openalex.org/T10268",
-        "display_name": "Developmental Biology and Gene Regulation",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Dosage compensation is regulated by segregated chromatin modules during development in Drosophila",
-      "authors": [
-        "Lubna Younas",
-        "Mujahid Ali",
-        "Xinpei Zhang",
-        "Huangyi He",
-        "Catherine Regnard",
-        "Qi Zhou"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1038/s44320-026-00254-1",
-      "abstract": "Dosage compensation (DC) restores the expression balance between the X chromosome and autosomes in males. How this chromosome-wide regulation is precisely regulated to accommodate the heterogeneous functions and dosage-sensitivity among X-linked genes is unclear. To address this, we analyse the epigenomic and 3D genome data of mostly sexed samples from embryos to adults of Drosophila melanogaster, whose DC is known to be mediated by three classes of X-enriched sequence elements of HAS/CES, PionX and 1.6883F satellites. We find that about 30% of the X-linked genes are compensated specifically in one or a few male stages or tissues, indicated by their significant bindings of the DC-associated protein or H4K16ac histone modification. These specifically (SDC) or facultatively (FDC) compensated genes are more likely to have a developmentally regulated expression and a highly relevant function with the stage or tissue where they are compensated. They show a higher level of co-binding of facultative heterochromatin hallmark H3K27me3 than the constitutively (CDC) compensated housekeeping genes. CDC genes preferentially harbor constitutive long-range (>1Mb) contacts (LRCs) with other CDC genes and the HAS elements, which form by the onset of DC in embryos. While SDC and FDC genes show developmentally increased LRCs with the respective type of genes and the PionX elements and 1.6883F satellites. The CDC genes and their interacting partners more often coincide with the constitutive boundaries of topologically associated domains, while the other DC genes tend to coincide with the developmentally regulated boundaries. Our results uncover that the Drosophila DC is regulated through separate chromatin modules between housekeeping vs. developmental genes involving different combinations of regulatory sequence elements and 3D genome contacts. This provides broad implications for the hierarchical regulation of DC against different developmental and gene backgrounds among other organisms.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00254-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00254-1",
-      "openalex_id": "https://openalex.org/W4408230660",
-      "primary_topic": {
-        "id": "https://openalex.org/T10222",
-        "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "MF-PENS: An Efficient and Versatile Nuclear Extraction Method for Plant Single-cell Sequencing",
-      "authors": [
-        "Lin Du",
-        "Qing Liu",
-        "Hongling Zhou",
-        "Mengyue Zhao",
-        "Fuyan Liu",
-        "Tong Cheng",
-        "Mengjiao Zhang",
-        "Hao Yu",
-        "Zhe Liang",
-        "Jingmin Kang"
-      ],
-      "journal": "Genomics Proteomics & Bioinformatics",
-      "date": "2026-11-19",
-      "doi": "https://doi.org/10.1093/gpbjnl/qzag113",
-      "abstract": "The widespread adoption of single-cell transcriptomics in plants remains constrained by the challenges of isolating high-quality nuclei from tissues with rigid cell walls and complex metabolomes. Here, we present methanol fixation and percoll-enriched nuclei sorting (MF-PENS), a robust strategy designed to tackle these limitations. Distinct from conventional protocols, MF-PENS circumvents the need for fluorescence activated nuclei sorting (FANS) and effectively reduces RNA leakage, consistently yielding high-quality single-nucleus RNA sequencing (snRNA-seq) data. MF-PENS has been validated across various plant tissues, including fresh and frozen rice roots and leaves, as well as recalcitrant samples such as soybean root nodules, soybean seeds, and tomato fruits. Benchmarking results demonstrate that MF-PENS significantly enhances gene capture efficiency, cell clustering performance, and cell type annotation accuracy. With its broad applicability and superior performance, MF-PENS represents a robust and versatile tool for plant single-cell research, facilitating deeper insights into plant development and biological processes.",
-      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag113",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag113",
-      "openalex_id": "https://openalex.org/W4408426124",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
