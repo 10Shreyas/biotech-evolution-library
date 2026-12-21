@@ -1,29 +1,141 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-20T05:59:10.506418+00:00",
+  "fetched_at": "2026-12-21T07:57:21.568160+00:00",
   "period": {
-    "from": "2026-11-20",
-    "to": "2026-12-20"
+    "from": "2026-11-21",
+    "to": "2026-12-21"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 31,
+    "ACS Synthetic Biology": 29,
     "Metabolic Engineering": 10,
     "Nature Chemical Biology": 31,
     "Nature Biotechnology": 22,
     "Synthetic Biology": 0,
     "Cell Systems": 12,
     "Molecular Systems Biology": 7,
-    "Journal of Biological Engineering": 10,
-    "Synthetic and Systems Biotechnology": 0,
-    "Current Opinion in Biotechnology": 0,
+    "Journal of Biological Engineering": 9,
+    "Synthetic and Systems Biotechnology": 11,
+    "Current Opinion in Biotechnology": 12,
     "Biotechnology Journal": 10,
     "Trends in biotechnology": 20,
-    "ACS Chemical Biology": 29,
+    "ACS Chemical Biology": 27,
     "Nature Reviews Bioengineering": 5,
     "Microbial Biotechnology": 8
   },
   "works": [
+    {
+      "title": "Adenine Base Editing Enables Programmable RBS Diversification for Pathway Balancing in Cyanobacteria",
+      "authors": [
+        "Zhengxin Dong",
+        "Xiaofei Zhu",
+        "Longjun Zhu",
+        "Yu Wang",
+        "Lei Chen",
+        "Tao Sun",
+        "Weiwen Zhang"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00504",
+      "abstract": "Cyanobacteria are promising platforms for sustainable bioproduction, but balancing the expression of multiple pathway genes remains challenging. Here, we developed an adenine base editing (ABE)-enabled workflow for programmable ribosome binding site (RBS) diversification and pathway balancing. We first established ABE systems based on TadA-8e and nCas9 in Synechococcus elongatus PCC 7942 and UTEX 2973, enabling efficient A-to-G editing and demonstrating their utility for targeted gene modification. We further explored direct in vivo RBS diversification in PCC 7942, but the resulting library exhibited limited sequence diversity and a biased variant distribution. Alternatively, we developed an Escherichia coli-assisted workflow for RBS library generation, followed by transfer into the cyanobacterial host for functional characterization. The resulting library contained 247 of the 256 theoretical AG-only RBS variants, covering 96% of the accessible sequence space. Transfer of the library into S. elongatus PCC 7942 revealed substantial host-dependent filtering of RBS diversity. We then applied the library to the heterologous ectoine biosynthetic pathway and identified an RBS configuration that maintained wild-type-like growth under non-stress conditions while retaining salt tolerance, despite producing substantially less ectoine than a constitutively overexpressed pathway. Further optimization using a dual-sgRNA strategy expanded the library to all 256 theoretical AG-only variants and improved library uniformity, with sequence diversity largely maintained after transfer into cyanobacteria. Together, these results establish an E. coli-assisted ABE workflow for programmable RBS diversification and demonstrate its utility for exploring multigene expression space and balancing pathway activity with cellular fitness in cyanobacteria.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00504",
+      "openalex_id": "https://openalex.org/W7252982337",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering of tigloidine biosynthesis reprograms tropane alkaloid metabolism",
+      "authors": [
+        "Xiaowen Lu",
+        "Feng Xie",
+        "Chunxian Yang",
+        "Lingjiang Zeng",
+        "Yueli Tang",
+        "Junlan Zeng",
+        "Fei Qiu",
+        "Siyuan Liao",
+        "Yong Meng",
+        "Xiaozhong Lan",
+        "Min Chen",
+        "Zhihua Liao"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.011",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.011",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.011",
+      "openalex_id": "https://openalex.org/W7252995313",
+      "primary_topic": {
+        "id": "https://openalex.org/T11882",
+        "display_name": "Plant biochemistry and biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Shortened-spacer crRNA enhances Cas12j trans-cleavage activity and single-nucleotide discrimination for ApoE genotyping",
+      "authors": [
+        "Yun Chen",
+        "Yangjing Shi",
+        "Yu Gong",
+        "Xiangrong Shu",
+        "Pan Wang",
+        "Hao Qi"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.12.002",
+      "abstract": "Single-nucleotide variant (SNV) detection is important for molecular diagnostics and genotyping but remains challenging because of the inherent difficulty in discriminating single-nucleotide mismatches. Here, we systematically investigated the impact of crRNA spacer length on the detection performance of Cas12j2 and Cas12j3, revealing a non-monotonic dependence of trans-cleavage activity on spacer length. By evaluating crRNAs with different spacer lengths, we identified a 14 nt spacer as the optimal design, which maximized trans-cleavage activity, resulting in 4.7-fold and 3.1-fold increases for Cas12j2 and Cas12j3, respectively, compared with the 20 nt spacer, while simultaneously enhancing single-nucleotide discrimination. Surface plasmon resonance (SPR) analysis revealed that spacer shortening altered the binding kinetics of RNP-dsDNA interactions without substantially altering equilibrium binding affinity, providing a potential kinetic basis for the enhanced trans-cleavage activity and reduced mismatch tolerance observed with the 14 nt spacer. Leveraging this optimized 14 nt spacer, we developed a Cas12j2-based SNV detection platform capable of detecting SNVs at a variant allele frequency (VAF) as low as 0.1%. The platform was further applied to apolipoprotein E (ApoE) genotyping using human buccal swab samples, achieving complete concordance with hospital diagnostic results (7/7). Collectively, our findings demonstrate that crRNA spacer length is a tunable determinant of Cas12j detection performance and provide a simple and rational engineering strategy for SNV detection and genotyping.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.12.002",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.12.002",
+      "openalex_id": "https://openalex.org/W7253055697",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Issue Publication Information",
       "authors": [],
@@ -31,7 +143,7 @@
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1021/sbv015i012_7181912",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1021/sbv015i012_7181912",
       "license": null,
       "journal_url": "https://doi.org/10.1021/sbv015i012_7181912",
       "openalex_id": "https://openalex.org/W7252817714",
@@ -44,7 +156,7 @@
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1021/sbv015i012_7181911",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1021/sbv015i012_7181911",
       "license": null,
       "journal_url": "https://doi.org/10.1021/sbv015i012_7181911",
       "openalex_id": "https://openalex.org/W7252880806",
@@ -93,7 +205,7 @@
       "journal": "Nature Chemical Biology",
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1038/s41589-026-02400-0",
-      "abstract": "The rise of antimicrobial resistance has rendered many treatments ineffective, posing public health challenges. Intracellular infections are particularly difficult to treat because conventional antibiotics fail to neutralize pathogens hidden within human cells. Designing molecules that penetrate human cells while preserving antimicrobial activity has historically been a major challenge. Here we introduce ApexDuo, a deep learning workflow that couples peptide generation with downstream antimicrobial and cell-penetrating prioritization to identify peptides with both properties. From 50 million artificial intelligence-generated peptides, 60 candidates were selected for synthesis and 52 were sufficiently soluble for testing. Of these, 9 and 43 showed antibacterial activity against Staphylococcus aureus and Listeria monocytogenes, respectively. Turingcin-46 penetrated mammalian cells and reduced intracellular S. aureus and L. monocytogenes. In mouse models of skin abscess and peritonitis, Turingcin-46 reduced bacterial loads by up to two orders of magnitude. ApexDuo generated dual-acting peptide antibiotics, opening avenues for designing molecules with more than one function.",
+      "abstract": "The rise of antimicrobial resistance has rendered many treatments ineffective, posing public health challenges. Intracellular infections are particularly difficult to treat because conventional antibiotics fail to neutralize pathogens hidden within human cells. Designing molecules that penetrate human cells while preserving antimicrobial activity has historically been a major challenge. Here we introduce ApexDuo, a deep learning workflow that couples peptide generation with downstream antimicrobial and cell-penetrating prioritization to identify peptides with both properties. From 50 million artificial intelligence-generated peptides, 60 candidates were selected for synthesis and 52 were sufficiently soluble for testing. Of these, 9 and 43 showed antibacterial activity against Staphylococcus aureus and Listeria monocytogenes, respectively. Turingcin-46 penetrated mammalian cells and reduced intracellular S. aureus and L. monocytogenes. In mouse models of skin abscess and peritonitis, Turingcin-46 reduced bacterial loads by up to two orders of magnitude. ApexDuo generated dual-acting peptide antibiotics, opening avenues for designing molecules with more than one function. ApexDuo uses an encoder, latent space, decoder, and property predictors to generate dual-acting peptide candidates. The schematic illustrates intracellular infections caused by Staphylococcus aureus and Listeria monocytogenes and highlights Turingcin-46 as a representative candidate.",
       "oa_url": "https://doi.org/10.1038/s41589-026-02400-0",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41589-026-02400-0",
@@ -186,7 +298,7 @@
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1021/cbv021i012_1967739",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1021/cbv021i012_1967739",
       "license": null,
       "journal_url": "https://doi.org/10.1021/cbv021i012_1967739",
       "openalex_id": "https://openalex.org/W7252847845",
@@ -199,7 +311,7 @@
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1021/cbv021i012_1967738",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1021/cbv021i012_1967738",
       "license": null,
       "journal_url": "https://doi.org/10.1021/cbv021i012_1967738",
       "openalex_id": "https://openalex.org/W7252848583",
@@ -229,6 +341,43 @@
       "primary_topic": {
         "id": "https://openalex.org/T10521",
         "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A CRISPR/Cas9-based approach allows efficient multiplexing in the yeast-like ascomycotic fungus Aureobasidium pullulans",
+      "authors": [
+        "Marie R. E. Dielentheis-Frenken",
+        "Marielle Driller",
+        "Frederick Haala",
+        "Paula Teucher",
+        "Christian Rückert",
+        "Tobias Busche",
+        "Lars Mathias Blank",
+        "Till Tiso"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-12-17",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102603",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102603",
+      "openalex_id": "https://openalex.org/W7252628138",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -628,6 +777,43 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1105",
           "display_name": "Ecology, Evolution, Behavior and Systematics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A quantitatively characterized ribosome binding site library enables tunable protein expression across lactic acid bacteria",
+      "authors": [
+        "Luzhe Yu",
+        "Xin Song",
+        "Yongjun Xia",
+        "Guangqiang Wang",
+        "Yang Yang",
+        "Yi Sheng",
+        "Zhiqiang Xiong",
+        "Lianzhong Ai"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-15",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.012",
+      "abstract": "Ribosome binding sites (RBSs) are key regulators of bacterial translation initiation. However, quantitatively characterized RBSs with graded activities remain scarce in lactic acid bacteria (LAB), limiting their engineering potential. Here, we constructed a random RBS mutant library based on AGGAGGTATATAC and screened it in Streptococcus thermophilus using red fluorescent protein (RFP) as a reporter. Sequencing and quantitative characterization identified 507 variants with activities ranging from 0.01- to 2.70-fold that of the parental RBS. A representative set of 26 RBSs spanning weak to strong expression was further evaluated in S. thermophilus , Lacticaseibacillus casei , Lactococcus cremoris , and Lactiplantibacillus plantarum , showing broadly conserved strength trends across the tested LAB hosts. Functional validation using superoxide dismutase (SOD) and β-glucuronidase (GusA) further demonstrated tunable protein production. Notably, the strong variant RBS26 increased GusA activity to 1.70-, 7.06-, and 17.43-fold that of the parental RBS in S. thermophilus , L. casei , and L. cremoris , respectively. The corresponding SOD activities reached 167.97, 28.99, and 150.15 U/mg, representing 1.48-, 1.95-, and 1.22-fold increases over the parental RBS, respectively. Collectively, this study establishes a systematically constructed, quantitatively graded, and cross-host-compatible RBS library for LAB, providing a portable and tunable translational toolkit for recombinant protein production and the engineering of food-associated microbial cell factories.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.012",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.012",
+      "openalex_id": "https://openalex.org/W7252477369",
+      "primary_topic": {
+        "id": "https://openalex.org/T10521",
+        "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -1078,6 +1264,39 @@
       }
     },
     {
+      "title": "Understanding chemostat selection dynamics for pathway evolution",
+      "authors": [
+        "Eliya Milshtein",
+        "Aryeh Wides",
+        "Elad Noor",
+        "Ron Milo"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-12",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103600",
+      "abstract": "Adaptive laboratory evolution has become indispensable for engineering novel metabolic capabilities, where rational design alone is often insufficient to achieve growth. The choice between evolutionary platforms, ranging from serial batch dilution to continuous-culture systems, such as turbidostats and chemostats, is often treated as a logistical detail but can determine what would be the evolutionary outcome. Here, we review relevant literature and discuss how chemostats offer underexploited advantages for adaptive laboratory evolution, focusing on C1 compounds. We share our understanding of its counterintuitive steady-state relationships and provide a set of practical guidelines for effective experimental design.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103600",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103600",
+      "openalex_id": "https://openalex.org/W7250400486",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline",
       "authors": [
         "Eleonora Tassinari",
@@ -1147,6 +1366,118 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa",
+      "authors": [
+        "Zirui Dai",
+        "Qinle Xie",
+        "Nuo Cai",
+        "Zirong Zhu",
+        "Xirong Liu",
+        "Liqiu Xia",
+        "Jie Rang",
+        "ShengBiao HU"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.010",
+      "abstract": "Spinosad production by Saccharopolyspora spinosa is constrained by the complex balance among cellular growth, morphological differentiation, precursor supply, and secondary metabolism. Although the ppGpp-mediated stringent response globally regulates cellular resource allocation, its engineering potential in S. spinosa remains unclear. Here, nitrogen limitation induced ppGpp accumulation and upregulated genes associated with spinosad biosynthesis, indicating the involvement of the stringent response in spinosad production. To establish a chassis suitable for dynamic regulation, atmospheric and room-temperature plasma (ARTP) mutagenesis combined with mannose-directed screening generated strain EX-38, which exhibited enhanced mannose utilization and produced 405.17 mg/L spinosad, 1.83-fold that of the wild-type S. spinosa . Mannose also alleviated glucose-mediated carbon catabolite repression of the AraC-pBAD system. Bioinformatics-guided truncation of the C-terminal regulatory domain of RSH generated RelAss420, which exhibited high ppGpp-synthetic activity and low hydrolase activity, favoring intracellular ppGpp accumulation. Constitutive overexpression of relAss420 increased the spinosad titer to 586.97 mg/L (2.65-fold over the wild-type S. spinosa ) but impaired growth and sporulation. Dynamic induction of relAss420 overexpression on day 4 increased production to 860.04 mg/L, a further 46.5% improvement over constitutive expression. Transcriptomic and physiological analyses indicated that ppGpp reprogrammed growth- and production-associated cellular processes, characterized by suppression of growth, transcription, translation, and respiratory energy generation together with enhanced carbon utilization, precursor-generating capacity, and spinosad biosynthesis. These findings establish a stringent-response engineering strategy integrating chassis optimization, RSH truncation, and dynamic regulation for enhanced spinosad production.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.010",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.010",
+      "openalex_id": "https://openalex.org/W7250342284",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement",
+      "authors": [
+        "Cuifang Ye",
+        "Xiaoqian Li",
+        "Yanyun Zhu",
+        "Qiyan Chen",
+        "Tao Liu",
+        "Shiyu LI",
+        "Qingchi Wang",
+        "Kecheng Li",
+        "Yuanxiang Jin",
+        "Zhongji Pu",
+        "Guiling Yang",
+        "Jintao Cheng",
+        "Peiwu Li"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.009",
+      "abstract": "β-Elemene is a highly valuable broad-spectrum antitumor sesquiterpene whose oral emulsion and injectable formulations have been approved by the National Medical Products Administration (NMPA) of China. However, plant extraction is constrained by low yields and high costs, whereas chemical synthesis suffers from low efficiency and poor enantioselectivity, and raises environmental concerns. Here, we constructed an efficient Komagataella phaffii cell factory for β-elemene biomanufacturing as a scalable and sustainable alternative. By combining protein language model (PLM)-guided pre-screening with iterative mutagenesis, we identified a superior double variant, Av GAS L43A/Y44L , which increased β-elemene biosynthesis by 5.31-fold in vivo. Molecular dynamics (MD) simulations suggested that these distal mutations potentially modulate the allosteric network, promoting a catalytically favorable gauche + substrate conformation and enhancing the symmetry of the Mg 2+ cluster. Furthermore, overexpressing the endogenous transporter YDR65 facilitated sesquiterpene efflux and alleviated intracellular product accumulation during biphasic fermentation. By integrating enzyme and transporter engineering with precursor optimization, the engineered strain achieved a β-elemene titer of 7.30 g/L and a productivity of 59.94 mg/L/h in a 5-L bioreactor coupled with in situ biphasic extraction, representing a 358.2-fold increase over the initial strain. To our knowledge, this is the highest β-elemene titer reported in K. phaffii to date. This study provides transferable strategies for PLM-guided rational enzyme design and transporter engineering, laying a foundation for the sustainable biomanufacturing of valuable sesquiterpenoids in yeast.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.009",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.009",
+      "openalex_id": "https://openalex.org/W7250403381",
+      "primary_topic": {
+        "id": "https://openalex.org/T11882",
+        "display_name": "Plant biochemistry and biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Coupled electrocatalytic–biocatalytic strategies for CO2-based biomanufacturing",
+      "authors": [
+        "Jianming Liu",
+        "Hangbin Lei",
+        "Yongjun Mao",
+        "An-Ping Zeng"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103601",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103601",
+      "openalex_id": "https://openalex.org/W7250379843",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -1309,6 +1640,103 @@
       }
     },
     {
+      "title": "Engineering natural methylotrophs for chemical bioproduction",
+      "authors": [
+        "Trygve Brautaset",
+        "Luciana Fernandes de Brito",
+        "Marta Irla",
+        "Volker F. Wendisch",
+        "Yu WANG"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103599",
+      "abstract": "A diverse group of microorganisms natively grow using one-carbon (C1) substrates without carbon-carbon bonds, such as methanol. Aerobic and anaerobic natural methylotrophs can use methanol as the sole carbon and energy source very efficiently for biomass formation. Methanol is a sought-after non-food feedstock for biotechnology processes, and 'green' methanol has recently become available via CO2 hydrogenation. Methanol-based production of valuable compounds was enabled by metabolic engineering through extension of existing biosynthesis routes and by embedding heterologous biosynthetic pathways. Limited genetic amenability in some methylotrophs has recently been overcome, as a palette of genetic engineering tools, including two-step homologous recombination, CRISPR genome editing, and CRISPRi gene repression, has been developed. Metabolic engineering advances for chemical bioproduction are illustrated here for amino acids and derived amines, fatty acids, fatty alcohols, isoprenoids, and short-chain organic acids. Furthermore, we discuss current limitations of engineering natural methylotrophs as well as emerging trends such as the co-utilization of methanol with other carbon sources and integration of natural methylotrophs into defined microbial consortia for advanced bioprocesses.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103599",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103599",
+      "openalex_id": "https://openalex.org/W7238933732",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Scaling up microbiome data analysis across multiple dimensions",
+      "authors": [
+        "Elhanan Borenstein"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103597",
+      "abstract": "Microbiome studies increasingly combine broader populations, longitudinal sampling, multi-omic measurements, and diverse host species. These expansions allow researchers to address complementary questions, but also pose significant requirements for downstream analysis. This review examines computational advances that aim to address these requirements, focusing on analyzing heterogeneous cohorts, reconstructing and comparing microbiome trajectories, connecting findings across molecular domains, and comparing patterns across hosts. We argue that such scaled-up data and corresponding methods markedly extend our ability to detect meaningful host-microbiome relationships and to gain a deeper understanding of microbiome activity, dynamics, and impact, but also introduce significant computational challenges. Progress in this field thus depends on matching data representations, methodologies, and modeling approaches to the biological question being addressed.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103597",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103597",
+      "openalex_id": "https://openalex.org/W7250220775",
+      "primary_topic": {
+        "id": "https://openalex.org/T10066",
+        "display_name": "Gut microbiota and health",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Considering the host cell in AI-guided sequence design",
+      "authors": [
+        "James Morrissey",
+        "Edward Ma",
+        "Hanyu Zheng",
+        "Michael J. Betenbaugh"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103603",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103603",
+      "openalex_id": "https://openalex.org/W7250240009",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Endogenous Photosensitization of a DNA-Protein Cross-Linking Agent Enhances Photodynamic Therapy under Hypoxic Conditions",
       "authors": [
         "Xuanhe Jiang",
@@ -1369,6 +1797,38 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Designing synthetic microbial communities beyond exchange stoichiometry: thermodynamic and transport design rules",
+      "authors": [
+        "Pavlo Bohutskyi",
+        "Cristal Zúñiga",
+        "Michael J. Betenbaugh"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103598",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103598",
+      "openalex_id": "https://openalex.org/W7249639877",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -1602,6 +2062,39 @@
       "primary_topic": {
         "id": "https://openalex.org/T10878",
         "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Systems biology-driven cell–cell interactions between mammalian cells and their microbiome",
+      "authors": [
+        "Arjun Patel",
+        "Juan Diez-Trujillo",
+        "Diego Martinez",
+        "Cristal Zúñiga"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103593",
+      "abstract": "Unraveling host-microbiome interactions is increasingly important for more efficient and sustainable ways to test therapies and produce biologics, chemicals, and other high-value products. Achieving this goal requires integrating cell communication and microbial community biology with mammalian-cell systems to capture the complexity of health and disease. Systems biology underpins this integration by combining multi-omics data with genome-scale metabolic models of microbial communities, host cells, and their interactions. These approaches support the generation of thousands of simulated conditions, standardized metadata, data-driven, and experimentally validated strategies for biological design and process optimization. Combining systems biology with artificial intelligence can accelerate the identification of interpretable, mechanistically grounded phenomena that improve our understanding and control of host-microbe interactions.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103593",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103593",
+      "openalex_id": "https://openalex.org/W7248805751",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -1929,6 +2422,40 @@
       }
     },
     {
+      "title": "Perspective of microbial genome editing based on a three-module-framework: DNA targeting, cleavage and repair",
+      "authors": [
+        "Shunshun Yang",
+        "Yibing Wang",
+        "Yan Du",
+        "Youxiang Liang",
+        "Huimin Yu"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-05",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.007",
+      "abstract": "Precise genome editing has become a foundational technology for basic research, biomedicine, and biomanufacturing. Although CRISPR-based technologies have dominated the field over the past decade, the expanding repertoire of editing tools now encompasses ancestral RNA-guided endonucleases, transposases, recombinases, reverse transcriptases, and ribozymes. This diversity calls for an integrated perspective on their mechanistic similarities, differences, and applications. Moreover, many editors have been developed and optimized primarily for mammalian cells, raising questions about their suitability for prokaryotic systems. Here, we examine genome editors using a three-module framework based on DNA targeting, DNA cleavage, and DNA repair. Within this framework, we systematically review major genome editing platforms, examining their molecular mechanisms and performance trade-offs. We highlight the shared principles underlying seemingly disparate tools and the distinctive features that shape their capabilities, while assessing their performance and applicability in prokaryotic hosts. Finally, we provide practical guidance for selecting tools for microbial genome editing and discuss future directions in genome editor discovery and engineering.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.007",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.007",
+      "openalex_id": "https://openalex.org/W7244222191",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Improving Anti-vancomycin Resistance Activity of Class I Lasso Peptides by Natural Diversity-Inspired Engineering",
       "authors": [
         "Benjamin Baëtz",
@@ -2108,6 +2635,143 @@
       }
     },
     {
+      "title": "De novo biosynthesis of parkeol and dihydroparkeol in Saccharomyces cerevisiae through enzyme and systems metabolic engineering",
+      "authors": [
+        "Zhongju Ji",
+        "Ruoshi Huang",
+        "Jinman Chen",
+        "Xiande Zhang",
+        "Tuo Li",
+        "Juan Guo",
+        "Bing Li",
+        "Fan Zhang",
+        "Lixin Duan",
+        "Jingcai Liang"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.006",
+      "abstract": "Parkeol is a key precursor of marine saponins and an attractive corticosteroid precursor. However, the application of parkeol and its derivatives in the pharmaceutical industry is hampered by their limited accessibility from natural sources. Here, we developed a microbial platform for efficient biosynthesis of parkeol and its derivative dihydroparkeol in Saccharomyces cerevisiae. Comparative screening of three parkeol-forming enzymes, AjPS from Apostichopus japonicus, OsPS from Oryza sativa, and an engineered Saccharomyces cerevisiae Erg7 variant, identified codon-optimized AjPS as the best-performing candidate for parkeol production. Active-site mutagenesis identified the AjPST448N variant, which increased the whole-cell parkeol titer by approximately 30% relative to wild-type AjPS. Subsequent metabolic pathway optimization, including overexpression of genes involved in the MVA pathway and 2,3-oxidosqualene supply, multicopy integration of SynAjPS T448N , attenuation of the competing lanosterol branch by replacing the native ERG7 promoter with P HXT1 , and rewiring of the GAL regulatory system, improved parkeol production to an estimated titer of 432 mg L-1 (expressed as dihydroparkeol equivalents) in glucose-based fed-batch fermentation. Finally, to enable dihydroparkeol production, a sterol C24 reductase encoded by DrDHCR24 from Danio rerio was introduced, resulting in a dihydroparkeol titer of 506 mg L-1 in glucose-based fed-batch fermentation. This study establishes an efficient microbial platform for parkeol production and demonstrates its potential for the biosynthesis of parkeol derivatives.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.006",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.006",
+      "openalex_id": "https://openalex.org/W7154313532",
+      "primary_topic": {
+        "id": "https://openalex.org/T11882",
+        "display_name": "Plant biochemistry and biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "PRIME: A modular plasmid-based platform for establishing orthogonal replicons across bacteria",
+      "authors": [
+        "Dechant Erik",
+        "Lena K. Träger",
+        "Srdan Sikanjic",
+        "Lavanja Varathan",
+        "Maike Otto",
+        "Nicolas Huguenin‐Dezot"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.003",
+      "abstract": "Protein-primed DNA replication (PPDR) has emerged as a promising strategy for establishing orthogonal replicons, offering new opportunities for in vivo mutagenesis and directed evolution. By replicating independently of the host genome, these replicons provide a means of targeting mutagenesis to specific genetic elements while limiting unintended effects on the genetic material of the host. However, the practical implementation of PPDR-based systems for directed evolution remains challenging, limiting their broader application. Here, we introduce PRIME (Protein-primed Replication for In vivo Mutagenesis and Evolution), a plasmid-based orthogonal DNA replication system that enables the straightforward establishment of replicons for directed evolution in Escherichia coli. PRIME uses an error-prone DNA polymerase that specifically replicates the orthogonal plasmid, allowing continuous in vivo mutagenesis. Using only standard laboratory equipment, we demonstrate the evolution of a construct expressing msfGFP with an 11.8-fold increase in fluorescence. We further demonstrate its portability across bacterial hosts by establishing PRIME in Pseudomonas putida. By combining orthogonal replication with an accessible and readily implementable workflow, PRIME provides a versatile platform for in vivo evolution, with potential applications in protein engineering and synthetic biology.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.003",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.003",
+      "openalex_id": "https://openalex.org/W7242598832",
+      "primary_topic": {
+        "id": "https://openalex.org/T11764",
+        "display_name": "Evolution and Genetic Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Bacterial biofilms and the gut–brain axis",
+      "authors": [
+        "Julian Ananyev",
+        "Arthur B. Prindle"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103594",
+      "abstract": "The gut microbiome is increasingly recognized as a regulator of neurological function and disease through the microbiota-gut-brain axis. While most studies have focused on microbial composition and metabolite production, less attention has been given to bacterial biofilms as a distinct physiological state capable of generating unique host-facing functions. Biofilm formation alters microbial metabolism, extracellular matrix production, protease activity, and cell-cell communication, resulting in emerging behaviors not observed in planktonic populations. Biofilm-associated products can influence neuroinflammation, protein aggregation, and neuronal signaling, with evidence supporting roles in both neurological pathology and host benefit. Here, we review how bacterial biofilms interact with the gut-brain axis and discuss opportunities to engineer biofilm communities as living therapeutics for neurological disease.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103594",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103594",
+      "openalex_id": "https://openalex.org/W7242613537",
+      "primary_topic": {
+        "id": "https://openalex.org/T10593",
+        "display_name": "Bacterial biofilms and quorum sensing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Survival of the least productive: reconsidering approaches to limit evolution in biomanufacturing",
+      "authors": [
+        "Felicia G Guagliardo",
+        "Abigail P. Spangler",
+        "Bradley Walters Biggs"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103596",
+      "abstract": "Biomanufacturing provides a promising route toward more sustainable chemical production. However, its economic success and industrial implementation would be greatly benefited by improved volumetric productivity, which in turn depends on microbial hosts capable of sustained high-level biosynthesis. Because engineered chemical production often imposes a metabolic burden, nonproducing mutants can gain a selective advantage and eventually compromise productivity. In this perspective, we examine fundamental biological principles and draw on context from nature to explore how genome size, mutation rates, and mutational patterns influence evolution. Following, we revisit and reconsider historic efforts to slow evolution, discussing how emerging tools and technologies could provide a new angle to address the longstanding challenge of engineering robust microorganisms with prolonged productivity.",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103596",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103596",
+      "openalex_id": "https://openalex.org/W7242635293",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Quorum Sensing and Recombinase Based Bifunctional Dynamic Control Network for Improved Chitin Oligosaccharides Production in Bacillus subtilis",
       "authors": [
         "Meixi Ling",
@@ -2245,6 +2909,39 @@
       }
     },
     {
+      "title": "Computational tools for understanding and engineering microbiomes",
+      "authors": [
+        "Haixing Piao",
+        "Patrick F. Suthers",
+        "Thomas C. Willis",
+        "Costas D. Maranas"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103595",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103595",
+      "openalex_id": "https://openalex.org/W7242529187",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "A Generic Antibody Binding Protein for Competition-Based Immunosensing",
       "authors": [
         "Alexander Stephany",
@@ -2345,6 +3042,40 @@
       }
     },
     {
+      "title": "Integrated metabolic and enzyme engineering for high-level production of ergothioneine from xylose in Bacillus amyloliquefaciens",
+      "authors": [
+        "Ziyue Zhao",
+        "Can Song",
+        "Yifan Niu",
+        "Zhengyuan Zhai",
+        "魏雪团"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.005",
+      "abstract": "Ergothioneine (EGT) is a high-value sulfur-containing amino acid derivative with potent antioxidant properties, making it a desirable functional food ingredient. However, conventional production via extraction and chemical synthesis is inefficient and unsustainable. In this study, B. amyloliquefaciens was engineered as a sustainable EGT-producing cell factory. By introducing heterologous EGT synthases, strengthening SAM supply, and engineering promoter strength, a titer of 783.26 mg/L was achieved. Next, multi-dimensional computational prediction-guided engineering of the key enzyme EgtE generated several beneficial mutants, including EgtET331R, EgtEH156A, EgtEL153A. Among them, EgtET331R exhibited the highest EGT production (1366.61 mg/L), and its yield-enhancing mechanism was revealed by molecular dynamics simulations. Finally, the optimal engineered strain produced 1.72 g/L EGT from xylose under optimized shake-flask conditions, with a productivity of 0.029 g/L/h. This study achieves efficient EGT production in B. amyloliquefaciens from xylose, providing a new avenue for the high-value utilization of lignocellulosic sugars.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.005",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.005",
+      "openalex_id": "https://openalex.org/W7242089190",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Correction to “Chemokine-Binding All-D-CLIPS Peptides Identified Using Mirror-Image Phage Display”",
       "authors": [
         "Stepan S. Denisov",
@@ -2408,43 +3139,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10621",
         "display_name": "Gene Regulatory Network Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A CRISPR/Cas9-based approach allows efficient multiplexing in the yeast-like ascomycotic fungus Aureobasidium pullulans",
-      "authors": [
-        "Marie R. E. Dielentheis-Frenken",
-        "Marielle Driller",
-        "Frederick Haala",
-        "Paula Teucher",
-        "Christian Rückert",
-        "Tobias Busche",
-        "Lars Mathias Blank",
-        "Till Tiso"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102603",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102603",
-      "openalex_id": "https://openalex.org/W7252628138",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -3310,6 +4004,19 @@
           "display_name": "Life Sciences"
         }
       }
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103607",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.copbio.2026.103607",
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103607",
+      "openalex_id": "https://openalex.org/W7242447838",
+      "primary_topic": {}
     },
     {
       "title": "Integrated Cordycepin Bioproduction in Komagataella phaffii Through Metabolic Engineering and a Glycerol‐Pulse‐Assisted Fed‐Batch Strategy",
@@ -5294,6 +6001,44 @@
       }
     },
     {
+      "title": "Biosynthesis of cholesterol-lowering drug simvastatin in Komagataella phaffii",
+      "authors": [
+        "Mingqiang Xu",
+        "Jiahui Yu",
+        "Yan Guo",
+        "Xiaomeng Wang",
+        "Rujin Xie",
+        "Xie Li",
+        "Xianjun Chen",
+        "Yi Yang",
+        "Menghao Cai"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-11-27",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.11.004",
+      "abstract": "Simvastatin is an important cholesterol-lowering drug, but its current manufacturing relies on semi-synthetic routes involving multiple chemical transformations and environmentally unfavorable processes. Microbial biosynthesis offers a sustainable alternative, yet efficient production of simvastatin remains challenging. Here, we engineered the yeast host Komagataella phaffii for efficient simvastatin synthesis by integrating pathway partitioning, metabolic engineering and bioprocess optimization. Systematic evaluation of pathway partitioning strategies identified a single-host configuration as the most effective architecture under the tested conditions. A combined \"block-push\" engineering strategy was then employed by alleviating degradation of the acyl donor and activating pathway expression using a blue-light induction system. Further optimization of carbon sources and cultivation conditions enabled simvastatin titres of 93.1 mg L-1. This work establishes K. phaffii as a promising microbial platform for simvastatin biosynthesis and offers a reference for constructing microbial cell factories capable of simvastatin production.",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.004",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.004",
+      "openalex_id": "https://openalex.org/W7240242719",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of Corynebacterium glutamicum",
       "authors": [
         "Xinyu Zhang",
@@ -5786,6 +6531,37 @@
       }
     },
     {
+      "title": "Editorial overview: Fermentation biotechnology for sustainable foods and nutrition",
+      "authors": [
+        "Soo Rin Kim",
+        "Yong-Su Jin"
+      ],
+      "journal": "Current Opinion in Biotechnology",
+      "date": "2026-11-25",
+      "doi": "https://doi.org/10.1016/j.copbio.2026.103592",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103592",
+      "openalex_id": "https://openalex.org/W7239782920",
+      "primary_topic": {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1106",
+          "display_name": "Food Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Utilization of an Activity-Based Probe to Explore Interactomes of DXP Synthase",
       "authors": [
         "Charles R. Nosal",
@@ -6172,7 +6948,7 @@
     {
       "title": "Cis genetic variation drives gene expression changes in the E. coli and P. aeruginosa pangenomes",
       "authors": [
-        "Damaris Fufor Bamu",
+        "Bamu F. Damaris",
         "Thu-Hien Vu",
         "Matylda Zietek",
         "Ann Kathrin Heroven",
@@ -6632,143 +7408,20 @@
       }
     },
     {
-      "title": "Data-Efficient Combinatorial Optimization of Central Carbon Metabolism via Long-DNA Assembly Enables Construction of an α-Ketoglutarate/Glutamate Chassis in Escherichia coli",
-      "authors": [
-        "Ryo Nasuno",
-        "Kanae Sakai",
-        "Takahiro Bamba",
-        "Ryota Hidese",
-        "Goro Terai",
-        "Tomokazu Shirai",
-        "Kenji Tsuge",
-        "Jun Ishii",
-        "Akihiko Kondo",
-        "Tomohisa Hasunuma"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00461",
-      "abstract": "Optimization of central carbon metabolism is constrained by combinatorial complexity and the limited scalability of sequential strain engineering. Here, we present a data-efficient workflow integrating flux balance analysis (FBA), long-DNA combinatorial assembly using ordered gene assembly in Bacillus subtilis (OGAB), and statistically guided genotype-phenotype association to navigate combinatorially large metabolic design spaces. As a case study, we engineered the metabolism from glucose to α-ketoglutarate (AKG) and its direct derivative glutamate (Glu) in Escherichia coli. FBA-guided deletions of ptsHI, ackA, pta, and zwf and overexpression of galP and glk established an AKG base strain, showing increased titers of AKG, Glu, and succinate. To balance the expression across central carbon pathways, we constructed a combinatorial plasmid library over 40 kbp containing 17 metabolic genes, whose expression states were randomized to overexpression or non-overexpression. Screening 88 clones from the library-based strains revealed that multiple variants outperformed the uniform overexpression control in Glu production. First-round screening yielded an AKG/Glu chassis strain that was subsequently used as a host for downstream biosynthesis. Higher titers of homocitrate, γ-aminobutyric acid, and theanine were observed in strains derived from this host, suggesting its potential for producing AKG- or Glu-derived compounds. Statistical association analysis identified ppc and aceF as primary contributors. A second-generation library fixing ppc and aceF overexpression further revealed glk as an additional determinant and yielded the second-generation AKG/Glu chassis strain. This study demonstrates that coupling long-pathway combinatorial assembly with data-efficient statistical inference enables scalable and systematic optimization of central metabolic hubs.",
-      "oa_url": "https://doi.org/10.1021/acssynbio.6c00461",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00461",
-      "openalex_id": "https://openalex.org/W7237096407",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Issue Publication Information",
+      "title": "Outside Front Cover",
       "authors": [],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1021/sbv015i011_7181912",
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-11-21",
+      "doi": "https://doi.org/10.1016/s2405-805x(26)00233-4",
       "abstract": "",
-      "oa_url": "https://doi.org/10.1021/sbv015i011_7181912",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/sbv015i011_7181912",
-      "openalex_id": "https://openalex.org/W7237197967",
-      "primary_topic": {}
-    },
-    {
-      "title": "Issue Editorial Masthead",
-      "authors": [],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1021/sbv015i011_7181911",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1021/sbv015i011_7181911",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/sbv015i011_7181911",
-      "openalex_id": "https://openalex.org/W7237228141",
-      "primary_topic": {}
-    },
-    {
-      "title": "Silk fibroin/chitosan/carboxymethyl cellulose composite fillers with tunable swelling and dissolution kinetics for subchondral bone repair",
-      "authors": [
-        "Akarapon Puttamawarawat",
-        "Chayanoot Sangwichien",
-        "Jutakan Thonglam",
-        "Matthana Khangkhamano",
-        "Jirut Meesane"
-      ],
-      "journal": "Journal of Biological Engineering",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1186/s13036-026-00791-1",
-      "abstract": "Confined composite particulate systems capable of reproducing key physicochemical cues of the subchondral microenvironment are of increasing interest for early osteoarthritic interventions. In this work, a functional composite system based on silk fibroin (SF), chitosan (CS), and carboxymethyl cellulose (CMC) was developed, focusing on its hydration dynamics, molecular transitions, and dissolution behaviors. Five formulations with varying CS/CMC ratios were prepared via a mild aqueous process and comprehensively characterized. FTIR and DSC analyses revealed methanol-induced molecular rearrangement and \\(\\beta \\) -sheet formation within SF-containing compositions, whereas CS-rich and CMC-rich systems exhibited dominant polysaccharide hydrogen-bonding networks. The composites demonstrated tunable hydration kinetics ranging from rapid water uptake to structurally stable states, quantitatively described using zero-order, pseudo-second-order, Korsmeyer–Peppas, and Weibull kinetic models. In vitro mass-loss kinetics followed a two-phase profile, governed by polymer ratios, initial surface dissolution, and internal buffer ion entrapment during prolonged incubation. SEM confirmed particle-level structural morphologies corresponding to this hydration–dissolution coupling. Preliminary biological evaluations demonstrated sustained cell proliferation across all composite formulations, confirming good cytocompatibility. Overall, the self-assembled SF/CS/CMC composite system provides adjustable physicochemical properties, robust swelling–dissolution kinetic control, and acceptable preliminary cell responses, highlighting its strong potential as a functional matrix for subchondral bone repair applications.",
-      "oa_url": "https://doi.org/10.1186/s13036-026-00791-1",
+      "oa_url": "https://doi.org/10.1016/s2405-805x(26)00233-4",
       "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13036-026-00791-1",
-      "openalex_id": "https://openalex.org/W7237143606",
-      "primary_topic": {
-        "id": "https://openalex.org/T11966",
-        "display_name": "Silk-based biomaterials and applications",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2502",
-          "display_name": "Biomaterials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Issue Editorial Masthead",
-      "authors": [],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1021/cbv021i011_1967738",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1021/cbv021i011_1967738",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/cbv021i011_1967738",
-      "openalex_id": "https://openalex.org/W7237127176",
-      "primary_topic": {}
-    },
-    {
-      "title": "Issue Publication Information",
-      "authors": [],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1021/cbv021i011_1967739",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1021/cbv021i011_1967739",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/cbv021i011_1967739",
-      "openalex_id": "https://openalex.org/W7237152294",
+      "journal_url": "https://doi.org/10.1016/s2405-805x(26)00233-4",
+      "openalex_id": "https://openalex.org/W7237133289",
       "primary_topic": {}
     }
   ],
   "feeds": [],
   "feed_urls": [],
-  "errors": [
-    {
-      "source": "OpenAlex: Synthetic and Systems Biotechnology",
-      "url": "https://api.openalex.org/works?filter=from_publication_date%3A2026-11-20%2Cto_publication_date%3A2026-12-20%2Cprimary_location.source.id%3AS2898462621&sort=publication_date%3Adesc&per-page=50",
-      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
-    },
-    {
-      "source": "OpenAlex: Current Opinion in Biotechnology",
-      "url": "https://api.openalex.org/works?filter=from_publication_date%3A2026-11-20%2Cto_publication_date%3A2026-12-20%2Cprimary_location.source.id%3AS23939942&sort=publication_date%3Adesc&per-page=50",
-      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
-    }
-  ]
+  "errors": []
 }

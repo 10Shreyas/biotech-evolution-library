@@ -1,10 +1,10 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-20T05:52:46.957224+00:00",
+  "fetched_at": "2026-12-21T07:44:50.300063+00:00",
   "period": {
-    "from": "2026-11-20",
-    "to": "2026-12-20"
+    "from": "2026-11-21",
+    "to": "2026-12-21"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
@@ -14,24 +14,210 @@
     "Genome Research": 20,
     "Nucleic Acids Research": 50,
     "PLoS Computational Biology": 50,
-    "BMC Bioinformatics": 36,
+    "BMC Bioinformatics": 37,
     "Molecular Systems Biology": 7,
     "Cell Systems": 12,
     "GigaScience": 3,
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 32,
-    "Nature Computational Science": 22,
-    "Bioinformatics Advances": 24,
-    "Nature Genetics": 43,
+    "Nature Computational Science": 21,
+    "Bioinformatics Advances": 22,
+    "Nature Genetics": 42,
     "Nature Reviews Genetics": 0,
     "Cell Genomics": 15,
     "Annual Review of Genomics and Human Genetics": 0,
-    "Genome Medicine": 22,
+    "Genome Medicine": 24,
     "The American Journal of Human Genetics": 2,
     "Genomics Proteomics & Bioinformatics": 10,
     "PLoS Genetics": 25
   },
   "works": [
+    {
+      "title": "Author Correction: Benchmarking single-cell multi-modal data integrations",
+      "authors": [
+        "Shaliu Fu",
+        "Shu-Guang Wang",
+        "Duanmiao Si",
+        "Gaoyang Li",
+        "Yawei Gao",
+        "Qi Liu"
+      ],
+      "journal": "Nature Methods",
+      "date": "2026-12-20",
+      "doi": "https://doi.org/10.1038/s41592-026-03425-y",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41592-026-03425-y",
+      "openalex_id": "https://openalex.org/W7253054783",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A modality gap in personal-genome prediction by sequence-to-function models",
+      "authors": [
+        "Xinming Tu",
+        "Anna E. Spiro",
+        "Maria D. Chikina",
+        "Sara Mostafavi"
+      ],
+      "journal": "Genome biology",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1186/s13059-026-04390-7",
+      "abstract": "Sequence-to-function models predict regulatory activity accurately, but their performance on personal genomes varies across modalities. We benchmark AlphaGenome and Flashzoi against cis-genotype baselines for gene expression and chromatin accessibility. AlphaGenome approaches the baseline for accessibility but remains substantially weaker for expression, including in a matched analysis of 94 lymphoblastoid cell lines. Regulatory distance is associated with prediction difficulty, while repeat-associated estimates remain imprecise. These findings reveal a persistent modality gap and motivate further investigation of distal regulatory integration and RNA-specific processes.",
+      "oa_url": "https://doi.org/10.1186/s13059-026-04390-7",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13059-026-04390-7",
+      "openalex_id": "https://openalex.org/W7127293915",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Genome-scale metabolic flux analysis meets polygenic risk scores",
+      "authors": [
+        "Kaan Kara",
+        "Sila Kucuknane",
+        "Semih Gencten",
+        "Cyrille Mesue Njume",
+        "Betul Irem Yardimci",
+        "Berna Kiziler",
+        "Ali Cakmak"
+      ],
+      "journal": "BMC Bioinformatics",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1186/s12859-026-06786-5",
+      "abstract": "Complex genetic diseases result from intricate interactions among genetic variants and environmental factors, challenging traditional single-gene models of disease. While genome-wide association studies (GWAS) have identified numerous risk loci, their limited mechanistic insight underscores the need for integrative, systems-level approaches. Metabolomics offers a functional snapshot of biochemical activity, bridging genetic variation and phenotypic expression; however, its static nature limits condition-specific interpretation. Genome-scale metabolic models (GEMs), particularly when combined with Flux Variability Analysis (FVA), enable simulation of metabolic flexibility under varying conditions, offering deeper insights into disease-related metabolic dysregulation. This study proposes a computational framework that integrates polygenic risk scores (PRS) with GEM–FVA-derived metabolic flux features and evaluates it in three independent datasets. In supervised classification with nested cross-validation, combining PRS with metabolite fold changes yielded the highest discrimination in the Alzheimer’s disease cohort ROSMAP (AUC up to 0.868), whereas metabolite fold changes alone performed best in the diabetes cohort; in neither cohort did flux-derived features outperform metabolite measurements. In hazard-based comparisons against PRS-only models, integrated configurations had higher hazard ratios than the PRS alone for most PRSs in ROSMAP and, for reaction-based configurations, in the diabetes cohort, whereas in Mayo RNAseq AD the median change in the primary analysis was close to zero. These hazard-based comparisons are descriptive: the PRS-specific comparisons are not independent, and the omics-derived and integrated scores were evaluated partly in the individuals whose diagnoses were used to fit them, which favours these scores over the externally defined PRS. They therefore do not establish incremental value over the PRS or a consistent advantage of flux-derived features over metabolite levels. SHAP-based attribution on held-out samples identified pathway-level contributors to the pathway model, including glutathione, vitamin C, histidine, NAD and butanoate metabolism, and Nonnegative Matrix Factorization (NMF) of reaction-level diff scores revealed latent reaction patterns that differed descriptively between Alzheimer’s disease and control samples. The GEM–FVA–PRS framework provides an interpretable way to combine genetic risk with network-level metabolic features. In the present data, the most consistent discriminative gain came from combining PRS with metabolite measurements, and an added value of flux-derived features beyond metabolite levels was not demonstrated; establishing such value will require evaluation in independent or held-out samples. Not applicable. This study is not a clinical trial, as it does not prospectively assign human participants to interventions to evaluate health-related outcomes.",
+      "oa_url": "https://doi.org/10.1186/s12859-026-06786-5",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s12859-026-06786-5",
+      "openalex_id": "https://openalex.org/W7253026541",
+      "primary_topic": {
+        "id": "https://openalex.org/T10887",
+        "display_name": "Bioinformatics and Genomic Networks",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Integrated profiling of exome and transcriptome in non-small cell lung cancer",
+      "authors": [
+        "Hanyi Zhou",
+        "Ming Wu",
+        "Dan Zhou",
+        "Qilong Tan",
+        "Shiyu Jiang",
+        "Xiaohang Xu",
+        "Yun Zhu",
+        "Huadi Yuan",
+        "Zixiang Wu",
+        "Ling Zhu",
+        "Sicong Wang",
+        "Wenyuan Li",
+        "Huakang Tu",
+        "Xifeng Wu"
+      ],
+      "journal": "Genome Medicine",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1186/s13073-026-01855-z",
+      "abstract": "Existing studies on somatic mutations of non-small cell lung cancer (NSCLC) in East Asian populations are generally limited by small sample sizes and insufficiently in-depth multi-omics integrative analyses, and significant genomic heterogeneity is observed between Eastern and Western lung cancer patients. Based on the Healthy Zhejiang One Million People (HOPE) lung cancer sub-cohort, whole-exome sequencing (WES) on 436 paired tumor and normal adjacent tissues (NATs) from NSCLC patients was performed, and cross-population comparisons were performed with the Western cohort from TCGA. High-quality RNA-seq data from an overlapping subset of 291 patients were further integrated to construct a comprehensive multi-omics molecular landscape. Cross-population comparisons revealed significantly higher mutation rates of DNAH14 and UNC80 in HOPE than in TCGA. DNAH family genes acted as core hubs in the network of population-differentiated mutations, and several showed exploratory associations with survival. A total of 142 candidate driver genes were identified in this study, six of which are newly nominated lung cancer driver candidates. By combining clinical prognostic features, gene expression profiles, and in-vitro functional assays, we found evidence that FBN2 knockdown suppresses malignant phenotypes in NSCLC cells. Notably, LRP1B showed opposite patterns of CNVs between HOPE and TCGA populations. Multi-omics analyses identify the COL gene family as a connected module with co-occurring mutations and coordinated transcriptional regulation. Multi-hit analysis uncovered unexpected regulatory relationships among somatic short variants, copy number alterations and tumor expression levels of APOB and CDKN2A. This study systematically delineates the somatic mutational landscape of NSCLC in Chinese patients, identifies genomic differences from TCGA and characterizes multiple candidate driver genes. These findings provide critical evidence for precision oncology research on NSCLC in East Asian populations.",
+      "oa_url": "https://doi.org/10.1186/s13073-026-01855-z",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13073-026-01855-z",
+      "openalex_id": "https://openalex.org/W7253000138",
+      "primary_topic": {
+        "id": "https://openalex.org/T11287",
+        "display_name": "Cancer Genomics and Diagnostics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1306",
+          "display_name": "Cancer Research"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Deep whole-genome DNA methylation profiling of macrodissected prostate tumors from African and European American men reveals disease grade- and subtype-specific epigenomic signatures",
+      "authors": [
+        "Claire Stevens",
+        "Leonardo Gonzalez-Smith",
+        "Colton Stensrud",
+        "Zexun Wu",
+        "Divya Ranjith",
+        "Jenaye Mack",
+        "Guang‐Qian Xiao",
+        "Sarah G. Buxbaum",
+        "Sara Moscovita Falzarano",
+        "Suhn Kyong Rhie"
+      ],
+      "journal": "Genome Medicine",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1186/s13073-026-01862-0",
+      "abstract": "Prostate cancer (PCa) is a leading cause of cancer-related morbidity and mortality in men. Epigenetic alterations, particularly DNA methylation changes, are key hallmarks of prostate carcinogenesis. However, most studies have focused on targeted regions rather than genome-wide profiling, and have been biased toward specific ethnic groups, particularly European American. Importantly, molecular profiling of pathologically-defined tumor regions remains limited, as patient tissues are typically analyzed in bulk, leading to heterogeneous signals and increased noise. We comprehensively profiled the DNA methylome of formalin-fixed paraffin-embedded tissues by macrodissecting 126 tumor regions and 20 non-neoplastic (normal) regions from 115 treatment-naïve PCa patients (65 African American, 50 European American). Deep whole-genome bisulfite sequencing (WGBS; ~1 billion reads per sample) was performed on 67 tumor and 4 normal regions, and Illumina Infinium EPIC arrays were performed on 70 tumor and 18 normal regions. Platform concordance was assessed using paired samples from the same DNA. Tumor-specific hyper- and hypomethylated regions were identified relative to normal samples. Regression analysis was performed to model associations between methylation, Gleason pattern, and ERG-defined molecular subtype. Integrated analysis of WGBS and EPIC array data demonstrated that WGBS provides superior sensitivity, particularly for detecting hypomethylated regions and partially methylated domains (PMDs). We identified regulatory element-enriched hyper- and hypomethylated regions linked to gene dysregulation, as well as tumor clusters with distinct DNA methylation patterns. Regression analyses revealed thousands of loci associated with pathological grade and ERG status. Notably, hypomethylated regions showed stronger discrimination of pathological grade than hypermethylated regions. We further identified thousands of PMDs, including grade-related PMDs. Classification across Gleason patterns revealed Type 1, Type 2, or Type 3 PMDs and showed that Type 2 PMDs, specifically reduced at higher grades, are smaller and localized toward centromeric regions. ERG-status-specific PMDs were predominantly hypomethylated in ERG-negative tumors, independent of grade. Macrodissection and genome-wide profiling reveal robust epigenetic stratification of PCa, encompassing both focal regulatory and large-scale methylation alterations, including PMD erosion. Importantly, hypomethylated regions outperform hypermethylated regions in distinguishing clinicopathological aggressiveness. These findings underscore the value of sequencing-based approaches for developing epigenetic biomarkers and advance understanding of PCa molecular mechanisms.",
+      "oa_url": "https://doi.org/10.1186/s13073-026-01862-0",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1186/s13073-026-01862-0",
+      "openalex_id": "https://openalex.org/W7253056584",
+      "primary_topic": {
+        "id": "https://openalex.org/T10269",
+        "display_name": "Epigenetics and DNA Methylation",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models",
       "authors": [
@@ -120,7 +306,7 @@
         "Placide Mbala Kingebeni",
         "Ian Goodfellow",
         "Andrew Rambaut",
-        "Nicholas James Loman",
+        "Nicholas J. Loman",
         "Joshua Quick"
       ],
       "journal": "Genome biology",
@@ -200,7 +386,7 @@
         "Chengming Zhu",
         "Zexian Liu",
         "Hongman Xue",
-        "Chenjie Hou",
+        "Jie Chen",
         "Qi Zhou",
         "Tianshun Gao"
       ],
@@ -333,7 +519,7 @@
       "journal": "PLoS Computational Biology",
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1371/journal.pcbi.1015017",
-      "abstract": "Background Plasma cell-free DNA (cfDNA) shows promise as a predictive cancer biomarker, but mechanisms governing cfDNA production/fragmentation/elimination dynamics, and their relationships with tumor burden and disease progression, remain poorly understood. Methods We developed a mechanistic model jointly describing short (75- < 580 bp) and long (≥580–1650 bp) cfDNA dynamics alongside tumor dynamics in 112 advanced cancer patients receiving immune checkpoint inhibition, using a population approach. Results The model successfully described complex cfDNA patterns, including treatment-initiation spikes. It revealed large inter-patient variability in kinetic cfDNA parameters, and a 7.4-fold higher shedding rate for short versus long fragments. A model-derived parameter from 6-week data — reflecting enhanced release or reduced elimination of short fragments — was significantly associated with progression-free survival (HR: 1.6 [95% confidence interval (CI): 1.2-2.1], p = 0.001). Conclusion Our model provides quantitative insights into cfDNA biology and offers a non-invasive way to monitor resistance during treatment.",
+      "abstract": "BACKGROUND: Plasma cell-free DNA (cfDNA) shows promise as a predictive cancer biomarker, but mechanisms governing cfDNA production/fragmentation/elimination dynamics, and their relationships with tumor burden and disease progression, remain poorly understood. METHODS: We developed a mechanistic model jointly describing short (75- < 580 bp) and long (≥580-1650 bp) cfDNA dynamics alongside tumor dynamics in 112 advanced cancer patients receiving immune checkpoint inhibition, using a population approach. RESULTS: The model successfully described complex cfDNA patterns, including treatment-initiation spikes. It revealed large inter-patient variability in kinetic cfDNA parameters, and a 7.4-fold higher shedding rate for short versus long fragments. A model-derived parameter from 6-week data - reflecting enhanced release or reduced elimination of short fragments - was significantly associated with progression-free survival (HR: 1.6 [95% confidence interval (CI): 1.2-2.1], p = 0.001). CONCLUSION: Our model provides quantitative insights into cfDNA biology and offers a non-invasive way to monitor resistance during treatment.",
       "oa_url": "https://doi.org/10.1371/journal.pcbi.1015017",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pcbi.1015017",
@@ -717,7 +903,7 @@
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1038/s43588-026-01116-4",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s43588-026-01116-4",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s43588-026-01116-4",
       "openalex_id": "https://openalex.org/W7252928707",
@@ -783,7 +969,7 @@
       "journal": "Nature Genetics",
       "date": "2026-12-18",
       "doi": "https://doi.org/10.1038/s41588-026-02864-9",
-      "abstract": "Expression quantitative trait loci (eQTLs) are key to linking disease-associated variants from genome-wide association studies (GWASs) to target genes, but functional data from non-European populations remain limited. While previous work has leveraged data from multiple populations to improve GWAS power and polygenic risk score (PRS) accuracy, multi-ancestry data have not yet been used to better estimate cis -genetic effects on gene expression. Here we present a method, Multi-Ancestry Gene Expression Prediction Regularized Optimization (MAGEPRO), that constructs robust genetic models of gene expression in understudied populations or cell types by fitting a regularized linear combination of eQTL summary data across diverse cohorts. In simulations and across eight real-world eQTL cohorts representing three ancestries (average $$n=355$$ n = 355), MAGEPRO consistently outperformed existing tools in gene expression prediction tasks. Integration with GWAS summary statistics across 66 complex traits (representing 22 phenotypes and 3 ancestries) resulted in 2,331 previously unreported gene–trait associations, many replicating across ancestries and offering biological insights into traits like white blood cell count and heart failure. Overall, MAGEPRO is a powerful tool to enhance inference of gene regulatory effects in underpowered datasets and has improved our understanding of population-specific and shared genetic effects on complex traits.",
+      "abstract": "Expression quantitative trait loci (eQTLs) are key to linking disease-associated variants from genome-wide association studies (GWASs) to target genes, but functional data from non-European populations remain limited. While previous work has leveraged data from multiple populations to improve GWAS power and polygenic risk score (PRS) accuracy, multi-ancestry data have not yet been used to better estimate cis-genetic effects on gene expression. Here we present a method, Multi-Ancestry Gene Expression Prediction Regularized Optimization (MAGEPRO), that constructs robust genetic models of gene expression in understudied populations or cell types by fitting a regularized linear combination of eQTL summary data across diverse cohorts. In simulations and across eight real-world eQTL cohorts representing three ancestries (average n = 355 ), MAGEPRO consistently outperformed existing tools in gene expression prediction tasks. Integration with GWAS summary statistics across 66 complex traits (representing 22 phenotypes and 3 ancestries) resulted in 2,331 previously unreported gene-trait associations, many replicating across ancestries and offering biological insights into traits like white blood cell count and heart failure. Overall, MAGEPRO is a powerful tool to enhance inference of gene regulatory effects in underpowered datasets and has improved our understanding of population-specific and shared genetic effects on complex traits.",
       "oa_url": "https://doi.org/10.1038/s41588-026-02864-9",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1038/s41588-026-02864-9",
@@ -2026,7 +2212,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.34133/csbj.0333",
-      "abstract": "Agentic artificial intelligence (AAI) is increasingly used by biomedical scientists, where it has substantially lowered the difficulty of integrating computational, statistical and data-science approaches into day-to-day research activities, assisting with project design, analysis and manuscript preparation. Significant barriers remain, however, which are unlikely to be removed solely by releasing more capable AI models. Meaningful use still demands a technical fluency that many biomedical researchers lack: a PI and their lab members must learn how to use the AAI system, establish standard operating procedures (SOPs) for managing, sharing and curating data, and enforce rules that address data privacy and security. Existing commercial AAI systems, which were designed primarily for software engineering purposes, need to be significantly re-purposed for biomedical-related data science. We present Murmurent, shared software that sits beneath the agentic AI and provides the skills, procedures and protections to address the concerns above, removing the need for a lab to develop them independently. This includes (1) infrastructure to support projects and so-called choreographies involving multiple group members; (2) a set of specialized agents each dedicated to typical biomedical data science tasks including software and statistical development, data visualization, literature search, equity, diversity, inclusion, and decolonization (EDID) review, and others; (3) a tiered memory which can retain important research decisions, intermediate, derived outputs and sensitive data, and which can exploit this information to automatically build better contexts in AAI sessions; (4) traceability records which are used by the AAI session to better plan and execute data analyses and software builds by, for example, helping to avoid repeating decisions that lead to dead-ends; (5) enforcement of SOPs for data maintenance and data governance across all lab members; and (6) multi-user capacity to allow groups to interact and collaborate. We use the system to identify putative inhibitors of Peptidyl-prolyl cis–trans Isomerase NIMA-interacting 1 (Pin1), a protein with a shallow catalytic site making it difficult to target. We describe the construction of several approaches to identify Pin1 inhibitors and the results they yield. Murmurent is open source.",
+      "abstract": "Agentic artiﬁcial intelligence (AAI), in which a large language model acts on a researcher’s behalf by reading and writing ﬁles and running analyses, is increasingly used by biomedical scientists. Meaningful use still demands a technical ﬂuency that many biomedical researchers lack: a PI and their lab members must learn how to use the AAI system, establish standard operating procedures for managing, sharing and curating data, and enforce rules that address data privacy and security. Existing commercial AAI systems were designed primarily for software engineering and do not provide much of the infrastructure needed for biology-related data science. We describe Murmurent, open-source research infrastructure that sits above commercial AAI systems and provides these procedures and protections to the groups of a research centre. It implements (1) projects, coordinated without a central controller, in which members may pursue several approaches to one question while each group keeps authority over its own members and data; (2) specialized agents for computation and statistics, literature, ﬁgures, methodological audit, and equity, diversity, inclusion and decolonization (EDID) review; (3) a tiered memory: the context of the current session, the personal vault of each member, and bulk data on the ﬁle system; (4) decision records, designed to help the AAI avoid repeating decisions that led to dead ends; (5) enforcement of storage rules at each action of the agent, as a guardrail against its mistakes; and (6) identities and permissions for many users across groups. We provide a case study detailing the search for inhibitors of Peptidyl-prolyl cis–trans Isomerase NIMA-interacting 1 (Pin1), a hard target with a shallow, charged catalytic site. Murmurent supported the timely concurrent development of four approaches, and coordinated a rigorous, iterative and critical evaluation of the putative inhibitors, displaying a",
       "oa_url": "https://doi.org/10.34133/csbj.0333",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0333",
@@ -2099,7 +2285,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.34133/csbj.0339",
-      "abstract": "",
+      "abstract": "Host restriction in the Trypanosoma brucei complex is often attributed to lineage-specific genomic adaptation. We tested whether structural and gene-content variation tracks monomorphism, a developmental phenotype distinct from host range, using chromosome-level assemblies of a tsetsetransmitted generalist (TREU927), a human-infective lineage (DAL972), and an equine-associated isolate (IVM-t1), with public short-read data from 15 additional isolates. Of 1,538 loci flagged as absent in IVM-t1 by orthology, 20 were supported as deletions by read depth, whereas 94.9% had normal depth, so most apparent losses reflected assembly or annotation state. The 20 loci lay closer to chromosome ends than expected (eight independent units, p = 0.02). Across 16 isolates, variable genes (absent from some but not all isolates) were concentrated near chromosome ends (odds ratio 5.2 within 250 kb; p = 0.0002), including among pleomorphic isolates alone (odds ratio 3.7). Monomorphic and pleomorphic isolates did not differ in the number of absent genes (p = 0.185), and four VSG genes meeting a pre-specified criterion for convergent loss were not more than expected from lineage structure (p = 0.086). IVM-t1 showed a 44 kb region of pronounced readdepth depletion on chromosome 7 containing seven consecutive genes, three annotated as GRESAG4, present in all 15 other isolates; breakpoints were not resolved, and relocation was not supported. No statistically supported convergent loss of reference genes associated with monomorphism was detected among the isolates examined; gene-content variation was limited. Limitations include few assemblies, single isolates for several lineages, the reference-relative design, and possible divergence-dependent mapping bias.",
       "oa_url": "https://doi.org/10.34133/csbj.0339",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0339",
@@ -8985,42 +9171,6 @@
       }
     },
     {
-      "title": "Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL",
-      "authors": [
-        "Zhenghao Guo",
-        "Du Xinyu",
-        "Yaowei Cao",
-        "Junlei Zhou",
-        "Fangyuan Shi",
-        "Fang Du",
-        "Zhenhua Yu"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-08",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag911",
-      "abstract": "MOTIVATION: Reference atlases generated by single-cell RNA sequencing (scRNA-seq) provide rich cell-type information for interpreting single-cell chromatin accessibility sequencing (scATAC-seq) data. However, transferring annotations from scRNA-seq to scATAC-seq remains challenging due to their differences in feature space, data sparsity, and regulatory signal structure. RESULTS: We present scHetGTL, a relation-aware heterogeneous graph learning framework for cell-type label transfer from scRNA-seq to scATAC-seq. By representing scRNA-seq and scATAC-seq cells as distinct node types and explicitly modeling intra-modality and inter-modality relations within a heterogeneous graph, scHetGTL learns cell representations that preserve modality-specific neighborhood organization and capture cross-omics correspondences. Across multiple benchmark datasets, scHetGTL achieves consistently strong label-transfer performance compared with state-of-the-art methods in closed-set annotation tasks. In open-set settings, scHetGTL improves the discrimination of reference-absent target cell types and achieves the highest performance among the compared methods. In a human glioblastoma application, scHetGTL resolves major malignant and non-malignant cell populations from scATAC-seq data and supports the characterization of OPC-like and AC-like malignant-state differences in chromatin accessibility and gene activity. These results suggest that explicit heterogeneous-relation modeling provides robust and biologically informative cross-modal annotation of single-cell chromatin accessibility data. AVAILABILITY: The source code of scHetGTL is publicly available at https://github.com/zhyu-lab/schetgtl and https://doi.org/10.5281/zenodo.23854846. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag911",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag911",
-      "openalex_id": "https://openalex.org/W7249656909",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Mapping cell membranes by connecting electron microscopy data and simulations",
       "authors": [],
       "journal": "Nature Methods",
@@ -12125,40 +12275,6 @@
       }
     },
     {
-      "title": "TRACE: Topology-Aware Reconstruction through Hierarchical Composition and Expression-Scale Decoupling for Spatial Gene Expression Prediction",
-      "authors": [
-        "Yang Zhanhao",
-        "Haiyun Wang",
-        "Jing Hu",
-        "Junlin Xu",
-        "Bo Li"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag907",
-      "abstract": "MOTIVATION: Spatial transcriptomics characterises molecular heterogeneity in tissue but is costly and difficult to scale. Predicting expression from histology remains challenging because spatial context, gene organisation and expression magnitude require coordinated modelling. RESULTS: We propose TRACE, a deterministic structured reconstruction framework combining topology-aware frequency-decoupled representations, hierarchical module-to-gene composition decoding and separate target-panel scale prediction to reconstruct count-scale expression. Across four public datasets, TRACE achieved the highest mean PCC50 and the lowest mean MSE and MAE on all four, and the highest mean PCC200 on three. PCC50 averages the 50 highest gene-wise Pearson correlations separately for each method, whereas PCC200 averages valid correlations within the 200-gene panel. Ablation studies support complementary component contributions. Marker-gene, tissue-compartment and tumour-boundary HER2/17q12 amplicon-associated expression analyses support recovery of biologically relevant spatial patterns. With precomputed histology features, TRACE requires one deterministic forward pass without test-time reference retrieval or iterative sampling. AVAILABILITY AND IMPLEMENTATION: Source code is available at https://github.com/ShineHealing/TRACE.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag907",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag907",
-      "openalex_id": "https://openalex.org/W7242103526",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling",
       "authors": [
         "Martin Schmuhalek",
@@ -12583,7 +12699,7 @@
         "Poonam Uniyal",
         "Yue Ji",
         "Laura Wiseman Harris",
-        "Kaur Alasoo",
+        "Helen Parkinson",
         "Kaur Alasoo",
         "Paul Ka Po To",
         "Francesco Carli",
@@ -12752,45 +12868,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "mcp-proto-okn: Natural-language access to open scientific knowledge graphs through the Model Context Protocol",
-      "authors": [
-        "Peter W. Rose",
-        "Benjamin M. Good",
-        "Amanda M. Saravia-Butler",
-        "Charlotte Nelson",
-        "James P. Balhoff",
-        "Yaphet Kebede",
-        "Patricia L. Whetzel",
-        "Christopher Bizon",
-        "Andrew I. Su",
-        "Sergio E. Baranzini"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1093/bioadv/vbag365",
-      "abstract": "Motivation The proto-Open Knowledge network is an NSF program to connect dozens of domain-specific knowledge graphs. However, graphs differ in their architechture (rdf vs. property graphs) making querying across graphs challenging. Results MCP Server Proto-OKN (mcp-proto-okn) is a Python-based Model Context Protocol server that enables AI assistants to discover, inspect, query and integrate scientific knowledge graphs through natural language. The server provides graph routing, schema inspection, SPARQL execution, ontology expansion, multi-graph querying, and transcript generation, lowering the barrier to cross-domain knowledge graph analysis for biomedical and scientific users. Availability and Implementation mcp-proto-okn is implemented in Python using the FastMCP framework and is available at https://github.com/sbl-sdsc/mcp-proto-okn. Documentation, client configuration instructions, and example analysis transcripts are provided in the GitHub repository. The benchmark harness, all corpora, and every recorded episode, including each prompt, tool call, submitted answer, timing and cost, are available at https://github.com/sbl-sdsc/mcp-proto-okn-benchmark",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag365",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag365",
-      "openalex_id": "https://openalex.org/W7162802301",
-      "primary_topic": {
-        "id": "https://openalex.org/T10215",
-        "display_name": "Semantic Web and Ontologies",
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1702",
-          "display_name": "Artificial Intelligence"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     },
@@ -13085,45 +13162,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
-      "authors": [
-        "Sai Koukuntla",
-        "Tate DeWeese",
-        "Alexandra Cheng",
-        "Robyn L. Mildren",
-        "Aamna Lawrence",
-        "Austin R. Graves",
-        "Kathleen E. Cullen",
-        "Jennifer I. Colonell",
-        "Timothy D. Harris",
-        "Adam S. Charles"
-      ],
-      "journal": "Nature Methods",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41592-026-03311-7",
-      "abstract": "High-density electrophysiological probes produce simultaneous recordings of hundreds of single neurons, enabling studies of neuronal populations at high spatiotemporal resolution. Drawing scientific insights from these large-scale data first requires spike sorting to identify the timing and neuronal identity of the recorded action potentials. While scalable, automated spike sorters systematically oversplit spikes from individual ground-truth neurons into multiple detected units-errors that require time-consuming manual curation to correct. Here we introduce the Spike-sorting Lapse Amelioration System (SLAy), an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge oversplit units. Across a range of animal models, brain regions and probe geometries, SLAy recovers ~97% of merges identified by human curators, and human curators agree with ~90% of SLAy's merges. SLAy also identifies valid merges that human curators miss initially. When used alongside automated unit quality labeling, SLAy enables reliable, fully automated spike-sorting curation, a critical capability as electrophysiological recordings grow rapidly in scale.",
-      "oa_url": "https://doi.org/10.1038/s41592-026-03311-7",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41592-026-03311-7",
-      "openalex_id": "https://openalex.org/W4411631651",
-      "primary_topic": {
-        "id": "https://openalex.org/T11601",
-        "display_name": "Neuroscience and Neural Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -15334,6 +15372,72 @@
       }
     },
     {
+      "title": "OvFilter: unique k -mer guided overlap verification for long-read assembly in repetitive genomic regions",
+      "authors": [
+        "Yichen Ding",
+        "Fan Nie",
+        "Jianxin Wang"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag886",
+      "abstract": "MOTIVATION: Highly repetitive genomic regions are a primary source of ambiguity in long-read data. This ambiguity not only frustrates accurate read-to-reference mapping-where multi-mapping reads compromise variant detection and repeat profiling-but also generates false-positive overlaps in read-to-read comparisons, which entangle assembly graphs and degrade contiguity. Existing filtering strategies attempt to mitigate these issues by removing ambiguous alignments to improve mapping performance. However, even in read-to-reference scenarios, they suffer from a trade-off between recall and computational efficiency. Furthermore, they typically do not support read-to-read overlap verification, leaving assembly-side false overlaps largely unaddressed. RESULTS: We propose OvFilter, a unique k-mer-guided verification method featuring shared unique k-mer chaining and a repeat penalty score (RPS) assessment. On simulated centromeric data (human Chr1 and Chr8), OvFilter consistently outperformed RAfilter in read-to-reference mode across both HiFi and ONT datasets. It achieved higher F1 scores (HiFi: 0.9798 vs. 0.8887 on Chr1, 0.9902 vs. 0.9157 on Chr8; ONT: 0.7709 vs. 0.2880 on Chr1, 0.7281 vs. 0.3221 on Chr8) while reducing execution time from 27.6-51.5 s to 7.7-10.0 s. Extending our strategy to read-to-read mode, we applied OvFilter to real PacBio HiFi centromeric datasets (CHM13 Chr1, Chr8, Chr21, and ChrX), where it effectively reduced erroneous graph connections and complex branches, improving downstream assembly contiguity metrics. AVAILABILITY AND IMPLEMENTATION: The source code, documentation, and evaluation scripts of OvFilter are freely available at https://github.com/CaptainLuvy/OvFilter.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag886",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag886",
+      "openalex_id": "https://openalex.org/W7241574123",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "MIMOSA: a platform for genomic surveillance and outbreak detection in clinical microbiology",
+      "authors": [
+        "Olivia Andersson",
+        "Jenny Welander",
+        "Halfdan Rydbeck",
+        "Bianca Stenmark",
+        "Carl Mårten Lindqvist"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag896",
+      "abstract": "SUMMARY: MIMOSA is a genomic surveillance application that integrates allele-based genomic clustering with geospatial visualisation and configurable alerting to support the identification and investigation of transmission clusters in clinical microbiology. AVAILABILITY AND IMPLEMENTATION: MIMOSA is implemented as a Docker-containerised application (Node.js backend, Next.js frontend, MongoDB database). Source code, documentation and example data are available at https://github.com/genomic-medicine-sweden/MIMOSA and archived on Zenodo (https://doi.org/10.5281/zenodo.18770176), under the GPL-3.0 licence.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag896",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag896",
+      "openalex_id": "https://openalex.org/W7241578322",
+      "primary_topic": {
+        "id": "https://openalex.org/T11819",
+        "display_name": "Data-Driven Disease Surveillance",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2713",
+          "display_name": "Epidemiology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
       "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
       "authors": [
         "Logan Brase",
@@ -15764,38 +15868,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T11289",
         "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "AbRaCD: Fast sampling-based prediction of antibody CDR loops",
-      "authors": [
-        "Iván Martín-Hernández",
-        "Pablo Chacón",
-        "José Ramón López‐Blanco"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioadv/vbag361",
-      "abstract": "Motivation Accurate modeling of antibody complementarity-determining region (CDR) loops remains challenging due to their high sequence diversity and conformational flexibility, particularly for the third heavy-chain loop (H3), which encodes much of antigen-binding specificity. Limited coevolutionary signal and high structural variability often reduce the reliability of deep learning–based predictions. Results We present AbRaCD (Antibody Random Coordinate Descent), a freely accessible web server for rapid, automated ab initio prediction of all antibody CDR loops. The method combines efficient conformational sampling with antibody-specific structural constraints. Key features include loop-specific Ramachandran restriction maps, explicit treatment of the conserved H3 kink geometry, and an improved backbone-aware knowledge-based scoring function. Evaluation on the AbRaCD Leakage-Free Benchmark (28 antibodies and 168 loops) demonstrates that AbRaCD improves H3 prediction accuracy over RosAb-H3 while being approximately two orders of magnitude faster under identical crystallographic-framework conditions. Using AlphaFold3-predicted antibody structures as starting frameworks, AbRaCD improves H3 predictions in 25% of benchmark cases while generating alternative physics-based loop conformations. The server generates multiple ranked conformations within minutes, enabling users to evaluate structural variability for downstream applications such as docking, antibody design, or further refinement. Availability and implementation https://abracd.iqf.csic.es",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag361",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag361",
-      "openalex_id": "https://openalex.org/W7241570592",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -17558,7 +17630,7 @@
         "Yiqian Duan",
         "Fernando Gil",
         "Alex Chklovski",
-        "M Nithya Kruthi",
+        "M. Nithya Kruthi",
         "Shaojun Pan",
         "Sofia Kirke Forslund",
         "Susanne Lau",
@@ -18413,7 +18485,7 @@
     {
       "title": "Cis genetic variation drives gene expression changes in the E. coli and P. aeruginosa pangenomes",
       "authors": [
-        "Damaris Fufor Bamu",
+        "Bamu F. Damaris",
         "Thu-Hien Vu",
         "Matylda Zietek",
         "Ann Kathrin Heroven",
@@ -20139,215 +20211,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Korea10K integrates 10,239 whole genomes with multiomic and clinical health information as a Korean reference dataset",
-      "authors": [
-        "Kyungwhan An",
-        "Sungwon Jeon",
-        "Yoonsung Kwon",
-        "Yookyung Choi",
-        "Changhan Yoon",
-        "Yeonsu Jeon",
-        "Jihun Bhak",
-        "Dong-Hyun Shin",
-        "Hyoung-Jin Choi",
-        "Hyomin Lee",
-        "Yeo Jin Kim",
-        "Eun‐Seok Shin",
-        "Hyojung Ryu",
-        "Asta Blažytė",
-        "Sangsoo Park",
-        "Juok Cho",
-        "Dan M Bolser",
-        "Soobok Joe",
-        "Jin Ok Yang",
-        "Jongbum Jeon",
-        "Jae‐Joong Kim",
-        "Jungeun Kim",
-        "Dooyoung Jung",
-        "Yun Sung Cho",
-        "Kiyuk Chang",
-        "Eun Ho Choo",
-        "Eunmin Kim",
-        "Sang Yeub Lee",
-        "Weon Kim",
-        "Min Gyu Kang",
-        "Ae‐Young Her",
-        "Suk Chon",
-        "Jeong‐Taek Woo",
-        "Sang Youl Rhee",
-        "Siwoo Lee",
-        "Hyo‐Jeong Ban",
-        "Hee‐Jeong Jin",
-        "백영화",
-        "Yong Min Ahn",
-        "Sang Jin Rhee",
-        "Min Ji Kim",
-        "Sang Yeol Lee",
-        "Chan-Mo Yang",
-        "Se-Hoon Shim",
-        "S Cho",
-        "Shin Gyeom Kim",
-        "Hyung-Tae Jung",
-        "Byung‐Joo Ham",
-        "Yoon Young Choi",
-        "Jae‐Ho Cheong",
-        "Seung-Ki Kim",
-        "Ji Hoon Phi",
-        "Seung Ah Choi",
-        "Heon Yung Gee",
-        "Sun Young Joo",
-        "Jinsei Jung",
-        "Wonsuk Shin",
-        "Sang-Hyuk Lee",
-        "Borah Kim",
-        "Woojae Myung",
-        "Chong Kun Cheon",
-        "Dong Uk Kim",
-        "Seok‐Soo Byun",
-        "Gangnam Jin",
-        "Hojun Lee",
-        "Kyun Shik Chae",
-        "Chang Geun Kim",
-        "BongHee Lee",
-        "Jaesuk Lee",
-        "Kwangwoo Kim",
-        "Semin Lee",
-        "Neung Hwa Park",
-        "Haeyoung Jeong",
-        "George McDonald Church",
-        "Jong Bhak"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1186/s13059-026-04321-6",
-      "abstract": "BACKGROUND: Large-scale genome projects have advanced the characterization of human genetic diversity. However, the lack of deeply sequenced, multiomic resources representing the Korean population has limited systematic evaluation of population-specific variation and its functional and translational impact. RESULTS: We present Korea10K, a population-scale multiomic resource comprising 10,239 high-depth whole genomes (mean coverage 30 ×) with integrated molecular and phenotypic data. Analysis of 9,000 unrelated individuals enables near-complete discovery of ultra-rare variants (allele count > 2 and allele frequency ≤ 0.0005) and supports the construction of a high-resolution, population-specific imputation panel. Koreans exhibit pronounced autosomal genetic homogeneity together with a narrow Y-chromosomal and HLA-A allelic spectrum and comparatively deep mitochondrial lineage diversity, consistent with long-term demographic continuity. We further identify 16.4 million variants that alter CpG dinucleotide context, revealing widespread sequence-driven modulation of the genomic CG landscape. Notably, CG-eliminating variants generate loss of methylation signal and disrupt CpG probe targets in widely used methylation arrays, introducing a systematic source of bias in epigenome-wide association studies and epigenetic clock estimation. CONCLUSIONS: Korea10K establishes a high-resolution genomic and multiomic reference for the Korean population and reveals a previously unrecognized interaction between genetic variation and epigenomic measurement. This resource provides a foundation for precision medicine and highlights the need for ancestry-aware interpretation of molecular data.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04321-6",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04321-6",
-      "openalex_id": "https://openalex.org/W7154719753",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Predicting degradation of polymeric materials in complex chemical environments via molecular modeling",
-      "authors": [
-        "Jacob R. Gissinger",
-        "Joshua Bauer",
-        "Janitha Jayapamoda Mahanthe",
-        "Benjamin D. Fairbanks",
-        "Christopher N Bowman",
-        "Vikas Varshney"
-      ],
-      "journal": "Nature Computational Science",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1038/s43588-026-01041-6",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s43588-026-01041-6",
-      "openalex_id": "https://openalex.org/W7236998415",
-      "primary_topic": {
-        "id": "https://openalex.org/T11948",
-        "display_name": "Machine Learning in Materials Science",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2505",
-          "display_name": "Materials Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Multiancestry genome-wide association and integrative multiomics analyses implicate key pathways in endometriosis",
-      "authors": [
-        "Lindsay A. Guare",
-        "Jagyashila Das",
-        "Lannawill Caruth",
-        "Ananya S. Rajagopalan",
-        "Alexis T. Akerele",
-        "James Jaworski",
-        "Leah Claire Kottyan",
-        "Ashley J. Mulford",
-        "Elisa Moreno",
-        "Ben Michael Brumpton",
-        "Craig Teerlink",
-        "Julie Ann Lynch",
-        "Tzu‐Ting Chen",
-        "Kuang Lin",
-        "Penn Medicine Biobank",
-        "The eMERGE Network",
-        "Noémie Elhadad",
-        "Gail Pairitz Jarvik",
-        "Yuan Luo",
-        "Wei‐Qi Wei",
-        "Chunhua Weng",
-        "VA Million Veteran Program",
-        "Danielle Candelieri-Surette",
-        "Global Biobank Meta-analysis Initiative",
-        "Marija Simona Dombrovska",
-        "Andrew C. Hill",
-        "Shinichi Namba",
-        "Yukinori Okada",
-        "Vita Rovīte",
-        "Alan R. Sanders",
-        "Yue Shi",
-        "Yuya Shirai",
-        "Jonathan A. Shortt",
-        "Yuji Yamamoto",
-        "Kyong‐Mi Chang",
-        "Sinéad B. Chapman",
-        "Todd L. Edwards",
-        "Suneeta Senapati",
-        "Digna R. Velez Edwards",
-        "Wei Zhou",
-        "Shefali S. Verma"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-20",
-      "doi": "https://doi.org/10.1038/s41588-026-02810-9",
-      "abstract": "Endometriosis is a painful and heterogeneous condition that affects up to one in ten women. Its genetic underpinnings remain partially unknown, and its precise disease mechanisms are yet to be elucidated. Here we report a genome-wide study of endometriosis as part of the Global Biobank Meta-analysis Initiative representing over 1 million participants (32% non-European ancestry). We detected 58 genomic regions (27 previously unreported) across diverse ancestry groups and new procedure-confirmed case identification algorithms. These include loci unique to African and admixed American populations. A search for genetically driven comorbidities revealed dozens of associations with known and previously uncharacterized risk factors. Then, within prioritized cellular contexts, we found numerous examples of gene expression affected by endometriosis status. Including further multiomic analyses, we implicated a total of 314 genes, suggesting multiple targets for therapeutic intervention. Our findings span molecular, cellular and phenotypic scales, highlighting interconnected pathways that underscore the multifaceted etiology of endometriosis.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02810-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02810-9",
-      "openalex_id": "https://openalex.org/W4404845531",
-      "primary_topic": {
-        "id": "https://openalex.org/T10935",
-        "display_name": "Endometriosis Research and Treatment",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2743",
-          "display_name": "Reproductive Medicine"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     }
