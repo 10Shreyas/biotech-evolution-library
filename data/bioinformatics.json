@@ -1,16 +1,16 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-21T07:44:50.300063+00:00",
+  "fetched_at": "2026-12-22T07:18:01.396045+00:00",
   "period": {
-    "from": "2026-11-21",
-    "to": "2026-12-21"
+    "from": "2026-11-22",
+    "to": "2026-12-22"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
-    "Genome biology": 39,
+    "Genome biology": 36,
     "Genome Research": 20,
     "Nucleic Acids Research": 50,
     "PLoS Computational Biology": 50,
@@ -26,8 +26,8 @@
     "Nature Reviews Genetics": 0,
     "Cell Genomics": 15,
     "Annual Review of Genomics and Human Genetics": 0,
-    "Genome Medicine": 24,
-    "The American Journal of Human Genetics": 2,
+    "Genome Medicine": 23,
+    "The American Journal of Human Genetics": 1,
     "Genomics Proteomics & Bioinformatics": 10,
     "PLoS Genetics": 25
   },
@@ -46,13 +46,41 @@
       "date": "2026-12-20",
       "doi": "https://doi.org/10.1038/s41592-026-03425-y",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41592-026-03425-y",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41592-026-03425-y",
       "openalex_id": "https://openalex.org/W7253054783",
       "primary_topic": {
         "id": "https://openalex.org/T11289",
         "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Personalized genome references help identify hidden somatic structural variants",
+      "authors": [],
+      "journal": "Nature Methods",
+      "date": "2026-12-20",
+      "doi": "https://doi.org/10.1038/s41592-026-03379-1",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41592-026-03379-1",
+      "openalex_id": "https://openalex.org/W7253555099",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -739,21 +767,21 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-12-18",
       "doi": "https://doi.org/10.34133/csbj.0341",
-      "abstract": "",
+      "abstract": "Early screening for low muscle mass (LMM) in patients with rheumatoid arthritis (RA) is limited by the cost of dual-energy X-ray absorptiometry (DXA). This study aimed to develop a low-cost, AI-driven exploratory research prototype based on routine blood and clinical parameters and to explore serum proteins associated with RA-related LMM. Models were developed in a hospital cohort and externally evaluated using NHANES data. The selected logistic regression model, incorporating six parameters (age, sex, body mass index [BMI], absolute neutrophil count [ANC], alanine aminotransferase [ALT], and creatinine [Cr]), showed favorable discriminative performance, with AUCs of 0.9077 in the internal test set and 0.9316 in the external cohort; however, because the final algorithm was selected after comparing candidate models in both datasets, these estimates do not represent fully independent validation. It was incorporated into the large language model (LLM)-powered \"RA-LMM Risk Advisor\", an exploratory research prototype designed to provide risk stratification and SHAP-based explanations. Separately, exploratory data-independent acquisition mass spectrometry (DIA-MS) and ELISA analyses in small, partially overlapping cohorts of healthy controls, patients with RA without LMM, and patients with RA-LMM identified ARF6 and FERMT3 as candidate proteins, although no discovery-phase differences remained significant after multiple-testing correction and evidence supporting ARF6 as an LMM-specific marker was limited. Exploratory analyses also examined their associations with modelpredicted risk. The LLM-powered RA-LMM Risk Advisor represents an exploratory Downloaded from https://spj.science.org on December 19, 2026 healthcare providers. In addition, as an exploratory analysis, DIA serum proteomics and ELISA evaluation identified ARF6 and FERMT3 as candidate proteins for RA-associated LMM. Overall, this study presents a machine learning-based exploratory approach for LMM risk assessment in patients with RA and provides preliminary, hypothesis-generating evidence supporting ARF6 and FERMT3 as candidate proteins warranting further investigation. Materials and Methods Study design and integrated workflow This retrospective study used data from a hospital-based cohort of patients with RA recruited at the Sixth Affiliated Hospital of Sun Yat-sen University and an external cohort drawn from NHANES 2011-2018. The participant selection process for the external validation cohort is illustrated in Supplementary Fig. S1. The RA-LMM Risk Advisor was developed as a research prototype integrating a logistic regression model incorporating both clinical variables and blood parameters for LMM risk estimation, together with a DeepSeekbased component for summarizing and explaining the model outputs. Finally, mechanistic exploration was performed using DIA serum proteomics and ELISA validation. A schematic overview of the study pipeline is shown in Graphical Abstract, which was created with BioGDP.com [13]. The hospital cohort initially comprised 301 patients with RA. After one participant with missing predictor data was excluded from the test set, 300 participants were included in model development and internal testing (209 in the training set and 91 in the internal test set). Of the 313 eligible NHANES participants with RA, 297 had complete data for all six selected predictors and were therefore included in the external model evaluation. Participant eligibility and data acquisition The hospital-based derivation cohort included patients diagnosed with RA at the Department of Rheumatology and Immunology, the Sixth Affiliated Hospital of Sun Yatsen University, between July 2024 and February 2025. All participants met the 2010 ACR/EULAR classification criteria [14]. To ensure a robust study population, predefined exclusion criteria were used to minimize potential confounding factors, including coexisting systemic autoimmune diseases, active malignancy, end-stage hepatic or renal failure, primary malabsorption syndromes, and neurological deficits that substantially affected physical mobility, such as sequelae of cerebrovascular accidents. Patients with incomplete records for primary endpoints were also excluded. The study protocol was approved by the Institutional Review Board, and written informed consent was obtained from all participants. Comprehensive clinical phenotyping included demographic characteristics and biochemical parameters, including complete blood count, liver and kidney function, lipid profiles, and inflammatory markers, including ESR, CRP, RF, and anti-CCP. Disease activity was assessed using the DAS28-CRP score. Medication history included the use of conventional synthetic disease-modifying antirheumatic drugs (csDMARDs), such as methotrexate, leflunomide, sulfasalazine, and hydroxychloroquine, and the use of biologic DMARDs (bDMARDs), such as adalimumab and tocilizumab. Targeted synthetic DMARDs (tsDMARDs) included tofacitinib. Glucocorticoid (GC) exposure was defined as documented oral prednisone use within 3 months before the body composition assessment. Consistent with the EULAR definition of low-dose glucocorticoids (≤ 7.5 mg/day prednisone equivalent), the typical regimen in exposed patients was prednisone 5 mg/day for less than one week. Appendicular skeletal muscle mass (ASM) was measured using Downloaded from https://spj.science.org",
       "oa_url": "https://doi.org/10.34133/csbj.0341",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0341",
       "openalex_id": "https://openalex.org/W7252952837",
       "primary_topic": {
-        "id": "https://openalex.org/T11396",
-        "display_name": "Artificial Intelligence in Healthcare",
+        "id": "https://openalex.org/T10397",
+        "display_name": "Nutrition and Health in Aging",
         "field": {
-          "id": "https://openalex.org/fields/36",
-          "display_name": "Health Professions"
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/3605",
-          "display_name": "Health Information Management"
+          "id": "https://openalex.org/subfields/2737",
+          "display_name": "Physiology (medical)"
         },
         "domain": {
           "id": "https://openalex.org/domains/4",
@@ -5255,7 +5283,7 @@
       "title": "Bayesian Estimation of Mosaic Loss of Chromosome Y from Bulk RNA Sequencing Data",
       "authors": [
         "Jhih-Rong Lin",
-        "Zhengdong Zhang"
+        "Zhengdong D. Zhang"
       ],
       "journal": "Bioinformatics Advances",
       "date": "2026-12-15",
@@ -7052,38 +7080,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants",
-      "authors": [
-        "Prima Sanjaya",
-        "Riku Katainen",
-        "Esa Pitkänen"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-11",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag920",
-      "abstract": "MOTIVATION: Deep neural networks have proven effective in classifying tumour types using next-generation sequencing data. However, developing transferable models that work across heterogeneous operating environments remains challenging due to differences in cohort compositions and data generation protocols, privacy concerns, and limited computational capabilities. RESULTS: We introduce muat, a transformer-based software for tumour classification and representation learning from somatic variants in whole-genome (WGS) and whole-exome (WES) sequencing data, packaging the previously published MuAt and MuAt2 architectures for portable, reproducible deployment via Bioconda and Docker. On the open-access PCAWG whole-genome cohort, muat classifies 17 tumour types with 86.4% top-1 accuracy (macro-F1 0.83, macro-recall 0.84). Training converges to the same checkpoint across repeats within a fixed environment, and inference reaches the same classification decisions and performance metrics across operating system, install method, and device within a fixed instruction-set architecture; reproducibility does not extend across instruction-set architectures (ARM64 vs. x86_64) or, at the level of raw prediction logits, across SIMD (Single Instruction, Multiple Data) width within the same architecture. muat's learned representation predicts homologous recombination deficiency (HRD) status without HRD supervision, forms tumour-type clusters with quality far exceeding chance, and yields a stable, individual tumour signature robust to mutation subsampling. AVAILABILITY AND IMPLEMENTATION: muat is available through conda (www.anaconda.org/bioconda/muat) and GitHub (https://github.com/primasanjaya/muat), under the Apache 2.0 License. Source code is archived on Zenodo (Sanjaya, 2026) (https://doi.org/10.5281/zenodo.22704605). Preprocessed data and reproducibility checkpoints are archived on Zenodo (Sanjaya and Pitkänen, 2026) (https://doi.org/10.5281/zenodo.21873079). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag920",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag920",
-      "openalex_id": "https://openalex.org/W7148855005",
-      "primary_topic": {
-        "id": "https://openalex.org/T11287",
-        "display_name": "Cancer Genomics and Diagnostics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1306",
-          "display_name": "Cancer Research"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -12275,38 +12271,6 @@
       }
     },
     {
-      "title": "DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling",
-      "authors": [
-        "Martin Schmuhalek",
-        "Iljung Jin",
-        "Hojung Nam"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag897",
-      "abstract": "MOTIVATION: Understanding the molecular effects of drugs on target cells is crucial for elucidating drug mechanisms and advancing pharmaceutical development. Drug-induced gene expression (DIGEX) profiles capture these molecular responses and serve as a valuable resource for uncovering mechanisms of action and identifying drug repurposing opportunities. However, experimentally measuring DIGEX across the vast landscape of drugs, cell lines, and concentrations is infeasible. RESULTS: In this study, we propose DIGEX-Curve, a novel deep learning approach that predicts DIGEX profiles across arbitrary combinations of drugs, cell lines, and drug concentration. Our key innovation lies in predicting DIGEX for previously uncharacterized drug concentration within a Hill-slope equation framework, rather than treating it as a fixed input value like previous methods, enabling continuous interpolation of gene expression across dosages. In comprehensive evaluations using the LINCS L1000 dataset, the proposed model demonstrates superior performance compared to existing models, particularly in generalizing to unseen drugs and cell lines. The predicted DIGEX profiles capture drug-specific, cell-type-specific, and drug mechanism-related signals confirmed through network analysis and Gene Set Enrichment Analysis. Moreover, these profiles improve cancer drug response prediction for previously unseen drugs. AVAILABILITY: All datasets used in this work are publicly available: LINCS L1000 (https://clue.io/releases/data-dashboard), PRISM Drug Repurposing (https://depmap.org/repurposing/), and STRING (https://string-db.org/).The source code for reproducing the results presented in this work is available from the following GitHub repository. (https://github.com/GIST-CSBL/DIGEX-Curve). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag897",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag897",
-      "openalex_id": "https://openalex.org/W7242263258",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "DOST: Distance-preserving optimization for spatial transcriptomics",
       "authors": [
         "Mısra Tascı",
@@ -13098,63 +13062,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10407",
         "display_name": "Lipid Membrane Structure and Behavior",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Cells as single-molecule protein proximity networks",
-      "authors": [
-        "Filip Karlsson",
-        "Michele Simonetti",
-        "Christina Galonska",
-        "Max J. Karlsson",
-        "Hanna van Ooijen",
-        "Divya Thiagarajan",
-        "Tomasz Kallas",
-        "Maud Schweitzer",
-        "Ludvig Larsson",
-        "Vincent van Hoef",
-        "Pouria Tajvar",
-        "Johan Dahlberg",
-        "Florian De Temmerman",
-        "Louise Leijonancker",
-        "Vanessa Trombin",
-        "Sylvain Geny",
-        "Rikard Forlin",
-        "Erika Negrini",
-        "Beijing Wu",
-        "Liu Xi",
-        "Stefan Petkov",
-        "Lovisa Franzén",
-        "Jessica Bunz",
-        "Christine Moge",
-        "Henrik Everberg",
-        "Petter Brodin",
-        "Álvaro Martínez Barrio",
-        "Simon Fredriksson"
-      ],
-      "journal": "Nature Methods",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41592-026-03318-0",
-      "abstract": "Cellular functions depend on dynamic interactions of proteins and their spatial organization. While transcriptomic and proteomic methods of molecular parts lists have enabled single-cell profiling based on abundance, scalable technologies allowing high-resolution measurements of protein organization at scale are lacking. Here we present the proximity network assay (PNA), a DNA-based method for constructing three-dimensional nanoscale maps of 155 plasma membrane proteins in single cells without the use of optics. PNA uses barcoded antibodies and in situ rolling circle amplification to generate >40,000 spatial nodes per cell, which are linked through proximity-dependent gap-fill ligation and decoded by DNA sequencing forming single-cell proximity networks. PNA captures abundance, self-clustering and ~12,000 pairwise colocalization relationships per single cell, validating established protein interactions. This new modality provides a framework to uncover novel spatial biomarkers, reveal functional mechanisms and advance translational studies in immunology, oncology and cell therapy.",
-      "oa_url": "https://doi.org/10.1038/s41592-026-03318-0",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41592-026-03318-0",
-      "openalex_id": "https://openalex.org/W4411615666",
-      "primary_topic": {
-        "id": "https://openalex.org/T10207",
-        "display_name": "Advanced biosensing and bioanalysis techniques",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -15139,7 +15046,7 @@
       }
     },
     {
-      "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture",
+      "title": "HiCInterpolate: 4D spatiotemporal interpolation and analysis of Hi-C data for dynamic genome architecture",
       "authors": [
         "H. M. A. Mohit Chowdhury",
         "Oluwatosin Oluwadare"
@@ -15229,6 +15136,38 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants",
+      "authors": [
+        "Prima Sanjaya",
+        "Riku Katainen",
+        "Esa Pitkänen"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag920",
+      "abstract": "MOTIVATION: Deep neural networks have proven effective in classifying tumour types using next-generation sequencing data. However, developing transferable models that work across heterogeneous operating environments remains challenging due to differences in cohort compositions and data generation protocols, privacy concerns, and limited computational capabilities. RESULTS: We introduce muat, a transformer-based software for tumour classification and representation learning from somatic variants in whole-genome and whole-exome sequencing data, packaging the previously published MuAt and MuAt2 architectures for portable, reproducible deployment via Bioconda and Docker. On the open-access Pan-Cancer Analysis of Whole Genomes (PCAWG) whole-genome cohort, muat classifies 17 tumour types with 86.4% top-1 accuracy (macro-F1 0.83, macro-recall 0.84). Training converges to the same checkpoint across repeats within a fixed environment, and inference reaches the same classification decisions and performance metrics across operating system, install method, and device within a fixed instruction-set architecture; reproducibility does not extend across instruction-set architectures (ARM64 versus x86_64) or, at the level of raw prediction logits, across single instruction, multiple data width within the same architecture. muat's learned representation predicts homologous recombination deficiency (HRD) status without HRD supervision, forms tumour-type clusters with quality far exceeding chance, and yields a stable, individual tumour signature robust to mutation subsampling. AVAILABILITY AND IMPLEMENTATION: muat is available through conda (www.anaconda.org/bioconda/muat) and GitHub (https://github.com/primasanjaya/muat), under the Apache 2.0 License. Source code is archived on Zenodo (https://doi.org/10.5281/zenodo.22704605). Preprocessed data and reproducibility checkpoints are archived on Zenodo (https://doi.org/10.5281/zenodo.21873079).",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag920",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag920",
+      "openalex_id": "https://openalex.org/W7148855005",
+      "primary_topic": {
+        "id": "https://openalex.org/T11287",
+        "display_name": "Cancer Genomics and Diagnostics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1306",
+          "display_name": "Cancer Research"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -15434,6 +15373,39 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "PyTube: Python-based tube tracing of 3D neuronal morphology",
+      "authors": [
+        "Zhixi Yun",
+        "Kangxu Fan",
+        "Yufeng Liu",
+        "Hanchuan Peng"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-11-30",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag900",
+      "abstract": "SUMMARY: Reconstruction of neuronal morphology from three-dimensional (3D) microscopy images is essential for quantitative neuroanatomical analysis. Tube fitting is a useful strategy to model neuron reconstruction, however existing implementations such as NeuTube can be difficult to deploy in various applications. Here, we present PyTube, an open-source Python-based tube-fitting software package for automated reconstruction of neuronal morphology from 3D fluorescence microscopy volumes. PyTube provides a modular framework spanning image preprocessing, seed initialization, iterative tracing, graph-based chain connection, and morphology postprocessing, with performance-critical components implemented in Cython. In addition to single-volume execution, the package supports batch tracing, intermediate diagnostic outputs, and SWC export for downstream analysis. Evaluation on 1512 AIBS/SEU-ALLEN mouse-brain image volumes and 163-image Gold166 benchmark showed that PyTube and NeuTube achieved comparable aggregate reconstruction accuracy and topology-aware DIADEM scores against manual reconstructions on both datasets. Median runtime was 18.5% lower for PyTube on AIBS/SEU-ALLEN and 16.9% lower on Gold166. PyTube also supports scripted and batch-oriented execution. AVAILABILITY AND IMPLEMENTATION: PyTube is implemented in Python and Cython and released under the BSD 3-Clause License. Source code, documentation, and installation instructions are available at the project GitHub repository: https://github.com/YunZhixi98/PyTube. This study utilized the release version 0.1.0 with the commit hash 32d1c7bf67bf50a42171c4829a2332dabb6e072a. The exact AIBS/SEU-ALLEN image blocks, corresponding manual reconstructions, and benchmark scripts used in this study are archived at Zenodo (10.5281/zenodo.22664836). The underlying fMOST imaging data and single-neuron reconstructions are also publicly available through the Brain Image Library (https://www.brainimagelibrary.org/). The Gold166 benchmark dataset used for the independent evaluation is publicly available through Zenodo (DOI: 10.5281/zenodo.168168). For the comparative results generated with neuTube, we used the NeuTube plugin distributed with the Vaa3D tools repository at commit 475e4ca92d4e51de10f1c05d80cef6615432c087, available at https://github.com/Vaa3D/vaa3d_tools/tree/475e4ca92d4e51de10f1c05d80cef6615432c087/released_plugins/v3d_plugins/bigneuron_ting_neutube. The corresponding plugin documentation provides the NeuTube source archive at https://www.dropbox.com/s/g2alfleyp6d9dfc/NeuTu.zip.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag900",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag900",
+      "openalex_id": "https://openalex.org/W7241594175",
+      "primary_topic": {
+        "id": "https://openalex.org/T12859",
+        "display_name": "Cell Image Analysis Techniques",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1304",
+          "display_name": "Biophysics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
         }
       }
     },
@@ -20008,205 +19980,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "LmPro-Nano: a method for nanobody optimization using pretrained language and energy prediction models",
-      "authors": [
-        "Bo Sun",
-        "Shuyuan Cao",
-        "Feng Gao"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1186/s13059-026-04355-w",
-      "abstract": "Nanobodies are an important therapeutic scaffold for multiple diseases and have been shown to neutralize severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). However, optimizing affinity for a chosen antigen remains slow and expensive. Here, we present LmPro-Nano, a sequence-driven workflow coupling a pretrained nanobody language model with a structure-based binding-energy predictor and molecular dynamics. We demonstrate LmPro-Nano on 3-2A2-4 and VHH72, two nanobodies against the SARS-CoV-2 receptor-binding domain. We find that LmPro-Nano improves antigen-binding-loop recovery by 4.37 points over a frequency reference, and for VHH72, sequence-only localization of the binding region raised the top-ten hit rate from two to seven tighter binders.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04355-w",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04355-w",
-      "openalex_id": "https://openalex.org/W7237342486",
-      "primary_topic": {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE",
-      "authors": [
-        "Yuxia Xie",
-        "Orlando Ferrer",
-        "Jichun Xie"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1186/s13059-026-04341-2",
-      "abstract": "Quantifying pathway activity in single-cell and spatial omics is error-prone when methods ignore how genes wire together. We present xGATE, a topology-aware pathway-scoring framework that reads activity from the topological fingerprints of gene co-expression graphs. xGATE summarizes graph structure into embeddings and calibrates significance against a random-subgraph null, yielding interpretable p -values and continuous effect sizes. Across diverse omics datasets, xGATE outperforms marginal-expression and correlation-counting methods, recovering known active pathways and capturing dynamics that elude gene markers. xGATE yields mechanistic pathway readouts across tissues and platforms.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04341-2",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04341-2",
-      "openalex_id": "https://openalex.org/W7237361572",
-      "primary_topic": {
-        "id": "https://openalex.org/T10887",
-        "display_name": "Bioinformatics and Genomic Networks",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Transposable element copy number variation reveals demographic and environment-associated dynamics during apple domestication",
-      "authors": [
-        "Anthony Venon",
-        "Aurélie Mesnil",
-        "Somia Saidi",
-        "Xilong Chen",
-        "Giuseppe-Antonio Saldi",
-        "Maud Fagny",
-        "Johann Confais",
-        "Karine Alix",
-        "Amandine Cornille"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1186/s13059-026-04364-9",
-      "abstract": "Transposable elements (TEs) are major drivers of genome evolution, but the relative roles of demographic history and environmental factors in shaping TE copy number variation remain unclear, particularly in perennial crops with complex domestication histories. The cultivated apple ( Malus domestica Borkh.) and its wild relatives provide an ideal system for investigating how demographic history, lineage differentiation, and environmental variation contribute to TE dynamics across domestication and diversification. By analyzing TE copy-number variation across 189 wild and cultivated Malus accessions, we find that TE variation is partitioned into two complementary components: structural TEs, whose variation tracks SNP-based population structure, and residual TEs, showing pronounced species- or geography-associated differentiation. Pangenome comparisons across five high-quality genome assemblies reveal that structural TEs have more conserved copy numbers among genomes and exhibit greater sequence divergence from consensus sequences, and show patterns consistent with older average insertion histories. Residual TEs are enriched for species-specific insertions with higher sequence identity, suggesting more recent turnover. In Malus sylvestris , dense sampling across Europe identifies 34 residual candidate TEs whose copy numbers repeatedly covary with climatic gradients across three population subsets, although climate, geography, and ancestry are correlated across this range. These candidates are less CpG-depleted than other residual TEs, even after adjustment for TE superfamily. These results support a dual model of TE dynamics during apple domestication, combining demography-linked stability with lineage- and environment-associated heterogeneity. Our study provides a population-genomic framework for disentangling demographic and environmental contributions to TE variation in perennial fruit crops.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04364-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04364-9",
-      "openalex_id": "https://openalex.org/W7237363640",
-      "primary_topic": {
-        "id": "https://openalex.org/T10434",
-        "display_name": "Chromosomal and Genetic Variations",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Evaluation of diagnostic discordance in rare paediatric disorders between two large-scale genomic sequencing studies",
-      "authors": [
-        "Erwan Delage",
-        "Sana Amanat",
-        "Susan Walker",
-        "Patrick H. Campbell",
-        "K. Savage",
-        "V. Kartik Chundru",
-        "Petr Danecek",
-        "Ruth Y. Eberhardt",
-        "Nour M. Elkhateeb",
-        "Rachel J. Hobson",
-        "Tom Marchant",
-        "Hassan Shakeel",
-        "Eamonn G. Sheridan",
-        "Cassandra L Smith",
-        "Ana Lisa Taylor Tavares",
-        "Hilary C. Martin",
-        "Matthew E. Hurles",
-        "Helen V. Firth",
-        "Dalia Kasperavičiūtė",
-        "Sarah Lindsay",
-        "Caroline Fiona Wright"
-      ],
-      "journal": "Genome Medicine",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1186/s13073-026-01836-2",
-      "abstract": "Background Genome-wide sequencing is increasingly being used in research and clinical practice for diagnosing rare disorders, but there remain substantial differences in diagnostic yields between studies. Identifying important factors that could maximise diagnosis is challenging due to differences between cohorts and lack of appropriate truth sets. Methods We identified patients that were independently enrolled into both the Deciphering Developmental Disorders Study (DDD) and subsequently the 100,000 Genomes Project (100kGP) and then compared candidate diagnostic variants prioritised by the two different studies. Results We identified 1,598 patients that were independently enrolled into both DDD and 100kGP. Comparing results returned, we found that 32% of patients received a genetic diagnosis in one or both studies. However, despite similar diagnostic yields within each study, we found that only ~ 70% of diagnoses made in one study were concordant with the other. Numerous differences throughout the testing pathway contributed to the overall diagnostic discrepancy, including: gene panel (DDG2P versus PanelApp) content and inheritance modes; number of family members recruited; patient and parent phenotyping; variant detection, filtering and prioritisation rules; and clinical variant classification. Differences were likely exaggerated by an enrichment of complex phenotypes in families enrolled sequentially into multiple projects, and incomplete clinical assessment at the time of analysis. Conclusions Despite many similarities, differences in the testing pathway between DDD and 100kGP resulted in substantial differences in the diagnoses identified. Each step in the testing pathway contributes to achieving the best opportunity to identify a molecular diagnosis, including the family members tested and their affected status, the phenotypic description provided, the gene panels selected, the timing of the test and the bioinformatics parameters used. Notably, alternative bioinformatics pipelines and reanalysis strategies had a larger effect on diagnostic yield than the additional coverage provided by genome versus exome sequencing. Ensuring high-quality phenotyping, performing regular reanalysis using an up-to-date knowledge-base, and tracking progress in variant classification and diagnostic assessment should be priorities for enhancing genomic medicine services.",
-      "oa_url": "https://doi.org/10.1186/s13073-026-01836-2",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13073-026-01836-2",
-      "openalex_id": "https://openalex.org/W7237347042",
-      "primary_topic": {
-        "id": "https://openalex.org/T11642",
-        "display_name": "Genomics and Rare Diseases",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Position effect at the SOX3 locus by an interchromosomal insertion causes hereditary spastic paraplegia",
-      "authors": [
-        "Thorkild Terkelsen",
-        "Verónica Yumiceba",
-        "Joshua Kim",
-        "Uirá Souto Melo",
-        "Esben Axelgaard",
-        "Fabia Febbraro",
-        "Anders Vermelin Gunnarsson",
-        "Saranya Balachandran",
-        "Mikkel Dahl-Jessen",
-        "Rikke Christensen",
-        "Brock Andrew Peters",
-        "Asan",
-        "Thomas Thelle",
-        "Mette Nyegaard",
-        "Rasmus Otkjær Bak",
-        "Mark Denham",
-        "Malte Spielmann",
-        "Uffe Birk Jensen"
-      ],
-      "journal": "The American Journal of Human Genetics",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1016/j.ajhg.2026.11.002",
-      "abstract": "",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856393/",
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ajhg.2026.11.002",
-      "openalex_id": "https://openalex.org/W7237333311",
-      "primary_topic": {
-        "id": "https://openalex.org/T12331",
-        "display_name": "Hereditary Neurological Disorders",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",

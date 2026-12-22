@@ -1,10 +1,10 @@
 {
   "subject": "Biochemistry and structural biology",
   "subject_slug": "biochemistry-and-structural-biology",
-  "fetched_at": "2026-12-21T06:56:29.234170+00:00",
+  "fetched_at": "2026-12-22T07:07:18.061631+00:00",
   "period": {
-    "from": "2026-11-21",
-    "to": "2026-12-21"
+    "from": "2026-11-22",
+    "to": "2026-12-22"
   },
   "counts_by_journal": {
     "Annual Review of Biochemistry": 0,
@@ -14,16 +14,48 @@
     "Cell chemical biology": 7,
     "Trends in Biochemical Sciences": 13,
     "ACS Chemical Biology": 27,
-    "Biochemistry": 24,
+    "Biochemistry": 23,
     "FEBS Journal": 25,
     "Biochemical Journal": 17,
-    "Molecular & Cellular Proteomics": 16,
+    "Molecular & Cellular Proteomics": 15,
     "Protein Science": 27,
     "Structure": 13,
     "Current Opinion in Structural Biology": 15,
     "ChemBioChem": 29
   },
   "works": [
+    {
+      "title": "PDX1 engages SETD7 through multiple sites in its intrinsically disordered N‐terminal activation domain",
+      "authors": [
+        "Maximilian R. J. Riedel‐Topper",
+        "Kevin E. W. Namitz",
+        "Scott A. Showalter"
+      ],
+      "journal": "Protein Science",
+      "date": "2026-12-20",
+      "doi": "https://doi.org/10.1002/pro.70928",
+      "abstract": "Intrinsically disordered regions in transcription factors are essential for regulatory interactions but remain challenging to characterize at the molecular level. The pancreatic transcription factor PDX1 contains a long N-terminal activation domain that contributes to cofactor recruitment, yet how this region engages binding partners is poorly understood. Here, we define the conformational properties of the PDX1 N-terminal region and identify features involved in its interaction with the lysine methyltransferase SETD7. Using nuclear magnetic resonance (NMR) spectroscopy and sequence-based analysis, we show that this region is globally disordered and adopts a conformational ensemble with minimal intrinsic α-helicity. Analysis of SETD7-induced changes in NMR signal intensity identifies a primary interaction surface near the C-terminus of the disordered region that extends beyond the annotated activation domain. Further, 5-fluorotryptophan labeling and 19F-NMR shows binding-associated spectral changes for multiple tryptophan residues in this region, consistent with their involvement in the interaction with SETD7. Together, these results indicate that PDX1 engages SETD7 through a broad interaction surface embedded within an intrinsically disordered activation domain rather than through a single folded binding element. This work provides molecular insight into how disordered activation domains achieve selective partner recognition and underscores the importance of full-length characterization for understanding transcriptional regulation.",
+      "oa_url": "https://doi.org/10.1002/pro.70928",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/pro.70928",
+      "openalex_id": "https://openalex.org/W7253608106",
+      "primary_topic": {
+        "id": "https://openalex.org/T10044",
+        "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "The Pathological YWHAG/14-3-3γ-R57H Mutation: Disrupted Client Binding and Its Rescue by Molecular Glues",
       "authors": [
@@ -7676,7 +7708,7 @@
         "David Georges Salthouse",
         "Zhen Wang",
         "Adeline Feri",
-        "Matthew D. Disney"
+        "Matthew David Disney"
       ],
       "journal": "ACS Chemical Biology",
       "date": "2026-12-01",
@@ -8324,7 +8356,7 @@
         "Mauricio Quiñones‐Vega",
         "Jefferson Rodrigues Quintanilha",
         "Tailene Rabello",
-        "Lidia Paúra",
+        "Lidia Gomes Paúra",
         "Gabriella Pinheiro Alves de Freitas",
         "Jéssica de Siqueira Guedes",
         "Jéssica C. C. G. Ferreira",
@@ -8954,7 +8986,7 @@
       "authors": [
         "Nicole V. DelRosso",
         "Peter H. Suzuki",
-        "Daniel Griffith",
+        "Daniel Todd Griffith",
         "Jeffrey M. Lotthammer",
         "Borna Novak",
         "Selin Kocalar",
@@ -10944,7 +10976,7 @@
       "journal": "Molecular & Cellular Proteomics",
       "date": "2026-11-24",
       "doi": "https://doi.org/10.1016/j.mcpro.2026.101713",
-      "abstract": "Kinase activity inference from phosphoproteomic data relies on kinase-specific substrate sets defined by kinase-substrate relationship (KSR) priors. Kinase Library (KL) expands candidate substrate coverage using experimentally derived kinase specificity profiles, but its predictions reflect sequence compatibility rather than established intracellular regulation. We benchmarked KL-expanded KSR priors using 222 perturbation phosphoproteomic samples covering 396 annotated activation or inhibition events across 78 kinases. Broad KL expansion increased the number of scoreable kinases from 108 to 391, but reduced perturbed-kinase discrimination, directional accuracy and ranking performance. Higher error rates occurred among kinases with limited curated substrate support, while broad expansion also increased redundancy among inferred activity profiles. To improve the reliability of motif-derived relationships, we constrained KL-derived KSRs using predicted protein co-localization and protein-association evidence. Protein-association filtering consistently improved inference performance, reduced activity redundancy and provided a more favorable accuracy-coverage balance than co-localization filtering. The selected protein-association-filtered prior retained activity estimates for 308 kinases with an area under the receiver operating characteristic curve (AUROC) above 0.75 and extended inference to 200 kinases not scoreable using curated KSRs, which were significantly enriched for dark kinases. These newly scoreable kinases showed structured activity patterns across perturbation contexts and interpretable signaling associations. Our results show that protein-association evidence can refine motif-derived KSR priors while preserving broad kinome coverage, providing a practical framework for more reliable phosphoproteomic kinase activity inference.",
+      "abstract": "Kinase activity inference from phosphoproteomic data relies on kinase-specific substrate sets defined by kinase-substrate relationship (KSR) priors. Kinase Library (KL) expands candidate substrate coverage using experimentally derived kinase specificity profiles, but its predictions reflect sequence compatibility rather than established intracellular regulation. We benchmarked KL-expanded KSR priors using 222 perturbation phosphoproteomic samples covering 396 annotated activation or inhibition events across 78 kinases. Broad KL expansion increased the number of scoreable kinases from 108 to 391, but reduced perturbed-kinase discrimination, directional accuracy and ranking performance. Higher error rates occurred among kinases with limited curated substrate support, whereas broad expansion also increased redundancy among inferred activity profiles. To improve the reliability of motif-derived relationships, we constrained KL-derived KSRs using predicted protein colocalization and protein-association evidence. Protein-association filtering consistently improved inference performance, reduced activity redundancy and provided a more favorable accuracy-coverage balance than colocalization filtering. The selected protein-association-filtered prior retained activity estimates for 308 kinases, with an overall area under the receiver operating characteristic curve (AUROC) above 0.75, and extended inference to 200 kinases not scoreable using curated KSRs, which were significantly enriched for dark kinases. These newly scoreable kinases showed structured activity patterns across perturbation contexts and interpretable signaling associations. Our results show that protein-association evidence can refine motif-derived KSR priors whereas preserving broad kinome coverage, providing a practical framework for more reliable phosphoproteomic kinase activity inference.",
       "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101713",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101713",
@@ -11393,116 +11425,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Spectroscopic Insights into Allosteric Regulation of the SERCA-Phospholamban Complex by Intrinsically Disordered HAX-1",
-      "authors": [
-        "Erik K. Larsen",
-        "Rhys A. Smith",
-        "U. Venkateswara Reddy",
-        "Manu Veliparambil Subrahmanian",
-        "Sakshi Bhagat",
-        "Seth L. Robia",
-        "Gianluigi Veglia"
-      ],
-      "journal": "Biochemistry",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1021/acs.biochem.6c00493",
-      "abstract": "HAX-1 is an intrinsically disordered protein that plays a critical role in regulating cell proliferation, apoptosis, and calcium homeostatic balance. Previous studies showed that HAX-1 participates in cellular calcium regulation by physically interacting with phospholamban (PLN), a single-pass membrane protein that inhibits the function of the sarcoendoplasmic reticulum calcium ATPase (SERCA). Specifically, HAX-1 augments PLN inhibitory function; however, the exact mechanism of this concerted inhibitory action is unclear. To gain a better understanding of this mechanism, we used a combination of in-cell fluorescence resonance energy transfer (FRET) measurements and solid-state NMR (ssNMR) spectroscopy both in vesicles and oriented bicelles. In-cell FRET measurements and ssNMR data consistently show that HAX-1 targets the cytoplasmic domain of PLN, reducing the population of its dynamic noninhibitory state in favor of a more structured inhibitory state, thus lowering SERCA's apparent Ca2+ affinity. We propose an initial mechanistic model of how HAX-1 amplifies the inhibitory function of PLN, offering new insights into HAX-1's role in maintaining calcium homeostatic balance.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.biochem.6c00493",
-      "openalex_id": "https://openalex.org/W7237344145",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Multi-Omics Analysis to Decipher the Anti-biofilm Mechanism of Anthraquinone-2- Carboxylic Acid Against Methicillin-Resistant Staphylococcus aureus",
-      "authors": [
-        "Xiao-Chun Shen",
-        "Zhi‐Man Song",
-        "Jia-Jie Ding",
-        "Xing-Mei Gao",
-        "Xue-Li Li",
-        "Wei-Jia Xiong",
-        "Xu-Hang Fan",
-        "Hai-Feng Li",
-        "Yong-Zeng Zhang",
-        "Lei Shen",
-        "Bei Jiang",
-        "Kai‐Ling Wang"
-      ],
-      "journal": "Molecular & Cellular Proteomics",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1016/j.mcpro.2026.101709",
-      "abstract": "The biofilms of Methicillin-resistant Staphylococcus aureus (MRSA) exhibit high drug resistance and cause nosocomial infections in humans, posing a persistent threat to human health globally. It is essential to develop anti-biofilm lead compound with high efficacy and well- characterized mechanisms to disrupt existing biofilms and eradicate persistent infections. In this study, the action mechanism of a promising anti-biofilm agent anthraquinone-2-carboxylic acid (ACA) against MRSA was systematically investigated through integrated proteomic and metabolomic analyses, coupling with the validation of real-time quantitative polymerase chain reaction (RT-PCR) and the experiment of the accumulation of intracellular reactive oxygen species (ROS). Furthermore, selected biofilm-associated biomarkers were rigorously validated using targeted parallel reaction monitoring (PRM) with mass spectrometry. The results of proteomics demonstrated that ACA primarily affected the KEGG pathways related to membrane transport, nucleotide metabolism, amino acid metabolism, lipid metabolism, and energy metabolism. Notably, metabolic profiling showed changes consistent to proteomic findings, particularly in the pathways linked to oxidative phosphorylation and pyrimidine metabolism. Overall, the integrative analysis of multi-omics datasets, combined with experimental validation, suggested that ACA-mediated MRSA biofilm eradication involve three complementary processes, including disruption of bacterial membrane integrity, inhibition of de novo nucleotide biosynthesis, and ROS accumulation coupled with interference in energy metabolism. These processes collectively resulted in MRSA biofilm dispersal. This study firstly elucidates the molecular mechanism underlying the disruption of MRSA biofilms of anthraquinone compounds, establishing a robust theoretical framework for the rational design of ACA-based anti-biofilm agents against MRSA.",
-      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101709",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101709",
-      "openalex_id": "https://openalex.org/W7237254231",
-      "primary_topic": {
-        "id": "https://openalex.org/T10593",
-        "display_name": "Bacterial biofilms and quorum sensing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Characterizing the molecular determinants of sliding clamp binding in Bacillus subtilis",
-      "authors": [
-        "Sarah J. Rancic",
-        "Katrin M. Klassen",
-        "Nicholas Sawyer",
-        "Elizabeth S. Thrall"
-      ],
-      "journal": "Protein Science",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1002/pro.70880",
-      "abstract": "In bacteria, the ring-shaped sliding clamp, DnaN, is an essential component of the replication machinery. The clamp encircles the parental DNA strand during replication and binds DNA polymerases and other replication and repair proteins, helping to tether them at their site of action. These proteins interact with the clamp via short pentapeptide or hexapeptide sequences known as clamp-binding motifs (CBMs). Although conserved CBM sequences have been identified across bacterial species, most clamp binding studies have been performed in the model gram-negative bacterium Escherichia coli and less is known about clamp binding in other bacterial species. In this study, we investigate clamp binding in the model gram-positive bacterium Bacillus subtilis. We use fluorescence polarization assays to quantify binding of a range of CBM peptides to both the E. coli and B. subtilis DnaN clamps. We identify similarities in clamp binding between the two species, including similar amino acid importance within the conserved pentapeptide motif. However, our results also reveal differences in clamp binding, most notably that hexapeptide CBMs bind an order of magnitude more weakly to the B. subtilis clamp. Our results provide new insight into sliding clamp binding in bacteria and point to possible species-specific differences in this essential interaction.",
-      "oa_url": "https://doi.org/10.1002/pro.70880",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/pro.70880",
-      "openalex_id": "https://openalex.org/W7162947874",
-      "primary_topic": {
-        "id": "https://openalex.org/T10120",
-        "display_name": "Bacterial Genetics and Biotechnology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",

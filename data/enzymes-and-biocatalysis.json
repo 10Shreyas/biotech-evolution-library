@@ -1,18 +1,18 @@
 {
   "subject": "Enzymes and biocatalysis",
   "subject_slug": "enzymes-and-biocatalysis",
-  "fetched_at": "2026-12-21T07:33:44.001550+00:00",
+  "fetched_at": "2026-12-22T07:13:03.642780+00:00",
   "period": {
-    "from": "2026-11-21",
-    "to": "2026-12-21"
+    "from": "2026-11-22",
+    "to": "2026-12-22"
   },
   "counts_by_journal": {
     "Nature Catalysis": 18,
     "ACS Catalysis": 50,
-    "Enzyme and Microbial Technology": 13,
-    "Applied Microbiology and Biotechnology": 34,
+    "Enzyme and Microbial Technology": 12,
+    "Applied Microbiology and Biotechnology": 32,
     "Catalysis Science & Technology": 5,
-    "Biocatalysis and Agricultural Biotechnology": 28,
+    "Biocatalysis and Agricultural Biotechnology": 27,
     "Process Biochemistry": 27,
     "Applied Biochemistry and Biotechnology": 50,
     "Protein Engineering Design and Selection": 2,
@@ -20,10 +20,87 @@
     "Molecular Catalysis": 50,
     "Advanced Synthesis & Catalysis": 50,
     "ChemBioChem": 29,
-    "Biotechnology Advances": 31,
+    "Biotechnology Advances": 32,
     "Biocatalysis and Biotransformation": 2
   },
   "works": [
+    {
+      "title": "Uncertainty-Aware Ensemble Learning Accelerates the Discovery of High-Entropy Alloy Electrocatalysts",
+      "authors": [
+        "Yongjie Deng",
+        "Da Liu",
+        "Peng Chen",
+        "Zhenkun Cai",
+        "Xinqiang Wang",
+        "Yangyang Tang",
+        "Wen‐Gang Cui",
+        "Hongge Pan",
+        "Renbing Wu"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1021/acscatal.6c08130",
+      "abstract": "High-entropy alloys (HEAs) represent a promising class of electrocatalysts for the hydrogen evolution reaction (HER), yet their vast compositional space impedes performance optimization via conventional trial-and-error or high-throughput density functional theory (DFT) screening. Herein, we develop an uncertainty-aware deep ensemble learning framework for the reliable prediction of hydrogen adsorption free energy, a key descriptor of HER catalytic performance. By integrating epistemic uncertainty-guided active learning and confidence screening, our approach robustly addresses out-of-distribution challenges from unknown chemical environments. This framework enabled efficient screening of 31,752 equimolar quinary HEA configurations, establishing a performance ranking experimentally validated through synthesis and electrochemical testing. This work provides a transferable mechanism-driven workflow for reliable HEA discovery, highlighting the critical role of uncertainty-aware ensemble learning in accelerating catalyst design within complex chemical spaces.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c08130",
+      "openalex_id": "https://openalex.org/W7253265748",
+      "primary_topic": {
+        "id": "https://openalex.org/T11948",
+        "display_name": "Machine Learning in Materials Science",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Motif-Scaffolded De Novo Design of FMN-Dependent Photoenzymes for Enantioselective Intermolecular Radical Alkylation",
+      "authors": [
+        "Zhenlong Ding",
+        "Yusheng Wang",
+        "康玉燕",
+        "Tanqi Fan",
+        "Weiping Li",
+        "Weijun Zhong",
+        "Ruitao Ye",
+        "Yafeng Song",
+        "Ruihua Cheng",
+        "Jinxing Ye"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-19",
+      "doi": "https://doi.org/10.1021/acscatal.6c07996",
+      "abstract": "Photobiocatalysis combines visible-light-driven radical chemistry with enzymatic stereocontrol, offering opportunities for asymmetric synthesis beyond natural enzyme reactions. However, FMN-dependent photoenzymes have predominantly been developed from native ene-reductase scaffolds or their engineered variants. Here, we report a motif-scaffolded de novo design strategy in which conserved FMN-associated motifs from OYE-family ene-reductases were incorporated into RFdiffusion-generated backbones, followed by ProteinMPNN sequence design and hierarchical screening of 3200 candidates. Of four experimentally evaluated designs, C1R55 and C1026 exhibited soluble expression and catalytic activity. These proteins catalyzed visible-light-driven asymmetric intermolecular radical alkylation, affording products in yields of up to 92% and enantiomeric excesses of up to 99%, despite their shortened architectures and 33.3–37.1% sequence identity to OYE3. Spectroscopic and radical-trapping studies support an FMN-dependent photoactivation process involving carbon-centered radical intermediates. This work establishes motif-scaffolded de novo design as a strategy for constructing photoenzymes with redesigned protein scaffolds.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acscatal.6c07996",
+      "openalex_id": "https://openalex.org/W7253442552",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "The nigeran-specific α-amylase-like protein AgtC remodels cell wall nigeran in Aspergillus luchuensi",
       "authors": [
@@ -650,6 +727,41 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1305",
           "display_name": "Biotechnology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Synergistic integration of chitinases and nanotechnology for sustainable agriculture: Recent advances, translational applications, challenges, and future perspectives",
+      "authors": [
+        "Manish Kumar",
+        "Ankita Nandi",
+        "Ahmed Elbadry Abdel-Aziz",
+        "Deepanshi Rajput",
+        "Vinod Kumar",
+        "Kashyap Kumar Dubey"
+      ],
+      "journal": "Biocatalysis and Agricultural Biotechnology",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1016/j.bcab.2026.104361",
+      "abstract": "The increasing global population has burdened the agricultural system and has intensified the search for environmentally benign alternatives to conventional pesticides and fungicides. In this regard, chitinase has emerged as a potential biocontrol agent. The ability of chitinase to hydrolyze chitin, a major structural component of fungal cell wall and insect exoskeletons, makes it an ideal biocontrol agent. However, its poor physicochemical stability, short half-life, rapid degradation and unavailability of a robust delivery system are hindrances to its practical agricultural application. Recent advances in nanotechnology can address these limitations through solutions such as enzyme immobilization, nanoencapsulation, and targeted delivery systems. The nano-delivery system can enhance the stability and activity of chitinase with better environmental persistence and thus facilitate controlled release under diverse agricultural conditions. This review critically examines the emerging interface between chitinase and nanotechnology, highlighting how nanoengineering strategies can address the intrinsic limitations of chitinase while improving disease management, reducing dependence on synthetic agrochemicals, and supporting environmentally sustainable farming practices. This review bridges enzymology and nanotechnology and provides a comprehensive framework for the rational design of next-generation biocontrol systems. Furthermore, the review discusses translational applications, commercialization bottlenecks, biosafety considerations, environmental risks, and regulatory challenges that currently hinder large-scale implementation. Finally, it presents future research priorities and a roadmap for developing safe, efficient, and commercially viable nano-enabled chitinase platforms capable of contributing to sustainable agriculture and advancing the United Nations Sustainable Development Goals (SDGs) 2 (Zero Hunger) and 12 (Responsible Consumption and Production).",
+      "oa_url": "https://doi.org/10.1016/j.bcab.2026.104361",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104361",
+      "openalex_id": "https://openalex.org/W7252677356",
+      "primary_topic": {
+        "id": "https://openalex.org/T12642",
+        "display_name": "Polymer-Based Agricultural Enhancements",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1102",
+          "display_name": "Agronomy and Crop Science"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -1882,7 +1994,7 @@
       "journal": "Applied Microbiology and Biotechnology",
       "date": "2026-12-16",
       "doi": "https://doi.org/10.1007/s00253-026-14155-8",
-      "abstract": "Influenza A virus (IAV) defective interfering particles (DIPs) are regarded as promising broad-spectrum antivirals due to their high efficacy demonstrated in animal trials. Previously, an “OP7 chimera” DIP was generated that showed markedly enhanced antiviral efficacy compared to conventional IAV DIPs. In addition, a high-yield cell culture-based production process for OP7 chimera DIPs was established in perfusion mode. In the present work, we established a fed-batch production process for OP7 chimera DIPs that allows a more straightforward implementation into existing production facilities. Using a feeding regime that was able to overcome the cell density effect, we achieved productive virus infection in stirred tank reactors until a cell density of 10E + 6 cells/mL. Furthermore, we obtained a high virus titer of 3.8 log 10 (hemagglutination units (HAU)/100 µL), corresponding to a 3.4-fold increase compared to a reference batch production. Moreover, the produced material demonstrated a significantly increased interfering bioactivity shown by an in vitro potency assay. Interestingly, this efficacy was similarly high as compared to OP7 chimera DIP material previously produced in perfusion mode, despite twofold lower virus titers. Finally, we demonstrate robustness of OP7 chimera DIP seed virus trains, which is a significant step towards later pharmaceutical production. Further, corresponding Good Manufacturing Practice (GMP) “MDCK-PB2(sus)” cell and “OP7 chimera” virus banks are now available for later biomanufacturing. In conclusion, the established fed-batch process offers a valid additional option for pharmaceutical grade OP7 chimera DIP GMP manufacturing for subsequent clinical testing and for later large-scale manufacturing. Key points Robustness of OP7 chimera DIP seed virus production confirmed for GMP manufacturing Scalable fed-batch process enabled high infectious virus titers up to 7E+9 PFU/mL OP7 chimera DIP material harvested demonstrated very high antiviral activity",
+      "abstract": "Influenza A virus (IAV) defective interfering particles (DIPs) are regarded as promising broad-spectrum antivirals due to their high efficacy demonstrated in animal trials. Previously, an \"OP7 chimera\" DIP was generated that showed markedly enhanced antiviral efficacy compared to conventional IAV DIPs. In addition, a high-yield cell culture-based production process for OP7 chimera DIPs was established in perfusion mode. In the present work, we established a fed-batch production process for OP7 chimera DIPs that allows a more straightforward implementation into existing production facilities. Using a feeding regime that was able to overcome the cell density effect, we achieved productive virus infection in stirred tank reactors until a cell density of 10E + 6 cells/mL. Furthermore, we obtained a high virus titer of 3.8 log10(hemagglutination units (HAU)/100 µL), corresponding to a 3.4-fold increase compared to a reference batch production. Moreover, the produced material demonstrated a significantly increased interfering bioactivity shown by an in vitro potency assay. Interestingly, this efficacy was similarly high as compared to OP7 chimera DIP material previously produced in perfusion mode, despite twofold lower virus titers. Finally, we demonstrate robustness of OP7 chimera DIP seed virus trains, which is a significant step towards later pharmaceutical production. Further, corresponding Good Manufacturing Practice (GMP) \"MDCK-PB2(sus)\" cell and \"OP7 chimera\" virus banks are now available for later biomanufacturing. In conclusion, the established fed-batch process offers a valid additional option for pharmaceutical grade OP7 chimera DIP GMP manufacturing for subsequent clinical testing and for later large-scale manufacturing. KEY POINTS: Robustness of OP7 chimera DIP seed virus production confirmed for GMP manufacturing Scalable fed-batch process enabled high infectious virus titers up to 7E+9 PFU/mL OP7 chimera DIP material harvested demonstrated very high antiviral activity.",
       "oa_url": "https://doi.org/10.1007/s00253-026-14155-8",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1007/s00253-026-14155-8",
@@ -4445,6 +4557,42 @@
       }
     },
     {
+      "title": "Shared nutrient responses but contrasting rhizosphere microbiome shifts induced by five PGPR strains in two citrus rootstocks",
+      "authors": [
+        "Youxuan Zhou",
+        "Ting Huang",
+        "Jianfeng Wei",
+        "Dongmei Deng",
+        "Yufei Sun",
+        "Aoran Ding",
+        "Chaoqun Man"
+      ],
+      "journal": "Biocatalysis and Agricultural Biotechnology",
+      "date": "2026-12-11",
+      "doi": "https://doi.org/10.1016/j.bcab.2026.104355",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104355",
+      "openalex_id": "https://openalex.org/W7250383096",
+      "primary_topic": {
+        "id": "https://openalex.org/T10076",
+        "display_name": "Plant-Microbe Interactions and Immunity",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Corrigendum to “Cost-effective industrial production and field endorsement of a Pseudomonas veronii G-16-S biofertilizer for sustainable phosphorus management in wheat” [Biocatal. Agric. Biotechnol. 78 (2026) 104305]",
       "authors": [
         "Md Dilshad Karim",
@@ -5579,74 +5727,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Machine-Learning-Accelerated Design of ZSM-5-Based Tandem Catalysts for Low-Temperature Formaldehyde Oxidation",
-      "authors": [
-        "Yue Ding",
-        "Yuchun Chang",
-        "Hui Wang",
-        "Cui Dong",
-        "Yue Han",
-        "Zhenping Qu"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-12-09",
-      "doi": "https://doi.org/10.1021/acscatal.6c05238",
-      "abstract": "Tandem catalysis for formaldehyde oxidation has recently emerged as a versatile strategy for enabling efficient pollutant removal under mild conditions. However, the rational design of ZSM-5-based tandem catalysts remains challenging because the vast compositional space of downstream catalysts is still predominantly explored through empirical trial-and-error approaches. Herein, we develop a machine-learning-assisted catalyst discovery framework to accelerate the identification of efficient downstream catalysts for tandem oxidation of HCHO. Based on the established mapping strategy from tandem catalysts to single-component catalysts, a literature-derived dataset comprising 1487 catalytic records of HCHO oxidation was constructed and used to train multiple machine-learning models, among which the XGB model exhibited the best predictive performance. Guided by the trained model, a virtual library containing 3657,528 candidate catalysts was screened, leading to the identification of 277 high-performance catalysts with predicted T100 below 30 °C. Experimental validation confirmed that the identified tandem ZSM-5/PdPt-AlOOH catalyst exhibited the highest catalytic performance, achieving a reaction rate of 22.1 μmol gM−1 s−1 at 25 °C with a low metal content of only 0.21 wt %, significantly outperforming the conventional Pd- and Pt-based catalysts reported in literature. Mechanistic studies reveal that CH3OH acts as the key reactive intermediate bridging the tandem reaction pathway, while the optimized Pd−Pt alloy composition provides balanced electron modulation that facilitates intermediate oxidation. This work demonstrates a general machine-learning-driven strategy for the rational design of tandem catalysts and provides opportunities for developing cost-effective materials for indoor air purification.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c05238",
-      "openalex_id": "https://openalex.org/W7249473850",
-      "primary_topic": {
-        "id": "https://openalex.org/T10192",
-        "display_name": "Catalytic Processes in Materials Science",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2505",
-          "display_name": "Materials Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Discovery of Carrier Protein-Dependent Promiscuous Transacylation in Assembly-Line Biosynthesis",
-      "authors": [
-        "Dunya Al Marzooqi",
-        "Yoo‐Sung Ko",
-        "Yiyuan Cheng",
-        "Wenjun Zhang"
-      ],
-      "journal": "ACS Catalysis",
-      "date": "2026-12-09",
-      "doi": "https://doi.org/10.1021/acscatal.6c08526",
-      "abstract": "Polyketide synthases (PKSs) and non-ribosomal peptide synthetases (NRPSs) assemble complex bioactive natural products through modular assembly lines, utilizing carrier proteins to covalently tether biosynthetic intermediates. The rational engineering of \"unnatural\" natural products via combinatorial biosynthesis requires the efficient transfer of non-native intermediates between acyl carrier proteins (ACPs), a process typically mediated by non-elongating ketosynthases (KS0). In this study, we investigated the trans-AT PKS responsible for gladiolin biosynthesis, focusing specifically on a KS-methyltransferase (KS12-MT) didomain in Module 11. Through in vitro biochemical assays and AlphaFold3 modeling, we demonstrate that KS12 acts as a transacylase with relaxed acyl group specificity; however, its ability to successfully transfer acyl chains strictly depends on its native interdomain linker to facilitate proper ACP recognition. Unexpectedly, we also discovered that the MT domain itself possesses a hidden, promiscuous transacylase activity that is highly dependent on the carrier protein context. Mutational analysis revealed that this MT-mediated acyl transfer operates via a distinct mechanism that, unlike classical KS0 domains, does not rely on a single essential nucleophilic cysteine. Furthermore, the MT domain successfully promoted acyl transfer across several non-native lipid-loading ACP pairs. These findings reveal an unexpected source of functional flexibility within PKS assembly lines and expand the catalytic toolkit available for bridging hybrid megasynthase machineries.",
-      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13877284",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acscatal.6c08526",
-      "openalex_id": "https://openalex.org/W7249480528",
-      "primary_topic": {
-        "id": "https://openalex.org/T10252",
-        "display_name": "Microbial Natural Products and Biosynthesis",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2402",
-          "display_name": "Applied Microbiology and Biotechnology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -10103,77 +10183,6 @@
       }
     },
     {
-      "title": "Shared nutrient responses but contrasting rhizosphere microbiome shifts induced by five PGPR strains in two citrus rootstocks",
-      "authors": [
-        "Youxuan Zhou",
-        "Ting Huang",
-        "Jianfeng Wei",
-        "Dongmei Deng",
-        "Yufei Sun",
-        "Aoran Ding",
-        "Chaoqun Man"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104355",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104355",
-      "openalex_id": "https://openalex.org/W7250383096",
-      "primary_topic": {
-        "id": "https://openalex.org/T10076",
-        "display_name": "Plant-Microbe Interactions and Immunity",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Synergistic Integration of Chitinases and Nanotechnology for Sustainable Agriculture: Recent Advances, Translational Applications, Challenges, and Future Perspectives",
-      "authors": [
-        "Manish Kumar",
-        "Ankita Nandi",
-        "Ahmed Elbadry Abdel-Aziz",
-        "Deepanshi Rajput",
-        "Vinod Kumar",
-        "Kashyap Kumar Dubey"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104361",
-      "abstract": "The increasing global population has burdened the agricultural system and has intensified the search for environmentally benign alternatives to conventional pesticides and fungicides. In this regard, chitinase has emerged as a potential biocontrol agent. The ability of chitinase to hydrolyze chitin, a major structural component of fungal cell wall and insect exoskeletons, makes it an ideal biocontrol agent. However, its poor physicochemical stability, short half-life, rapid degradation and unavailability of a robust delivery system are hindrances to its practical agricultural application. Recent advances in nanotechnology can address these limitations through solutions such as enzyme immobilization, nanoencapsulation, and targeted delivery systems. The nano-delivery system can enhance the stability and activity of chitinase with better environmental persistence and thus facilitate controlled release under diverse agricultural conditions. This review critically examines the emerging interface between chitinase and nanotechnology, highlighting how nanoengineering strategies can address the intrinsic limitations of chitinase while improving disease management, reducing dependence on synthetic agrochemicals, and supporting environmentally sustainable farming practices. This review bridges enzymology and nanotechnology and provides a comprehensive framework for the rational design of next-generation biocontrol systems. Furthermore, the review discusses translational applications, commercialization bottlenecks, biosafety considerations, environmental risks, and regulatory challenges that currently hinder large-scale implementation. Finally, it presents future research priorities and a roadmap for developing safe, efficient, and commercially viable nano-enabled chitinase platforms capable of contributing to sustainable agriculture and advancing the United Nations Sustainable Development Goals (SDGs) 2 (Zero Hunger) and 12 (Responsible Consumption and Production).",
-      "oa_url": "https://doi.org/10.1016/j.bcab.2026.104361",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104361",
-      "openalex_id": "https://openalex.org/W7252677356",
-      "primary_topic": {
-        "id": "https://openalex.org/T12642",
-        "display_name": "Polymer-Based Agricultural Enhancements",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1102",
-          "display_name": "Agronomy and Crop Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Evaluation of spent mushroom substrates including algal wracks from Mar Menor lagoon for their valorization as source of additives for food industry",
       "authors": [
         "Sara Figueredo",
@@ -10414,6 +10423,41 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Heterologous expression of key ammonia-assimilation enzymes reveals a contributory role of GS and GDH in the high-ammonia tolerance of Chlorella vulgaris",
+      "authors": [
+        "Yuxin Chen",
+        "Tiantian Zhang",
+        "Yongjin He",
+        "Bilian Chen",
+        "Mingzi Wang",
+        "Mingmin Zheng"
+      ],
+      "journal": "Process Biochemistry",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.procbio.2026.12.003",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.procbio.2026.12.003",
+      "openalex_id": "https://openalex.org/W7253158361",
+      "primary_topic": {
+        "id": "https://openalex.org/T10476",
+        "display_name": "Algal biology and biofuel production",
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2105",
+          "display_name": "Renewable Energy, Sustainability and the Environment"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
         }
       }
     },
@@ -12970,6 +13014,37 @@
       }
     },
     {
+      "title": "Toward autonomous biosurfactant manufacturing: Convergence of artificial intelligence and digital biotechnology for next-generation bioprocessing",
+      "authors": [
+        "Nisha Kumari Pandit",
+        "Sumer Singh Meena"
+      ],
+      "journal": "Biotechnology Advances",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.biotechadv.2026.109144",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.biotechadv.2026.109144",
+      "openalex_id": "https://openalex.org/W7253520920",
+      "primary_topic": {
+        "id": "https://openalex.org/T10324",
+        "display_name": "Microbial bioremediation and biosurfactants",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2310",
+          "display_name": "Pollution"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
       "authors": [
         "Bo Jiang",
@@ -15195,189 +15270,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Alginate-coated cobalt ferrite nanocarrier for α-amylase immobilization: physicochemical characterization, simulated gastrointestinal release, and biocompatibility",
-      "authors": [
-        "Morteza Zarrineh",
-        "Maisam Jalaly",
-        "Sara Daneshjou"
-      ],
-      "journal": "Enzyme and Microbial Technology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1016/j.enzmictec.2026.111005",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.enzmictec.2026.111005",
-      "openalex_id": "https://openalex.org/W7237348890",
-      "primary_topic": {
-        "id": "https://openalex.org/T10404",
-        "display_name": "Enzyme Catalysis and Immobilization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Marine Streptomyces biomass as a novel functional feed additive for improving the health and growth of European seabass",
-      "authors": [
-        "Malak M. Ehab",
-        "Ghada E. Hegazy",
-        "Heba Saad El-Sayed",
-        "Norhan E. Saleh",
-        "Moaz Mohamed Hamed",
-        "Asmaa M. Youssif",
-        "Hanan A. Ghozlan"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1007/s00253-026-14049-9",
-      "abstract": "This study investigated the production of marine-derived Streptomyces griseus and Streptomyces mutabilis using seawater-based media and evaluated their efficacy as functional feed additives for European seabass (Dicentrarchus labrax). Under optimized starch nitrate seawater conditions, S. griseus and S. mutabilis produced high biomass yields (24.8 g/L and 23.9 g/L, respectively). The dry biomass was nutrient-dense, with S. mutabilis containing 19.61 ± 0.74% protein and 1.91 ± 0.2% lipids, and S. griseus containing 16.43 ± 0.52% protein and 0.46 ± 0.03% lipids. In a 60-day feeding trial, fish fed diets supplemented with 1% or 2% of either strain (D2-D5) showed no significant differences in weight gain or specific growth rate compared to the control (D1); however, survival rates significantly increased from 80% in the control group to 95% in the optimal D3 group. Whole-body composition analysis revealed significantly elevated lipid content, rising from 2.98% in the control to 4.20% in D3 and 4.80% in D5, alongside a significant reduction in ash content. Notably, the D3 group (supplemented with 2% S. griseus) emerged as the optimal treatment, exhibiting peak total protein (5.31 g/dL) and globulin (3.52 g/dL) levels alongside the lowest indicators of metabolic tissue stress, including AST (11.75 IU/mg protein), ALT (20.83 IU/mg protein), and ALP (15.01 IU/mg protein). Furthermore, D3 showed the strongest antioxidant defense compared to the control (SOD: 143.50; CAT: 18.20; TAC: 3.12%; MDA: 34.93), registering peak SOD (185.50 IU/mg protein), CAT (26.07 IU/mg protein), and TAC (5.79%) activities, coupled with the lowest MDA lipid peroxidation levels (19.91 nmol/mg protein). Histological examination confirmed that supplementation promoted hepatic lipid accumulation and enhanced intestinal morphometry, including increased villous length, muscular layer thickness, and goblet cell numbers. These results indicate that marine Streptomyces, especially S. griseus at a 2% inclusion rate, improves survival, immune status, and antioxidant capacity, making them promising functional additives for sustainable aquaculture. KEY POINTS: • Marine Streptomyces yields reached 25 g/L using sustainable seawater media. • Streptomyces biomass supplements increased seabass survival to 95% and boosted SOD/CAT. • Dietary inclusion improved villous branching and intestinal goblet cell clarity.",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14049-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14049-9",
-      "openalex_id": "https://openalex.org/W7237346965",
-      "primary_topic": {
-        "id": "https://openalex.org/T10450",
-        "display_name": "Aquaculture Nutrition and Growth",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1104",
-          "display_name": "Aquatic Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Syngas fermentation broth promotes the cell growth of Yarrowia lipolytica T41 using acetate as the substrate",
-      "authors": [
-        "Siqi Liu",
-        "Wei Zhao",
-        "Dengfei Shi",
-        "Qingyuan Chai",
-        "Jihuan Dong",
-        "Tingting Cheng",
-        "Chenfei Zhao",
-        "Meiling Ban",
-        "Yifan Han",
-        "Zhiyong Huang"
-      ],
-      "journal": "Applied Microbiology and Biotechnology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1007/s00253-026-14112-5",
-      "abstract": "Gas-utilizing bacteria convert syngas (CO 2 and H 2) into acetate-rich broth, which can be used as carbon source by Yarrowia lipolytica —a promising candidate for microbial protein production. However, its growth characteristics and suitable culture conditions with acetate as the main carbon source remain insufficiently investigated. This study aimed to investigate the effect of gas-utilizing bacterial fermentation broth on Yarrowia lipolytica T41 (YL-T41) growth. First, the culture conditions suitable for YL-T41 grown on acetate as the main carbon source were established by single-factor experiments. Results showed that the suitable conditions for YL-T41 were determined as follows: temperature 28 °C, initial pH 6.0, inoculum size 10%, mixed nitrogen sources of yeast extract and ammonium sulfate, and a carbon-to-nitrogen ratio of 18:1. Subsequently, under these conditions, compound culture experiments of gas fermentation broth and basic fermentation medium were performed, which showed that adding gas fermentation broth to the basal medium promoted yeast growth. Further verification in a 5-L bench-scale fermenter revealed that supplementation with the syngas fermentation broth boosted the dry cell weight by 7.7% (from 28.4 to 30.6 g) and elevated acetate conversion from 21.68 to 41.1%. These results indicate that the broth exerts a growth-promoting effect on Y. lipolytica T41 under this scaled laboratory cultivation condition. Metabolomic analysis identified seven differential growth-promoting metabolites, among which histidylproline was recognized as a highly effective growth-promoting factor for YL-T41. At a low concentration of 0.05 g L −1 in the absence of yeast extract, histidylproline improved biomass by more than 40% relative to the control in shake-flask cultures. Based on the transcriptomic analysis, it was proposed that histidylproline upregulated the expression of MPS1 (TTK, a serine/threonine protein kinase) and MIH1 (an M-phase inducer tyrosine phosphatase), thereby activating cell cycle progression, mitosis, and MAPK signaling pathways in yeast. This study lays a preliminary theoretical reference for subsequent metabolic engineering and industrial fermentation optimization of Yarrowia lipolytica T41. Key points • Suitable fermentation conditions for Y. lipolytica T41 (acetate as the main carbon source) were identified by single-factor experiments • Five-liter fermenter verification confirms gas fermentation broth boosts yeast biomass and acetate conversion • Histidylproline in gas broth as key growth-promoting metabolite activating cell cycle progression in yeast",
-      "oa_url": "https://doi.org/10.1007/s00253-026-14112-5",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1007/s00253-026-14112-5",
-      "openalex_id": "https://openalex.org/W7237361715",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Enhancement of functional properties and oxidative stability of extra virgin olive oil with ginger and turmeric extracts and their combined effects during storage",
-      "authors": [
-        "Emna Habibi",
-        "Leila Riahi",
-        "Wael Taamalli",
-        "Yassine M’Rabet",
-        "Hédia Chaabane",
-        "Sana Bejaoui",
-        "Karim Hosni",
-        "Héla Mahmoudi"
-      ],
-      "journal": "Biocatalysis and Agricultural Biotechnology",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1016/j.bcab.2026.104337",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.bcab.2026.104337",
-      "openalex_id": "https://openalex.org/W7237333783",
-      "primary_topic": {
-        "id": "https://openalex.org/T10909",
-        "display_name": "Edible Oils Quality and Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "From iron salts to primary protein capture: An automated pilot-scale platform for magnetic direct capture from unclarified Escherichia coli broth",
-      "authors": [
-        "Julian Galbusera",
-        "Robin Karl",
-        "Klea Kokoneshi",
-        "Thomas Westenrieder",
-        "Sabrina Hutner",
-        "Jonas Flierl",
-        "Annika Krimmel",
-        "Thomas Barthuber",
-        "Friederike Eilts",
-        "Sonja Berensmeier"
-      ],
-      "journal": "Process Biochemistry",
-      "date": "2026-11-21",
-      "doi": "https://doi.org/10.1016/j.procbio.2026.10.019",
-      "abstract": "Industrial implementation of nanomaterial-based magnetic capture in biotechnology remains limited by scalability gaps, carrier costs, and the lack of automated particle synthesis. We developed a fully automated pilot-scale platform integrating fermentation, nanoparticle synthesis, particle washing, protein adsorption, magnetic separation, and centralized process monitoring. A multifunctional reactor (MFR) was coupled to a pilot-scale rotor-stator high-gradient magnetic separator (RS-HGMS) and evaluated for the direct capture of extracellularly produced (RH) 4 -tagged Protein A (rSpA) from unclarified Escherichia coli ( E. coli ) fermentation broth using bare iron oxide nanoparticles (BIONs). Automated synthesis at the 2 L scale produced 49.3 g of BIONs at 15.5 g h −1 . Scale-down studies defined the operating window, and breakthrough experiments in the RS-HGMS showed that biomass reduced chamber capacity by up to 47%; lowering the pump speed partially mitigated this effect. In an integrated pilot-scale demonstration run, rSpA was captured from broth containing 14.3 g L −1 cell dry weight with a yield of 77.2%. However, the eluate purity of 78.5% was comparable to the feed purity of 78.2%. The platform therefore combines biomass clarification and primary protein capture rather than providing standalone purification. It establishes a scalable, digitally integrated process chain linking nanoparticle production with magnetic bioseparation and provides a modular basis for alternative magnetic carriers and direct-capture applications.",
-      "oa_url": "https://doi.org/10.1016/j.procbio.2026.10.019",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.procbio.2026.10.019",
-      "openalex_id": "https://openalex.org/W7237355348",
-      "primary_topic": {
-        "id": "https://openalex.org/T11124",
-        "display_name": "Protein purification and stability",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }
