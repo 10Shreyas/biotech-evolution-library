@@ -1,10 +1,10 @@
 {
   "subject": "Biochemistry and structural biology",
   "subject_slug": "biochemistry-and-structural-biology",
-  "fetched_at": "2026-12-22T18:40:48.899679+00:00",
+  "fetched_at": "2026-12-23T06:35:43.698019+00:00",
   "period": {
-    "from": "2026-11-22",
-    "to": "2026-12-22"
+    "from": "2026-11-23",
+    "to": "2026-12-23"
   },
   "counts_by_journal": {
     "Annual Review of Biochemistry": 0,
@@ -18,7 +18,7 @@
     "FEBS Journal": 25,
     "Biochemical Journal": 19,
     "Molecular & Cellular Proteomics": 19,
-    "Protein Science": 29,
+    "Protein Science": 28,
     "Structure": 13,
     "Current Opinion in Structural Biology": 15,
     "ChemBioChem": 33
@@ -12000,40 +12000,6 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Peptide docking methods underperform for binding pockets that are intrinsically disordered",
-      "authors": [
-        "Sushmita Basu",
-        "Zicong Zhang",
-        "Qiqige Wuyun",
-        "Daisuke Kihara",
-        "Lukasz Kurgan"
-      ],
-      "journal": "Protein Science",
-      "date": "2026-11-22",
-      "doi": "https://doi.org/10.1002/pro.70881",
-      "abstract": "Deep learning-based approaches, including AlphaFold, have transformed protein structure prediction. However, they face challenges in key application areas, including predicting protein-peptide complexes. Studies have shown that AlphaFold struggles to accurately model intrinsically disordered regions, which frequently occur at peptide-binding sites. We benchmarked three state-of-the-art structure prediction methods for peptide docking, including AlphaFold-Multimer, DistPepFold, and AlphaFold3, to assess whether their predictive performance is affected by the presence of disorder in binding sites. Using a recently published benchmark dataset of 222 protein-peptide complexes, we found that prediction accuracy is high for fully structured interaction sites but drops significantly for disordered binding interfaces, irrespective of the docking tool used, even when sequence-based predictions are used to detect intrinsic disorder. We evaluated two distinct and popular disorder predictors and found that both can be used to identify lower-performing predictions of protein-peptide interactions, facilitating this analysis across all protein sequences. Stratified analyses showed that the association between predicted interface disorder and lower docking accuracy persists across single-chain and multichain substrates, complexes involving short and long peptide ligands, and both low- and high-contact-density interactions. Importantly, while docking accuracy declines, the confidence scores produced by the evaluated methods remain relatively high, indicating overconfidence in cases with substantial (putative) disorder and potentially misinforming end users. These results show the value of disorder predictions in flagging potentially low-quality predictions of protein-peptide complexes and highlight the need to develop improved approaches to protein-peptide complex modeling, potentially through the explicit treatment of disordered regions.",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791023/",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/pro.70881",
-      "openalex_id": "https://openalex.org/W7238874732",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }
