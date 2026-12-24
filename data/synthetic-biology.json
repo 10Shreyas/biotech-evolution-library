@@ -1,29 +1,225 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-23T06:55:12.056149+00:00",
+  "fetched_at": "2026-12-24T07:01:46.086618+00:00",
   "period": {
-    "from": "2026-11-23",
-    "to": "2026-12-23"
+    "from": "2026-11-24",
+    "to": "2026-12-24"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 30,
-    "Metabolic Engineering": 11,
+    "ACS Synthetic Biology": 29,
+    "Metabolic Engineering": 10,
     "Nature Chemical Biology": 32,
-    "Nature Biotechnology": 23,
+    "Nature Biotechnology": 22,
     "Synthetic Biology": 0,
     "Cell Systems": 14,
-    "Molecular Systems Biology": 7,
+    "Molecular Systems Biology": 6,
     "Journal of Biological Engineering": 10,
     "Synthetic and Systems Biotechnology": 10,
     "Current Opinion in Biotechnology": 12,
     "Biotechnology Journal": 15,
-    "Trends in biotechnology": 22,
-    "ACS Chemical Biology": 29,
-    "Nature Reviews Bioengineering": 5,
+    "Trends in biotechnology": 23,
+    "ACS Chemical Biology": 30,
+    "Nature Reviews Bioengineering": 4,
     "Microbial Biotechnology": 8
   },
   "works": [
+    {
+      "title": "Recognition of a Tumor Glycan by a Clinical Ribonuclease",
+      "authors": [
+        "Trish T. Hoang",
+        "Carlos Nuñez-Sosa",
+        "Oscar J. Molina",
+        "Ronald T. Raines"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-23",
+      "doi": "https://doi.org/10.1021/acschembio.6c00921",
+      "abstract": "The glycans that coat animal cells present a dense and chemically diverse surface that proteins recognize and carcinomas remodel. Whether such altered glycans are merely markers of disease or themselves functional handles for therapeutic agents is often difficult to establish because the changes that accompany malignancy modify the physical properties of the cell surface (e.g., anionicity) as well as its chemical composition. Human ribonuclease 1 (RNase 1) illustrates the problem. Variants of this secretory enzyme that evade the cytosolic ribonuclease inhibitor protein preferentially kill cancer cells, an activity long attributed to attraction between the cationic protein and the unusually anionic surfaces of such cells, yet its submicromolar cell-surface ligand, the carcinoma antigen Globo H, is uncharged. Here, we model this protein−carbohydrate interaction and examine its consequences. A structural model of the RNase 1·Globo H complex, restrained by 1H,15N-HSQC chemical-shift perturbations, places the hexasaccharide in a groove distal to the catalytic cleft, where it engages all six sugar units. In the model, Tyr92 is the principal anchor, and Asn27 alone donates four hydrogen bonds to the terminal α1,2-linked fucose that distinguishes Globo H from its biosynthetic precursor. Across five human lung cell lines in culture, the cytotoxicity of the clinical-stage RNase 1 variant QBI-139 tracked globo-series display more closely than that of cisplatin did, a small-molecule control drug. Tyr92 and Asn27 are invariant among the seven mammalian RNase 1 orthologs examined, all of which retain the globo-series biosynthetic pathway. Reading the tumor glycocalyx through specific protein−carbohydrate recognition, rather than sensing charge alone, thus suggests a molecular basis for the selectivity of a clinical ribonuclease.",
+      "oa_url": "https://doi.org/10.1021/acschembio.6c00921",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00921",
+      "openalex_id": "https://openalex.org/W7253973619",
+      "primary_topic": {
+        "id": "https://openalex.org/T10602",
+        "display_name": "Glycosylation and Glycoproteins Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering of Saccharomyces cerevisiae for Production of Acetylated Sphingoid Bases",
+      "authors": [
+        "Gi Jeong Nam",
+        "Ga Yeong Go",
+        "Hye Yun Moon",
+        "Young Seo Yoo",
+        "Seo Hyeon Shin",
+        "Jae Kyeong Lee",
+        "Che Ok Jeon",
+        "Hyun Ah Kang"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-22",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00861",
+      "abstract": "The conventional yeast Saccharomyces cerevisiae lacks the DES1 gene encoding sphingolipid Δ4-desaturase, thus producing phytosphingosine (PHS)-containing sphingolipids without generating sphingosine (SO)-containing ceramides. To test whether human and Fusarium graminearum Des1 proteins directly convert dihydrosphingosine (DHS) to SO, we introduced the DES1 genes into S. cerevisiae. SO production was observed only in strains retaining ceramidases, strongly indicating that both Des1 cannot directly convert from DHS to SO, and that SO production requires ceramidase-mediated cleavage of SO-containing ceramides. On the other hand, co-expression of Wickerhamomyces ciferriiSLI1 and ATF2 genes, encoding N/O-acetyltransferase and O-acetyltransferase, respectively, enhanced the secretory production of acetylated long-chain bases (LCBs) in both S. cerevisiae wild-type strain (WT) and sur2Δ mutant strain with deletion of the SUR2 gene, encoding sphingolipid C4-hydroxylase. Notably, additional overexpression of S. cerevisiae ceramidase genes, YPC1 or YDC1, increased secretory production of acetylated LCBs, including tetraacetyl-phytosphingosine, in the engineered S. cerevisiae WT background. In contrast, the synergistic effect of ceramidase overexpression was less pronounced in the S. cerevisiaesur2Δ strain carrying the W. ciferrii acetylation modules, likely due in part to retarded cell growth. Medium optimization further increased the secretory production yield of DHS from the sur2Δ/SLI1 strain up to 150 mg/L in shake-flask cultivation. Altogether, our study demonstrates that the coordinated modulation of heterologous acetylation and endogenous ceramidase overexpression is critical for engineering S. cerevisiae to enhance secretory production of LCBs, which are valuable components for pharmaceutical and cosmeceutical applications.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00861",
+      "openalex_id": "https://openalex.org/W7253976596",
+      "primary_topic": {
+        "id": "https://openalex.org/T11308",
+        "display_name": "Sphingolipid Metabolism and Signaling",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Deep mutational scanning of DNMT3A reveals a self-assembly safeguard",
+      "authors": [
+        "Emma M. Garcia",
+        "Olivia R. Lavidor",
+        "Shaunak Raval",
+        "Nicholas Z. Lue",
+        "Mrinal Shekhar",
+        "Jessica K. Liang",
+        "Maeve McFadden",
+        "Derek D. Hwang",
+        "M. Lisandra Zepeda",
+        "Luke W. Chen",
+        "Steven A. Carr",
+        "Malvina Papanastasiou",
+        "Brian B. Liau"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-12-22",
+      "doi": "https://doi.org/10.1038/s41589-026-02412-w",
+      "abstract": "Protein–protein interactions underlie biological functions and can be altered by cancer mutations. However, how cancer mutations promote aberrant interactions remains poorly understood. Here, we show that the dominant-negative R882H cancer hotspot mutation in DNMT3A drives macro self-assembly by removing the safeguarding function of R882 at the protein dimerization interface. Using paired deep mutational scanning of wild-type and R882H mutant proteins, we identify mutations that suppress, phenocopy or selectively rescue R882H dominant-negative behavior. Positively charged residues at position R882 prevent aberrant macro-oligomerization, and almost any mutation at this site exhibits a dominant-negative signature. Hydrogen–deuterium exchange mass spectrometry of rescue mutants reveals that R882H rigidifies the central dimerization interface of DNMT3A, promoting macro self-assembly. Altogether, we identify the molecular mechanism underpinning the DNMT3A R882H hotspot mutation and an underappreciated cancer mechanism in which point mutations drive aberrant protein–protein interactions by co-opting the vulnerability of a symmetric protein on the verge of self-assembly.",
+      "oa_url": "https://doi.org/10.1038/s41589-026-02412-w",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41589-026-02412-w",
+      "openalex_id": "https://openalex.org/W4414509404",
+      "primary_topic": {
+        "id": "https://openalex.org/T10309",
+        "display_name": "Acute Myeloid Leukemia Research",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2720",
+          "display_name": "Hematology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Lymphoma-selective small molecules disrupt mitochondrial structure by targeting MIMS1",
+      "authors": [
+        "Panayiotis Theodoropoulos",
+        "Ye Tao",
+        "Shanhai Xie",
+        "Min Fang",
+        "Yu-An Zhang",
+        "Johann Peterson",
+        "Jiwoong Kim",
+        "Vishal Khivansara",
+        "Noelle Sevilir Williams",
+        "John S McKnight",
+        "Maria Goralski",
+        "Ashley Leach",
+        "Arin B. Aurora",
+        "Jef K. De Brabander",
+        "Deepak Nijhawan"
+      ],
+      "journal": "Nature Chemical Biology",
+      "date": "2026-12-22",
+      "doi": "https://doi.org/10.1038/s41589-026-02408-6",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41589-026-02408-6",
+      "openalex_id": "https://openalex.org/W7253959587",
+      "primary_topic": {
+        "id": "https://openalex.org/T10301",
+        "display_name": "Mitochondrial Function and Pathology",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Chemoproteomic Mapping of Polyphosphate-Sensitive Lysines in Human Cell Proteomes",
+      "authors": [
+        "Zhicheng Wang",
+        "Shiqi Gao",
+        "Jing Zhao",
+        "Jingjing Liu",
+        "Nan Chen",
+        "Hao Hu",
+        "Hui Li",
+        "Xiuxiu Wang",
+        "Chao Yan",
+        "Jing Zhao",
+        "Wei Wei"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-22",
+      "doi": "https://doi.org/10.1021/acschembio.6c00817",
+      "abstract": "Protein association with inorganic polyphosphate (polyP), including lysine polyphosphorylation, is an unusual regulatory mode, yet systematic residue-resolved approaches in mammalian proteomes are limited. We developed a competitive chemoproteomic strategy using a lysine-reactive probe, TMT-based quantification, and protein-abundance normalization to identify lysines whose reactivity changes upon polyP exposure in complex cell lysates. This identified 163 stringent polyP-sensitive sites across 106 proteins from HEK293T, HeLa, and HCT116. The proteins were enriched in nucleolar, RNA-associated, and chromatin processes. Sequence analysis revealed that polyP-sensitive lysine sites lack a consensus motif and show no simple relationship with global lysine content or net charge. However, polyP-sensitive sites were significantly enriched in local lysine density (23.31% vs 13.82%, p = 0.0018) and local lysine count independently predicted polyP sensitivity. Biochemical validation of candidates, including histone H1.4, confirmed the dataset's utility. This study establishes a residue-centric chemoproteomic framework and provides a site-resolved resource that expands the candidate landscape beyond previous sequence- and protein-level screening.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00817",
+      "openalex_id": "https://openalex.org/W7253987711",
+      "primary_topic": {
+        "id": "https://openalex.org/T10519",
+        "display_name": "Advanced Proteomics Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1607",
+          "display_name": "Spectroscopy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
     {
       "title": "Expanding the Promoter Toolbox for Metabolic Engineering in the Lignocellulolytic Thermophile Anaerocellum bescii",
       "authors": [
@@ -113,7 +309,7 @@
       "date": "2026-12-21",
       "doi": "https://doi.org/10.1038/s41587-026-03436-2",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1038/s41587-026-03436-2",
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41587-026-03436-2",
       "openalex_id": "https://openalex.org/W7253813883",
@@ -222,7 +418,7 @@
       "journal": "ACS Chemical Biology",
       "date": "2026-12-21",
       "doi": "https://doi.org/10.1021/acschembio.6c00672",
-      "abstract": "Antibodies can now be designed de novo to recognize predefined epitopes on folded proteins. For short, disordered epitopes, however, predicting the antibody–antigen interface with sufficient accuracy to guide functional optimization remains challenging. Here, we present an AlphaFold-guided strategy for optimizing single-domain antibodies that inhibit the aggregation of amyloid-β42 (Aβ42), a peptide implicated in Alzheimer’s disease. We recast paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target epitope sequences onto a stable β-hairpin scaffold. The mean predicted local distance difference test score over the grafted residues (sub-pLDDT) was then used as a computational screening metric. Starting from previously characterized antibodies, we generated and screened candidate CDR3 sequences and selected four designs for experimental evaluation. All four designed antibodies retained the β-sheet-rich fold of the framework and delayed Aβ42 amyloid fibril formation in vitro. These results support the use of AlphaFold-derived confidence scores to guide the functional optimization of single-domain antibodies that modulate Aβ42 aggregation.",
+      "abstract": "Antibodies can now be designed de novo to recognize predefined epitopes on folded proteins. For short, disordered epitopes, however, predicting the antibody-antigen interface with sufficient accuracy to guide functional optimization remains challenging. Here, we present an AlphaFold-guided strategy for optimizing single-domain antibodies that inhibit the aggregation of amyloid-β42 (Aβ42), a peptide implicated in Alzheimer's disease. We recast paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target epitope sequences onto a stable β-hairpin scaffold. The mean predicted local distance difference test score over the grafted residues (sub-pLDDT) was then used as a computational screening metric. Starting from previously characterized antibodies, we generated and screened candidate CDR3 sequences and selected four designs for experimental evaluation. All four designed antibodies retained the β-sheet-rich fold of the framework and delayed Aβ42 amyloid fibril formation in vitro. These results support the use of AlphaFold-derived confidence scores to guide the functional optimization of single-domain antibodies that modulate Aβ42 aggregation.",
       "oa_url": "https://doi.org/10.1021/acschembio.6c00672",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1021/acschembio.6c00672",
@@ -2059,7 +2255,7 @@
         "Delphine Carry",
         "Chloé Tatol",
         "Juliette M. Devos",
-        "L. Gajdos",
+        "Lukas Gajdos",
         "Philippe Lesot",
         "Sophie Feuillastre",
         "Stéphanie Norsikian",
@@ -2404,7 +2600,7 @@
         "Haiyan Zhang",
         "Nan Hu",
         "Rui Su",
-        "Wenchao Li"
+        "Wen-Chao Li"
       ],
       "journal": "ACS Synthetic Biology",
       "date": "2026-12-07",
@@ -2826,7 +3022,7 @@
         "Jackie J. Mao",
         "Jonathan Wang",
         "Shaista Chaudhary",
-        "Eunji Chung",
+        "Eun Ji Chung",
         "Larissa V. Rodríguez"
       ],
       "journal": "Journal of Biological Engineering",
@@ -3459,12 +3655,12 @@
         "Christopher E. Mason",
         "Alexander G. Lucaci",
         "Nadiia Kasianchuk",
-        "Daria Nishchenko",
+        "D. O. Nishchenko",
         "Victoria Popic",
         "Andrei Lobiuc",
         "Mihai Covașă",
         "Martin Hölzer",
-        "Joanna Polanska",
+        "Joanna Polańska",
         "Alex Zelikovsky",
         "Vasili Braga",
         "Mihai Dimian",
@@ -4301,7 +4497,7 @@
       "journal": "Cell Systems",
       "date": "2026-12-01",
       "doi": "https://doi.org/10.1016/j.cels.2026.101817",
-      "abstract": "",
+      "abstract": "Drug resistance remains a major cause of treatment failure and disease progression and is closely linked to intratumoral heterogeneity. Mass spectrometry (MS)-based single-cell proteomics (SCP) can resolve resistant cell states but often lacks clonal and phenotypic context. Here, we introduce PhenoSCoP, a microscopy-guided discovery proteomics framework that profiles single-cell-derived colonies while preserving clonal origin and image-defined phenotypes. In head and neck squamous cell carcinoma (HNSCC) models, PhenoSCoP distinguished stable clone-intrinsic cisplatin (CP) response programs from treatment-induced adaptations, uncovered pre-existing resistant-like proteotypes in treatment-naive populations, and identified an NDUFB11-associated mitochondrial vulnerability in a resistant clone. In patient-derived primary HNSCC cells, CP-tolerant colonies exhibited distinct S100A7/A8/A9-high and -low proteomic states. Related programs were also detected in HNSCC patient tissues and, in an illustrative matched progression case, were enriched at metastatic sites. PhenoSCoP therefore provides a phenotype-resolved framework for discovering stable and adaptive proteotypes associated with therapeutic response. A record of this paper's transparent peer review process is included in the supplemental information.",
       "oa_url": "https://doi.org/10.1016/j.cels.2026.101817",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.cels.2026.101817",
@@ -5214,7 +5410,7 @@
       "authors": [
         "Zi-Zhan Li",
         "Yi-Xuan Xun",
-        "Zhi-Jun Sun"
+        "Zhi‐Jun Sun"
       ],
       "journal": "Trends in biotechnology",
       "date": "2026-12-01",
@@ -5528,6 +5724,50 @@
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "An in vivo hepatic extracellular vesicle biofactory enables self-assembled hepatocyte nuclear factor 4α mRNA delivery to promote liver–kidney repair",
+      "authors": [
+        "Hong-Bin Yang",
+        "Xiao-Wei Xu",
+        "Yi-Lin Zhang",
+        "Jin Wang",
+        "Jing Song",
+        "Qin Yang",
+        "Si-Jie Chen",
+        "Yue Zhang",
+        "De-Ping Wu",
+        "Shuang-Shuang Liu",
+        "Hao Zhang",
+        "Bin Wang",
+        "Lin-Li Lv",
+        "Bi‐Cheng Liu",
+        "Tao‐Tao Tang"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.11.024",
+      "abstract": "Engineered extracellular vesicles (EVs) hold great promise for therapeutic RNA delivery, but their clinical translation remains limited by complex ex vivo manufacturing and the lack of strategies for coordinated multi-organ therapy. Here, we develop the hepatic EV-based mRNA anchoring and launching (HEAL) strategy, which genetically programs the liver into an in vivo EV biofactory for endogenous production and systemic delivery of therapeutic mRNA-loaded EVs. HEAL integrates scaffold-based sorting and cargo genetic circuits to achieve efficient and selective mRNA loading into hepatic EVs. We further identify an endogenous albumin– low-density lipoprotein receptor-related protein 2 transport axis that mediates preferential liver-to-kidney EV trafficking, providing a mechanistic basis for tissue-selective delivery. In a murine model of high-fat diet-induced metabolic comorbidity, HEAL-mediated restoration of hepatocyte nuclear factor 4α re-established coordinated metabolic homeostasis across the liver and kidney, improving metabolic dysfunction and tissue injury. These findings establish a synthetic biology framework for programmable endogenous EV biofactories and coordinated multi-organ RNA therapeutics.",
+      "oa_url": "https://doi.org/10.1016/j.tibtech.2026.11.024",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.024",
+      "openalex_id": "https://openalex.org/W7253988348",
+      "primary_topic": {
+        "id": "https://openalex.org/T10773",
+        "display_name": "Extracellular vesicles in disease",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -6454,7 +6694,7 @@
         "Luisa Bisceglia",
         "Fardin Zahid",
         "Ranka Vukotic",
-        "Francesco Raimondi"
+        "Francesco Maria Raimondi"
       ],
       "journal": "Molecular Systems Biology",
       "date": "2026-11-27",
@@ -6757,7 +6997,7 @@
         "Hogyun Seo",
         "Jiyoung Park",
         "Eui‐Sung Choi",
-        "Kyung-Jin Kim",
+        "Kyung‐Jin Kim",
         "Moonhyuk Kwon",
         "Seon-Won Kim"
       ],
@@ -6836,7 +7076,7 @@
         "Anthony J. Garrity",
         "Tia DiTommaso",
         "Eugene V. Koonin",
-        "Zachary Maben",
+        "Zachary J. Maben",
         "Osamu Nureki"
       ],
       "journal": "Nature Chemical Biology",
@@ -7024,7 +7264,7 @@
         "Zongxin Tao",
         "Xinjie Yu",
         "Lidan Ye",
-        "Zhenmei Lu"
+        "Zhenmei Lü"
       ],
       "journal": "Metabolic Engineering",
       "date": "2026-11-25",
@@ -7088,7 +7328,7 @@
       "title": "Editorial overview: Fermentation biotechnology for sustainable foods and nutrition",
       "authors": [
         "Soo Rin Kim",
-        "Yong-Su Jin"
+        "Yong‐Su Jin"
       ],
       "journal": "Current Opinion in Biotechnology",
       "date": "2026-11-25",
@@ -7636,328 +7876,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Development of Mutagenic Plasmids to Expedite Adaptive Evolution of Pseudomonas putida",
-      "authors": [
-        "Abigail P. Obille",
-        "Jenna M. Andrews",
-        "Joanna P. Steczynska",
-        "Anupama Sinha",
-        "James Dekontee Jaryenneh",
-        "Lillian C Lowrey"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00562",
-      "abstract": "Adaptive laboratory evolution has surged as an alternative to deterministic genetic editing. Exploiting random mutation under selective pressure can facilitate the emergence of desired traits, often conferred through novel mechanisms. To expedite adaptive laboratory evolution of the common biotechnology chassis Pseudomonas putida, we have generated a suite of mutagenic plasmids that augment the DNA mutation rate across the genome. By combining various exogenous and dominant-negative mutagenic sequences, these plasmids increase the basal mutation rate 20- to 800-fold with different mutational spectra. Carriage of these plasmids aids in the development of distinct phenotypes, increasing the occurence of spontaneous resistance to multiple antimicrobial compounds. During adaptive laboratory evolution, the more potent mutator plasmids enabled greater survival despite robust increases in sodium fluoride concentration, expediting development of a fluoride-tolerant phenotype. This suite of mutator plasmids aids adaptive laboratory evolution, optimizing and expanding the potential biomanufacturing applications of P. putida.",
-      "oa_url": "https://doi.org/10.1021/acssynbio.6c00562",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00562",
-      "openalex_id": "https://openalex.org/W7238762842",
-      "primary_topic": {
-        "id": "https://openalex.org/T11764",
-        "display_name": "Evolution and Genetic Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Building without Cells: Integrating Biomolecules, Synthetic Materials, and Devices into Cell-Free Systems",
-      "authors": [
-        "Tomoaki Matsuura",
-        "Ryuji Kawano"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00908",
-      "abstract": "Bottom-up synthetic biology thrives at the intersection of biotechnology, chemistry, physics, and engineering. Bringing together researchers from these diverse fields is essential not only for understanding how living systems work but also for building molecular systems with functions and capabilities that go beyond them. The Special Issue \"Cell-free systems\" aims to showcase advances in the design and construction of cell-free systems, constructed only from defined components, and to explore methodologies and strategies for integrating biomolecules, synthetic chemicals, polymers, and nano-/micro-scale devices that exhibit valuable functions for practical application. Most cell-free systems consist of a large number of components, and their functions depend on how those components are combined. Although most of the components are well defined, creating such multi-component molecular systems and optimizing them to express the desired function remains challenging.",
-      "oa_url": "https://doi.org/10.1021/acssynbio.6c00908",
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00908",
-      "openalex_id": "https://openalex.org/W7238861292",
-      "primary_topic": {
-        "id": "https://openalex.org/T10521",
-        "display_name": "RNA and protein synthesis mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Metabolic engineering of Escherichia coli for the de novo production of 1,6-hexamethylenediamine from glucose",
-      "authors": [
-        "Nan Qin",
-        "Rongsheng Gao",
-        "Yilei Han",
-        "Rui Cao",
-        "Youmeng Liu",
-        "Kunyu Liu",
-        "Zhen Chen"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102594",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102594",
-      "openalex_id": "https://openalex.org/W7238833972",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Modular membraneless organelles for compositional and functional control",
-      "authors": [
-        "Mackenzie T. Walls",
-        "Ka‐Hei Siu",
-        "Ke Xu",
-        "Hailey M. Tanner",
-        "Chang-Hyun Choi",
-        "Clifford P. Brangwynne",
-        "José L. Avalos"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1038/s41589-026-02352-5",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1101/2023.10.03.560789",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41589-026-02352-5",
-      "openalex_id": "https://openalex.org/W4387372766",
-      "primary_topic": {
-        "id": "https://openalex.org/T10604",
-        "display_name": "RNA Research and Splicing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Complete biosynthesis and production of paclitaxel in a plant host",
-      "authors": [
-        "Feiyan Liang",
-        "Zhen Fan",
-        "Aikaterini Koutsaviti",
-        "Mohamed A. Tammam",
-        "Matteo Soana",
-        "Yuman Xie",
-        "Yao-Tao Duan",
-        "Yong Zhao",
-        "Vassilios Roussis",
-        "Efstathia Ioannou",
-        "Sotirios C. Kampranis"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1038/s41589-026-02376-x",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41589-026-02376-x",
-      "openalex_id": "https://openalex.org/W7238894910",
-      "primary_topic": {
-        "id": "https://openalex.org/T11882",
-        "display_name": "Plant biochemistry and biosynthesis",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A unified framework for scalable differential testing for spatial omics",
-      "authors": [
-        "Kaishu Mason",
-        "Yijia Jiang",
-        "Konstantin A. Klötzer",
-        "Sijia Huang",
-        "Nancy Ruonan Zhang"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1038/s41587-026-03284-0",
-      "abstract": "A key challenge in spatial omics is identifying features whose values vary depending on both cell type and the surrounding cellular niche. Existing methods designed for spatial transcriptomic data do not generalize well to modalities beyond count-based data and do not scale efficiently to current data volumes. Here we introduce spotGLM, a mixture-aware generalized linear modeling framework for cell-type-specific differential testing across spatial modalities, and SPARROW, a power-preserving data distillation strategy for scalable inference. SpotGLM accommodates diverse data types including count-based gene expression, binomial isoform proportions and continuous chromatin accessibility scores within a unified statistical framework. We demonstrate the framework across spatial omics applications. On Visium HD data of colorectal cancer and mouse kidney, we recover cell-type-specific niche effects with serial-slice cross-platform validation. On long-read spatial RNA-seq data, we resolve cell-type-specific isoform switching in the mouse olfactory bulb. On spatial ATAC-seq data from mouse brain, we recover cell-type-specific spatial variation in regulatory motif accessibility.",
-      "oa_url": "https://doi.org/10.1038/s41587-026-03284-0",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41587-026-03284-0",
-      "openalex_id": "https://openalex.org/W7238864461",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mechanistic pathway modeling reveals how IL-10 generates pleiotropic immune responses",
-      "authors": [
-        "Quim Martí-Baena",
-        "Carolina Segura-Morales",
-        "Jordi García‐Ojalvo",
-        "Luís Serrano"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1038/s44320-026-00257-y",
-      "abstract": "IL-10 is a key anti-inflammatory cytokine whose activity is impaired in autoimmune diseases. However, IL-10 also promotes inflammation under certain conditions, limiting the efficacy of IL-10-based therapies. Because the principles underlying these opposing effects remain unclear, we developed a mathematical model of the IL-10 signaling pathway to understand how such pleiotropic responses arise. Considering that STAT3 signaling is buffered against changes in IL-10RB receptor affinity, we provide a minimal mechanistic explanation for IL-10 variants with anti-inflammatory or pro-inflammatory biased responses produced by an altered receptor affinity. By linking model-predicted pSTAT1 and pSTAT3 abundances with transcriptomic changes, we identified IL-10-responsive genes regulated at distinct pSTAT thresholds. This could explain how IL-10 elicits distinct downstream responses at different signaling strengths, and suggests that, depending on the required response, the affinity of IL10 for its receptors should not always be enhanced. Overall, our study highlights how modeling can help disentangle IL-10 pleiotropy to support the rational development of more effective IL-10-based therapies.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00257-y",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00257-y",
-      "openalex_id": "https://openalex.org/W7163945294",
-      "primary_topic": {
-        "id": "https://openalex.org/T11503",
-        "display_name": "Cytokine Signaling Pathways and Interactions",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Proximity-Induced Targeted Degradation of Microtubule-Associated Protein Tau Pre-mRNA Using Small Bifunctional Molecules",
-      "authors": [
-        "Tomoaki Maehara",
-        "Javier Bonet‐Aleta",
-        "Poppy Winlow",
-        "Perla Breccia",
-        "Peter T. Rye",
-        "Davide Gianni",
-        "Francisco Corzana",
-        "Gonçalo J. L. Bernardes"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1021/acschembio.6c00804",
-      "abstract": "Dysregulation of RNA processing caused by single-nucleotide mutations can profoundly alter cellular homeostasis and drive disease. A prominent example is the aberrant alternative splicing of the microtubule-associated protein tau (MAPT) gene, which leads to imbalances in 3R and 4R tau isoforms and is associated with multiple tauopathies. In particular, mutations such as the disinhibition-dementia-parkinsonism-amyotrophy complex (DDPAC) variant promote exon 10 inclusion, increasing the 4R/3R ratio and contributing to tau aggregation and neurodegeneration. Antisense oligonucleotides (ASOs) can reduce MAPT mRNA levels, while small molecules have been developed to modulate MAPT pre-mRNA splicing by targeting regulatory RNA structures. Here, we investigated an alternative approach based on Proximity-Induced Nucleic Acid Degradation (PINAD), in which an RNA-binding ligand is conjugated to an RNA-cleaving warhead. We designed and synthesized a library of 24 bifunctional small molecules derived from a previously reported MAPT pre-mRNA SRE-binding ligand. Screening in SH-SY5Y cells identified PINAD-23, which reduced MAPT mRNA levels in a dose-dependent manner and decreased the expression of both 3R and 4R tau isoforms. Biochemical studies using a model MAPT RNA showed that PINAD-23 binds the target RNA and promotes RNA cleavage. Defined cleavage products detected under metal-free conditions supported a contribution from a base-mediated pathway, while Cu(II) binding by the diimidazole warhead and Cu(II)-dependent RNA cleavage supported the involvement of a copper-dependent pathway. These findings provide a proof of concept for converting a previously characterized MAPT RNA-binding ligand into a bifunctional small molecule capable of inducing target RNA cleavage and reducing downstream tau expression.",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00804",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00804",
-      "openalex_id": "https://openalex.org/W7238871995",
-      "primary_topic": {
-        "id": "https://openalex.org/T10604",
-        "display_name": "RNA Research and Splicing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Ex vivo and in vivo CAR engineering",
-      "authors": [
-        "Joshua Saskin",
-        "Daniel Park",
-        "Luojia Yang",
-        "Xiaoyu Huang",
-        "Saba Fooladi",
-        "Tanyeri Barak",
-        "S. Stephen Yi",
-        "Nidhi Sahni",
-        "Murat Günel",
-        "Sidi Chen",
-        "Lei Peng"
-      ],
-      "journal": "Nature Reviews Bioengineering",
-      "date": "2026-11-23",
-      "doi": "https://doi.org/10.1038/s44222-026-00510-x",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s44222-026-00510-x",
-      "openalex_id": "https://openalex.org/W7238788919",
-      "primary_topic": {
-        "id": "https://openalex.org/T11491",
-        "display_name": "CAR-T cell therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     }
