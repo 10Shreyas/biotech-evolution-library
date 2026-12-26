@@ -1,29 +1,210 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-25T07:29:32.752914+00:00",
+  "fetched_at": "2026-12-26T06:52:50.351648+00:00",
   "period": {
-    "from": "2026-11-25",
-    "to": "2026-12-25"
+    "from": "2026-11-26",
+    "to": "2026-12-26"
   },
   "counts_by_journal": {
     "ACS Synthetic Biology": 27,
-    "Metabolic Engineering": 9,
+    "Metabolic Engineering": 8,
     "Nature Chemical Biology": 28,
     "Nature Biotechnology": 21,
     "Synthetic Biology": 0,
-    "Cell Systems": 15,
+    "Cell Systems": 14,
     "Molecular Systems Biology": 5,
     "Journal of Biological Engineering": 9,
     "Synthetic and Systems Biotechnology": 10,
-    "Current Opinion in Biotechnology": 12,
-    "Biotechnology Journal": 15,
+    "Current Opinion in Biotechnology": 11,
+    "Biotechnology Journal": 20,
     "Trends in biotechnology": 23,
-    "ACS Chemical Biology": 29,
+    "ACS Chemical Biology": 28,
     "Nature Reviews Bioengineering": 4,
     "Microbial Biotechnology": 8
   },
   "works": [
+    {
+      "title": "Changes in the Behaviour of Synthetic Multi-Gene Circuits across Evolutionary Time",
+      "authors": [
+        "Daniel P. Byrom",
+        "Alexander P. S. Darlington"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-24",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00574",
+      "abstract": "Evolutionary loss-of-function limits the deployment of synthetic gene circuits in biomedical and industrial applications. Mutations which reduce circuit activity alleviate host burden and rapidly dominate the population. While the evolutionary performance of simple one-gene circuits is increasingly well-predicted, the evolutionary behaviours of more complex multi-gene dynamic circuits remain poorly understood. Here, we develop a multi-layer ODE framework coupled to Monte Carlo sampling to capture host−circuit interactions, strain competition and mutational uncertainty. For two-input logic gates, activator-based gates (AND/OR) gradually lose sensitivity through reduced activator expression, whereas repressor-based gates (NOR/NAND) can undergo qualitative output transformation due to loss of the output gene. AND/OR gates remain functional in low-input states, whereas NOR/NAND designs do not, although NOR/NAND gates can achieve greater output for the same burden, demonstrating evolutionary tendencies which should be accounted for in the circuit design process. Finally, we show a two-gene circuit exhibiting oscillatory or bistable dynamics has distinct evolutionary trajectories which are informed by the mutational proximity of low burden states. For this circuit topology, we show that oscillators are less evolutionarily stable than bistable systems as they more rapidly mutate into the low burden monostable region. Our results highlight the complex relationship between topology and evolutionary dynamics, with direct implications for the design of evolutionarily robust synthetic systems.",
+      "oa_url": "https://doi.org/10.1021/acssynbio.6c00574",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00574",
+      "openalex_id": "https://openalex.org/W7254306937",
+      "primary_topic": {
+        "id": "https://openalex.org/T10621",
+        "display_name": "Gene Regulatory Network Analysis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering Light‐Gated Catalysis: Multilayered Activation Mechanism and Tunable Characteristics of Photonanozymes",
+      "authors": [
+        "Faria Fatima",
+        "Syed Saqib Ali Zaidi",
+        "Sehrish Fatima",
+        "Guang Yang",
+        "Xiao‐Man Sun"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-24",
+      "doi": "https://doi.org/10.1002/biot.70356",
+      "abstract": "Photonanozymes couple photocatalytic charge generation with enzyme‐mimetic catalysis, emerging as light‐regulated systems offering on‐demand spatiotemporal precision, wavelength‐tuned specificity, cascade self‐catalysis, and reversible field modulation. Unlike conventional nanozymes or chromophores plagued by aggregation, poor stability with fixed activity, photonanozymes offer high tunability, exceptional stability and multimodal catalytic specificity. This can be achieved by photogenerated electron–hole pairs to gate, enhance, or switch catalytic function, while photothermal synergy and defect engineering broaden versatility. Despite rapid growth, the mechanistic coupling between photogenerated carriers and enzyme‐mimetic cycles remains fragmented, with no unified framework connecting defect engineering, carrier dynamics, and substrate pre‐organization to catalytic outcomes. Challenges including uncontrolled defect density, rapid charge recombination, photothermal degradation, and poor reproducibility further impede translation. This review addresses these gaps by organizing photonanozyme activation into a five‐layer cascade; photon harvesting, charge separation, substrate pre‐organization, primary bond activation, and product release with catalyst regeneration by quantitatively comparing representative photonanozymes with natural enzymes and conventional nanozymes. Translational barriers limited tissue penetration, long‐term biocompatibility, and scalable manufacturing are critically examined. Emerging solutions such as second near‐infrared, upconversion activation, biodegradable architectures, and AI‐guided operando optimization are presented to overcome these cha. By consolidating mechanistic understanding into a design framework, this review guides the rational engineering of photonanozymes toward clinically translatable and industrially viable catalytic systems.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70356",
+      "openalex_id": "https://openalex.org/W7254260437",
+      "primary_topic": {
+        "id": "https://openalex.org/T12302",
+        "display_name": "Advanced Nanomaterials in Catalysis",
+        "field": {
+          "id": "https://openalex.org/fields/25",
+          "display_name": "Materials Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2505",
+          "display_name": "Materials Chemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "The Production and Quality of Bispecific Antibodies are Influenced by the Choice of Host Cell Lines and Promoter Combinations",
+      "authors": [
+        "Liyun Yue",
+        "Songtao Zhou"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-24",
+      "doi": "https://doi.org/10.1002/biot.70363",
+      "abstract": "The production of bispecific antibody (bsAb) molecules poses considerable challenges, such as chain mispairing, low yield, and suboptimal product purity. Conventional plasmid random integration (RI) method requires extensive screening efforts to achieve an optimal balance across various performance metrics. In contrast, the use of site‐specific integration (SSI) methods, such as recombinase‐mediated cassette exchange (RMCE), for bsAb expression offer the inherent advantage of reducing clonal variation, thereby substantially decreasing the screening workload. However, this approach demands precise regulation of the expression levels of each gene, which is essential for improving both the yield and quality of the final product. In this study, we systematically investigated the effects of different promoter combinations on DuetMabs production in two host cell lines (CHO‐K1 and CHOZN) utilizing an RMCE‐based SSI platform. In CHO‐K1 cells, hybrid promoter configurations achieved bsAb‐A titers ranging from 3.5 to 4 g/L and achieved monomer purity of approximately 90%, markedly surpassing the monomer purity (∼55%) observed with a four‐CMV promoter arrangement. Notably, host cell dependency was observed. In CHOZN cells, the use of four CMV promoters resulted in the highest monomer proportion (∼85%), although the corresponding titer was lower compared to that obtained with hybrid promoter combinations. Validation with a second bsAb‐B molecule corroborated that the trends in titer and purity were consistent across identical host–promoter pairings. These results underscore that, within an SSI platform, rational promoter combination design is critical for optimizing bsAb titer, stability, and product quality in a host cell line‐dependent manner.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70363",
+      "openalex_id": "https://openalex.org/W7254270368",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "De Novo Biosynthesis of Gibberellin A 4 in Yarrowia lipolytica by Modular Pathway Engineering",
+      "authors": [
+        "Tianbao Nie",
+        "Qian He",
+        "Feng Nian",
+        "Yiyi Chen",
+        "Hongbiao Li",
+        "Zhengshan Luo",
+        "Jingwen Zhou"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-24",
+      "doi": "https://doi.org/10.1002/biot.70364",
+      "abstract": "Gibberellin A 4 (GA 4) is an agriculturally important bioactive C 19 gibberellin, but its production by Fusarium fujikuroi is complicated by diverse metabolites and costly separation. Here, we engineered Yarrowia lipolytica Δ ku70 for de novo GA 4 biosynthesis using a modular strategy. An upstream ent‐ kaurenoic acid (KA) biosynthetic module was established by expressing GfCPS/KS and GfP450‐4. Optimization of P450 electron transfer and enhancement of the mevalonate pathway increased the KA titer to 57.57 ± 0.87 mg/L. A downstream GA 4 biosynthetic module was then constructed by introducing F. fujikuroi P450‐1 and P450‐2. GA 4 production was further improved by enhancing acetyl‐CoA and NADPH supply, optimizing P450 spatial organization through protein scaffolding and enzyme fusion, applying semi‐rational P450‐1 engineering, and integrating multiple copies of key upstream genes. The final strain achieved GA 4 titers of 26.50 ± 0.89 mg/L in shake‐flask cultures and 202.72 ± 9.60 mg/L during fed‐batch fermentation in a 5‐L bioreactor. This study demonstrates that enhanced precursor supply, optimization of the P450 electron transfer system, and improved spatial organization of P450 enzymes are key to efficient GA 4 production and provides a strategy for the de novo biosynthesis of GA 4 and its derivatives.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70364",
+      "openalex_id": "https://openalex.org/W7254287020",
+      "primary_topic": {
+        "id": "https://openalex.org/T11882",
+        "display_name": "Plant biochemistry and biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Issue Information: Biotechnology Journal 1/2027",
+      "authors": [],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-24",
+      "doi": "https://doi.org/10.1002/biot.70370",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70370",
+      "openalex_id": "https://openalex.org/W7254329850",
+      "primary_topic": {}
+    },
+    {
+      "title": "De Novo Biosynthesis of Crocetin by Komagataella phaffii Through Metabolic and Enzyme Engineering",
+      "authors": [
+        "Yuchen Jiang",
+        "Mengling Zheng",
+        "Yajie Zhang",
+        "Chenyi Qiu",
+        "Yuanhui Mao",
+        "Shuli Liang",
+        "Ying Lin"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-24",
+      "doi": "https://doi.org/10.1002/biot.70361",
+      "abstract": "Crocetin is a high‐value carotenoid derived from saffron and exhibits diverse food‐related and pharmacological activities. Methanol can be produced by hydrogenation of CO 2 and represents a non‐food, sustainable feedstock that is consistent with carbon‐neutrality goals. Methylotrophic yeasts such as Komagataella phaffii possess native methanol‐assimilation pathways. In this study, we systematically engineered K. phaffii for crocetin production. First, by screening enzymes of the downstream heterologous pathway, we successfully established the crocetin biosynthetic route. Second, the bottleneck enzyme CrtZ was rationally engineered to obtain a novel V50K mutant with higher product formation under the tested endpoint conditions. Third, the precursor supply pathway was reinforced through overexpression of ERG10, ERG13, and ERG19. Using methanol as the carbon source, the engineered strain produced 60.59 ± 0.37 mg/L crocetin in a 1.5‐L bioreactor. To our knowledge, this study represents the first microbial fermentation strategy for crocetin production using methanol as the carbon source.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70361",
+      "openalex_id": "https://openalex.org/W7254337673",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Recognition of a Tumor Glycan by a Clinical Ribonuclease",
       "authors": [
@@ -865,9 +1046,9 @@
       "journal": "Metabolic Engineering",
       "date": "2026-12-17",
       "doi": "https://doi.org/10.1016/j.ymben.2026.102603",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
+      "abstract": "Aureobasidium pullulans is a versatile yeast-like fungus with remarkable properties, including the ability to synthesize several biotechnologically interesting products. Besides the most prominent secondary metabolite pullulan, this fungus can synthesize various other products like polymalic acid, polyol lipids (a.k.a. liamocin), and many more. Rapid genome engineering is, however, still cumbersome. Here, we provide a CRISPR/Cas9-based tool for scarless genome engineering of A. pullulans. By PEG-mediated transformation of protoplasts with a single plasmid, harboring the Cas9 encoding gene and the gRNA, and the corresponding linear repair fragment, gene deletions above 7 kb could be rapidly achieved. To further expand the toolbox for genetic engineering of A. pullulans, a multiplexing approach was established, enabling the simultaneous modification of multiple genes during one transformation. For this purpose, a polycistronic tRNA-gRNA array with the tRNAGly of Saccharomyces cerevisiae was used for gRNA processing. The presented genome editing tool enabled engineering of the two streamlined strains VA.XM9 and VA.XM10, which show an increase in pullulan and polymalic acid titers of 125% and 78%, respectively.",
+      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102603",
+      "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.ymben.2026.102603",
       "openalex_id": "https://openalex.org/W7252628138",
       "primary_topic": {
@@ -6336,7 +6517,7 @@
         "Yang Cao",
         "Qin Yang",
         "Momoko Watanabe",
-        "Qing Hua Nie"
+        "Qing Nie"
       ],
       "journal": "Molecular Systems Biology",
       "date": "2026-11-30",
@@ -7336,172 +7517,6 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Engineering Expression of Functional [FeFe] Hydrogenases in Unicellular Cyanobacteria via HydEFG Pathway Overexpression: Challenges and Success",
-      "authors": [
-        "Jorge Fernández Méndez",
-        "Peter C. Lindblad"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00792",
-      "abstract": "Photobiological H2 production in cyanobacteria is hindered by the limitations of the native [NiFe]-hydrogenases. Their deep integration within the electron transport chain, multimeric nature, and H2 oxidation bias of uptake hydrogenases collectively limits sustained H2 production and pose a significant engineering challenge. Monomeric [FeFe] hydrogenases are, by contrast, far more tractable engineering targets. Their monomeric structure greatly simplify protein engineering and often they exhibit higher turnover rates and H2 evolution bias. Yet [FeFe] hydrogenases require the HydE, HydF and HydG maturases to assemble their catalytic H-cluster, and none of them are native to cyanobacteria. Here we implement the HydEFG maturation pathway in Synechocystis PCC 6803 and report the first fully biological [FeFe] hydrogenase activation in this host, using H2 evolution in a hydrogenase-deficient ΔhoxYH background as a functional reporter of H-cluster assembly. Activation proved rare: among more than 600 genotype-verified isolates only a small fraction became active, and whole-genome sequencing of stable producers revealed no distinguishing mutations, identifying a host-dependent constraint operating beyond the primary genomic sequence. Based on these findings, we developed a phenotypic screening framework and showed that the implemented HydEFG pathway supports in vivo activation of structurally and phylogenetically diverse [FeFe] hydrogenases. Eventually we validated the portability of the pathway to Synechococcus elongatus PCC 7942 as an alternative cyanobacterial host exhibiting lower recalcitrancy for heterologous [FeFe] hydrogenase expression.",
-      "oa_url": "https://doi.org/10.1021/acssynbio.6c00792",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00792",
-      "openalex_id": "https://openalex.org/W7239771302",
-      "primary_topic": {
-        "id": "https://openalex.org/T11626",
-        "display_name": "Metalloenzymes and iron-sulfur proteins",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1303",
-          "display_name": "Biochemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Proteomics-guided identification of mntA as a target for improving growth under diverse monoterpene stresses in Pseudomonas putida KT2440",
-      "authors": [
-        "Xueni Fu",
-        "Siqing Fan",
-        "Hao Ren",
-        "Xiangyu Kong",
-        "Hongyu Chen",
-        "Zongxin Tao",
-        "Xinjie Yu",
-        "Lidan Ye",
-        "Zhenmei Lü"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102597",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102597",
-      "openalex_id": "https://openalex.org/W7239429049",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Single-sequence, structure-free allosteric residue prediction with protein language models",
-      "authors": [
-        "Gokul R. Kannan",
-        "Chu Zheng",
-        "Brian L. Hie",
-        "Peter S. Kim"
-      ],
-      "journal": "Cell Systems",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.cels.2026.101784",
-      "abstract": "Large language models trained on protein sequences learn general coevolutionary relationships at scale, which contain useful structural and functional information. We show that attention maps, matrices of learned pairwise relationships between residues, include information about allostery. This enables prediction of allosteric relationships with no task-specific training, requiring a single input sequence and specified active-site residues, without structural information. Attention maps outperform established structure-based and sequence coevolution-based models across a benchmark of 109 allosteric proteins. In the beta-2 adrenergic receptor, a G-protein coupled receptor, attention maps correlate more strongly with experimental alanine-scanning measurements of allosteric effects on signaling than these comparators. Language model attention also guides efficient, low-throughput experimental discovery of putative allosteric residues in the protease DPP4 and residues coupled to the known allosteric pathway in ACE2. These results enable and demonstrate allosteric relationship prediction in a zero-shot, single-sequence, structure-free manner. We provide this method in the AlloGator web interface.",
-      "oa_url": "https://doi.org/10.1016/j.cels.2026.101784",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.cels.2026.101784",
-      "openalex_id": "https://openalex.org/W4403141342",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Editorial overview: Fermentation biotechnology for sustainable foods and nutrition",
-      "authors": [
-        "Soo Rin Kim",
-        "Yong‐Su Jin"
-      ],
-      "journal": "Current Opinion in Biotechnology",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1016/j.copbio.2026.103592",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.copbio.2026.103592",
-      "openalex_id": "https://openalex.org/W7239782920",
-      "primary_topic": {
-        "id": "https://openalex.org/T10141",
-        "display_name": "Probiotics and Fermented Foods",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1106",
-          "display_name": "Food Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Utilization of an Activity-Based Probe to Explore Interactomes of DXP Synthase",
-      "authors": [
-        "Charles R. Nosal",
-        "Aidan A. Kendra",
-        "Jun O. Liu",
-        "Caren L. Freel Meyers"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-11-25",
-      "doi": "https://doi.org/10.1021/acschembio.6c00429",
-      "abstract": "During infection, bacteria rapidly adapt to evade the host immune response, enduring nutrient limitation and other harsh conditions. To aid adaptation, bacteria have evolved multifunctional proteins capable of sensing environmental changes and modulating signaling and enzyme activity in response to host-derived stresses. We hypothesize that the bacterial central metabolic enzyme 1-deoxy-d-xylulose 5-phosphate synthase (DXPS) is multifunctional: in its canonical role, DXPS catalyzes the synthesis of DXP via a ThDP-dependent ligand-gated mechanism using pyruvate and d-glyceraldehyde-3-phosphate (d-GAP); additionally, it exhibits species-specific alternative activities and structural/mechanistic features, suggesting bacteria exploit DXPS in distinct ways to survive in different infection contexts. Here, we demonstrate ABP 1, an acetyl phosphonate activity-based probe, as a tool to interrogate species-specific DXPS inhibition and function. We found that DXPS homologs with low sequence similarity are comparably inhibited/labeled by ABP 1, and competitive activity-based protein profiling using ABP 1 allows detection of species-specific inhibitor potencies. Crosslinking of ABP 1 to DXPS maintains the enzyme as the dimer in a closed conformation. Intriguingly, pulldown experiments using immobilized E. coli or P. aeruginosa PAO1 DXPS-ABP 1 adducts with matching lysates (E. coli MG1655 or PAO1) suggest a broader role for DXPS in metabolism/cellular regulation in bacteria and the potential for pathogen-specific DXPS functions. These findings establish ABP 1-enabled pulldowns as a platform to explore DXPS multifunctionality and identify pathogen-specific DXPS-protein complexes, opening avenues to explore DXPS biology and for the development of antibacterial strategies targeting pathogen-specific DXPS functions.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00429",
-      "openalex_id": "https://openalex.org/W7239894990",
-      "primary_topic": {
-        "id": "https://openalex.org/T10120",
-        "display_name": "Bacterial Genetics and Biotechnology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }
