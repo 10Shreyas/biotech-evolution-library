@@ -1,15 +1,15 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-26T06:52:50.351648+00:00",
+  "fetched_at": "2026-12-27T06:54:04.161534+00:00",
   "period": {
-    "from": "2026-11-26",
-    "to": "2026-12-26"
+    "from": "2026-11-27",
+    "to": "2026-12-27"
   },
   "counts_by_journal": {
     "ACS Synthetic Biology": 27,
-    "Metabolic Engineering": 8,
-    "Nature Chemical Biology": 28,
+    "Metabolic Engineering": 5,
+    "Nature Chemical Biology": 26,
     "Nature Biotechnology": 21,
     "Synthetic Biology": 0,
     "Cell Systems": 14,
@@ -20,10 +20,78 @@
     "Biotechnology Journal": 20,
     "Trends in biotechnology": 23,
     "ACS Chemical Biology": 28,
-    "Nature Reviews Bioengineering": 4,
-    "Microbial Biotechnology": 8
+    "Nature Reviews Bioengineering": 2,
+    "Microbial Biotechnology": 6
   },
   "works": [
+    {
+      "title": "Multi-Shell Engineering of MA37 Fluorinase for Enhanced C−F Bond Formation",
+      "authors": [
+        "Yibo Zhang",
+        "Meng Wang",
+        "Biqiang Chen",
+        "Zihe Liu",
+        "Martin Grininger",
+        "Ziheng Cui",
+        "Yunming Fang"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-25",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00438",
+      "abstract": "The fluorinase, the only enzyme known to catalyze carbon-fluorine bond formation in nature, is a biocatalyst for the synthesis of organofluorine compounds. However, natural fluorinases typically adopt complex trimeric assemblies, with the substrate S-adenosyl-l-methionine (SAM) binding at the subunit interfaces. This structural feature makes it challenging for conventional engineering strategies to simultaneously maintain the trimeric architecture and improve catalytic activity. In this study, we systematically engineered three structural regions of the MA37 fluorinase, including the catalytic core, distal region, and N-terminal region. Region-specific approaches were applied, including core optimization, distal-site engineering, and N-terminal remodeling. In addition, computational analyses were used to guide site selection and assess mutation-induced structural changes. This strategy was applied to the fluorinase FLAMA37, yielding the variant MA37_V1 (A264V/R92G/Δ2-8), which showed approximately fourfold higher product formation under the standard endpoint assay, while its catalytic efficiency increased by approximately twofold and thermal stability was retained (Tm = 54 °C). Structural analysis and molecular dynamics simulations indicated that the A264V core mutation altered the active-site environment and was associated with shorter distances among F-, SAM, and key catalytic residues. The distal R92G mutation was associated with increased substrate-channel opening, and hydrophobicity-guided N-terminal remodeling further improved activity without compromising thermal stability. This multi-shell approach complements conventional catalytic-pocket optimization by extending MA37 engineering to multiple structurally distinct regions.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00438",
+      "openalex_id": "https://openalex.org/W7254549205",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Compact PAM-Free TIGR-TasR Nuclease for Scarless Genome Editing in E. coli and K. pneumoniae",
+      "authors": [
+        "Mingze Niu",
+        "Haihuai He",
+        "Qiang Chen"
+      ],
+      "journal": "ACS Synthetic Biology",
+      "date": "2026-12-25",
+      "doi": "https://doi.org/10.1021/acssynbio.6c00741",
+      "abstract": "Bacterial genome editing relies heavily on CRISPR-Cas nucleases, whose protospacer-adjacent motif (PAM) requirement restricts target choice and whose large effectors increase plasmid burden. Here, we introduce ParTasR, a compact (∼38 kDa) TIGR-Tas nuclease that is guided by a dual-spacer tigRNA and requires no PAM, as a scarless editing platform in Escherichia coli. ParTasR efficiently deleted lacZ, galK, and hisD. Because a single transcribed TIGR array yields multiple mature tigRNAs, one construct also supported simultaneous two-gene deletion and one-step excision of ∼21−34 kb cryptic prophages. This PAM-free recognition further permitted precise editing of short genes that contain no target site for Cas9 or Cas12a. Exchanging one antibiotic-resistant marker on the helper plasmid adapted the system to Klebsiella pneumoniae. Together, these results show that ParTasR, a compact, PAM-free editing platform, expands the accessible genomic space in bacteria.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acssynbio.6c00741",
+      "openalex_id": "https://openalex.org/W7254721189",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Changes in the Behaviour of Synthetic Multi-Gene Circuits across Evolutionary Time",
       "authors": [
@@ -33,7 +101,7 @@
       "journal": "ACS Synthetic Biology",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1021/acssynbio.6c00574",
-      "abstract": "Evolutionary loss-of-function limits the deployment of synthetic gene circuits in biomedical and industrial applications. Mutations which reduce circuit activity alleviate host burden and rapidly dominate the population. While the evolutionary performance of simple one-gene circuits is increasingly well-predicted, the evolutionary behaviours of more complex multi-gene dynamic circuits remain poorly understood. Here, we develop a multi-layer ODE framework coupled to Monte Carlo sampling to capture host−circuit interactions, strain competition and mutational uncertainty. For two-input logic gates, activator-based gates (AND/OR) gradually lose sensitivity through reduced activator expression, whereas repressor-based gates (NOR/NAND) can undergo qualitative output transformation due to loss of the output gene. AND/OR gates remain functional in low-input states, whereas NOR/NAND designs do not, although NOR/NAND gates can achieve greater output for the same burden, demonstrating evolutionary tendencies which should be accounted for in the circuit design process. Finally, we show a two-gene circuit exhibiting oscillatory or bistable dynamics has distinct evolutionary trajectories which are informed by the mutational proximity of low burden states. For this circuit topology, we show that oscillators are less evolutionarily stable than bistable systems as they more rapidly mutate into the low burden monostable region. Our results highlight the complex relationship between topology and evolutionary dynamics, with direct implications for the design of evolutionarily robust synthetic systems.",
+      "abstract": "Evolutionary loss-of-function limits the deployment of synthetic gene circuits in biomedical and industrial applications. Mutations which reduce circuit activity alleviate host burden and rapidly dominate the population. While the evolutionary performance of simple one-gene circuits is increasingly well-predicted, the evolutionary behaviours of more complex multi-gene dynamic circuits remain poorly understood. Here, we develop a multi-layer ODE framework coupled to Monte Carlo sampling to capture host-circuit interactions, strain competition and mutational uncertainty. For two-input logic gates, activator-based gates (AND/OR) gradually lose sensitivity through reduced activator expression, whereas repressor-based gates (NOR/NAND) can undergo qualitative output transformation due to loss of the output gene. AND/OR gates remain functional in low-input states, whereas NOR/NAND designs do not, although NOR/NAND gates can achieve greater output for the same burden, demonstrating evolutionary tendencies which should be accounted for in the circuit design process. Finally, we show a two-gene circuit exhibiting oscillatory or bistable dynamics has distinct evolutionary trajectories which are informed by the mutational proximity of low burden states. For this circuit topology, we show that oscillators are less evolutionarily stable than bistable systems as they more rapidly mutate into the low burden monostable region. Our results highlight the complex relationship between topology and evolutionary dynamics, with direct implications for the design of evolutionarily robust synthetic systems.",
       "oa_url": "https://doi.org/10.1021/acssynbio.6c00574",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1021/acssynbio.6c00574",
@@ -67,7 +135,7 @@
       "journal": "Biotechnology Journal",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1002/biot.70356",
-      "abstract": "Photonanozymes couple photocatalytic charge generation with enzyme‐mimetic catalysis, emerging as light‐regulated systems offering on‐demand spatiotemporal precision, wavelength‐tuned specificity, cascade self‐catalysis, and reversible field modulation. Unlike conventional nanozymes or chromophores plagued by aggregation, poor stability with fixed activity, photonanozymes offer high tunability, exceptional stability and multimodal catalytic specificity. This can be achieved by photogenerated electron–hole pairs to gate, enhance, or switch catalytic function, while photothermal synergy and defect engineering broaden versatility. Despite rapid growth, the mechanistic coupling between photogenerated carriers and enzyme‐mimetic cycles remains fragmented, with no unified framework connecting defect engineering, carrier dynamics, and substrate pre‐organization to catalytic outcomes. Challenges including uncontrolled defect density, rapid charge recombination, photothermal degradation, and poor reproducibility further impede translation. This review addresses these gaps by organizing photonanozyme activation into a five‐layer cascade; photon harvesting, charge separation, substrate pre‐organization, primary bond activation, and product release with catalyst regeneration by quantitatively comparing representative photonanozymes with natural enzymes and conventional nanozymes. Translational barriers limited tissue penetration, long‐term biocompatibility, and scalable manufacturing are critically examined. Emerging solutions such as second near‐infrared, upconversion activation, biodegradable architectures, and AI‐guided operando optimization are presented to overcome these cha. By consolidating mechanistic understanding into a design framework, this review guides the rational engineering of photonanozymes toward clinically translatable and industrially viable catalytic systems.",
+      "abstract": "Photonanozymes couple photocatalytic charge generation with enzyme-mimetic catalysis, emerging as light-regulated systems offering on-demand spatiotemporal precision, wavelength-tuned specificity, cascade self-catalysis, and reversible field modulation. Unlike conventional nanozymes or chromophores plagued by aggregation, poor stability with fixed activity, photonanozymes offer high tunability, exceptional stability and multimodal catalytic specificity. This can be achieved by photogenerated electron-hole pairs to gate, enhance, or switch catalytic function, while photothermal synergy and defect engineering broaden versatility. Despite rapid growth, the mechanistic coupling between photogenerated carriers and enzyme-mimetic cycles remains fragmented, with no unified framework connecting defect engineering, carrier dynamics, and substrate pre-organization to catalytic outcomes. Challenges including uncontrolled defect density, rapid charge recombination, photothermal degradation, and poor reproducibility further impede translation. This review addresses these gaps by organizing photonanozyme activation into a five-layer cascade; photon harvesting, charge separation, substrate pre-organization, primary bond activation, and product release with catalyst regeneration by quantitatively comparing representative photonanozymes with natural enzymes and conventional nanozymes. Translational barriers limited tissue penetration, long-term biocompatibility, and scalable manufacturing are critically examined. Emerging solutions such as second near-infrared, upconversion activation, biodegradable architectures, and AI-guided operando optimization are presented to overcome these cha. By consolidating mechanistic understanding into a design framework, this review guides the rational engineering of photonanozymes toward clinically translatable and industrially viable catalytic systems.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70356",
@@ -98,7 +166,7 @@
       "journal": "Biotechnology Journal",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1002/biot.70363",
-      "abstract": "The production of bispecific antibody (bsAb) molecules poses considerable challenges, such as chain mispairing, low yield, and suboptimal product purity. Conventional plasmid random integration (RI) method requires extensive screening efforts to achieve an optimal balance across various performance metrics. In contrast, the use of site‐specific integration (SSI) methods, such as recombinase‐mediated cassette exchange (RMCE), for bsAb expression offer the inherent advantage of reducing clonal variation, thereby substantially decreasing the screening workload. However, this approach demands precise regulation of the expression levels of each gene, which is essential for improving both the yield and quality of the final product. In this study, we systematically investigated the effects of different promoter combinations on DuetMabs production in two host cell lines (CHO‐K1 and CHOZN) utilizing an RMCE‐based SSI platform. In CHO‐K1 cells, hybrid promoter configurations achieved bsAb‐A titers ranging from 3.5 to 4 g/L and achieved monomer purity of approximately 90%, markedly surpassing the monomer purity (∼55%) observed with a four‐CMV promoter arrangement. Notably, host cell dependency was observed. In CHOZN cells, the use of four CMV promoters resulted in the highest monomer proportion (∼85%), although the corresponding titer was lower compared to that obtained with hybrid promoter combinations. Validation with a second bsAb‐B molecule corroborated that the trends in titer and purity were consistent across identical host–promoter pairings. These results underscore that, within an SSI platform, rational promoter combination design is critical for optimizing bsAb titer, stability, and product quality in a host cell line‐dependent manner.",
+      "abstract": "The production of bispecific antibody (bsAb) molecules poses considerable challenges, such as chain mispairing, low yield, and suboptimal product purity. Conventional plasmid random integration (RI) method requires extensive screening efforts to achieve an optimal balance across various performance metrics. In contrast, the use of site-specific integration (SSI) methods, such as recombinase-mediated cassette exchange (RMCE), for bsAb expression offer the inherent advantage of reducing clonal variation, thereby substantially decreasing the screening workload. However, this approach demands precise regulation of the expression levels of each gene, which is essential for improving both the yield and quality of the final product. In this study, we systematically investigated the effects of different promoter combinations on DuetMabs production in two host cell lines (CHO-K1 and CHOZN) utilizing an RMCE-based SSI platform. In CHO-K1 cells, hybrid promoter configurations achieved bsAb-A titers ranging from 3.5 to 4 g/L and achieved monomer purity of approximately 90%, markedly surpassing the monomer purity (∼55%) observed with a four-CMV promoter arrangement. Notably, host cell dependency was observed. In CHOZN cells, the use of four CMV promoters resulted in the highest monomer proportion (∼85%), although the corresponding titer was lower compared to that obtained with hybrid promoter combinations. Validation with a second bsAb-B molecule corroborated that the trends in titer and purity were consistent across identical host-promoter pairings. These results underscore that, within an SSI platform, rational promoter combination design is critical for optimizing bsAb titer, stability, and product quality in a host cell line-dependent manner.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70363",
@@ -134,7 +202,7 @@
       "journal": "Biotechnology Journal",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1002/biot.70364",
-      "abstract": "Gibberellin A 4 (GA 4) is an agriculturally important bioactive C 19 gibberellin, but its production by Fusarium fujikuroi is complicated by diverse metabolites and costly separation. Here, we engineered Yarrowia lipolytica Δ ku70 for de novo GA 4 biosynthesis using a modular strategy. An upstream ent‐ kaurenoic acid (KA) biosynthetic module was established by expressing GfCPS/KS and GfP450‐4. Optimization of P450 electron transfer and enhancement of the mevalonate pathway increased the KA titer to 57.57 ± 0.87 mg/L. A downstream GA 4 biosynthetic module was then constructed by introducing F. fujikuroi P450‐1 and P450‐2. GA 4 production was further improved by enhancing acetyl‐CoA and NADPH supply, optimizing P450 spatial organization through protein scaffolding and enzyme fusion, applying semi‐rational P450‐1 engineering, and integrating multiple copies of key upstream genes. The final strain achieved GA 4 titers of 26.50 ± 0.89 mg/L in shake‐flask cultures and 202.72 ± 9.60 mg/L during fed‐batch fermentation in a 5‐L bioreactor. This study demonstrates that enhanced precursor supply, optimization of the P450 electron transfer system, and improved spatial organization of P450 enzymes are key to efficient GA 4 production and provides a strategy for the de novo biosynthesis of GA 4 and its derivatives.",
+      "abstract": "Gibberellin A4 (GA4) is an agriculturally important bioactive C19 gibberellin, but its production by Fusarium fujikuroi is complicated by diverse metabolites and costly separation. Here, we engineered Yarrowia lipolytica Δku70 for de novo GA4 biosynthesis using a modular strategy. An upstream ent-kaurenoic acid (KA) biosynthetic module was established by expressing GfCPS/KS and GfP450-4. Optimization of P450 electron transfer and enhancement of the mevalonate pathway increased the KA titer to 57.57 ± 0.87 mg/L. A downstream GA4 biosynthetic module was then constructed by introducing F. fujikuroi P450-1 and P450-2. GA4 production was further improved by enhancing acetyl-CoA and NADPH supply, optimizing P450 spatial organization through protein scaffolding and enzyme fusion, applying semi-rational P450-1 engineering, and integrating multiple copies of key upstream genes. The final strain achieved GA4 titers of 26.50 ± 0.89 mg/L in shake-flask cultures and 202.72 ± 9.60 mg/L during fed-batch fermentation in a 5-L bioreactor. This study demonstrates that enhanced precursor supply, optimization of the P450 electron transfer system, and improved spatial organization of P450 enzymes are key to efficient GA4 production and provides a strategy for the de novo biosynthesis of GA4 and its derivatives.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70364",
@@ -163,7 +231,7 @@
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1002/biot.70370",
       "abstract": "",
-      "oa_url": null,
+      "oa_url": "https://doi.org/10.1002/biot.70370",
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70370",
       "openalex_id": "https://openalex.org/W7254329850",
@@ -183,11 +251,49 @@
       "journal": "Biotechnology Journal",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1002/biot.70361",
-      "abstract": "Crocetin is a high‐value carotenoid derived from saffron and exhibits diverse food‐related and pharmacological activities. Methanol can be produced by hydrogenation of CO 2 and represents a non‐food, sustainable feedstock that is consistent with carbon‐neutrality goals. Methylotrophic yeasts such as Komagataella phaffii possess native methanol‐assimilation pathways. In this study, we systematically engineered K. phaffii for crocetin production. First, by screening enzymes of the downstream heterologous pathway, we successfully established the crocetin biosynthetic route. Second, the bottleneck enzyme CrtZ was rationally engineered to obtain a novel V50K mutant with higher product formation under the tested endpoint conditions. Third, the precursor supply pathway was reinforced through overexpression of ERG10, ERG13, and ERG19. Using methanol as the carbon source, the engineered strain produced 60.59 ± 0.37 mg/L crocetin in a 1.5‐L bioreactor. To our knowledge, this study represents the first microbial fermentation strategy for crocetin production using methanol as the carbon source.",
+      "abstract": "Crocetin is a high-value carotenoid derived from saffron and exhibits diverse food-related and pharmacological activities. Methanol can be produced by hydrogenation of CO2 and represents a non-food, sustainable feedstock that is consistent with carbon-neutrality goals. Methylotrophic yeasts such as Komagataella phaffii possess native methanol-assimilation pathways. In this study, we systematically engineered K. phaffii for crocetin production. First, by screening enzymes of the downstream heterologous pathway, we successfully established the crocetin biosynthetic route. Second, the bottleneck enzyme CrtZ was rationally engineered to obtain a novel V50K mutant with higher product formation under the tested endpoint conditions. Third, the precursor supply pathway was reinforced through overexpression of ERG10, ERG13, and ERG19. Using methanol as the carbon source, the engineered strain produced 60.59 ± 0.37 mg/L crocetin in a 1.5-L bioreactor. To our knowledge, this study represents the first microbial fermentation strategy for crocetin production using methanol as the carbon source.",
       "oa_url": null,
       "license": null,
       "journal_url": "https://doi.org/10.1002/biot.70361",
       "openalex_id": "https://openalex.org/W7254337673",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A genome-mined and engineered promoter-5′UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens",
+      "authors": [
+        "Yibin Qiu",
+        "Waibin Duan",
+        "Ying Li",
+        "Min Chen",
+        "Zhen Li",
+        "Ziang Zhang",
+        "Sha Li",
+        "Peng Lei",
+        "Hong Xu"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-12-23",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102602",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102602",
+      "openalex_id": "https://openalex.org/W7254187787",
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
@@ -629,6 +735,181 @@
       }
     },
     {
+      "title": "Harnessing Hydrogenases for Sustained Hydrogen Conversion: From Biological Catalysis to Industrial Applications",
+      "authors": [
+        "Yongjun Mao",
+        "Jinqiao Zhao",
+        "Anping Zeng",
+        "Jianming Liu"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-21",
+      "doi": "https://doi.org/10.1002/biot.70359",
+      "abstract": "Hydrogenases catalyze H2 conversion at Fe- and Ni-containing active sites and provide a basis for biological hydrogen production, fuel cells and reductive biocatalysis. A central question is why hydrogenase catalytic activity often fails to translate into sustained output from an electrode, photochemical assembly, or cellular pathway. Progress in structural biology, spectroscopy and protein engineering has revealed how the cofactor environment and pathways for gas, proton, and electron transfer govern catalytic behavior. At the same time, studies of enzyme-material assemblies have shown that substrate supply, interfacial electron transfer and support stability can become limiting even when the enzyme remains catalytically competent. This review discusses these developments across [FeFe]-, [NiFe]-, and [Fe]-hydrogenases and their principal applications. Particular attention is given to the relationships between catalytic bias and reversibility, O2 protection and active turnover, and enzyme loading and effective catalyst utilization. These relationships provide a basis for understanding why a molecular improvement may produce different outcomes in different systems. We further examine cofactor maturation, operational stability, and process integration, and relate them to cumulative product formation and catalyst lifetime. Connecting these aspects offers a view from the optimization of individual hydrogenase properties to the development of systems capable of sustained hydrogen conversion.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70359",
+      "openalex_id": "https://openalex.org/W7253852559",
+      "primary_topic": {
+        "id": "https://openalex.org/T11626",
+        "display_name": "Metalloenzymes and iron-sulfur proteins",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1303",
+          "display_name": "Biochemistry"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Mechanistic Understanding of Viral Breakthrough in Biopharmaceutical Virus Filtration: A Critical Review",
+      "authors": [
+        "Xinwei Su",
+        "Yingzi Cui",
+        "Xiangrong Chen",
+        "Tuanfeng Ma",
+        "Jianquan Luo",
+        "Rong Fan",
+        "Yinhua Wan"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-21",
+      "doi": "https://doi.org/10.1002/biot.70357",
+      "abstract": "Virus filtration is a critical unit operation for ensuring the viral safety of antibody products. Although generally robust, viral retention might substantially decrease under non-ideal operating conditions. Such retention failures involve coupled mechanisms, and insufficient mechanistic understanding limits breakthrough management and hinders rational process design. Therefore, this review summarizes recent advances in the microscopic mechanisms of viral breakthrough, focusing on viral transport and interfacial interactions. Low flux and process interruptions increase the relative contribution of Brownian diffusion, enabling previously captured viruses to migrate toward larger connected pathways and increasing breakthrough risk. Meanwhile, electrostatic and hydrophobic interactions among viruses, proteins, and membrane materials regulate viral adsorption, retention, and release. Proteins can further destabilize retention through competition for membrane binding sites. These findings indicate that viral breakthrough is governed by the coupling of transport and interfacial processes rather than either mechanism alone. However, quantitative relationships linking transport conditions to interfacial interactions remain poorly resolved. Emerging data-driven and physics-informed modeling approaches offer opportunities to integrate process variables, membrane properties, transport phenomena, and interaction kinetics. A mechanistic understanding of these coupled effects could improve prediction of viral breakthrough and guide rational design of robust virus filters and filtration processes.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70357",
+      "openalex_id": "https://openalex.org/W7253874425",
+      "primary_topic": {
+        "id": "https://openalex.org/T11124",
+        "display_name": "Protein purification and stability",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "In Silico Design and Evaluation of a Candidate Multi‐Epitope mRNA Vaccine against Eastern Equine Encephalitis Virus",
+      "authors": [
+        "Rongliu Qin",
+        "Yuying Luo",
+        "Ziyou Zhou",
+        "Yizhong Xu",
+        "Xu Wu",
+        "侯燕群",
+        "Jie Chen",
+        "Fei Zhu",
+        "Pinhua Pan"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-21",
+      "doi": "https://doi.org/10.1002/biot.70358",
+      "abstract": "Eastern equine encephalitis virus (EEEV) causes severe encephalitis and high mortality, yet no human vaccine is licensed for general use. Here, reverse vaccinology and immunoinformatics were used to design a candidate multi-epitope mRNA vaccine. CTL, HTL, and LBL epitopes were predicted from eight EEEV proteins. Four adjuvant configurations were compared, and the RS09-containing V4 construct was prioritized based on its predicted physicochemical properties. V4 comprised 376 amino acids (40.89 kDa). Selected epitopes showed 91%-100% sequence conservation across 473 unique complete genome sequences representing EEEV, Madariaga virus, and EEEV lineages II-IV, with a mean predicted population coverage of 94.01% across 12 populations. The human codon-optimized tPA-V4 open reading frame was 1179 bp, with a codon adaptation index (CAI) of 0.9553. Molecular docking yielded a HADDOCK score of -415.3 ± 6.5 for the V4-TLR4/MD-2 complex, while MM/PBSA estimated a mean binding free energy of -145.17 ± 9.98 kcal/mol across three independent 100-ns simulations. C-ImmSim predicted humoral and cellular responses following three simulated administrations. Overall, the proposed construct represents a computationally prioritized candidate requiring experimental evaluation of expression, immunogenicity, neutralization, and protection.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70358",
+      "openalex_id": "https://openalex.org/W7253887305",
+      "primary_topic": {
+        "id": "https://openalex.org/T12576",
+        "display_name": "vaccines and immunoinformatics approaches",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Correction to “A 3D Bioprinted Gelatine‐Based Bilayer Hydrogel Dressing Loaded With Curcumin and Ciprofloxacin Hydrochloride With Antibacterial, Anti‐Inflammatory and Antioxidative Properties”",
+      "authors": [],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-21",
+      "doi": "https://doi.org/10.1002/biot.70360",
+      "abstract": "Z. Feng, J. Liu, Y. Lu, et al., “A 3D Bioprinted Gelatine-Based Bilayer Hydrogel Dressing Loaded With Curcumin and Ciprofloxacin Hydrochloride With Antibacterial, Anti-Inflammatory and Antioxidative Properties,” Biotechnology Journal 20, no. 2 (2025): e202400556, https://doi.org/10.1002/biot.202400556. In Figure 8 (1 day), the images of the GACCur50 group were incorrect. The GACCur20 group images were left in place instead of being replaced with the corresponding GACCur50 group images for day 1. The corrected Figure 8 is shown below. We apologize for this error.",
+      "oa_url": "https://doi.org/10.1002/biot.70360",
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70360",
+      "openalex_id": "https://openalex.org/W7253889715",
+      "primary_topic": {
+        "id": "https://openalex.org/T10771",
+        "display_name": "Wound Healing and Treatments",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2746",
+          "display_name": "Surgery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Systematic Evaluation of Three Genetic Engineering Strategies for Afucosylated Antibody Production in CHO Cells: Impacts on Glycosylation, Process Performance, and Titers",
+      "authors": [
+        "Teng Huang",
+        "Yang Yu",
+        "Qiyi Chen",
+        "Xiangdong Wang",
+        "Meihong Fu",
+        "Li Han",
+        "Yan Gu",
+        "Yang Li",
+        "Ye Yuan",
+        "Kaisong Zhou",
+        "Shuqing Chen"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-21",
+      "doi": "https://doi.org/10.1002/biot.70351",
+      "abstract": "Afucosylation at Asn-297 of monoclonal antibodies (mAbs) substantially enhances antibody-dependent cell-mediated cytotoxicity (ADCC), which is a critical function for certain therapeutic anti-tumor mAbs. Although several strategies to enhance ADCC have been individually documented, their comparative effects on CHO cell performance, antibody productivity, and afucosylation efficiency remain underexplored. Here, we systematically analyze three approaches and provide data-driven insights to guide the selection of optimal platforms for ADCC-enhanced antibody production. We compared three production strategies with three different pathway-blockage mechanisms for afucosylated mAb production, using Trastuzumab and Rituximab as models. The method of FUT8 knockout yielded completely afucosylated recombinant mAbs, markedly enhanced ADCC activity, and maintained robust process performance. The mAb and RMD co-expression method similarly preserved process performance while producing highly afucosylated mAbs with significantly enhanced ADCC. In contrast, co-expression with GnTIII using the constructs tested here resulted in reduced antibody expression levels, and the reduction in fucosylation and enhancement of ADCC were less pronounced than those observed with the other two strategies and required further optimization. Our findings demonstrated that both FUT8-KO and RMD co-expression are effective strategies for producing ADCC-enhanced antibodies, with no significant differences observed in either process performance or final antibody quality for afucosylated antibody production.",
+      "oa_url": "https://doi.org/10.1002/biot.70351",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1002/biot.70351",
+      "openalex_id": "https://openalex.org/W7253897215",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Bacterial Membrane Vesicles as Versatile Elicitors for Accessing Structurally Unprecedented Natural Products",
       "authors": [
         "Aya Yoshimura",
@@ -992,6 +1273,38 @@
       "journal_url": "https://doi.org/10.1021/cbv021i012_1967738",
       "openalex_id": "https://openalex.org/W7252848583",
       "primary_topic": {}
+    },
+    {
+      "title": "Integrated Genomic and Phenotypic Characterisation of Virulence in Salmonella Typhimurium and Salmonella Hessarek",
+      "authors": [
+        "Lingyun Li",
+        "Kapil K. Chousalkar",
+        "Andrea R. McWhorter"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-18",
+      "doi": "https://doi.org/10.1111/1751-7915.70496",
+      "abstract": "Non-typhoidal Salmonella remains a leading cause of foodborne disease worldwide, and its public health significance is closely related to its capacity for environmental persistence and host infection. Although Salmonella (S.) Typhimurium is well characterised, the virulence potential of the emerging serovar S. Hessarek remains poorly understood. This study compared two S. typhimurium strains and four S. Hessarek strains on their virulence profile. Comparative genomics showed that S. Hessarek and S. typhimurium shared largely conserved virulence-associated gene profiles, with differences in pathogenicity island distribution. C63PI was detected only in S. Hessarek strains and may contribute to environmental persistence-related traits. Biofilm morphotypes, biomass and cell metabolic activity within biofilm were assessed under different media and temperature conditions, followed by epithelial cell invasion using Caco-2 cells, pathogenicity in the Caenorhabditis elegans survival model and comparative genomic analysis of virulence-associated determinants. Biofilm morphotype varied with medium and incubation temperature, and temperature significantly influenced biofilm biomass and cell metabolic activity. However, better environmental persistence may not indicate greater virulence to hosts. ATCC 14028 produced the least biofilm at 25°C yet exhibited the greatest invasion capacity in Caco-2 cells and the highest virulence in the Caenorhabditis elegans assay. S. Hessarek strains SH 3 and SH 4 were strong biofilm formers and displayed pathogenicity similar to ATCC 14028, suggesting that this emerging serovar may pose a food safety concern. These findings demonstrate that selected S. Hessarek strains possess substantial virulence potential and there is variation in invasive capacity between strains. Future investigations in animal models are needed for in vivo virulence.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70496",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70496",
+      "openalex_id": "https://openalex.org/W7252899621",
+      "primary_topic": {
+        "id": "https://openalex.org/T10486",
+        "display_name": "Salmonella and Campylobacter epidemiology",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1106",
+          "display_name": "Food Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
     },
     {
       "title": "A Transcription-Translation Array Platform for Spatially Resolved Analysis of Interfacial Enzyme Activity",
@@ -1755,6 +2068,39 @@
       }
     },
     {
+      "title": "Interpretation of Centrifugal Ultrafiltration Data for mRNA Therapeutics",
+      "authors": [
+        "Amin Javidanbardan",
+        "Ziqiao Wang",
+        "Maria del Carme Pons Royo",
+        "Andrew L. Zydney"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-14",
+      "doi": "https://doi.org/10.1002/biot.70355",
+      "abstract": "Centrifugal ultrafiltration is widely used for concentration and buffer exchange of messenger RNA (mRNA) in laboratory-scale sample preparation and in initial screening of membranes before larger-scale process development activities. However, the factors controlling the performance of centrifugal ultrafiltration devices are still poorly understood. In this study, we systematically evaluated the performance of nine commercially available centrifugal ultrafiltration devices for concentrating two clinically relevant RNA constructs: a 2117-nucleotide firefly luciferase (Fluc) mRNA and a 9442-nucleotide self-amplifying RNA (saRNA). The effects of membrane molecular weight cut-off, centrifugal force, and initial mRNA concentration on both mRNA retention and conversion (filtration volume) were examined. Although the 100 kDa membranes consistently achieved high retention for the saRNA (>98%), significant transmission of the Fluc mRNA (MW ≈ 700 kDa) and even the larger saRNA (MW ≈ 3,100 kDa) was observed with the 300 kDa MWCO membranes, particularly at high centrifugal speeds. The data were analyzed by accounting for mRNA accumulation during operation at high conversion and concentration polarization effects in the different devices. These results provide important insights into how to select appropriate centrifugal filters and how to properly interpret the ultrafiltration data.",
+      "oa_url": "https://doi.org/10.1002/biot.70355",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/biot.70355",
+      "openalex_id": "https://openalex.org/W7251673127",
+      "primary_topic": {
+        "id": "https://openalex.org/T10197",
+        "display_name": "Membrane Separation Technologies",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2312",
+          "display_name": "Water Science and Technology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Genetic Dissection of Persiathiacin Biosynthesis Defines Hierarchical P450 Oxidations and Reveals a More Potent Antitubercular Intermediate",
       "authors": [
         "Felaine Anne Sumang",
@@ -2444,6 +2790,458 @@
       }
     },
     {
+      "title": "Armoured Probiotics With Biogenic Selenium Nanoparticles and Mesoporous Polydopamine‐Bridged Quercetin for Synergistic Colitis Therapy via ROS Scavenging, Microbiota Modulation and Mucosal Repair",
+      "authors": [
+        "Xi Chen",
+        "Renyu Jin",
+        "Yunshan Zhang",
+        "Hao Zheng",
+        "Weihua Chu"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1111/1751-7915.70502",
+      "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease driven by gut microbiota dysbiosis, excessive oxidative stress and intestinal barrier disruption, yet current single-target therapies fail to address these interconnected pathological processes. Here, we develop an armoured probiotic platform (MQ-Se@Lr) by integrating selenium nanoparticle-enriched Lacticaseibacillus rhamnosus with mesoporous polydopamine-mediated quercetin conjugation. Network pharmacology identifies quercetin as a mucosal-repair candidate, whereas biogenic selenium nanoparticles confer potent ROS-scavenging capacity; the mesoporous polydopamine coating further enhances gastrointestinal tolerance without compromising bacterial viability. In both prophylactic and therapeutic DSS-induced colitis models, oral administration of MQ-Se@Lr alleviated body weight loss, colonic shortening and mucosal damage, whereas restoring tight junction proteins (Occludin and ZO-1), suppressing oxidative stress and inflammatory cytokines (TNF-α, IL-6, IL-1β) and modulating gut microbiota composition, including increased Firmicutes/Bacteroidetes ratio and recovery of beneficial genera such as Lactobacillus and Lachnospiraceae. Collectively, this work establishes a multifunctional living therapeutic platform that integrates ROS scavenging, microbiota regulation and mucosal repair, offering a promising strategy for next-generation probiotic-based interventions in IBD.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70502",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70502",
+      "openalex_id": "https://openalex.org/W7250375250",
+      "primary_topic": {
+        "id": "https://openalex.org/T10141",
+        "display_name": "Probiotics and Fermented Foods",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1106",
+          "display_name": "Food Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Leveraging a hybrid cross-disciplinary training model to accelerate global bioinformatics capacity",
+      "authors": [
+        "Tarás K. Oleksyk",
+        "Daryna Yakymenko",
+        "Sylwia Bożek",
+        "Viorel Munteanu",
+        "Wojciech Pilch",
+        "Zoia Comarova",
+        "Victor Gordeev",
+        "Grigore Boldirev",
+        "Nicolae Drabcinski",
+        "Dumitru Ciorbă",
+        "Viorel Bostan",
+        "Christopher E. Mason",
+        "Alexander G. Lucaci",
+        "Nadiia Kasianchuk",
+        "D. O. Nishchenko",
+        "Victoria Popic",
+        "Andrei Lobiuc",
+        "Mihai Covașă",
+        "Martin Hölzer",
+        "Joanna Polańska",
+        "Alex Zelikovsky",
+        "Vasili Braga",
+        "Mihai Dimian",
+        "Paweł P. Łabaj",
+        "Serghei Mangul"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03402-y",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.64898/2026.01.21.700760",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1038/s41587-026-03402-y",
+      "openalex_id": "https://openalex.org/W7125658768",
+      "primary_topic": {
+        "id": "https://openalex.org/T13937",
+        "display_name": "Genetics, Bioinformatics, and Biomedical Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "FDA proposes new rules for gene-editing therapies",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03408-6",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03408-6",
+      "openalex_id": "https://openalex.org/W7249471969",
+      "primary_topic": {
+        "id": "https://openalex.org/T13417",
+        "display_name": "Biomedical Ethics and Regulation",
+        "field": {
+          "id": "https://openalex.org/fields/29",
+          "display_name": "Nursing"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2910",
+          "display_name": "Issues, ethics and legal aspects"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "2026: research in review",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03424-6",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1038/s41587-026-03424-6",
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03424-6",
+      "openalex_id": "https://openalex.org/W7249487272",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "People",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03403-x",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03403-x",
+      "openalex_id": "https://openalex.org/W7249540711",
+      "primary_topic": {}
+    },
+    {
+      "title": "The global patent landscape of adeno-associated virus–based gene therapeutics",
+      "authors": [
+        "Kyeong-Weon Park",
+        "Dong-Won Kim",
+        "Ki‐Tae Kim",
+        "Woo-Jin Kim"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03398-5",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03398-5",
+      "openalex_id": "https://openalex.org/W7249552279",
+      "primary_topic": {
+        "id": "https://openalex.org/T10856",
+        "display_name": "Intellectual Property and Patents",
+        "field": {
+          "id": "https://openalex.org/fields/14",
+          "display_name": "Business, Management and Accounting"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1405",
+          "display_name": "Management of Technology and Innovation"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "There must be a place in heaven for people who nod",
+      "authors": [
+        "Valentina Greco"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03401-z",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03401-z",
+      "openalex_id": "https://openalex.org/W7249590794",
+      "primary_topic": {
+        "id": "https://openalex.org/T10726",
+        "display_name": "Career Development and Diversity",
+        "field": {
+          "id": "https://openalex.org/fields/32",
+          "display_name": "Psychology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3202",
+          "display_name": "Applied Psychology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "FDA probes tumor links to Zolgensma gene therapy",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03413-9",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03413-9",
+      "openalex_id": "https://openalex.org/W7249607362",
+      "primary_topic": {
+        "id": "https://openalex.org/T10613",
+        "display_name": "Virus-based gene therapy research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "First plasmid DNA immunotherapy gets FDA nod",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03412-w",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03412-w",
+      "openalex_id": "https://openalex.org/W7249645895",
+      "primary_topic": {
+        "id": "https://openalex.org/T10580",
+        "display_name": "Immunotherapy and Immune Responses",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Biotech news from around the world",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03407-7",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03407-7",
+      "openalex_id": "https://openalex.org/W7249854598",
+      "primary_topic": {
+        "id": "https://openalex.org/T14293",
+        "display_name": "Biotechnology and Related Fields",
+        "field": {
+          "id": "https://openalex.org/fields/14",
+          "display_name": "Business, Management and Accounting"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1405",
+          "display_name": "Management of Technology and Innovation"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "Tough on flying pests, safe for bees",
+      "authors": [
+        "Claire Turrell"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03414-8",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03414-8",
+      "openalex_id": "https://openalex.org/W7249861922",
+      "primary_topic": {
+        "id": "https://openalex.org/T11075",
+        "display_name": "Insect Resistance and Genetics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Accelerating drug discovery with DNA nanoswitches",
+      "authors": [
+        "Dario Ummarino"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03420-w",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03420-w",
+      "openalex_id": "https://openalex.org/W7249970055",
+      "primary_topic": {
+        "id": "https://openalex.org/T10207",
+        "display_name": "Advanced biosensing and bioanalysis techniques",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Plant-root-inspired bioadhesives for fixing blood vessels",
+      "authors": [
+        "Dario Ummarino"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03419-3",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03419-3",
+      "openalex_id": "https://openalex.org/W7250041829",
+      "primary_topic": {
+        "id": "https://openalex.org/T12906",
+        "display_name": "Surgical Sutures and Adhesives",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2746",
+          "display_name": "Surgery"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Quantifying single-cell CRISPR–Cas9 edits at scale",
+      "authors": [
+        "Dario Ummarino"
+      ],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03421-9",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03421-9",
+      "openalex_id": "https://openalex.org/W7250043789",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Adeno-associated viruses",
+      "authors": [],
+      "journal": "Nature Biotechnology",
+      "date": "2026-12-09",
+      "doi": "https://doi.org/10.1038/s41587-026-03399-4",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1038/s41587-026-03399-4",
+      "openalex_id": "https://openalex.org/W7250133268",
+      "primary_topic": {
+        "id": "https://openalex.org/T10613",
+        "display_name": "Virus-based gene therapy research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "MXene-enhanced electrochemical microneedle based on formate dehydrogenase for CO2 detection",
       "authors": [
         "Suhyeon Cha",
@@ -2854,6 +3652,75 @@
       }
     },
     {
+      "title": "Genome‐Resolved Functional Architecture of a Methane‐Fed Mixed Consortium for Single‐Cell Protein Production",
+      "authors": [
+        "Tianxiang Xu",
+        "Shohei Yasuda",
+        "Akihiko Terada"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1111/1751-7915.70498",
+      "abstract": "Methane (CH4)-based biorefineries that leverage methylotrophs are promising for converting CH4 into value-added compounds; however, the functions of methylotrophic communities remain poorly understood, limiting biorefinery dissemination. We present genome-resolved metagenomics of a rice-paddy-derived CH4-fed consortium for single-cell protein (SCP) production. We identified diverse carbon- and nitrogen-acquisition capabilities, along with broadly shared amino acid biosynthetic potential relevant to SCP production. Extractable protein represented 18.6% ± 2.7% of volatile suspended solids (VSS), and the specific CH4 consumption rate was 55.4 ± 5.9 mg CH4 g VSS-1 h-1. Among 18 recovered metagenome-assembled genomes (MAGs), methane-oxidizing bacteria (MOB) accounted for 12.7% of MAG-based community abundance; methanol-assimilating bacteria (MAB) accounted for 27.6%. Methanol transfer between MOB and MAB and the use of other released organic compounds by non-methylotrophic members emerged as candidate nutritional links. Genes for the serine and Calvin-Benson-Bassham cycles indicated CO2-assimilation potential, while a potentially novel Methylosarcina member carried nifHDK genes for N2 fixation. MAGs representing approximately 75% of MAG-based community abundance met the gene-based criteria for eight target amino acid biosynthesis modules. These findings provide a functional basis for testing how carbon and nitrogen supplies shape CH4-based microbial community composition, function and recoverable protein production potential.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70498",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70498",
+      "openalex_id": "https://openalex.org/W7248781399",
+      "primary_topic": {
+        "id": "https://openalex.org/T12688",
+        "display_name": "Microbial metabolism and enzyme function",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Functional Characterization of the para ‐Aminobenzoic Acid Branch Genes Involved in de Novo Folate Biosynthesis in Lactiplantibacillus plantarum",
+      "authors": [
+        "Zhen Liu",
+        "N Zhang",
+        "Jingjing Cao",
+        "Wen‐Jun Miao",
+        "Wei Ren",
+        "Xiong‐Hua Huang",
+        "Chen‐Jian Liu",
+        "Xiaoran Li"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-08",
+      "doi": "https://doi.org/10.1111/1751-7915.70497",
+      "abstract": "Lactiplantibacillus plantarum possesses the inherent capacity for de novo folate biosynthesis; however, in this species, the para-aminobenzoic acid (pABA) branch remains functionally uncharacterized because the canonical pabB, pabA and pabC genes are absent from its genome. This study aimed to functionally characterize the aroC gene and tryptophan biosynthesis genes (trpEG, trpE, trpG and trpD) in Lactiplantibacillus plantarum 4_3. We constructed derived strains with markerless deletions, chromosomal in situ complementation and overexpression of these target genes. During the 96 h fermentation, all deletion mutant strains exhibited significantly decreased pABA production at specific time points, reaching 72%-81% of the wild-type (WT) level. The ΔaroC, ΔtrpEG, ΔtrpG and ΔtrpD strains produced monoglutamyl folate production below the limit of quantification (LOQ) throughout the entire fermentation period, whereas the ΔtrpE strain produced detectable monoglutamyl folate only at late stages, with production at 84 h and 96 h reaching only 18% and 9% of the WT level, respectively. Conversely, overexpression of the trpE, trpG or trpD genes significantly increased pABA production at specific time points, reaching 159%-293% of the WT/pMG36e level; overexpression of the trpG or trpD genes significantly increased monoglutamyl folate production at specific time points, reaching 156%-608%. RT-qPCR analysis suggested the TrpD protein as a candidate modulator of the pABA branch: its deletion triggered the strongest compensatory transcriptional response, and its overexpression broadly activated the genes of this branch. Scanning electron microscopy further revealed structural alterations of the cell wall surface following genetic manipulation of these genes. Collectively, these results established that tryptophan biosynthesis genes perform a dual biosynthetic role in L. plantarum and highlighted the trpD gene as a priority target for engineering high-folate probiotic strains.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70497",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70497",
+      "openalex_id": "https://openalex.org/W7249789267",
+      "primary_topic": {
+        "id": "https://openalex.org/T10499",
+        "display_name": "Folate and B Vitamins Research",
+        "field": {
+          "id": "https://openalex.org/fields/29",
+          "display_name": "Nursing"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2916",
+          "display_name": "Nutrition and Dietetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
       "title": "Development of Novel Artificial Promoters in Saccharomyces Cerevisiae and Their Application in 7-Dehydrocholesterol Production",
       "authors": [
         "Xiaojing Guo",
@@ -2906,6 +3773,229 @@
       "primary_topic": {
         "id": "https://openalex.org/T10521",
         "display_name": "RNA and protein synthesis mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Two‐Stage Workflow for Efficient Preparation of PQQ‐Dependent Methanol Dehydrogenase",
+      "authors": [
+        "Yan Wang",
+        "Haichuan Zhou",
+        "Min Wu",
+        "Huifeng Jiang"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1002/biot.70352",
+      "abstract": "Pyrroloquinoline quinone (PQQ)-dependent methanol dehydrogenases (MDHs), including MxaFI- and XoxF-type isoforms, are critical for environmental methane and methanol metabolism and show promising prospects for industrial methanol bioconversion. In this study, we established a two-stage workflow for the efficient preparation of MxaFI-type MDHs, which integrates heterologous production of the Ca2 +-free, PQQ-containing protein in Escherichia coli with the subsequent in vitro Ca2 + incorporation for holoenzyme reconstitution. Leveraging this strategy, we successfully acquired a MxaFI type MDH from Methylobacterium extorquens AM1 and identified a novel homolog from the earthworm nephridial symbiont Verminephrobacter eiseniae. This optimized workflow provides a robust technical platform for rapidly obtaining functional PQQ-dependent MDHs, facilitating their discovery and engineering and thereby promoting broader applications in industrial methanol bioconversion.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70352",
+      "openalex_id": "https://openalex.org/W7247541652",
+      "primary_topic": {
+        "id": "https://openalex.org/T12688",
+        "display_name": "Microbial metabolism and enzyme function",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Omics‐Guided Sugar Transporter Discovery for Microbial Biomass Conversion",
+      "authors": [
+        "Laurens Lambrecht",
+        "Inge Van Bogaert"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1002/biot.70348",
+      "abstract": "Lignocellulosic biomass is one of the most abundant renewable feedstocks for the sustainable microbial production of value-added chemicals. However, widely used industrial microorganisms generally lack the capacity to efficiently import and metabolize the pentose sugars xylose and arabinose, the second and third most abundant sugars after glucose. They also frequently exhibit limited utilization of cellobiose, the main product released during cellulose hydrolysis. Although extensive metabolic engineering has enabled pentose and cellobiose utilization, improving their uptake remains a critical bottleneck in advancing lignocellulosic bioprocesses. Additionally, there is also a need for transporters capable of supporting the co-consumption of glucose and pentose sugars. To address these challenges, omics-driven strategies have significant potential to reveal putative sugar transporters across fungi, yeasts, and bacteria, particularly given that substantial underexplored ecological niches and publicly available datasets remain largely untapped. In this review, we discuss bioinformatic workflows, in silico analyses, and experimental methods relevant for sugar transporter discovery and characterization, followed by an overview of recent discoveries of promising transporters for xylose, arabinose, and cellobiose uptake identified through the application of these computational and experimental methods in combination with omics technologies.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70348",
+      "openalex_id": "https://openalex.org/W7247641539",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Rational Vector Design for Robust Expression of Diverse Modalities via Targeted Integration",
+      "authors": [
+        "Shengyuan Zhao",
+        "Lin‐Chien Huang",
+        "Qinghao Zhang",
+        "William John Feaver",
+        "Johan Jeong",
+        "Gabriele Vincelli",
+        "Nicholas A. Pierson",
+        "Lin Zhang"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1002/biot.70350",
+      "abstract": "As biotherapeutic modalities become increasingly complex and the demand for advanced therapies continues to grow, there is an urgent need for highly efficient and streamlined cell line development platforms that deliver both robust expression and superior product quality. To address this need, we demonstrated the utility of a dual-landing-pad targeted integration (TI) CHO expression platform featuring two highly transcriptionally active loci for the development of three distinct modalities: a monoclonal antibody, a bispecific antibody with a two-armed scFv-Fc x Fab-Fc format, and a single-chain multi-specific molecule. We found that incorporating a cHS4 insulator between adjacent transcription units, optimizing gene positioning within each targeting vector at each locus, and increasing gene copy number could enhance both transcript and protein expression across all three modalities. Furthermore, for the bispecific antibody, rotating the positions of LC, HC, and scFvFc within the same vector revealed that the LHS (LC-HC-scFvFc) configuration achieved the optimal chain balance required for superior product quality. In summary, by utilizing rational vector design to address the inherent gene copy number constraints of the TI system, we harness its speed and precision to expedite cell line development while achieving the high expression levels and consistent product quality required for manufacturing biotherapeutics.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70350",
+      "openalex_id": "https://openalex.org/W7247653668",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Curcumin Loaded CuS/Silica Xerogel Nanocomposite: A Near Infrared (NIR) Light‐Activated Curcumin Release With Synergistic Photothermal and Photodynamic Antibacterial Effects",
+      "authors": [
+        "Abdurrahman Mustafa",
+        "Ahmed AlSarori",
+        "Duygu Yanardağ",
+        "İsmail Cihan Kaya",
+        "Hasan Akyıldız",
+        "Hüseyin Deveci",
+        "Gülcihan Guzel Kaya"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1002/biot.70353",
+      "abstract": "CuS/silica xerogel nanocomposite was designed as a light-activated carrier by a cost-effective sol-gel technique. The structural, morphological, optical, and textural properties as well as photothermal and photodynamic effects of the nanocomposites including different CuS ratio were investigated. Under NIR light, nanocomposite suspensions exhibited a temperature increase and ROS generation. The temperature of the nanocomposite including 10 wt.% CuS reached 43.8°C in 10 min (photothermal conversion efficiency: 46.65%). To determine the maximum loading efficiency, curcumin incorporation was conducted at three distinct stages: prior to gelation, during aging, and post-drying. The highest loading efficiency was specified as 93.0% in the aging stage. The release experiments showed enhanced curcumin release under NIR light. In the antibacterial activity tests, at high nanocomposite concentrations, no significant influence of light was observed. However, with the suspension concentration of 250 µg mL-1, NIR light-triggered curcumin release as well as photothermal/photodynamic effects improved antibacterial activity. The antibacterial activity against S. aureus and E. coli was determined as 98.56% and 97.55%, respectively. Mechanistic experiments revealed that curcumin release was the dominant contributor to antibacterial activity, followed by photothermal effect, and minor photodynamic contribution. These findings demonstrate the potential of curcumin-loaded CuS/silica xerogel nanocomposite as an NIR-responsive antibacterial platform.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70353",
+      "openalex_id": "https://openalex.org/W7247769341",
+      "primary_topic": {
+        "id": "https://openalex.org/T10782",
+        "display_name": "Nanoplatforms for cancer theranostics",
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2204",
+          "display_name": "Biomedical Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Machine Learning‐Assisted Early Biopharmaceutical CHO Cell Line Selection Using Label‐Free Multimodal Nonlinear Optical Microscopy",
+      "authors": [
+        "Jindou Shi",
+        "Alexander Ho",
+        "Janet Elise Sorrells",
+        "Edita Aksamitiene",
+        "Eric James Chaney",
+        "Kevin K. D. Tan",
+        "Aneesh Alex",
+        "Remben V. Talaban",
+        "Darold R. Spillman",
+        "Marina Marjanović",
+        "Minh Doan",
+        "Gary B. Finka",
+        "Mark Reid Groseclose",
+        "Steve R. Hood",
+        "Stephen A. Boppart"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1002/biot.70343",
+      "abstract": "The identification of high-performing Chinese hamster ovary (CHO) cell lines remains an important challenge in biopharmaceutical development, as conventional selection workflows often require extensive clonal expansion and downstream screening while offering limited capability to characterize early phenotypic heterogeneity at the single-cell level. Here, we evaluate whether label-free multimodal nonlinear optical signatures can provide discriminative single-cell information to support early CHO cell line selection at pre-clonal and early clonal development stages. Using nonlinear optical microscopy, we acquired intrinsic metabolic and structural contrasts from eight recombinant monoclonal antibody-producing CHO cell populations, including six monoclonal lines derived from two parental transfection pools, cultured across six passages. We performed quantitative single-cell profiling and classification, achieving consistently high performance across all passages, with balanced accuracies exceeding 0.96. Low-dimensional feature embeddings revealed passage-dependent evolution of cell line separability. Feature importance analysis identified correlation-based multimodal features as dominant contributors to classification, highlighting the importance of integrated metabolic and structural relationships. Together, these results demonstrate that label-free multimodal optical signatures provide non-destructive biomarkers for CHO cell line classification and establish a quantitative foundation for their potential use in early-stage cell line selection. This work establishes a scalable framework for cell line identification and monitoring during early-stage biopharmaceutical development.",
+      "oa_url": "https://doi.org/10.1002/biot.70343",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1002/biot.70343",
+      "openalex_id": "https://openalex.org/W7248777801",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Computational Framework for Scaling Up Monoclonal Antibody Production in pH‐Heterogeneous Bioreactors",
+      "authors": [
+        "Katherine Raudenbush",
+        "Jayanth Venkatarama Reddy",
+        "Omkar Kedge",
+        "Luisa Attfield",
+        "Giulia Marchese",
+        "Artemis‐Danae Charalambidou",
+        "Yekaterina Naida",
+        "Layla Ashraf",
+        "Gabriele Bano",
+        "Pavlos Kotidis",
+        "Gary B. Finka",
+        "Eleftherios Terry Papoutsakis",
+        "Marianthi G. Ierapetritou"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1002/biot.70349",
+      "abstract": "Scale-up of mammalian cell culture bioreactors can introduce spatial heterogeneities in parameters such as pH, which may impact production-scale bioreactor performance. We present a computational scale-up framework which couples multiphase computational fluid dynamics (CFD) with an experimentally trained kinetic model of cellular metabolism to assess the effects of pH heterogeneities on bioprocess behavior throughout large-scale fed-batch culture. The novelty of this framework is its efficient iterative coupling of physical and biological models, wherein short-timescale pH fluctuations (generated by CFD) were aggregated into summary exposure statistics (e.g., average pH and oscillation amplitude) and subsequently integrated with biological response timescales. The approach was applied to a proprietary CHO cell line using small-scale experiments for kinetic model training and CFD simulations of a 2,000 L single-use bioreactor to quantify CO2-driven pH heterogeneities. The kinetic model achieved a mean R2 of 0.972 across fits to viable cell density, antibody titer, and five metabolite concentrations under the tested pH conditions. CFD-derived pH oscillations remained below 0.025 pH units throughout the simulated culture. Incorporating these evolving oscillations produced minimal changes in predicted growth and monoclonal antibody production relative to homogeneous pH conditions. The framework quantifies the impact of heterogeneities on process performance during bioreactor scale-up.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70349",
+      "openalex_id": "https://openalex.org/W7248829353",
+      "primary_topic": {
+        "id": "https://openalex.org/T11663",
+        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -3448,6 +4538,37 @@
       }
     },
     {
+      "title": "Building the Marine Probiotic Platform: Developing a High‐Throughput Process to Discover Coral Probiotics for Stony Coral Tissue Loss Disease",
+      "authors": [
+        "Margaret K. Walter",
+        "Blake Ushijima"
+      ],
+      "journal": "Microbial Biotechnology",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1111/1751-7915.70500",
+      "abstract": "Stony coral tissue loss disease (SCTLD) is a deadly, waterborne coral disease. Since 2014, SCTLD has spread throughout Florida's Coral Reef and is now confirmed in 28 Caribbean countries and territories. The causative agent(s) remain unknown; however, pathogenic bacteria are implicated in disease progression. In contrast, a beneficial microbe (a probiotic) with antibacterial activity isolated from a disease-resistant coral has arrested SCTLD transmission and progression during laboratory and field trials. Due to host and environmental specificity, more probiotics sourced from vulnerable coral species and different SCTLD-impacted regions are needed. Conventional methods used for probiotic discovery include plating samples for single colonies, streaking for purification, and then testing strains for antibacterial activity with drop culture assays. However, these manually intensive methods are low-throughput and the measurements for antibacterial activity can be subjective. Given these constraints, this study sought to develop a platform to greatly increase the isolation and screening of coral probiotics. Using the new platform, microbial cells were isolated from a coral mucus sample using a microfluidic cell sorter, and isolates were then screened for inhibitory activity against target pathogenic bacteria modified to express yellow fluorescent protein (YFP) that allows growth quantification using a microplate reader. In a single run using the platform, 433 isolates were sorted then individually screened against two target pathogens within 6 days. The workflow described herein represents a proof-of-concept for high-throughput environmental probiotic discovery with potential to push forward treatment development for SCTLD and future disease outbreaks.",
+      "oa_url": "https://doi.org/10.1111/1751-7915.70500",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1111/1751-7915.70500",
+      "openalex_id": "https://openalex.org/W7122614349",
+      "primary_topic": {
+        "id": "https://openalex.org/T10341",
+        "display_name": "Coral and Marine Ecosystems Studies",
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "display_name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2303",
+          "display_name": "Ecology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Quorum Sensing and Recombinase Based Bifunctional Dynamic Control Network for Improved Chitin Oligosaccharides Production in Bacillus subtilis",
       "authors": [
         "Meixi Ling",
@@ -3618,6 +4739,47 @@
       }
     },
     {
+      "title": "Integrated Cordycepin Bioproduction in Komagataella phaffii Through Metabolic Engineering and a Glycerol‐Pulse‐Assisted Fed‐Batch Strategy",
+      "authors": [
+        "Tao Zheng",
+        "Youcong Yang",
+        "Rongshuai Jiang",
+        "Xiang Li",
+        "Guangyao Zou",
+        "Qiuyue Wang",
+        "Xuan Lu",
+        "Zheng Wei",
+        "Haoyu Xiang",
+        "Qian Li",
+        "Liang Wang",
+        "Juan Guo"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1002/biot.70346",
+      "abstract": "Cordycepin is a high-value bioactive nucleoside whose microbial production is limited by metabolic constraints, fermentation-associated stress, and downstream processing. Here, an integrated production process was established in Komagataella phaffii. Guided by transcriptomic analysis, methanol assimilation and dissimilation were reinforced by overexpressing DAS1 and FDH, while precursor supply was enhanced by introducing a feedback-resistant BaPRS variant (L135I), generating strain LX08. Adaptive laboratory evolution yielded improved derivatives, while the genetically defined LX08 was selected for process optimization. Response surface methodology increased cordycepin production to 2.41 ± 0.01 g/L in shake flasks. To alleviate the combined stress associated with methanol induction and cordycepin accumulation, a glycerol-pulse-assisted fed-batch strategy was developed. Following 12 h of methanol induction, a 2 h glycerol pulse and a subsequent 1 h feeding pause were introduced before methanol re-induction. This strategy reduced cell mortality from 79.4% to 10.8% and enhanced CNS1 and CNS2 transcriptional responses after re-induction. The process achieved 12.97 ± 0.47 g/L cordycepin in a 5 L bioreactor, with a productivity of 0.077 ± 0.003 g/L h, 4.8-fold higher than that of the conventional glycerol-fed-batch/methanol-induction strategy. NKA-II resin purification yielded crystals with 98.2% HPLC peak-area purity, while residual biomass contained 45.96% ± 3.05% crude protein, indicating its valorization potential.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70346",
+      "openalex_id": "https://openalex.org/W7242591989",
+      "primary_topic": {
+        "id": "https://openalex.org/T10497",
+        "display_name": "Fungal and yeast genetics research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "A Generic Antibody Binding Protein for Competition-Based Immunosensing",
       "authors": [
         "Alexander Stephany",
@@ -3763,7 +4925,7 @@
         "Eline Fijlstra",
         "Sangram S. Kale",
         "Peter Timmerman",
-        "Tilman Mathias Hackeng",
+        "Tilman M. Hackeng",
         "Paul Proost",
         "Michael Goldflam",
         "Ingrid Dijkgraaf"
@@ -3830,44 +4992,6 @@
       }
     },
     {
-      "title": "A genome-mined and engineered promoter-5′UTR toolkit enables programmable metabolic regulation for multi-product biosynthesis in Bacillus amyloliquefaciens",
-      "authors": [
-        "Yibin Qiu",
-        "Waibin Duan",
-        "Ying Li",
-        "Min Chen",
-        "Zhen Li",
-        "Ziang Zhang",
-        "Sha Li",
-        "Peng Lei",
-        "Hong Xu"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102602",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102602",
-      "openalex_id": "https://openalex.org/W7254187787",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Modified oxazolidinone antibiotics exhibit altered context-specific ribosome stalling",
       "authors": [
         "Jordan I. Kleinman",
@@ -3890,60 +5014,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10521",
         "display_name": "RNA and protein synthesis mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Leveraging a hybrid cross-disciplinary training model to accelerate global bioinformatics capacity",
-      "authors": [
-        "Tarás K. Oleksyk",
-        "Daryna Yakymenko",
-        "Sylwia Bożek",
-        "Viorel Munteanu",
-        "Wojciech Pilch",
-        "Zoia Comarova",
-        "Victor Gordeev",
-        "Grigore Boldirev",
-        "Nicolae Drabcinski",
-        "Dumitru Ciorbă",
-        "Viorel Bostan",
-        "Christopher E. Mason",
-        "Alexander G. Lucaci",
-        "Nadiia Kasianchuk",
-        "D. O. Nishchenko",
-        "Victoria Popic",
-        "Andrei Lobiuc",
-        "Mihai Covașă",
-        "Martin Hölzer",
-        "Joanna Polańska",
-        "Alex Zelikovsky",
-        "Vasili Braga",
-        "Mihai Dimian",
-        "Paweł P. Łabaj",
-        "Serghei Mangul"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03402-y",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.64898/2026.01.21.700760",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41587-026-03402-y",
-      "openalex_id": "https://openalex.org/W7125658768",
-      "primary_topic": {
-        "id": "https://openalex.org/T13937",
-        "display_name": "Genetics, Bioinformatics, and Biomedical Research",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -3985,370 +5055,6 @@
         "domain": {
           "id": "https://openalex.org/domains/2",
           "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "FDA proposes new rules for gene-editing therapies",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03408-6",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03408-6",
-      "openalex_id": "https://openalex.org/W7249471969",
-      "primary_topic": {
-        "id": "https://openalex.org/T13417",
-        "display_name": "Biomedical Ethics and Regulation",
-        "field": {
-          "id": "https://openalex.org/fields/29",
-          "display_name": "Nursing"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2910",
-          "display_name": "Issues, ethics and legal aspects"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "2026: research in review",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03424-6",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1038/s41587-026-03424-6",
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03424-6",
-      "openalex_id": "https://openalex.org/W7249487272",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "People",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03403-x",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03403-x",
-      "openalex_id": "https://openalex.org/W7249540711",
-      "primary_topic": {}
-    },
-    {
-      "title": "The global patent landscape of adeno-associated virus–based gene therapeutics",
-      "authors": [
-        "Kyeong-Weon Park",
-        "Dong-Won Kim",
-        "Ki‐Tae Kim",
-        "Woo-Jin Kim"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03398-5",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03398-5",
-      "openalex_id": "https://openalex.org/W7249552279",
-      "primary_topic": {
-        "id": "https://openalex.org/T10856",
-        "display_name": "Intellectual Property and Patents",
-        "field": {
-          "id": "https://openalex.org/fields/14",
-          "display_name": "Business, Management and Accounting"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1405",
-          "display_name": "Management of Technology and Innovation"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "There must be a place in heaven for people who nod",
-      "authors": [
-        "Valentina Greco"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03401-z",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03401-z",
-      "openalex_id": "https://openalex.org/W7249590794",
-      "primary_topic": {
-        "id": "https://openalex.org/T10726",
-        "display_name": "Career Development and Diversity",
-        "field": {
-          "id": "https://openalex.org/fields/32",
-          "display_name": "Psychology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3202",
-          "display_name": "Applied Psychology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "FDA probes tumor links to Zolgensma gene therapy",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03413-9",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03413-9",
-      "openalex_id": "https://openalex.org/W7249607362",
-      "primary_topic": {
-        "id": "https://openalex.org/T10613",
-        "display_name": "Virus-based gene therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "First plasmid DNA immunotherapy gets FDA nod",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03412-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03412-w",
-      "openalex_id": "https://openalex.org/W7249645895",
-      "primary_topic": {
-        "id": "https://openalex.org/T10580",
-        "display_name": "Immunotherapy and Immune Responses",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Biotech news from around the world",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03407-7",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03407-7",
-      "openalex_id": "https://openalex.org/W7249854598",
-      "primary_topic": {
-        "id": "https://openalex.org/T14293",
-        "display_name": "Biotechnology and Related Fields",
-        "field": {
-          "id": "https://openalex.org/fields/14",
-          "display_name": "Business, Management and Accounting"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1405",
-          "display_name": "Management of Technology and Innovation"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "Tough on flying pests, safe for bees",
-      "authors": [
-        "Claire Turrell"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03414-8",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03414-8",
-      "openalex_id": "https://openalex.org/W7249861922",
-      "primary_topic": {
-        "id": "https://openalex.org/T11075",
-        "display_name": "Insect Resistance and Genetics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Accelerating drug discovery with DNA nanoswitches",
-      "authors": [
-        "Dario Ummarino"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03420-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03420-w",
-      "openalex_id": "https://openalex.org/W7249970055",
-      "primary_topic": {
-        "id": "https://openalex.org/T10207",
-        "display_name": "Advanced biosensing and bioanalysis techniques",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Plant-root-inspired bioadhesives for fixing blood vessels",
-      "authors": [
-        "Dario Ummarino"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03419-3",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03419-3",
-      "openalex_id": "https://openalex.org/W7250041829",
-      "primary_topic": {
-        "id": "https://openalex.org/T12906",
-        "display_name": "Surgical Sutures and Adhesives",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2746",
-          "display_name": "Surgery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Quantifying single-cell CRISPR–Cas9 edits at scale",
-      "authors": [
-        "Dario Ummarino"
-      ],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03421-9",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03421-9",
-      "openalex_id": "https://openalex.org/W7250043789",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Adeno-associated viruses",
-      "authors": [],
-      "journal": "Nature Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41587-026-03399-4",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41587-026-03399-4",
-      "openalex_id": "https://openalex.org/W7250133268",
-      "primary_topic": {
-        "id": "https://openalex.org/T10613",
-        "display_name": "Virus-based gene therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -4829,478 +5535,6 @@
       "journal_url": "https://doi.org/10.1016/j.copbio.2026.103607",
       "openalex_id": "https://openalex.org/W7242447838",
       "primary_topic": {}
-    },
-    {
-      "title": "Integrated Cordycepin Bioproduction in Komagataella phaffii Through Metabolic Engineering and a Glycerol‐Pulse‐Assisted Fed‐Batch Strategy",
-      "authors": [
-        "Tao Zheng",
-        "Youcong Yang",
-        "Rongshuai Jiang",
-        "Xiang Li",
-        "Guangyao Zou",
-        "Qiuyue Wang",
-        "Xuan Lu",
-        "Zheng Wei",
-        "Haoyu Xiang",
-        "Qian Li",
-        "Liang Wang",
-        "Juan Guo"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70346",
-      "abstract": "Cordycepin is a high-value bioactive nucleoside whose microbial production is limited by metabolic constraints, fermentation-associated stress, and downstream processing. Here, an integrated production process was established in Komagataella phaffii. Guided by transcriptomic analysis, methanol assimilation and dissimilation were reinforced by overexpressing DAS1 and FDH, while precursor supply was enhanced by introducing a feedback-resistant BaPRS variant (L135I), generating strain LX08. Adaptive laboratory evolution yielded improved derivatives, while the genetically defined LX08 was selected for process optimization. Response surface methodology increased cordycepin production to 2.41 ± 0.01 g/L in shake flasks. To alleviate the combined stress associated with methanol induction and cordycepin accumulation, a glycerol-pulse-assisted fed-batch strategy was developed. Following 12 h of methanol induction, a 2 h glycerol pulse and a subsequent 1 h feeding pause were introduced before methanol re-induction. This strategy reduced cell mortality from 79.4% to 10.8% and enhanced CNS1 and CNS2 transcriptional responses after re-induction. The process achieved 12.97 ± 0.47 g/L cordycepin in a 5 L bioreactor, with a productivity of 0.077 ± 0.003 g/L h, 4.8-fold higher than that of the conventional glycerol-fed-batch/methanol-induction strategy. NKA-II resin purification yielded crystals with 98.2% HPLC peak-area purity, while residual biomass contained 45.96% ± 3.05% crude protein, indicating its valorization potential.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70346",
-      "openalex_id": "https://openalex.org/W7242591989",
-      "primary_topic": {
-        "id": "https://openalex.org/T10497",
-        "display_name": "Fungal and yeast genetics research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Two‐Stage Workflow for Efficient Preparation of PQQ‐Dependent Methanol Dehydrogenase",
-      "authors": [
-        "Yan Wang",
-        "Haichuan Zhou",
-        "Min Wu",
-        "Huifeng Jiang"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70352",
-      "abstract": "Pyrroloquinoline quinone (PQQ)-dependent methanol dehydrogenases (MDHs), including MxaFI- and XoxF-type isoforms, are critical for environmental methane and methanol metabolism and show promising prospects for industrial methanol bioconversion. In this study, we established a two-stage workflow for the efficient preparation of MxaFI-type MDHs, which integrates heterologous production of the Ca2 +-free, PQQ-containing protein in Escherichia coli with the subsequent in vitro Ca2 + incorporation for holoenzyme reconstitution. Leveraging this strategy, we successfully acquired a MxaFI type MDH from Methylobacterium extorquens AM1 and identified a novel homolog from the earthworm nephridial symbiont Verminephrobacter eiseniae. This optimized workflow provides a robust technical platform for rapidly obtaining functional PQQ-dependent MDHs, facilitating their discovery and engineering and thereby promoting broader applications in industrial methanol bioconversion.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70352",
-      "openalex_id": "https://openalex.org/W7247541652",
-      "primary_topic": {
-        "id": "https://openalex.org/T12688",
-        "display_name": "Microbial metabolism and enzyme function",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Omics‐Guided Sugar Transporter Discovery for Microbial Biomass Conversion",
-      "authors": [
-        "Laurens Lambrecht",
-        "Inge Van Bogaert"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70348",
-      "abstract": "Lignocellulosic biomass is one of the most abundant renewable feedstocks for the sustainable microbial production of value-added chemicals. However, widely used industrial microorganisms generally lack the capacity to efficiently import and metabolize the pentose sugars xylose and arabinose, the second and third most abundant sugars after glucose. They also frequently exhibit limited utilization of cellobiose, the main product released during cellulose hydrolysis. Although extensive metabolic engineering has enabled pentose and cellobiose utilization, improving their uptake remains a critical bottleneck in advancing lignocellulosic bioprocesses. Additionally, there is also a need for transporters capable of supporting the co-consumption of glucose and pentose sugars. To address these challenges, omics-driven strategies have significant potential to reveal putative sugar transporters across fungi, yeasts, and bacteria, particularly given that substantial underexplored ecological niches and publicly available datasets remain largely untapped. In this review, we discuss bioinformatic workflows, in silico analyses, and experimental methods relevant for sugar transporter discovery and characterization, followed by an overview of recent discoveries of promising transporters for xylose, arabinose, and cellobiose uptake identified through the application of these computational and experimental methods in combination with omics technologies.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70348",
-      "openalex_id": "https://openalex.org/W7247641539",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Rational Vector Design for Robust Expression of Diverse Modalities via Targeted Integration",
-      "authors": [
-        "Shengyuan Zhao",
-        "Lin‐Chien Huang",
-        "Qinghao Zhang",
-        "William John Feaver",
-        "Johan Jeong",
-        "Gabriele Vincelli",
-        "Nicholas A. Pierson",
-        "Lin Zhang"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70350",
-      "abstract": "As biotherapeutic modalities become increasingly complex and the demand for advanced therapies continues to grow, there is an urgent need for highly efficient and streamlined cell line development platforms that deliver both robust expression and superior product quality. To address this need, we demonstrated the utility of a dual-landing-pad targeted integration (TI) CHO expression platform featuring two highly transcriptionally active loci for the development of three distinct modalities: a monoclonal antibody, a bispecific antibody with a two-armed scFv-Fc x Fab-Fc format, and a single-chain multi-specific molecule. We found that incorporating a cHS4 insulator between adjacent transcription units, optimizing gene positioning within each targeting vector at each locus, and increasing gene copy number could enhance both transcript and protein expression across all three modalities. Furthermore, for the bispecific antibody, rotating the positions of LC, HC, and scFvFc within the same vector revealed that the LHS (LC-HC-scFvFc) configuration achieved the optimal chain balance required for superior product quality. In summary, by utilizing rational vector design to address the inherent gene copy number constraints of the TI system, we harness its speed and precision to expedite cell line development while achieving the high expression levels and consistent product quality required for manufacturing biotherapeutics.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70350",
-      "openalex_id": "https://openalex.org/W7247653668",
-      "primary_topic": {
-        "id": "https://openalex.org/T11663",
-        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Curcumin Loaded CuS/Silica Xerogel Nanocomposite: A Near Infrared (NIR) Light‐Activated Curcumin Release With Synergistic Photothermal and Photodynamic Antibacterial Effects",
-      "authors": [
-        "Abdurrahman Mustafa",
-        "Ahmed AlSarori",
-        "Duygu Yanardağ",
-        "İsmail Cihan Kaya",
-        "Hasan Akyıldız",
-        "Hüseyin Deveci",
-        "Gülcihan Guzel Kaya"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70353",
-      "abstract": "CuS/silica xerogel nanocomposite was designed as a light-activated carrier by a cost-effective sol-gel technique. The structural, morphological, optical, and textural properties as well as photothermal and photodynamic effects of the nanocomposites including different CuS ratio were investigated. Under NIR light, nanocomposite suspensions exhibited a temperature increase and ROS generation. The temperature of the nanocomposite including 10 wt.% CuS reached 43.8°C in 10 min (photothermal conversion efficiency: 46.65%). To determine the maximum loading efficiency, curcumin incorporation was conducted at three distinct stages: prior to gelation, during aging, and post-drying. The highest loading efficiency was specified as 93.0% in the aging stage. The release experiments showed enhanced curcumin release under NIR light. In the antibacterial activity tests, at high nanocomposite concentrations, no significant influence of light was observed. However, with the suspension concentration of 250 µg mL-1, NIR light-triggered curcumin release as well as photothermal/photodynamic effects improved antibacterial activity. The antibacterial activity against S. aureus and E. coli was determined as 98.56% and 97.55%, respectively. Mechanistic experiments revealed that curcumin release was the dominant contributor to antibacterial activity, followed by photothermal effect, and minor photodynamic contribution. These findings demonstrate the potential of curcumin-loaded CuS/silica xerogel nanocomposite as an NIR-responsive antibacterial platform.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70353",
-      "openalex_id": "https://openalex.org/W7247769341",
-      "primary_topic": {
-        "id": "https://openalex.org/T10782",
-        "display_name": "Nanoplatforms for cancer theranostics",
-        "field": {
-          "id": "https://openalex.org/fields/22",
-          "display_name": "Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2204",
-          "display_name": "Biomedical Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Machine Learning‐Assisted Early Biopharmaceutical CHO Cell Line Selection Using Label‐Free Multimodal Nonlinear Optical Microscopy",
-      "authors": [
-        "Jindou Shi",
-        "Alexander Ho",
-        "Janet Elise Sorrells",
-        "Edita Aksamitiene",
-        "Eric James Chaney",
-        "Kevin K. D. Tan",
-        "Aneesh Alex",
-        "Remben V. Talaban",
-        "Darold R. Spillman",
-        "Marina Marjanović",
-        "Minh Doan",
-        "Gary B. Finka",
-        "Mark Reid Groseclose",
-        "Steve R. Hood",
-        "Stephen A. Boppart"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70343",
-      "abstract": "The identification of high-performing Chinese hamster ovary (CHO) cell lines remains an important challenge in biopharmaceutical development, as conventional selection workflows often require extensive clonal expansion and downstream screening while offering limited capability to characterize early phenotypic heterogeneity at the single-cell level. Here, we evaluate whether label-free multimodal nonlinear optical signatures can provide discriminative single-cell information to support early CHO cell line selection at pre-clonal and early clonal development stages. Using nonlinear optical microscopy, we acquired intrinsic metabolic and structural contrasts from eight recombinant monoclonal antibody-producing CHO cell populations, including six monoclonal lines derived from two parental transfection pools, cultured across six passages. We performed quantitative single-cell profiling and classification, achieving consistently high performance across all passages, with balanced accuracies exceeding 0.96. Low-dimensional feature embeddings revealed passage-dependent evolution of cell line separability. Feature importance analysis identified correlation-based multimodal features as dominant contributors to classification, highlighting the importance of integrated metabolic and structural relationships. Together, these results demonstrate that label-free multimodal optical signatures provide non-destructive biomarkers for CHO cell line classification and establish a quantitative foundation for their potential use in early-stage cell line selection. This work establishes a scalable framework for cell line identification and monitoring during early-stage biopharmaceutical development.",
-      "oa_url": "https://doi.org/10.1002/biot.70343",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/biot.70343",
-      "openalex_id": "https://openalex.org/W7248777801",
-      "primary_topic": {
-        "id": "https://openalex.org/T11663",
-        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Computational Framework for Scaling Up Monoclonal Antibody Production in pH‐Heterogeneous Bioreactors",
-      "authors": [
-        "Katherine Raudenbush",
-        "Jayanth Venkatarama Reddy",
-        "Omkar Kedge",
-        "Luisa Attfield",
-        "Giulia Marchese",
-        "Artemis‐Danae Charalambidou",
-        "Yekaterina Naida",
-        "Layla Ashraf",
-        "Gabriele Bano",
-        "Pavlos Kotidis",
-        "Gary B. Finka",
-        "Eleftherios Terry Papoutsakis",
-        "Marianthi G. Ierapetritou"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70349",
-      "abstract": "Scale-up of mammalian cell culture bioreactors can introduce spatial heterogeneities in parameters such as pH, which may impact production-scale bioreactor performance. We present a computational scale-up framework which couples multiphase computational fluid dynamics (CFD) with an experimentally trained kinetic model of cellular metabolism to assess the effects of pH heterogeneities on bioprocess behavior throughout large-scale fed-batch culture. The novelty of this framework is its efficient iterative coupling of physical and biological models, wherein short-timescale pH fluctuations (generated by CFD) were aggregated into summary exposure statistics (e.g., average pH and oscillation amplitude) and subsequently integrated with biological response timescales. The approach was applied to a proprietary CHO cell line using small-scale experiments for kinetic model training and CFD simulations of a 2,000 L single-use bioreactor to quantify CO2-driven pH heterogeneities. The kinetic model achieved a mean R2 of 0.972 across fits to viable cell density, antibody titer, and five metabolite concentrations under the tested pH conditions. CFD-derived pH oscillations remained below 0.025 pH units throughout the simulated culture. Incorporating these evolving oscillations produced minimal changes in predicted growth and monoclonal antibody production relative to homogeneous pH conditions. The framework quantifies the impact of heterogeneities on process performance during bioreactor scale-up.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70349",
-      "openalex_id": "https://openalex.org/W7248829353",
-      "primary_topic": {
-        "id": "https://openalex.org/T11663",
-        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Interpretation of Centrifugal Ultrafiltration Data for mRNA Therapeutics",
-      "authors": [
-        "Amin Javidanbardan",
-        "Ziqiao Wang",
-        "Maria del Carme Pons Royo",
-        "Andrew L. Zydney"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70355",
-      "abstract": "Centrifugal ultrafiltration is widely used for concentration and buffer exchange of messenger RNA (mRNA) in laboratory-scale sample preparation and in initial screening of membranes before larger-scale process development activities. However, the factors controlling the performance of centrifugal ultrafiltration devices are still poorly understood. In this study, we systematically evaluated the performance of nine commercially available centrifugal ultrafiltration devices for concentrating two clinically relevant RNA constructs: a 2117-nucleotide firefly luciferase (Fluc) mRNA and a 9442-nucleotide self-amplifying RNA (saRNA). The effects of membrane molecular weight cut-off, centrifugal force, and initial mRNA concentration on both mRNA retention and conversion (filtration volume) were examined. Although the 100 kDa membranes consistently achieved high retention for the saRNA (>98%), significant transmission of the Fluc mRNA (MW ≈ 700 kDa) and even the larger saRNA (MW ≈ 3,100 kDa) was observed with the 300 kDa MWCO membranes, particularly at high centrifugal speeds. The data were analyzed by accounting for mRNA accumulation during operation at high conversion and concentration polarization effects in the different devices. These results provide important insights into how to select appropriate centrifugal filters and how to properly interpret the ultrafiltration data.",
-      "oa_url": "https://doi.org/10.1002/biot.70355",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1002/biot.70355",
-      "openalex_id": "https://openalex.org/W7251673127",
-      "primary_topic": {
-        "id": "https://openalex.org/T10197",
-        "display_name": "Membrane Separation Technologies",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2312",
-          "display_name": "Water Science and Technology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Harnessing Hydrogenases for Sustained Hydrogen Conversion: From Biological Catalysis to Industrial Applications",
-      "authors": [
-        "Yongjun Mao",
-        "Jinqiao Zhao",
-        "Anping Zeng",
-        "Jianming Liu"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70359",
-      "abstract": "Hydrogenases catalyze H2 conversion at Fe- and Ni-containing active sites and provide a basis for biological hydrogen production, fuel cells and reductive biocatalysis. A central question is why hydrogenase catalytic activity often fails to translate into sustained output from an electrode, photochemical assembly, or cellular pathway. Progress in structural biology, spectroscopy and protein engineering has revealed how the cofactor environment and pathways for gas, proton, and electron transfer govern catalytic behavior. At the same time, studies of enzyme-material assemblies have shown that substrate supply, interfacial electron transfer and support stability can become limiting even when the enzyme remains catalytically competent. This review discusses these developments across [FeFe]-, [NiFe]-, and [Fe]-hydrogenases and their principal applications. Particular attention is given to the relationships between catalytic bias and reversibility, O2 protection and active turnover, and enzyme loading and effective catalyst utilization. These relationships provide a basis for understanding why a molecular improvement may produce different outcomes in different systems. We further examine cofactor maturation, operational stability, and process integration, and relate them to cumulative product formation and catalyst lifetime. Connecting these aspects offers a view from the optimization of individual hydrogenase properties to the development of systems capable of sustained hydrogen conversion.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70359",
-      "openalex_id": "https://openalex.org/W7253852559",
-      "primary_topic": {
-        "id": "https://openalex.org/T11626",
-        "display_name": "Metalloenzymes and iron-sulfur proteins",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1303",
-          "display_name": "Biochemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mechanistic Understanding of Viral Breakthrough in Biopharmaceutical Virus Filtration: A Critical Review",
-      "authors": [
-        "Xinwei Su",
-        "Yingzi Cui",
-        "Xiangrong Chen",
-        "Tuanfeng Ma",
-        "Jianquan Luo",
-        "Rong Fan",
-        "Yinhua Wan"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70357",
-      "abstract": "Virus filtration is a critical unit operation for ensuring the viral safety of antibody products. Although generally robust, viral retention might substantially decrease under non-ideal operating conditions. Such retention failures involve coupled mechanisms, and insufficient mechanistic understanding limits breakthrough management and hinders rational process design. Therefore, this review summarizes recent advances in the microscopic mechanisms of viral breakthrough, focusing on viral transport and interfacial interactions. Low flux and process interruptions increase the relative contribution of Brownian diffusion, enabling previously captured viruses to migrate toward larger connected pathways and increasing breakthrough risk. Meanwhile, electrostatic and hydrophobic interactions among viruses, proteins, and membrane materials regulate viral adsorption, retention, and release. Proteins can further destabilize retention through competition for membrane binding sites. These findings indicate that viral breakthrough is governed by the coupling of transport and interfacial processes rather than either mechanism alone. However, quantitative relationships linking transport conditions to interfacial interactions remain poorly resolved. Emerging data-driven and physics-informed modeling approaches offer opportunities to integrate process variables, membrane properties, transport phenomena, and interaction kinetics. A mechanistic understanding of these coupled effects could improve prediction of viral breakthrough and guide rational design of robust virus filters and filtration processes.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70357",
-      "openalex_id": "https://openalex.org/W7253874425",
-      "primary_topic": {
-        "id": "https://openalex.org/T11124",
-        "display_name": "Protein purification and stability",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "In Silico Design and Evaluation of a Candidate Multi‐Epitope mRNA Vaccine against Eastern Equine Encephalitis Virus",
-      "authors": [
-        "Rongliu Qin",
-        "Yuying Luo",
-        "Ziyou Zhou",
-        "Yizhong Xu",
-        "Xu Wu",
-        "侯燕群",
-        "Jie Chen",
-        "Fei Zhu",
-        "Pinhua Pan"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70358",
-      "abstract": "Eastern equine encephalitis virus (EEEV) causes severe encephalitis and high mortality, yet no human vaccine is licensed for general use. Here, reverse vaccinology and immunoinformatics were used to design a candidate multi-epitope mRNA vaccine. CTL, HTL, and LBL epitopes were predicted from eight EEEV proteins. Four adjuvant configurations were compared, and the RS09-containing V4 construct was prioritized based on its predicted physicochemical properties. V4 comprised 376 amino acids (40.89 kDa). Selected epitopes showed 91%-100% sequence conservation across 473 unique complete genome sequences representing EEEV, Madariaga virus, and EEEV lineages II-IV, with a mean predicted population coverage of 94.01% across 12 populations. The human codon-optimized tPA-V4 open reading frame was 1179 bp, with a codon adaptation index (CAI) of 0.9553. Molecular docking yielded a HADDOCK score of -415.3 ± 6.5 for the V4-TLR4/MD-2 complex, while MM/PBSA estimated a mean binding free energy of -145.17 ± 9.98 kcal/mol across three independent 100-ns simulations. C-ImmSim predicted humoral and cellular responses following three simulated administrations. Overall, the proposed construct represents a computationally prioritized candidate requiring experimental evaluation of expression, immunogenicity, neutralization, and protection.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70358",
-      "openalex_id": "https://openalex.org/W7253887305",
-      "primary_topic": {
-        "id": "https://openalex.org/T12576",
-        "display_name": "vaccines and immunoinformatics approaches",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction to “A 3D Bioprinted Gelatine‐Based Bilayer Hydrogel Dressing Loaded With Curcumin and Ciprofloxacin Hydrochloride With Antibacterial, Anti‐Inflammatory and Antioxidative Properties”",
-      "authors": [],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70360",
-      "abstract": "Z. Feng, J. Liu, Y. Lu, et al., “A 3D Bioprinted Gelatine-Based Bilayer Hydrogel Dressing Loaded With Curcumin and Ciprofloxacin Hydrochloride With Antibacterial, Anti-Inflammatory and Antioxidative Properties,” Biotechnology Journal 20, no. 2 (2025): e202400556, https://doi.org/10.1002/biot.202400556. In Figure 8 (1 day), the images of the GACCur50 group were incorrect. The GACCur20 group images were left in place instead of being replaced with the corresponding GACCur50 group images for day 1. The corrected Figure 8 is shown below. We apologize for this error.",
-      "oa_url": "https://doi.org/10.1002/biot.70360",
-      "license": null,
-      "journal_url": "https://doi.org/10.1002/biot.70360",
-      "openalex_id": "https://openalex.org/W7253889715",
-      "primary_topic": {
-        "id": "https://openalex.org/T10771",
-        "display_name": "Wound Healing and Treatments",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2746",
-          "display_name": "Surgery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Systematic Evaluation of Three Genetic Engineering Strategies for Afucosylated Antibody Production in CHO Cells: Impacts on Glycosylation, Process Performance, and Titers",
-      "authors": [
-        "Teng Huang",
-        "Yang Yu",
-        "Qiyi Chen",
-        "Xiangdong Wang",
-        "Meihong Fu",
-        "Li Han",
-        "Yan Gu",
-        "Yang Li",
-        "Ye Yuan",
-        "Kaisong Zhou",
-        "Shuqing Chen"
-      ],
-      "journal": "Biotechnology Journal",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1002/biot.70351",
-      "abstract": "Afucosylation at Asn-297 of monoclonal antibodies (mAbs) substantially enhances antibody-dependent cell-mediated cytotoxicity (ADCC), which is a critical function for certain therapeutic anti-tumor mAbs. Although several strategies to enhance ADCC have been individually documented, their comparative effects on CHO cell performance, antibody productivity, and afucosylation efficiency remain underexplored. Here, we systematically analyze three approaches and provide data-driven insights to guide the selection of optimal platforms for ADCC-enhanced antibody production. We compared three production strategies with three different pathway-blockage mechanisms for afucosylated mAb production, using Trastuzumab and Rituximab as models. The method of FUT8 knockout yielded completely afucosylated recombinant mAbs, markedly enhanced ADCC activity, and maintained robust process performance. The mAb and RMD co-expression method similarly preserved process performance while producing highly afucosylated mAbs with significantly enhanced ADCC. In contrast, co-expression with GnTIII using the constructs tested here resulted in reduced antibody expression levels, and the reduction in fucosylation and enhancement of ADCC were less pronounced than those observed with the other two strategies and required further optimization. Our findings demonstrated that both FUT8-KO and RMD co-expression are effective strategies for producing ADCC-enhanced antibodies, with no significant differences observed in either process performance or final antibody quality for afucosylated antibody production.",
-      "oa_url": "https://doi.org/10.1002/biot.70351",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1002/biot.70351",
-      "openalex_id": "https://openalex.org/W7253897215",
-      "primary_topic": {
-        "id": "https://openalex.org/T11663",
-        "display_name": "Viral Infectious Diseases and Gene Expression in Insects",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
     },
     {
       "title": "Research security needs actionable transparency",
@@ -6114,172 +6348,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/3002",
           "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Building the Marine Probiotic Platform: Developing a High‐Throughput Process to Discover Coral Probiotics for Stony Coral Tissue Loss Disease",
-      "authors": [
-        "Margaret K. Walter",
-        "Blake Ushijima"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1111/1751-7915.70500",
-      "abstract": "Stony coral tissue loss disease (SCTLD) is a deadly, waterborne coral disease. Since 2014, SCTLD has spread throughout Florida's Coral Reef and is now confirmed in 28 Caribbean countries and territories. The causative agent(s) remain unknown; however, pathogenic bacteria are implicated in disease progression. In contrast, a beneficial microbe (a probiotic) with antibacterial activity isolated from a disease-resistant coral has arrested SCTLD transmission and progression during laboratory and field trials. Due to host and environmental specificity, more probiotics sourced from vulnerable coral species and different SCTLD-impacted regions are needed. Conventional methods used for probiotic discovery include plating samples for single colonies, streaking for purification, and then testing strains for antibacterial activity with drop culture assays. However, these manually intensive methods are low-throughput and the measurements for antibacterial activity can be subjective. Given these constraints, this study sought to develop a platform to greatly increase the isolation and screening of coral probiotics. Using the new platform, microbial cells were isolated from a coral mucus sample using a microfluidic cell sorter, and isolates were then screened for inhibitory activity against target pathogenic bacteria modified to express yellow fluorescent protein (YFP) that allows growth quantification using a microplate reader. In a single run using the platform, 433 isolates were sorted then individually screened against two target pathogens within 6 days. The workflow described herein represents a proof-of-concept for high-throughput environmental probiotic discovery with potential to push forward treatment development for SCTLD and future disease outbreaks.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70500",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70500",
-      "openalex_id": "https://openalex.org/W7122614349",
-      "primary_topic": {
-        "id": "https://openalex.org/T10341",
-        "display_name": "Coral and Marine Ecosystems Studies",
-        "field": {
-          "id": "https://openalex.org/fields/23",
-          "display_name": "Environmental Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2303",
-          "display_name": "Ecology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Genome‐Resolved Functional Architecture of a Methane‐Fed Mixed Consortium for Single‐Cell Protein Production",
-      "authors": [
-        "Tianxiang Xu",
-        "Shohei Yasuda",
-        "Akihiko Terada"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1111/1751-7915.70498",
-      "abstract": "Methane (CH4)-based biorefineries that leverage methylotrophs are promising for converting CH4 into value-added compounds; however, the functions of methylotrophic communities remain poorly understood, limiting biorefinery dissemination. We present genome-resolved metagenomics of a rice-paddy-derived CH4-fed consortium for single-cell protein (SCP) production. We identified diverse carbon- and nitrogen-acquisition capabilities, along with broadly shared amino acid biosynthetic potential relevant to SCP production. Extractable protein represented 18.6% ± 2.7% of volatile suspended solids (VSS), and the specific CH4 consumption rate was 55.4 ± 5.9 mg CH4 g VSS-1 h-1. Among 18 recovered metagenome-assembled genomes (MAGs), methane-oxidizing bacteria (MOB) accounted for 12.7% of MAG-based community abundance; methanol-assimilating bacteria (MAB) accounted for 27.6%. Methanol transfer between MOB and MAB and the use of other released organic compounds by non-methylotrophic members emerged as candidate nutritional links. Genes for the serine and Calvin-Benson-Bassham cycles indicated CO2-assimilation potential, while a potentially novel Methylosarcina member carried nifHDK genes for N2 fixation. MAGs representing approximately 75% of MAG-based community abundance met the gene-based criteria for eight target amino acid biosynthesis modules. These findings provide a functional basis for testing how carbon and nitrogen supplies shape CH4-based microbial community composition, function and recoverable protein production potential.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70498",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70498",
-      "openalex_id": "https://openalex.org/W7248781399",
-      "primary_topic": {
-        "id": "https://openalex.org/T12688",
-        "display_name": "Microbial metabolism and enzyme function",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Functional Characterization of the para ‐Aminobenzoic Acid Branch Genes Involved in de Novo Folate Biosynthesis in Lactiplantibacillus plantarum",
-      "authors": [
-        "Zhen Liu",
-        "N Zhang",
-        "Jingjing Cao",
-        "Wen‐Jun Miao",
-        "Wei Ren",
-        "Xiong‐Hua Huang",
-        "Chen‐Jian Liu",
-        "Xiaoran Li"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1111/1751-7915.70497",
-      "abstract": "Lactiplantibacillus plantarum possesses the inherent capacity for de novo folate biosynthesis; however, in this species, the para-aminobenzoic acid (pABA) branch remains functionally uncharacterized because the canonical pabB, pabA and pabC genes are absent from its genome. This study aimed to functionally characterize the aroC gene and tryptophan biosynthesis genes (trpEG, trpE, trpG and trpD) in Lactiplantibacillus plantarum 4_3. We constructed derived strains with markerless deletions, chromosomal in situ complementation and overexpression of these target genes. During the 96 h fermentation, all deletion mutant strains exhibited significantly decreased pABA production at specific time points, reaching 72%-81% of the wild-type (WT) level. The ΔaroC, ΔtrpEG, ΔtrpG and ΔtrpD strains produced monoglutamyl folate production below the limit of quantification (LOQ) throughout the entire fermentation period, whereas the ΔtrpE strain produced detectable monoglutamyl folate only at late stages, with production at 84 h and 96 h reaching only 18% and 9% of the WT level, respectively. Conversely, overexpression of the trpE, trpG or trpD genes significantly increased pABA production at specific time points, reaching 159%-293% of the WT/pMG36e level; overexpression of the trpG or trpD genes significantly increased monoglutamyl folate production at specific time points, reaching 156%-608%. RT-qPCR analysis suggested the TrpD protein as a candidate modulator of the pABA branch: its deletion triggered the strongest compensatory transcriptional response, and its overexpression broadly activated the genes of this branch. Scanning electron microscopy further revealed structural alterations of the cell wall surface following genetic manipulation of these genes. Collectively, these results established that tryptophan biosynthesis genes perform a dual biosynthetic role in L. plantarum and highlighted the trpD gene as a priority target for engineering high-folate probiotic strains.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70497",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70497",
-      "openalex_id": "https://openalex.org/W7249789267",
-      "primary_topic": {
-        "id": "https://openalex.org/T10499",
-        "display_name": "Folate and B Vitamins Research",
-        "field": {
-          "id": "https://openalex.org/fields/29",
-          "display_name": "Nursing"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2916",
-          "display_name": "Nutrition and Dietetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Armoured Probiotics With Biogenic Selenium Nanoparticles and Mesoporous Polydopamine‐Bridged Quercetin for Synergistic Colitis Therapy via ROS Scavenging, Microbiota Modulation and Mucosal Repair",
-      "authors": [
-        "Xi Chen",
-        "Renyu Jin",
-        "Yunshan Zhang",
-        "Hao Zheng",
-        "Weihua Chu"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1111/1751-7915.70502",
-      "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease driven by gut microbiota dysbiosis, excessive oxidative stress and intestinal barrier disruption, yet current single-target therapies fail to address these interconnected pathological processes. Here, we develop an armoured probiotic platform (MQ-Se@Lr) by integrating selenium nanoparticle-enriched Lacticaseibacillus rhamnosus with mesoporous polydopamine-mediated quercetin conjugation. Network pharmacology identifies quercetin as a mucosal-repair candidate, whereas biogenic selenium nanoparticles confer potent ROS-scavenging capacity; the mesoporous polydopamine coating further enhances gastrointestinal tolerance without compromising bacterial viability. In both prophylactic and therapeutic DSS-induced colitis models, oral administration of MQ-Se@Lr alleviated body weight loss, colonic shortening and mucosal damage, whereas restoring tight junction proteins (Occludin and ZO-1), suppressing oxidative stress and inflammatory cytokines (TNF-α, IL-6, IL-1β) and modulating gut microbiota composition, including increased Firmicutes/Bacteroidetes ratio and recovery of beneficial genera such as Lactobacillus and Lachnospiraceae. Collectively, this work establishes a multifunctional living therapeutic platform that integrates ROS scavenging, microbiota regulation and mucosal repair, offering a promising strategy for next-generation probiotic-based interventions in IBD.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70502",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70502",
-      "openalex_id": "https://openalex.org/W7250375250",
-      "primary_topic": {
-        "id": "https://openalex.org/T10141",
-        "display_name": "Probiotics and Fermented Foods",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1106",
-          "display_name": "Food Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Integrated Genomic and Phenotypic Characterisation of Virulence in Salmonella Typhimurium and Salmonella Hessarek",
-      "authors": [
-        "Lingyun Li",
-        "Kapil K. Chousalkar",
-        "Andrea R. McWhorter"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1111/1751-7915.70496",
-      "abstract": "Non-typhoidal Salmonella remains a leading cause of foodborne disease worldwide, and its public health significance is closely related to its capacity for environmental persistence and host infection. Although Salmonella (S.) Typhimurium is well characterised, the virulence potential of the emerging serovar S. Hessarek remains poorly understood. This study compared two S. typhimurium strains and four S. Hessarek strains on their virulence profile. Comparative genomics showed that S. Hessarek and S. typhimurium shared largely conserved virulence-associated gene profiles, with differences in pathogenicity island distribution. C63PI was detected only in S. Hessarek strains and may contribute to environmental persistence-related traits. Biofilm morphotypes, biomass and cell metabolic activity within biofilm were assessed under different media and temperature conditions, followed by epithelial cell invasion using Caco-2 cells, pathogenicity in the Caenorhabditis elegans survival model and comparative genomic analysis of virulence-associated determinants. Biofilm morphotype varied with medium and incubation temperature, and temperature significantly influenced biofilm biomass and cell metabolic activity. However, better environmental persistence may not indicate greater virulence to hosts. ATCC 14028 produced the least biofilm at 25°C yet exhibited the greatest invasion capacity in Caco-2 cells and the highest virulence in the Caenorhabditis elegans assay. S. Hessarek strains SH 3 and SH 4 were strong biofilm formers and displayed pathogenicity similar to ATCC 14028, suggesting that this emerging serovar may pose a food safety concern. These findings demonstrate that selected S. Hessarek strains possess substantial virulence potential and there is variation in invasive capacity between strains. Future investigations in animal models are needed for in vivo virulence.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70496",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70496",
-      "openalex_id": "https://openalex.org/W7252899621",
-      "primary_topic": {
-        "id": "https://openalex.org/T10486",
-        "display_name": "Salmonella and Campylobacter epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1106",
-          "display_name": "Food Science"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -7127,396 +7195,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Enzyme-Constrained Model ecCZ870 and ecFB Workflow Empower Rational Metabolic Engineering of Corynebacterium glutamicum",
-      "authors": [
-        "Xinyu Zhang",
-        "Mengjiao Mi",
-        "Zhilin Ouyang",
-        "Ying Lin",
-        "Suiping Zheng"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00531",
-      "abstract": "Corynebacterium glutamicum serves as a workhorse for industrial amino acid production and possesses an open pan-genome, with several non-model strains demonstrating considerable industrial potential. However, most genome-scale metabolic models (GEMs) are constructed based on the model strain ATCC 13032, limiting their cross-strain applicability due to genomic variations and metabolic heterogeneity across strains. Here, we reconstructed a high-quality GEM for the industrially relevant non-model strain ATCC 14067, termed iCZ870, based on the ModelSEED platform and supplemented with machine-learning-assisted enzyme function annotation and gap-filling. iCZ870 contains 870 genes, 1753 reactions, and 1660 metabolites, achieving superior MEMOTE performance and improved growth phenotype prediction compared with existing C. glutamicum GEMs. Furthermore, enzyme constraints were incorporated via the ECMpy 2.0 workflow to construct an enzyme-constrained model, ecCZ870, whose predicted intracellular carbon flux distributions were highly consistent with 13C metabolic flux analysis data (R2 = 0.896). Based on ecCZ870, we developed ecFB, a computational workflow integrating metabolite- and reaction-level target identification to guide rational metabolic engineering design. Using l-isoleucine production as an application case, five effective overexpression targets and three effective knockdown targets were identified. Collectively, ecCZ870 and the ecFB workflow provide an efficient platform for rational strain design in C. glutamicum.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00531",
-      "openalex_id": "https://openalex.org/W7240050501",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Engineering Transcription Factor-Based Biosensors across Prokaryotic and Eukaryotic Systems for Functional Genetic Circuitry",
-      "authors": [
-        "Lanxin Rong",
-        "Qingeng Huang",
-        "Yuyang Wang",
-        "Xiaojie Li",
-        "Cuiying Zhang",
-        "Jee Loon Foo",
-        "Adison Wong",
-        "Aiqun Yu"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00261",
-      "abstract": "Transcription factor (TF)-based biosensors are foundational tools in synthetic biology, enabling cells to sense molecular cues, process information, and execute programmable responses. Yet, their engineering behavior is not determined by ligand recognition alone; it emerges from the interplay between TF architecture, regulatory mechanism, evolutionary origin, host context, and circuit design. Prokaryotic TFs typically employ compact regulatory architectures that directly couple ligand sensing to transcriptional control, facilitating modular and streamlined biosensor construction. In contrast, eukaryotic TFs function within chromatin-, cofactor-, and signaling-dependent regulatory environments that support richer signal integration but introduce greater context dependence and engineering complexity. In this review, we present a comparative framework for understanding TF-based biosensors across prokaryotic and eukaryotic systems. We examine how differences in regulatory architecture shape signal processing, portability, orthogonality, and host compatibility and highlight emerging cross-domain strategies that combine regulatory components from distinct biological systems. We further discuss how TF engineering, adaptive regulatory circuits, cybergenetics, and artificial intelligence-assisted design are expanding biosensor functionality and design space. By linking evolutionary origin and regulatory architecture to engineering performance, this review establishes a framework for rational TF selection and circuit design and outlines opportunities for developing more predictable, portable, and programmable biosensing systems.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00261",
-      "openalex_id": "https://openalex.org/W7240104160",
-      "primary_topic": {
-        "id": "https://openalex.org/T10621",
-        "display_name": "Gene Regulatory Network Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Engineering methylotrophy in Pseudomonas putida through the synthetic serine-threonine cycle",
-      "authors": [
-        "Òscar Puiggené",
-        "Martina Fricano",
-        "Riccardo Rossi",
-        "Luc F. M. Jansen",
-        "Emre Özdemir",
-        "Se Hyeuk Kim",
-        "Christina Lenhard",
-        "Elsayed T. Mohamed",
-        "Stefano Donati",
-        "Sweta Singh",
-        "Linda L. Ahonen",
-        "Jochen Förster",
-        "Vijayalakshmi Kandasamy",
-        "Adam M. Feist",
-        "Enrico Orsi",
-        "Pablo Ivan Nikel"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102598",
-      "abstract": "Methanol is a reduced, soluble one-carbon (C1) feedstock for sustainable bioproduction, but converting this potential into robust microbial growth remains difficult. Several synthetic C1 assimilation routes depend on autocatalytic cycles, whose operation requires coordinated control of redox balance, toxic intermediates, substrate regeneration, and host regulation. Here, we implemented the serine-threonine cycle (STC) in the soil bacterium Pseudomonas putida and used growth-coupled selection with adaptive laboratory evolution (ALE) to transition from mixotrophic C1 incorporation to strict methylotrophy. The evolved strain grew with methanol as the sole carbon and energy source under atmospheric CO2 with a doubling time of ca. 40 h. Whole-genome sequencing, reverse genetics, dedicated biosensors, high-resolution isotope labelling, and comparative RNA sequencing showed that evolution repeatedly targeted native pyrroloquinoline quinone (PQQ)-dependent methanol oxidation, membrane-bound transhydrogenase activity, glycine regeneration, STC enzyme balance, and global regulatory nodes. Additional ALE under glycine-methanol co-feeding increased growth rates and exposed further targets for improving cycle flux. These results establish P. putida as a chassis for strict synthetic methylotrophy and define actionable engineering routes toward C1 biomanufacturing.",
-      "oa_url": "https://doi.org/10.1016/j.ymben.2026.102598",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102598",
-      "openalex_id": "https://openalex.org/W7170082483",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Anaerobic fermentation by engineered Escherichia coli: engineering principles, representative cases and industrial applications",
-      "authors": [
-        "Pingping Liu",
-        "Xinna Zhu",
-        "Zhe Sun",
-        "Yong Yu",
-        "Feiyu Fan",
-        "Changhao Bi",
-        "Dongdong Zhao",
-        "Hongtao Xu",
-        "Jinlei Tang",
-        "Xueli Zhang"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102599",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102599",
-      "openalex_id": "https://openalex.org/W7240030410",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Engineering chloramphenicol O-acetyltransferase for de novo tributyrin biosynthesis and AtoDA-coupled short-chain glycerol triester production in Escherichia coli",
-      "authors": [
-        "Yan Wang",
-        "Jong-Wook Son",
-        "Min‐Kyoung Kang",
-        "Chonglong Wang",
-        "Hogyun Seo",
-        "Jiyoung Park",
-        "Eui‐Sung Choi",
-        "Kyung‐Jin Kim",
-        "Moonhyuk Kwon",
-        "Seon-Won Kim"
-      ],
-      "journal": "Metabolic Engineering",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102580",
-      "openalex_id": "https://openalex.org/W7240031645",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "HER2 µMap proximity labeling reveals functional interactors and resistance mechanisms",
-      "authors": [
-        "Steve D. Knutson",
-        "Jacob A. Boyer",
-        "Danielle C. Morgan",
-        "Johannes J. Großkopf",
-        "Joshua D. Rabinowitz",
-        "David W. C. MacMillan"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s41589-026-02386-9",
-      "abstract": "Interactions among receptor tyrosine kinases (RTKs), particularly HER2, drive the growth of subsets of breast cancer, yet the mechanisms of HER2 dependency and resistance to targeted therapies remain unclear. Here, using high-resolution photocatalytic microenvironment mapping (µMap) proximity labeling, we defined the HER2 interactome across a panel of human breast cancer models. We identified protein tyrosine phosphatase F as a broadly upregulated, pan-cancer HER2 interactor whose depletion suppresses proliferation even in HER2-low contexts. Temporal µMap profiling of trastuzumab internalization revealed WWP2 as the E3 ubiquitin ligase responsible for HER2 degradation. In trastuzumab-resistant models, galectin family proteins were selectively enriched, and genetic or pharmacologic galectin inhibition restored drug sensitivity. Galectin blockade destabilized HER2 and other RTKs and enhanced antibody-mediated receptor degradation. These findings provide an extensive HER2 interactomic resource and demonstrate the utility of µMap proximity labeling for charting oncogenic protein networks and uncovering actionable vulnerabilities in breast cancer.",
-      "oa_url": "https://doi.org/10.1038/s41589-026-02386-9",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41589-026-02386-9",
-      "openalex_id": "https://openalex.org/W4411303014",
-      "primary_topic": {
-        "id": "https://openalex.org/T10755",
-        "display_name": "HER2/EGFR in Cancer Research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Cas12m nuclease activation governed by intact RuvC active site and bipartite ssDNA kink",
-      "authors": [
-        "Hayato Morinaga",
-        "Satoshi N. Omura",
-        "Lauren E. Alfonse",
-        "Alexa Ornstein",
-        "Takaaki A. Kobayashi",
-        "Kosuke Onishi",
-        "Kira S. Makarova",
-        "Sergey A. Shmakov",
-        "Gabrielle Munoz",
-        "Anthony J. Garrity",
-        "Tia DiTommaso",
-        "Eugene V. Koonin",
-        "Zachary J. Maben",
-        "Osamu Nureki"
-      ],
-      "journal": "Nature Chemical Biology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s41589-026-02377-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41589-026-02377-w",
-      "openalex_id": "https://openalex.org/W7240068549",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Injectable bioelectronics",
-      "authors": [
-        "Hanchuan Tang",
-        "Na Li",
-        "Zhangqi Pan",
-        "Lejie Qin",
-        "Yueying Yang",
-        "Ye Tian",
-        "Jianfeng Zang"
-      ],
-      "journal": "Nature Reviews Bioengineering",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s44222-026-00513-8",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s44222-026-00513-8",
-      "openalex_id": "https://openalex.org/W7240034879",
-      "primary_topic": {
-        "id": "https://openalex.org/T11601",
-        "display_name": "Neuroscience and Neural Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Expert consensus on CAR T cell manufacturing practices",
-      "authors": [
-        "Amaia Cadiñanos-Garai",
-        "Anson Cheung",
-        "Alix Vaissié",
-        "Mohamed Abou‐El‐Enein"
-      ],
-      "journal": "Nature Reviews Bioengineering",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s44222-026-00511-w",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1038/s44222-026-00511-w",
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s44222-026-00511-w",
-      "openalex_id": "https://openalex.org/W7240080015",
-      "primary_topic": {
-        "id": "https://openalex.org/T11491",
-        "display_name": "CAR-T cell therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Issue Information",
-      "authors": [],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1111/1751-7915.70384",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70384",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70384",
-      "openalex_id": "https://openalex.org/W7240240419",
-      "primary_topic": {}
-    },
-    {
-      "title": "The One Component Regulator AmpR Modulates β‐Lactam Resistance and Virulence Control in Pseudomonas aeruginosa",
-      "authors": [
-        "Ana Sánchez-Jiménez",
-        "Ana Rosa Márquez Blesa",
-        "Noelia Rodríguez Sillero",
-        "Diego Ceacero‐Heras",
-        "Fermín Sánchez de Medina",
-        "Olga Martínez‐Augustin",
-        "Abdelali Daddaoua"
-      ],
-      "journal": "Microbial Biotechnology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1111/1751-7915.70482",
-      "abstract": "Pseudomonas aeruginosa is an opportunistic pathogen distinguished by its high levels of intrinsic and acquired resistance to antibiotics, particularly β-lactams. Moreover, it is a major cause of hospital acquired infections and is closely associated with chronic respiratory infections in patients with cystic fibrosis, where it plays a significant role in morbidity and mortality. In this clinical context, in Pseudomonas aeruginosa PAO1, the gene ampC is involved in the β-lactamase pathway. The transcriptional regulator AmpR (PA4110) is divergently transcribed from ampC (PA4109), and its N-terminal Helix Turn Helix (HTH) DNA binding domain shows high similarity to members of the LysR family of transcriptional regulators. To further understand the AmpR regulon, we generated a knockout mutant. This mutation did not affect bacterial growth but was associated with a marked reduction in biofilm formation and β-lactamase production. Moreover, a decrease in expression from the ampC promoter was observed in the AmpR deficient strain, indicating that AmpR functions as a transcriptional activator of the ampC β-lactamase gene. Furthermore, purified AmpR protein was shown to form dimers in solution, and Electrophoretic Mobility Shift Assay demonstrated that AmpR specifically binds to the ampC promoter (PampC). These results suggest that AmpR modulates transcription by interacting with ampC promoter DNA. Additionally, in co-culture experiments with IEC18 intestinal epithelial eukaryotic cells, the ampR mutant showed reduced secretion of Exotoxin A through the reduction of Type III and Type VI secretion systems and elicited lower levels of the inflammatory cytokines IL-6, IL-10, and TNF-α, acting via the MAPK signalling pathway. Taken together, by coordinating β-lactamase expression, biofilm formation, secretion systems, and immune response, AmpR represents a potential target for biotechnological and antivirulence strategies aimed at controlling pathogenicity without affecting bacterial viability.",
-      "oa_url": "https://doi.org/10.1111/1751-7915.70482",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1111/1751-7915.70482",
-      "openalex_id": "https://openalex.org/W7240246637",
-      "primary_topic": {
-        "id": "https://openalex.org/T10147",
-        "display_name": "Antibiotic Resistance in Bacteria",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2726",
-          "display_name": "Microbiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
         }
       }
     }

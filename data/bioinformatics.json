@@ -1,32 +1,32 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-26T06:47:22.193867+00:00",
+  "fetched_at": "2026-12-27T06:47:21.087160+00:00",
   "period": {
-    "from": "2026-11-26",
-    "to": "2026-12-26"
+    "from": "2026-11-27",
+    "to": "2026-12-27"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
-    "Genome biology": 30,
+    "Genome biology": 29,
     "Genome Research": 18,
-    "Nucleic Acids Research": 28,
+    "Nucleic Acids Research": 23,
     "PLoS Computational Biology": 50,
-    "BMC Bioinformatics": 36,
+    "BMC Bioinformatics": 34,
     "Molecular Systems Biology": 5,
     "Cell Systems": 14,
     "GigaScience": 2,
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 40,
     "Nature Computational Science": 22,
-    "Bioinformatics Advances": 23,
-    "Nature Genetics": 43,
+    "Bioinformatics Advances": 21,
+    "Nature Genetics": 42,
     "Nature Reviews Genetics": 0,
     "Cell Genomics": 15,
     "Annual Review of Genomics and Human Genetics": 0,
-    "Genome Medicine": 23,
+    "Genome Medicine": 22,
     "The American Journal of Human Genetics": 1,
     "Genomics Proteomics & Bioinformatics": 13,
     "PLoS Genetics": 23
@@ -52,7 +52,7 @@
       "journal": "Bioinformatics",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1093/bioinformatics/btag955",
-      "abstract": "Motivation We developed CNNreg, a convolutional neural network-based regression framework for estimating cell type proportion from bulk RNA-seq data. Results We compared CNNreg with four published deconvolution methods - BayesPrism, CIBERSORTx, dtangle and Scaden using pseudo-bulk datasets with known cell proportions and varying levels of random noise, generated from human glioblastoma multiforme (GBM), non-cancer human brain, human peripheral blood mononuclear cells, and unicellular Plasmodium falciparum. Although no single method consistently outperformed all others in terms of Pearson correlation and normalized root mean squared error, CNNreg achieved the best performance in several scenarios and ranked among the top-performing methods. We further applied deconvolution to a real bulk RNA-seq dataset comprising GBM patient samples from The Cancer Genome Atlas (TCGA). Among four malignant tumor cell states, a higher proportion of mesenchymal-like neoplastic cells was associated with shorter progression-free interval (PFI) and showed a trend towards shorter overall survival (OS), whereas a higher proportion of oligodendrocyte progenitor-like cells trended towards longer PFI and OS. Together, our study demonstrates the utility of deconvolution analysis in a patient RNA-seq cohort and highlights the power and flexibility of neural networks in regression analyses, extending their utility beyond their commonly perceived role as black-box machine learning models in RNA-seq deconvolution. Availability and implementation CNNreg is available on GitHub at https://github.com/mwang159/CNNreg. The R package CNNregR is available at https://github.com/mwang159/CNNregR. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "abstract": "MOTIVATION: We developed CNNreg, a convolutional neural network-based regression framework for estimating cell type proportion from bulk RNA-seq data. RESULTS: We compared CNNreg with four published deconvolution methods - BayesPrism, CIBERSORTx, dtangle and Scaden using pseudo-bulk datasets with known cell proportions and varying levels of random noise, generated from human glioblastoma multiforme (GBM), non-cancer human brain, human peripheral blood mononuclear cells, and unicellular Plasmodium falciparum. Although no single method consistently outperformed all others in terms of Pearson correlation and normalized root mean squared error, CNNreg achieved the best performance in several scenarios and ranked among the top-performing methods. We further applied deconvolution to a real bulk RNA-seq dataset comprising GBM patient samples from The Cancer Genome Atlas (TCGA). Among four malignant tumor cell states, a higher proportion of mesenchymal-like neoplastic cells was associated with shorter progression-free interval (PFI) and showed a trend towards shorter overall survival (OS), whereas a higher proportion of oligodendrocyte progenitor-like cells trended towards longer PFI and OS. Together, our study demonstrates the utility of deconvolution analysis in a patient RNA-seq cohort and highlights the power and flexibility of neural networks in regression analyses, extending their utility beyond their commonly perceived role as black-box machine learning models in RNA-seq deconvolution. AVAILABILITY AND IMPLEMENTATION: CNNreg is available on GitHub at https://github.com/mwang159/CNNreg. The R package CNNregR is available at https://github.com/mwang159/CNNregR. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
       "oa_url": "https://doi.org/10.1093/bioinformatics/btag955",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/bioinformatics/btag955",
@@ -88,7 +88,7 @@
       "journal": "Bioinformatics",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1093/bioinformatics/btag963",
-      "abstract": "Motivation Transcriptomic quantification of cholesterol dysregulation typically relies on a single composite gene set, conflating mechanistically distinct processes and obscuring biologically meaningful variation. Cholesterol biosynthesis, uptake, esterification and excretion can shift in opposing directions across disease contexts, necessitating process-resolved analytical frameworks. Results We proposed Deep-GLOC (Deep graph learning for cholesterol metabolic process resolution), a knowledge-guided graph representation learning framework for resolving core cholesterol metabolic processes. Deep-GLOC integrates transcriptomic co-expression and protein–protein interaction networks into a liver-relevant knowledge-augmented graph, applying graph attention to expand process-specific signatures from curated seed genes. In masked-seed recovery benchmarks against DeepWalk, random walk with restart (RWR), graph convolutional network (GCN) and node2vec, Deep-GLOC achieved the highest macro-average AUPRC, Recall@50 and Recall@100, with MRR and AUROC similar to those of supervised GCN. We further defined the free cholesterol loading score (FCLS), quantifying the balance between cholesterol input and clearance. Across bulk and single-cell cohorts, FCLS was associated with fatty liver severity, fibrosis, tumor dedifferentiation, stromal remodeling, and survival, and resolved distinct cholesterol-loading states at single-cell resolution. Availability and implementation The source code is available at https://github.com/ChenHuangMUST/Deep-GLOC. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "abstract": "MOTIVATION: Transcriptomic quantification of cholesterol dysregulation typically relies on a single composite gene set, conflating mechanistically distinct processes and obscuring biologically meaningful variation. Cholesterol biosynthesis, uptake, esterification and excretion can shift in opposing directions across disease contexts, necessitating process-resolved analytical frameworks. RESULTS: We proposed Deep-GLOC (Deep graph learning for cholesterol metabolic process resolution), a knowledge-guided graph representation learning framework for resolving core cholesterol metabolic processes. Deep-GLOC integrates transcriptomic co-expression and protein-protein interaction networks into a liver-relevant knowledge-augmented graph, applying graph attention to expand process-specific signatures from curated seed genes. In masked-seed recovery benchmarks against DeepWalk, random walk with restart (RWR), graph convolutional network (GCN) and node2vec, Deep-GLOC achieved the highest macro-average AUPRC, Recall@50 and Recall@100, with MRR and AUROC similar to those of supervised GCN. We further defined the free cholesterol loading score (FCLS), quantifying the balance between cholesterol input and clearance. Across bulk and single-cell cohorts, FCLS was associated with fatty liver severity, fibrosis, tumor dedifferentiation, stromal remodeling, and survival, and resolved distinct cholesterol-loading states at single-cell resolution. AVAILABILITY AND IMPLEMENTATION: The source code is available at https://github.com/ChenHuangMUST/Deep-GLOC. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
       "oa_url": "https://doi.org/10.1093/bioinformatics/btag963",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/bioinformatics/btag963",
@@ -197,7 +197,7 @@
       "journal": "Genomics Proteomics & Bioinformatics",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1093/gpbjnl/qzag125",
-      "abstract": "RNA modification, a critical post-transcriptional regulatory mechanism, plays a pivotal role across all kingdoms of life. However, the distribution, functions, and regulatory mechanisms of these modifications in Mycobacterium tuberculosis (Mtb) remain poorly understood. In this study, we employed a quantitative RNA profiling strategy utilizing mass spectrometry (MS) to systematically identify 20 distinct RNA modifications in the virulent Mtb H37Rv. Our MS analyses revealed dynamic changes in these modifications across different bacterial growth stages. To further investigate their roles, transcriptome-wide mapping of 7-methylguanosine (m7G) and 3-methylcytosine (m3C) was performed in H37Rv via AlkAniline sequencing. This approach identified 1110 high-confidence m7G sites and 734 m3C sites across diverse RNA species, suggesting distinct yet potentially complementary roles in bacterial physiology. Integrated analysis of transcriptomic, proteomic, and m7G/m3C methylome datasets revealed that these modifications are positively correlated with protein abundance and associated with RNA–protein expression discordance, underscoring their potential importance in post-transcriptional regulation. We quantified m7G/m3C modifications in 50 clinical Mtb isolates and observed distinct modification patterns between drug-resistant and drug-sensitive strains. Antibiotic exposure experiments further demonstrated that m7G and m3C levels were dynamically remodeled in response to isoniazid and rifampicin stress. Moreover, biochemical validation of predicted RNA methyltransferases provided evidence supporting their RNA methyltransferase activities and revealed potential enzymatic contributors to the Mtb RNA modification landscape. Collectively, this study provides a comprehensive landscape of RNA modifications in Mtb and establishes the first epitranscriptomic atlas of m7G/m3C modifications in prokaryotes, offering a critical resource for functional studies of RNA modifications in this pathogen.",
+      "abstract": "RNA modification, a critical post-transcriptional regulatory mechanism, plays a pivotal role across all kingdoms of life. However, the distribution, functions, and regulatory mechanisms of these modifications in Mycobacterium tuberculosis (Mtb) remain poorly understood. In this study, we employed a quantitative RNA profiling strategy utilizing mass spectrometry (MS) to systematically identify 20 distinct RNA modifications in the virulent Mtb H37Rv. Our MS analyses revealed dynamic changes in these modifications across different bacterial growth stages. To further investigate their roles, transcriptome-wide mapping of 7-methylguanosine (m7G) and 3-methylcytosine (m3C) was performed in H37Rv via AlkAniline sequencing. This approach identified 1110 high-confidence m7G sites and 734 m3C sites across diverse RNA species, suggesting distinct yet potentially complementary roles in bacterial physiology. Integrated analysis of transcriptomic, proteomic, and m7G/m3C methylome datasets revealed that these modifications are positively correlated with protein abundance and associated with RNA-protein expression discordance, underscoring their potential importance in post-transcriptional regulation. We quantified m7G/m3C modifications in 50 clinical Mtb isolates and observed distinct modification patterns between drug-resistant and drug-sensitive strains. Antibiotic exposure experiments further demonstrated that m7G and m3C levels were dynamically remodeled in response to isoniazid and rifampicin stress. Moreover, biochemical validation of predicted RNA methyltransferases provided evidence supporting their RNA methyltransferase activities and revealed potential enzymatic contributors to the Mtb RNA modification landscape. Collectively, this study provides a comprehensive landscape of RNA modifications in Mtb and establishes the first epitranscriptomic atlas of m7G/m3C modifications in prokaryotes, offering a critical resource for functional studies of RNA modifications in this pathogen.",
       "oa_url": "https://doi.org/10.1093/gpbjnl/qzag125",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/gpbjnl/qzag125",
@@ -238,7 +238,7 @@
       "journal": "Genomics Proteomics & Bioinformatics",
       "date": "2026-12-24",
       "doi": "https://doi.org/10.1093/gpbjnl/qzag126",
-      "abstract": "Colorectal cancer is a heterogeneous disease with substantial differences across anatomical subsites; however, whether there is a distinct genetic architecture between sublocations still remains unclear, particularly in East Asian (EAS) populations. Here, we performed a Chinese multi-center genome-wide association study (GWAS) meta-analysis comprising 3089 cases and 4843 controls, and identified three novel subsite-specific colorectal cancer risk loci, including rs3767605 (1p13.2, near OVGP1) and rs73175134 (22q13.32, near FAM19A5) for colon cancer, and rs17289925 (3q27.2, near IGF2BP2) for both rectal cancer and left-sided colorectal cancer. Especially, the addition of the three novel loci into previously reported loci could significantly improve the discrimination for subsite-specific colorectal cancer risk evaluation (P < 0.01). Therefore, we developed a user-friendly risk prediction web-server, SubCRC-GWAS, to help users estimate individual 5-year absolute risk of developing subsite-specific colorectal cancer. Furthermore, by integrating subsite-specific GWAS and scRNA-seq datasets, we observed that stromal cells showed stronger GWAS enrichment signals in colorectal cancer susceptibility across all subsites, especially for left-sided subsite. Notably, compared to proximal tissues, IGF2BP2+ COL11A1+ fibroblast exhibited greater enrichment in left-sided subsite, which may contribute to left-sided colorectal tumorigenesis through enhancing epithelial–mesenchymal transition (EMT) signaling and intercellular communication within tumor microenvironment, as supported by multiplexed immunofluorescence experiments and spatial transcriptomics. In summary, our findings revealed distinct genetic architecture between different sublocations of colorectal cancer among EAS populations, providing new insight into the heterogeneous etiology for colorectal cancer.",
+      "abstract": "Colorectal cancer is a heterogeneous disease with substantial differences across anatomical subsites; however, whether there is a distinct genetic architecture between sublocations still remains unclear, particularly in East Asian (EAS) populations. Here, we performed a Chinese multi-center genome-wide association study (GWAS) meta-analysis comprising 3089 cases and 4843 controls, and identified three novel subsite-specific colorectal cancer risk loci, including rs3767605 (1p13.2, near OVGP1) and rs73175134 (22q13.32, near FAM19A5) for colon cancer, and rs17289925 (3q27.2, near IGF2BP2) for both rectal cancer and left-sided colorectal cancer. Especially, the addition of the three novel loci into previously reported loci could significantly improve the discrimination for subsite-specific colorectal cancer risk evaluation (P < 0.01). Therefore, we developed a user-friendly risk prediction web-server, SubCRC-GWAS, to help users estimate individual 5-year absolute risk of developing subsite-specific colorectal cancer. Furthermore, by integrating subsite-specific GWAS and scRNA-seq datasets, we observed that stromal cells showed stronger GWAS enrichment signals in colorectal cancer susceptibility across all subsites, especially for left-sided subsite. Notably, compared to proximal tissues, IGF2BP2+ COL11A1+ fibroblast exhibited greater enrichment in left-sided subsite, which may contribute to left-sided colorectal tumorigenesis through enhancing epithelial-mesenchymal transition (EMT) signaling and intercellular communication within tumor microenvironment, as supported by multiplexed immunofluorescence experiments and spatial transcriptomics. In summary, our findings revealed distinct genetic architecture between different sublocations of colorectal cancer among EAS populations, providing new insight into the heterogeneous etiology for colorectal cancer.",
       "oa_url": "https://doi.org/10.1093/gpbjnl/qzag126",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/gpbjnl/qzag126",
@@ -1225,7 +1225,7 @@
         "Anina N. Lund",
         "Eli Kritzer",
         "Ariela Buxbaum Grice",
-        "Divya John",
+        "Divya A. John",
         "Girish Nadkarni",
         "Negar Golestani",
         "Alexander William Charney",
@@ -1301,7 +1301,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-12-22",
       "doi": "https://doi.org/10.34133/csbj.0351",
-      "abstract": "",
+      "abstract": "Background: Mucus plugging is a potentially modifiable structural feature of severe asthma, but CT-based visual assessment is labor-intensive. We developed AIRMUC for automated 3D detection and segment-based scoring of airway mucus plugs. Methods: This retrospective, single-center study included 30 mucus-positive CT examinations from biologic-naive patients with severe asthma, acquired on five CT scanner models from three manufacturers. Two thoracic radiologists generated consensus annotations; reference segment scores were derived from these masks. An nnU-Net-style 3D U-Net using Focal Tversky loss was evaluated with anatomical priors and three comparators. Twenty-one examinations were used for training and nine for validation/tuning. Exploratory patient-level five-fold cross-validation over all 30 examinations used a modified training recipe and post-processing parameters selected on the validation/tuning set. No independent test set was available. Confidence intervals used patientlevel bootstrapping. Results: On the validation/tuning set, AIRMUC detected 15 of 25 reference plugs (recall, 0.60; 95% CI, 0.50-0.71), with a positive predictive value of 0.06, an F1 score of 0.11 and 25.9 false positives per CT. Recall was similar to that of MucusPlugDetector (0.56). Cross-validation detected 89 of 150 plugs (recall, 0.59) with 40.6 false positives per CT. An additional airway prior increased false positive without improving recall. Automated 20-segment scoring identified 20 of 22 involved segments (sensitivity, 0.91; negative predictive value, 0.97) but overestimated burden (median, 13 versus 2). Conclusions: AIRMUC is an open-source proof-of-concept framework for automated mucus plug detection and scoring. False-positive reduction, score calibration and independent evaluation, including mucus-negative examinations, are required before clinical implementation.",
       "oa_url": "https://doi.org/10.34133/csbj.0351",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0351",
@@ -7255,7 +7255,7 @@
         "Patrick T. Ellinor",
         "Krishna G. Aragam",
         "Rafik Tadros",
-        "Yigal Martin Pinto",
+        "Yigal M. Pinto",
         "Carolyn Ho",
         "Hugh C Watkins",
         "James S. Ware",
@@ -13413,6 +13413,64 @@
       }
     },
     {
+      "title": "Inducing CAG contractions using a slipped-DNA binding small molecule is disease modifying in a mouse model of Huntington’s disease",
+      "authors": [
+        "Terence Gall-Duncan",
+        "Sangyoon Y. Ko",
+        "Isabelle K. Quick",
+        "Kristie Feng",
+        "Mahreen Khan",
+        "Chase P. Kelley",
+        "Annabelle Coleman",
+        "Alexiane Touzé",
+        "Shuqian Tang",
+        "Sangbin Yoo",
+        "Daye Kim",
+        "Mustafa Mehkary",
+        "Katsuyuki Yokoi",
+        "Casey R. Herrington",
+        "Justin You",
+        "Scott C. Lambie",
+        "Peixiang Wang",
+        "Tanya Prasolava",
+        "Gagan B. Panigrahi",
+        "Jeehye Park",
+        "Marvin Estrada",
+        "Kazuhiko Nakatani",
+        "Masayuki Nakamori",
+        "John S. Schneekloth Jr.",
+        "Lauren M. Byrne",
+        "Young-Gyun Park",
+        "Paul W. Frankland",
+        "Eric T. Wang",
+        "Christopher E. Pearson"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-07",
+      "doi": "https://doi.org/10.1038/s41588-026-02870-x",
+      "abstract": "Huntington's disease (HD) is caused by inherited CAG-repeat expansions in HTT that continue expanding somatically in the brain, hastening disease onset, progression and severity. Therapeutically diminishing somatic expansions is expected to be clinically beneficial. However, it is unknown whether interventionally modifying CAG expansions will actually modify clinically relevant phenotypes and, if so, what the therapeutic window and time-to-benefit are. Here we show that acute (6-week) delivery of the contraction-inducing slipped-CAG DNA ligand naphthyridine-azaquinolone (NA) to 4-week-old (CAG)120 HD mice induces brain-wide CAG contractions that correlated with improved motor function (locomotion, balance, coordination and muscle strength), cognition (learning and memory), molecular disease landmarks (mutant HTT aggregates, nuclear envelope morphology, nuclear pore complex organization, nucleocytoplasmic mRNA transport, transcriptomic dysregulation and neuroinflammation) and neurodegeneration. NA-induced CAG contractions occurred in the brain, heart, muscle and blood. Blood instability correlated with brain instability, and blood serum had diminished levels of neurofilament light (a neurodegeneration biomarker), supporting blood as a source to monitor target engagement and efficacy. These data support the intuition that inducing repeat contractions could be a rapid disease-modifying therapeutic avenue for HD and other repeat-expansion diseases. Our findings support pathoetiologic pathways interconnected to somatic CAG expansions that will inform the design of clinical trials expecting clinical benefit by modulating somatic expansions.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02870-x",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02870-x",
+      "openalex_id": "https://openalex.org/W4409886373",
+      "primary_topic": {
+        "id": "https://openalex.org/T10949",
+        "display_name": "Genetic Neurodegenerative Diseases",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "MYC mutagenesis reveals broad noncoding dependencies",
       "authors": [
         "Tiago Faial"
@@ -14531,6 +14589,39 @@
       }
     },
     {
+      "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation",
+      "authors": [
+        "Joseph L. Lalli",
+        "Andrew N. Bortvin",
+        "Rajiv C. McCoy",
+        "Donna M. Werling"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1038/s41588-026-02860-z",
+      "abstract": "The T2T-CHM13 complete human reference genome contains ~200 megabases of previously unresolved sequence, improving read mapping and variant calling compared with GRCh38. However, the benefits of T2T-CHM13 for phasing and imputation remain unclear. Here we present a reference T2T-CHM13 recombination map and phased haplotype panel derived from 3,202 samples from the 1000 Genomes Project (1KGP). Using published long-read-based assemblies as ground truth, we compared our T2T-CHM13 panel with the previously released GRCh38 1KGP panel. We found that alignment to T2T-CHM13 reduced genotyping errors by 38% and phasing switch errors by 16%, with the most pronounced improvements on thes X chromosome and at loci flanking disease-associated copy number variants. For downsampled genomes from the Simons Genome Diversity Project, SNP imputation accuracy increased by 6.3% when using the T2T-CHM13 panel versus the GRCh38 1KGP panel. Our study demonstrates that T2T-CHM13-derived resources improve statistical phasing and imputation for samples from diverse human populations.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02860-z",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02860-z",
+      "openalex_id": "https://openalex.org/W4408057065",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "An ancient kinase fusion resists stem rust",
       "authors": [
         "Isobel Russell",
@@ -14545,6 +14636,51 @@
       "license": null,
       "journal_url": "https://doi.org/10.1038/s41588-026-02867-6",
       "openalex_id": "https://openalex.org/W7242503528",
+      "primary_topic": {
+        "id": "https://openalex.org/T10733",
+        "display_name": "Wheat and Barley Genetics and Pathology",
+        "field": {
+          "id": "https://openalex.org/fields/11",
+          "display_name": "Agricultural and Biological Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1110",
+          "display_name": "Plant Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
+      "authors": [
+        "Jason D. Zurn",
+        "Ural Yunusbaev",
+        "Yan Li",
+        "Yuanwen Guo",
+        "Fei He",
+        "Wei Wang",
+        "Andrés Salcedo",
+        "Mónica Fernández De Soto",
+        "John P. Fellers",
+        "István Molnár",
+        "Jaroslav Doležel",
+        "Steven S. Xu",
+        "Alina R. Akhunova",
+        "Harold N. Trick",
+        "Matthew N. Rouse",
+        "Eduard D. Akhunov"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-03",
+      "doi": "https://doi.org/10.1038/s41588-026-02850-1",
+      "abstract": "Wild ancestors of crops are a rich source of novel diversity, safeguarding food production against emerging pathogen threats. Here we used whole-genome sequencing, mutagenesis and transgenic complementation to map and characterize the wheat stem rust resistance genes Sr39 and Sr32 derived from Aegilops speltoides, a wild wheat ancestor. These genes (PKCL1) encode allelic variants of an ancient kinase protein fusion involving a CBP60-like transcription factor domain, with kinase activity being essential for resistance. PKCL1 confers broad-spectrum resistance to multiple stem rust isolates. Microscopy revealed nuclear accumulation of PKCL1 following infection, consistent with the presence of nuclear localization signals. Transcriptome and phytohormone analyses of infected wild-type and pkcl1 mutant plants link PKCL1-mediated responses to salicylic acid-dependent pathways. Our study expands the range of plant immunity factors capable of conferring broad-spectrum resistance to include a kinase-transcription factor fusion and identifies PKCL1 as a target for engineering disease-resistant crops through breeding and biotechnology.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02850-1",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02850-1",
+      "openalex_id": "https://openalex.org/W7242524690",
       "primary_topic": {
         "id": "https://openalex.org/T10733",
         "display_name": "Wheat and Barley Genetics and Pathology",
@@ -15218,6 +15354,73 @@
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1038/s41588-026-02846-x",
       "openalex_id": "https://openalex.org/W4404632007",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
+      "authors": [
+        "Roser Vilarrasa‐Blasi",
+        "Seungjoon Kim",
+        "Jakov Korzhenevich",
+        "Franziska Schmidt",
+        "Jan Patrick Pett",
+        "Batuhan Çakır",
+        "Michael Svatoň",
+        "Chenqu Suo",
+        "Oxana Nashchekina",
+        "Frederick C.K. Wong",
+        "Di Zhou",
+        "Carmen Sancho‐Serra",
+        "Ryan M. Colligan",
+        "Yale S. Michaels",
+        "Carla Zimmerman",
+        "Kevin Troulé",
+        "Yinshui Chang",
+        "Rina Sakata",
+        "Hananeh Aliee",
+        "Valentina Lorenzi",
+        "Marie Moullet",
+        "Davide Carra",
+        "Leonardo Morsut",
+        "Elena Prigmore",
+        "Martin Prete",
+        "Moritz Florian Mayr",
+        "Hagen Schmal",
+        "Khalid Shoumariyeh",
+        "Antonia M. S. Müller",
+        "Charlotte U. Zajc",
+        "Iva Kelava",
+        "Sarah Amalia Teichmann",
+        "Klaus Warnatz",
+        "Biola Maria Javierre",
+        "Luz García‐Alonso",
+        "Peter W. Zandstra",
+        "Marta Rizzi",
+        "Roser Vento‐Tormo"
+      ],
+      "journal": "Nature Genetics",
+      "date": "2026-12-02",
+      "doi": "https://doi.org/10.1038/s41588-026-02836-z",
+      "abstract": "Human bone marrow becomes the site of B lymphopoiesis from the second trimester of pregnancy onward. Prenatal and adult B cell progenitors contribute differently to hematopoietic malignancies, with an unclear molecular basis. Here we created a single-cell atlas of gene expression and chromatin accessibility from over 1.5 million bone marrow cells covering immune and stromal compartments across the human lifespan. Integration of our cohort with public datasets resolved intrinsic and extrinsic regulators of prenatal and adult B lymphopoiesis. Despite similar B cell developmental trajectories, we identify a postnatal 'preProB-like' population and uncover prenatal cells with leukemia-associated features, including enhanced proliferation, higher RAG1/RAG2 activity, extrinsic IL7 signaling and reduced bone marrow retention. Our dataset informed a feeder-free protocol for B cell precursor generation from human induced pluripotent stem cells. Together, our in vivo and in vitro atlas provides a resource for investigating the molecular features of B lymphopoiesis and hematological malignancies.",
+      "oa_url": "https://doi.org/10.1038/s41588-026-02836-z",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1038/s41588-026-02836-z",
+      "openalex_id": "https://openalex.org/W4414000922",
       "primary_topic": {
         "id": "https://openalex.org/T11289",
         "display_name": "Single-cell and spatial transcriptomics",
@@ -15959,164 +16162,6 @@
       }
     },
     {
-      "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation",
-      "authors": [
-        "Joseph L. Lalli",
-        "Andrew N. Bortvin",
-        "Rajiv C. McCoy",
-        "Donna M. Werling"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41588-026-02860-z",
-      "abstract": "The T2T-CHM13 complete human reference genome contains ~200 megabases of previously unresolved sequence, improving read mapping and variant calling compared with GRCh38. However, the benefits of T2T-CHM13 for phasing and imputation remain unclear. Here we present a reference T2T-CHM13 recombination map and phased haplotype panel derived from 3,202 samples from the 1000 Genomes Project (1KGP). Using published long-read-based assemblies as ground truth, we compared our T2T-CHM13 panel with the previously released GRCh38 1KGP panel. We found that alignment to T2T-CHM13 reduced genotyping errors by 38% and phasing switch errors by 16%, with the most pronounced improvements on thes X chromosome and at loci flanking disease-associated copy number variants. For downsampled genomes from the Simons Genome Diversity Project, SNP imputation accuracy increased by 6.3% when using the T2T-CHM13 panel versus the GRCh38 1KGP panel. Our study demonstrates that T2T-CHM13-derived resources improve statistical phasing and imputation for samples from diverse human populations.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02860-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02860-z",
-      "openalex_id": "https://openalex.org/W4408057065",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Inducing CAG contractions using a slipped-DNA binding small molecule is disease modifying in a mouse model of Huntington’s disease",
-      "authors": [
-        "Terence Gall-Duncan",
-        "Sangyoon Y. Ko",
-        "Isabelle K. Quick",
-        "Kristie Feng",
-        "Mahreen Khan",
-        "Chase P. Kelley",
-        "Annabelle Coleman",
-        "Alexiane Touzé",
-        "Shuqian Tang",
-        "Sangbin Yoo",
-        "Daye Kim",
-        "Mustafa Mehkary",
-        "Katsuyuki Yokoi",
-        "Casey R. Herrington",
-        "Justin You",
-        "Scott C. Lambie",
-        "Peixiang Wang",
-        "Tanya Prasolava",
-        "Gagan B. Panigrahi",
-        "Jeehye Park",
-        "Marvin Estrada",
-        "Kazuhiko Nakatani",
-        "Masayuki Nakamori",
-        "John S. Schneekloth Jr.",
-        "Lauren M. Byrne",
-        "Young-Gyun Park",
-        "Paul W. Frankland",
-        "Eric T. Wang",
-        "Christopher E. Pearson"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41588-026-02870-x",
-      "abstract": "Huntington's disease (HD) is caused by inherited CAG-repeat expansions in HTT that continue expanding somatically in the brain, hastening disease onset, progression and severity. Therapeutically diminishing somatic expansions is expected to be clinically beneficial. However, it is unknown whether interventionally modifying CAG expansions will actually modify clinically relevant phenotypes and, if so, what the therapeutic window and time-to-benefit are. Here we show that acute (6-week) delivery of the contraction-inducing slipped-CAG DNA ligand naphthyridine-azaquinolone (NA) to 4-week-old (CAG)120 HD mice induces brain-wide CAG contractions that correlated with improved motor function (locomotion, balance, coordination and muscle strength), cognition (learning and memory), molecular disease landmarks (mutant HTT aggregates, nuclear envelope morphology, nuclear pore complex organization, nucleocytoplasmic mRNA transport, transcriptomic dysregulation and neuroinflammation) and neurodegeneration. NA-induced CAG contractions occurred in the brain, heart, muscle and blood. Blood instability correlated with brain instability, and blood serum had diminished levels of neurofilament light (a neurodegeneration biomarker), supporting blood as a source to monitor target engagement and efficacy. These data support the intuition that inducing repeat contractions could be a rapid disease-modifying therapeutic avenue for HD and other repeat-expansion diseases. Our findings support pathoetiologic pathways interconnected to somatic CAG expansions that will inform the design of clinical trials expecting clinical benefit by modulating somatic expansions.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02870-x",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02870-x",
-      "openalex_id": "https://openalex.org/W4409886373",
-      "primary_topic": {
-        "id": "https://openalex.org/T10949",
-        "display_name": "Genetic Neurodegenerative Diseases",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2804",
-          "display_name": "Cellular and Molecular Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
-      "authors": [
-        "Roser Vilarrasa‐Blasi",
-        "Seungjoon Kim",
-        "Jakov Korzhenevich",
-        "Franziska Schmidt",
-        "Jan Patrick Pett",
-        "Batuhan Çakır",
-        "Michael Svatoň",
-        "Chenqu Suo",
-        "Oxana Nashchekina",
-        "Frederick C.K. Wong",
-        "Di Zhou",
-        "Carmen Sancho‐Serra",
-        "Ryan M. Colligan",
-        "Yale S. Michaels",
-        "Carla Zimmerman",
-        "Kevin Troulé",
-        "Yinshui Chang",
-        "Rina Sakata",
-        "Hananeh Aliee",
-        "Valentina Lorenzi",
-        "Marie Moullet",
-        "Davide Carra",
-        "Leonardo Morsut",
-        "Elena Prigmore",
-        "Martin Prete",
-        "Moritz Florian Mayr",
-        "Hagen Schmal",
-        "Khalid Shoumariyeh",
-        "Antonia M. S. Müller",
-        "Charlotte U. Zajc",
-        "Iva Kelava",
-        "Sarah Amalia Teichmann",
-        "Klaus Warnatz",
-        "Biola Maria Javierre",
-        "Luz García‐Alonso",
-        "Peter W. Zandstra",
-        "Marta Rizzi",
-        "Roser Vento‐Tormo"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41588-026-02836-z",
-      "abstract": "Human bone marrow becomes the site of B lymphopoiesis from the second trimester of pregnancy onward. Prenatal and adult B cell progenitors contribute differently to hematopoietic malignancies, with an unclear molecular basis. Here we created a single-cell atlas of gene expression and chromatin accessibility from over 1.5 million bone marrow cells covering immune and stromal compartments across the human lifespan. Integration of our cohort with public datasets resolved intrinsic and extrinsic regulators of prenatal and adult B lymphopoiesis. Despite similar B cell developmental trajectories, we identify a postnatal 'preProB-like' population and uncover prenatal cells with leukemia-associated features, including enhanced proliferation, higher RAG1/RAG2 activity, extrinsic IL7 signaling and reduced bone marrow retention. Our dataset informed a feeder-free protocol for B cell precursor generation from human induced pluripotent stem cells. Together, our in vivo and in vitro atlas provides a resource for investigating the molecular features of B lymphopoiesis and hematological malignancies.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02836-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02836-z",
-      "openalex_id": "https://openalex.org/W4414000922",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Challenges posed by extrachromosomal DNA in cancer",
       "authors": [
         "Rebecca L. Eccles",
@@ -16197,51 +16242,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10076",
         "display_name": "Plant-Microbe Interactions and Immunity",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
-      "authors": [
-        "Jason D. Zurn",
-        "Ural Yunusbaev",
-        "Yan Li",
-        "Yuanwen Guo",
-        "Fei He",
-        "Wei Wang",
-        "Andrés Salcedo",
-        "Mónica Fernández De Soto",
-        "John P. Fellers",
-        "István Molnár",
-        "Jaroslav Doležel",
-        "Steven S. Xu",
-        "Alina R. Akhunova",
-        "Harold N. Trick",
-        "Matthew N. Rouse",
-        "Eduard D. Akhunov"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1038/s41588-026-02850-1",
-      "abstract": "Wild ancestors of crops are a rich source of novel diversity, safeguarding food production against emerging pathogen threats. Here we used whole-genome sequencing, mutagenesis and transgenic complementation to map and characterize the wheat stem rust resistance genes Sr39 and Sr32 derived from Aegilops speltoides, a wild wheat ancestor. These genes (PKCL1) encode allelic variants of an ancient kinase protein fusion involving a CBP60-like transcription factor domain, with kinase activity being essential for resistance. PKCL1 confers broad-spectrum resistance to multiple stem rust isolates. Microscopy revealed nuclear accumulation of PKCL1 following infection, consistent with the presence of nuclear localization signals. Transcriptome and phytohormone analyses of infected wild-type and pkcl1 mutant plants link PKCL1-mediated responses to salicylic acid-dependent pathways. Our study expands the range of plant immunity factors capable of conferring broad-spectrum resistance to include a kinase-transcription factor fusion and identifies PKCL1 as a target for engineering disease-resistant crops through breeding and biotechnology.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02850-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02850-1",
-      "openalex_id": "https://openalex.org/W7242524690",
-      "primary_topic": {
-        "id": "https://openalex.org/T10733",
-        "display_name": "Wheat and Barley Genetics and Pathology",
         "field": {
           "id": "https://openalex.org/fields/11",
           "display_name": "Agricultural and Biological Sciences"
@@ -18699,510 +18699,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1306",
           "display_name": "Cancer Research"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "quasar: flexible and efficient count-distribution and mixed-model methods for eQTL mapping",
-      "authors": [
-        "Jeffrey M. Pullin",
-        "Jarny Choi",
-        "Davis James McCarthy",
-        "Chris Wallace"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1186/s13059-026-04335-0",
-      "abstract": "We introduce quasar, a flexible and efficient C++ software program for expression quantitative trait loci (eQTL) mapping. The quasar package implements a wide range of statistical models, a novel approximation for the variance of the mixed model score test, and an adjusted profile likelihood for estimating negative binomial dispersion. We compare quasar to three existing methods using the OneK1K dataset and demonstrate that quasar produces concordant output but is at least 30% and up to 25 times faster. We also find that count-based models have greater power and that the adjusted profile likelihood improves Type 1 error control.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04335-0",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04335-0",
-      "openalex_id": "https://openalex.org/W4412960847",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "IsoAtlas: visual interpretation of known and novel transcript isoforms using population-scale long-read evidence",
-      "authors": [
-        "Xinchang Zheng",
-        "Fritz Joachim Sedlazeck"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/nar/gkag1228",
-      "abstract": "Long-read RNA sequencing has revealed extensive transcript diversity, but newly observed isoforms remain difficult to interpret beyond their classification as known or novel. Here, we present IsoAtlas, an interactive multispecies database for visual exploration and population-scale interpretation of transcript isoforms using 1035 human and 414 mouse uniformly processed long-read RNA-sequencing samples. Users can search annotated genes and transcripts or submit novel transcript models in GTF format, visualize their structures, and examine sample-level support, prevalence, expression, tissue and disease context, and sequencing-platform evidence. IsoAtlas integrates structurally equivalent transcripts across GENCODE, RefSeq, and CHESS, consolidating evidence that would otherwise be distributed across annotation-specific identifiers. It further links corresponding human and mouse transcript models, enabling cross-species transcript counterpart lookup and informing the suitability of mouse models for isoform-specific studies. By providing an extensible evidence layer alongside established reference annotations, IsoAtlas supports transcript interpretation beyond known-versus-novel classification. IsoAtlas is freely available at https://isoatlas.org/.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1228",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1228",
-      "openalex_id": "https://openalex.org/W7203668691",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "GTRD 2026: expanded content and resources for deep learning",
-      "authors": [
-        "Semyon K. Kolmykov",
-        "Ivan S. Yevshin",
-        "Mikhail A. Kulyashov",
-        "Ruslan Sharipov",
-        "Sergey S. Pintus",
-        "Sofia Panisheva",
-        "T. V. Sokolova",
-        "Sergey Zhatchenko",
-        "Alexander Kel",
-        "Ivan V. Kulakovskiy",
-        "Fedor Kolpakov"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/nar/gkag1273",
-      "abstract": "Gene Transcription Regulation Database (GTRD; https://gtrd.biouml.org/) contains uniformly annotated and processed NGS data related to transcription regulation: ChIP-seq, ChIP-exo, DNase-seq, MNase-seq, ATAC-seq, and RNA-seq. The latest release significantly extends the number of available experiments. All new ChIP-seq data for human transcription factors (TFs) obtained by the Codebook Consortium were processed and annotated; GTRD now covers 85% of all known human TFs. We added new types of information related to transcription regulation: enhancer regions revealed from analysis of CAGE-seq data and single-cell ATAC-seq data. To facilitate the use of GTRD for building deep learning models, we provide direct access to the MySQL database where metadata are stored and have built profiles with single-nucleotide resolution for ChIP-seq and ATAC-seq data.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1273",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1273",
-      "openalex_id": "https://openalex.org/W7240034816",
-      "primary_topic": {
-        "id": "https://openalex.org/T10222",
-        "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "The molecular phenotypes of null alleles in cells (MorPhiC) data resource",
-      "authors": [
-        "Robert J. Wilson",
-        "Orges Koci",
-        "Anu Shivalikanjli",
-        "Dušica Vidović",
-        "Galabina Yordanova",
-        "Gabriel Marengo",
-        "Ritik Bhandari",
-        "Anthony Burdett",
-        "Pilar Cacheiro",
-        "Jesse Flores",
-        "Bryce Nobutoshi Fukuda",
-        "Ling‐Hong Hung",
-        "P.S. McKeever",
-        "Jose Francisco Peña Estrada",
-        "Marcin Pilarczyk",
-        "Nicolette Christa Ross",
-        "Li Hsu",
-        "Si Liu",
-        "Siqi Shen",
-        "Wei Sun",
-        "Bo Yu",
-        "Mazhar Adli",
-        "Tao Bai",
-        "Paul W. Burridge",
-        "Yihao Fu",
-        "George M. Gibbons",
-        "Bervis Hemiş",
-        "Gina Kirsammer",
-        "Ozlem Neyisci",
-        "De Xing",
-        "Feng Yue",
-        "Shaojun Yu",
-        "Nan Hu",
-        "Danwei Huangfu",
-        "Dingyu Liu",
-        "Xianming Wang",
-        "Breanna Williams",
-        "Jiaohui Zhao",
-        "Aaron Zhong",
-        "Ting Zhou",
-        "Jesse M. Engreitz",
-        "Amanda Everitt",
-        "Andreas Roman Gschwind",
-        "Anshul Bharat Kundaje",
-        "Nianping Liu",
-        "Alexandra Yanyan Mo",
-        "Anthony E. Oro",
-        "Xiaojie Qiu",
-        "Juliana Alcoforado Diniz",
-        "Dylan Baker",
-        "Anshul Choudhary",
-        "William F. Flynn",
-        "Angelina Kendra",
-        "Shuzhao Li",
-        "Cole Lorig",
-        "Justin A. McDonough",
-        "Adrian Melo Carrillo",
-        "Enrica Pellegrino",
-        "Olivier Poirion",
-        "Paul Robson",
-        "William C. Skarnes",
-        "Brian S. White",
-        "Ashir A. Borah",
-        "Anthony Doty",
-        "Luke A Gilbert",
-        "Aaron J. Huebner",
-        "Atul Preetham",
-        "Sheng Li",
-        "Zhaoheng Li",
-        "Ali Shojaie",
-        "Stephan C. Schürer",
-        "Damian P. Smedley",
-        "Ka Yee Yeung",
-        "Helen Parkinson",
-        "Stephan C. Schürer"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/nar/gkag1238",
-      "abstract": "The MorPhiC Data Portal is the public resource for the Molecular Phenotypes of Null Alleles in Cells (MorPhiC) Consortium, which maps molecular and cellular consequences of targeted human gene inactivation. The portal integrates raw, processed and uniformly analyzed datasets from functional genomics and phenotyping assays, including bulk and single-cell RNA-seq, Perturb-seq, SLAM-seq, chromatin-accessibility profiling, and metabolomics. Release 4 (August 2026) expands the resource to perturbations of >300 genes in human induced pluripotent stem cells and derivative systems, including embryoid bodies, organoids, and differentiated models, using complementary perturbation strategies targeting DNA, RNA, and protein products. A central advance is gene-centered navigation: gene pages consolidate experimental context, perturbation strategies, cell models, datasets, phenotyping evidence, and standardized analyses, while interactive visualizations expose differential expression, enrichment, and assay-specific results. Dataset pages provide metadata, protocols, analysis summaries, and links to public repositories for raw and processed files; the portal also catalogs consortium-generated knockout cell lines. By integrating MorPhiC datasets with external annotations on essentiality, Mendelian disease associations and mammalian phenotypes, and by standardizing metadata, analysis outputs and archive submission workflows, the portal provides a reusable resource for studying human gene loss-of-function at scale. The resource is available at https://morphic.bio/data.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1238",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1238",
-      "openalex_id": "https://openalex.org/W7240038134",
-      "primary_topic": {
-        "id": "https://openalex.org/T10878",
-        "display_name": "CRISPR and Genetic Engineering",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "OrthoDB and BUSCO update: broader phylogenomic sampling, deeper homology searches, and AI-agent support",
-      "authors": [
-        "Evgenia V. Kriventseva",
-        "Fredrik Tegenfeldt",
-        "Dmitry A. Kuznetsov",
-        "Mosè Manni",
-        "Matthew R. Berkeley",
-        "Evgeny M. Zdobnov"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/nar/gkag1250",
-      "abstract": "OrthoDB (https://www.orthodb.org) provides evolutionary and functional annotations of orthologous genes across the broadest range of organismal diversity. It extends experimentally acquired knowledge from well-studied organisms to newly sequenced genomes, delineating orthologous groups (OGs) hierarchically at explicit taxonomic levels and annotating them with collated functional evidence and evolutionary traits. This release updates eukaryotic coverage to 5768 genomes, including 132 mammalian genomes re-annotated with Tiberius, and incorporates an updated selection of the latest available fungal and protist genomes. The OGs were recomputed de novo with OrthoLoger from MMseqs2 candidate homology searches using optimized parameters. To better recover remote homology at the Eukaryota root and among divergent protist sequences, we used the The Embedded Alphabet (TEA) protein-language-model-derived alphabet. This increased OG assignment, with greater representation of least diverged orthologs. BUSCO lineage datasets were rebuilt for eukaryotes using broader and more evenly represented species sampling, further extending their value for metagenome-assembled genomes and microbial eukaryotes. The OrthoDB web interface now includes a source-linked conversational assistant, and a Model Context Protocol layer exposes public API endpoints to external AI agents. OrthoDB remains accessible through the web, bulk downloads, REST, SPARQL/RDF, Python, and R/Bioconductor; BUSCO and OrthoLoger are available from https://busco.ezlab.org and https://orthologer.ezlab.org.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1250",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1250",
-      "openalex_id": "https://openalex.org/W7240046972",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "TFRegDB v2.0: an integrated database of human transcription factor effector domains",
-      "authors": [
-        "Sheyla Carmen-Sifuentes",
-        "George D. Muñoz-Esquivel",
-        "Paola Fabiola Hualpa-Rodriguez",
-        "Edgardo Plaza",
-        "Almudena Andaluz",
-        "Jack A Medico",
-        "Juan I. Fuxman Bass",
-        "Luis F. Soto"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/nar/gkag1248",
-      "abstract": "Transcription factors (TFs) recognize DNA through well-defined DNA-binding domains, but their regulatory output depends on effector domains that activate or repress transcription. Most effector domains have been mapped one protein at a time in low-throughput reporter assays, and the resulting annotations remain scattered across decades of literature. We present TFRegDB v2.0, a curated database of experimentally supported transcriptional effector domains resolved at the level of individual protein isoforms. By combining language-model-assisted screening of the published literature with manual verification of every record, and merging these annotations with high-throughput domain-mapping screens, we consolidated 5277 experimentally supported domain reports across 1268 human TFs from 64 families, curated from 1072 publications and representing an 8.7-fold expansion over our previous compendium. Every activation and repression domain annotation is delivered together with precomputed AlphaFold structural models, per-residue conservation at amino acid and nucleotide resolution, computational predictions, short linear motifs, biophysical and disorder profiles, post-translational modifications, germline variants, and the exon-intron structure encoding the domain, allowing users to evaluate how alternative isoforms and genetic variation compromise effector-domain integrity. TFRegDB v2.0 is freely accessible through an interactive portal, a public REST API and bulk downloads at https://tfregdb.com, and accepts community-submitted annotations for future releases.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1248",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1248",
-      "openalex_id": "https://openalex.org/W7240094537",
-      "primary_topic": {
-        "id": "https://openalex.org/T10222",
-        "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Bayesian analysis of binary and time-to-event outcomes using sub-compositional microbiome data",
-      "authors": [
-        "Li Zhang",
-        "Zhenying Ding",
-        "Xiaoxiao Zhou",
-        "Satwik Acharyya",
-        "Peng Li",
-        "AKM F. Rahman",
-        "Nengjun Yi"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1186/s12859-026-06788-3",
-      "abstract": "Disease prediction using compositional microbiome data has attracted growing interest, where the relative abundances of microbial taxa are used as covariates. Given the phylogenetic structure of microbial taxa and the principle of sub-compositional coherence, it is necessary to model the relative abundances of taxa within different taxonomic groups or subsets, which naturally leads to sub-compositional analysis. To address this, linear constraints on regression coefficients have been developed. However, most existing methods are limited to continuous or binary outcomes, focusing only on whether an event occurs. In many clinical and biomedical studies, we are interested not only in whether the event occurs (binary outcome), but also in when it occurs (survival or time-to-event outcome). In addition, phylogenetic relationships among taxa at the same rank are often ignored. To fill this gap, in this paper, we proposed Bayesian models for binary or survival outcomes with sub-compositional microbiome data, where a set of sum-to-zero constraints are imposed on the regression coefficients to ensure sub-compositional coherence. To account for phylogenetic relationships among taxa, we incorporated a structured regularized horseshoe prior for the compositional coefficients. The proposed models are fitted using MCMC implemented via the R package rstan. We evaluate the predictive performance of the method through extensive simulation studies and a simulated microbiome survival dataset MiSurv. Data. Simulation results show that our approach outperforms existing methods, achieving higher accuracy in coefficient estimation. We further apply the proposed model to predict the time to diabetes onset in mice, demonstrating its practical effectiveness.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06788-3",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06788-3",
-      "openalex_id": "https://openalex.org/W7240030773",
-      "primary_topic": {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Web-based analysis of microscopy images with Galaxy Image Analysis",
-      "authors": [
-        "Leonid Kostrykin",
-        "Qi Gao",
-        "Björn Andreas Grüning",
-        "Thomas Wollmann",
-        "Karl Rohr"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1186/s12859-026-06755-y",
-      "abstract": "BACKGROUND: We present Galaxy Image Analysis, a software suite for web-based analysis of high-content and high-throughput cell microscopy image data. Galaxy Image Analysis builds upon the Galaxy platform, an open-source scientific workflow management system, which enables upscaling workflows, collaborative data analysis, and reproducible science. While Galaxy was originally developed for analyzing genomic sequencing data, we have extended the Galaxy ecosystem by developing tools and workflows for different image analysis tasks. RESULTS: Galaxy Image Analysis has a web-based graphical user interface, is user-friendly, and well-suited for non-experts and cloud environments. The developed web-based software provides a wide spectrum of tools for microscopy image analysis, which can be combined to build more powerful automated workflows. The tools and workflows comprise image enhancement, cell segmentation, cell counting, feature extraction, image registration, and visualization. Tools for validation and performance evaluation are also included. The software was successfully applied for analyzing cell microscopy images in different biological applications. Use cases of image analysis tools and workflows are presented. We also performed a quantitative evaluation including a comparison with other tools. CONCLUSIONS: The web-based software suite Galaxy Image Analysis has a high level of user adoption. The software is open-source and publicly available. Galaxy Image Analysis is an important bioinformatics resource for researchers in the life sciences.",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06755-y",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06755-y",
-      "openalex_id": "https://openalex.org/W7240034889",
-      "primary_topic": {
-        "id": "https://openalex.org/T12859",
-        "display_name": "Cell Image Analysis Techniques",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1304",
-          "display_name": "Biophysics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Neural networks combining curated resistance genes and genome-wide annotations for antimicrobial resistance prediction",
-      "authors": [
-        "Fernando Sola",
-        "Daniel Ayala",
-        "Marina R. Pulido",
-        "Inma Hernández",
-        "Lorena López‐Cerero",
-        "David Ruiz",
-        "Rafael Ayala"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/bioadv/vbag354",
-      "abstract": "Motivation Machine learning approaches for predicting antimicrobial resistance (AMR) from whole-genome sequencing data show promise, yet how genomic feature representations affect prediction robustness across diverse antibiotics remains poorly understood. Results We compared genomic feature representations for AMR prediction spanning 112 antibiotics using 20,632 bacterial isolates from the NCBI National Database of Antibiotic-Resistant Organisms (NDARO). We evaluated curated AMR gene presence/absence, genome-wide BAKTA annotations clustered at UniRef50 and UniRef90 thresholds, and combinations thereof using neural network architectures. Our main findings are: (1) a model trained on a compact set of curated AMR genes substantially outperforms the de-facto rule-based reference tool, AMRFinderPlus, by + 0.37 mean F1; (2) compact AMR-focused cluster sets (1,047–1,901 features) perform comparably to genome-wide ones (20,407–25,647 features) when combined with curated genes, offering favourable accuracy–efficiency trade-offs; (3) broader annotations help specifically where resistance is not carried by acquired genes; and (4) under leave-one-species-out evaluation, models still generalise, although the benefits of genome-wide features should be interpreted separately for each antibiotic and target species. Per-species analysis corroborates these findings within individual species, and Integrated Gradients attribution reveals that non-AMR gene clusters contribute predictive information in a drug-class-specific manner. Availability Code is available at https://github.com/DEAL-US/AMR-prediction. Data is publicly available through NCBI NDARO (https://www.ncbi.nlm.nih.gov/pathogens/isolates) and BAKTA annotations are accessible at BioStudies (https://www.ebi.ac.uk/biostudies/studies/S-BSST2698).",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag354",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag354",
-      "openalex_id": "https://openalex.org/W7240063061",
-      "primary_topic": {
-        "id": "https://openalex.org/T10147",
-        "display_name": "Antibiotic Resistance in Bacteria",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2726",
-          "display_name": "Microbiology (medical)"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Making AI Intelligible in Bioinformatics: A Practical Guide for Computational Researchers",
-      "authors": [
-        "Francesco Branda",
-        "Mohamed Mustaf Ahmed",
-        "Massimo Ciccozzi",
-        "Zhinya Kawa Othman",
-        "Fabio Scarpa"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1093/bioadv/vbag357",
-      "abstract": "Artificial intelligence is increasingly used in bioinformatics, from variant effect prediction and protein structure determination to sequence-to-function mapping and single-cell data integration. However, predictive accuracy does not guarantee biological understanding. Opaque models can hinder discovery, conceal weaknesses in benchmarking, and make computational findings difficult to evaluate or reuse. We present six practical strategies for making such models intelligible to computational researchers, experimental collaborators, reviewers, clinicians, and other stakeholders: structured reporting, benchmark interrogation, post hoc explanations, expert-in-the-loop evaluation, uncertainty reporting, and shareable interfaces. To guide implementation, each strategy is assessed along two ordinal dimensions: interpretive yield, indicating the depth of insight it can support, and implementation effort, reflecting the resources required. Explicit rubrics anchor these author-assessed ratings. We illustrate the strategies through a simulated transcription-factor-binding case study with known ground truth, highlighting pitfalls in data partitioning, attribution, and uncertainty communication. We also discuss limitations of explanation methods and considerations related to equity, privacy, and regulation. This practical, non-systematic guide does not claim prospective validation; instead, it synthesizes established approaches into a workflow intended to complement existing reporting standards without requiring researchers to abandon high-performing models.",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag357",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag357",
-      "openalex_id": "https://openalex.org/W7240101220",
-      "primary_topic": {
-        "id": "https://openalex.org/T12026",
-        "display_name": "Explainable Artificial Intelligence (XAI)",
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1702",
-          "display_name": "Artificial Intelligence"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "A brown planthopper effector promotes virulence by targeting the rice resistance protein BPH6",
-      "authors": [
-        "Jing Wang",
-        "Jing Zhang",
-        "Jianping Guo",
-        "Weiwei Rao",
-        "Mingyang Gao",
-        "Wei Guan",
-        "Tianzhu Li",
-        "Yichen Cheng",
-        "Jing Yang",
-        "Binglin Xing",
-        "Jiaqi Wang",
-        "Bo Du",
-        "Rongzhi Chen",
-        "Lili Zhu",
-        "Zhao Deng",
-        "Peng Qin",
-        "杨远柱",
-        "Linda L. Walling",
-        "Guangcun He"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1038/s41588-026-02859-6",
-      "abstract": "Breeding resistant crops provides an effective and sustainable approach to control insect pest, yet the emergence of virulent insect populations continues to undermine this strategy. The molecular basis by which insects overcome host plant resistance remains largely unknown. Here we identified GPS6, the Gut Protein Suppressing BPH6 in brown planthopper (BPH). GPS6 is highly expressed in the gut of virulent BPHs and orally delivered into rice to suppress the resistance conferred by the resistance gene Bph6. GPS6 specifically binds to a variable insertion region (amino acids 586-790) of BPH6, thus disrupting the association of BPH6-OsEXO70H3, impairing exocytosis and attenuating defense-related hormone signaling and lignin deposition. Conversely, in susceptible rice, Gps6 triggers defense responses and inhibits insect feeding, imposing a fitness cost. Our findings uncover a previously unrecognized effector-mediated mechanism by which an insect neutralizes a plant resistance protein, informing strategies for durable pest resistance in crops.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02859-6",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02859-6",
-      "openalex_id": "https://openalex.org/W7240049170",
-      "primary_topic": {
-        "id": "https://openalex.org/T10135",
-        "display_name": "Insect-Plant Interactions and Control",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1109",
-          "display_name": "Insect Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Host epigenetic changes in response to Salmonella enterica paratyphi a exposure",
-      "authors": [
-        "Sara Pischedda",
-        "María José Currás-Tuala",
-        "Deborah L Cross",
-        "Antonio Salas",
-        "Federico Martinon-Torres",
-        "Andrew John Pollard",
-        "Daniel O’Connor"
-      ],
-      "journal": "Genome Medicine",
-      "date": "2026-11-26",
-      "doi": "https://doi.org/10.1186/s13073-026-01834-4",
-      "abstract": "Background Enteric fever, including paratyphoid, is responsible for about one-third of cases. During this infection, monocytes and natural killer (NK) cells are key players in pathogen recognition, inflammation, and cytotoxicity. This study investigated DNA methylation changes in monocytes (CD14 +) and NK cells (CD56 +) in individuals infected with Salmonella Paratyphi A and evaluated their relationship with gene expression. Methods Blood samples were taken from nine adult participants who were later challenged with S. enterica serovar Paratyphi A. Samples were taken at three-time points: baseline (D0), paratyphoid diagnosis (PD) and day 28 after challenge (D28; following antibiotic treatment). DNA methylation of CD14 + (n = 9) and CD56 + (n = 7) cells isolated from peripheral blood was assessed using the Illumina methylation EPIC BeadChip. Whole-blood RNA sequencing, with cell-type-specific expression imputed by CIBERSORTx, was integrated with the methylation data to identify candidate genes. Their expression was independently assessed by real-time quantitative PCR (RT-qPCR) in THP-1 monocytes stimulated with inactivated Salmonella antigen as an in vitro model of infection. Results DNA methylation analysis revealed twelve significantly hypomethylated positions in CD14 + monocytes at PD samples. During infection, gene expression analysis revealed upregulation of hypomethylated genes such as C3AR1, PRR11, SRC, and TCF7L2. RT-qPCR analysis in the in vitro infection model confirmed the infection-induced regulation of these candidate genes, providing independent experimental support for the epigenomic and transcriptomic findings. Conclusions This study identified key epigenetic changes in monocytes during paratyphoid infection, providing valuable insight into the epigenetic regulation of immune responses. Clinical trial registration registered 24 December 2014. ClinicalTrials.gov, number NCT02324751.",
-      "oa_url": "https://doi.org/10.1186/s13073-026-01834-4",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13073-026-01834-4",
-      "openalex_id": "https://openalex.org/W7240052752",
-      "primary_topic": {
-        "id": "https://openalex.org/T10269",
-        "display_name": "Epigenetics and DNA Methylation",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
