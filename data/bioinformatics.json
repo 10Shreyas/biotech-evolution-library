@@ -1,37 +1,178 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-27T06:47:21.087160+00:00",
+  "fetched_at": "2026-12-28T07:49:06.206791+00:00",
   "period": {
-    "from": "2026-11-27",
-    "to": "2026-12-27"
+    "from": "2026-11-28",
+    "to": "2026-12-28"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
-    "Genome biology": 29,
+    "Genome biology": 28,
     "Genome Research": 18,
-    "Nucleic Acids Research": 23,
+    "Nucleic Acids Research": 21,
     "PLoS Computational Biology": 50,
-    "BMC Bioinformatics": 34,
-    "Molecular Systems Biology": 5,
-    "Cell Systems": 14,
+    "BMC Bioinformatics": 33,
+    "Molecular Systems Biology": 3,
+    "Cell Systems": 13,
     "GigaScience": 2,
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 40,
     "Nature Computational Science": 22,
     "Bioinformatics Advances": 21,
-    "Nature Genetics": 42,
+    "Nature Genetics": 40,
     "Nature Reviews Genetics": 0,
     "Cell Genomics": 15,
     "Annual Review of Genomics and Human Genetics": 0,
-    "Genome Medicine": 22,
+    "Genome Medicine": 21,
     "The American Journal of Human Genetics": 1,
-    "Genomics Proteomics & Bioinformatics": 13,
+    "Genomics Proteomics & Bioinformatics": 14,
     "PLoS Genetics": 23
   },
   "works": [
+    {
+      "title": "The Portable Microhaplotype Object and Tools",
+      "authors": [
+        "Nicholas J. Hathaway",
+        "Kathryn Murie",
+        "Maxwell Murphy",
+        "Alfred Simkin",
+        "Jorge-Eduardo Amaya-Romero",
+        "Alfred Hubbard",
+        "Jessica J. Briggs",
+        "Andrés Aranda-Díaz",
+        "Angela M. Early",
+        "Amy Wesolowski",
+        "Daniel E. Neafsey",
+        "Jeffrey A. Bailey",
+        "Bryan Greenhouse"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag958",
+      "abstract": "MOTIVATION: The rapid increase in the generation of amplicon and molecular inversion probe (MIP) targeted sequencing data offers immense potential for research, medicine, and public health, however the lack of an established standard for these data has led to disparate solutions for data storage. A widely accepted standard is essential for data sharing, reuse, and the coordinated development of interoperable analysis tools. RESULTS: We propose the Portable Microhaplotype Object (PMO), a standardized format for efficiently and losslessly storing phased targeted sequencing data with defined start and end positions (microhaplotypes). PMO defines a structured schema for efficiently and losslessly representing genetic data together with relevant metadata, with JSON proposed as the default representation for data exchange and storage. The format includes few required fields and a curated set of optional fields leveraging established ontologies. To facilitate ease of use, we developed pmotools-python, an open-source package for creating, manipulating, validating, and exporting PMO data into common formats. Additionally, we provide a simple web-based app to quickly create PMO files from tabular inputs, making the format accessible to a wide variety of users. Example datasets from Plasmodium, Anopheles, Escherichia coli, and Staphylococcus aureus demonstrate the broad applicability of the approach. PMO will streamline data sharing, foster interoperability, and accelerate the development of harmonized analysis tools. AVAILABILITY: The Portable Microhaplotype Object (PMO) specification, software, example datasets, and tutorials, are available at https://plasmogenepi.github.io/PMO_Docs/. Versioned releases of the PMO schema, pmotools-python, and pmotools-app are archived at Zenodo (https://doi.org/10.5281/zenodo.20550924, https://doi.org/10.5281/zenodo.20549057, and https://doi.org/10.5281/zenodo.20550287, respectively). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag958",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag958",
+      "openalex_id": "https://openalex.org/W4417293536",
+      "primary_topic": {
+        "id": "https://openalex.org/T11937",
+        "display_name": "Research Data Management Practices",
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1710",
+          "display_name": "Information Systems"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Relation-Aware Graph–Hypergraph Networks for Antibody Sequence–Structure Co-Design",
+      "authors": [
+        "Jinzhu Wei",
+        "Shuijun Zhang",
+        "Hongliang Duan",
+        "Leyi Wei",
+        "Jingjing Guo"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag972",
+      "abstract": "MOTIVATION: The design of antibody complementarity-determining regions (CDRs) is pivotal for therapeutic development, yet remains challenged by the complexity of the antibody-antigen interface. Existing methods, which largely rely on pairwise relationships, struggle to capture intrinsic multi-body interactions and global structural constraints. RESULTS: We propose OrigoAb-CoDesign for the joint design of antibody CDR sequence and structure. The core of the model is a Relation-Aware Graph-Hypergraph Network that unifies graph-based pairwise modeling with biophysical hypergraphs to capture high-order cooperative effects. Its heterogeneous hypergraph uses epitope-paratope interaction patches, spatial structural clusters, and high-degree hub structures. A dual-pathway architecture integrates a Relation-Aware Equivariant Graph Network with an Equivariant Hypergraph Encoder while preserving SE(3)-equivariance. We also introduce the Structure-Sequence Decoupling Index, which balances structural reliability with sequence novelty. Experiments show that OrigoAb-CoDesign outperforms state-of-the-art baselines across standard benchmarks and affinity optimization tasks. AVAILABILITY AND IMPLEMENTATION: The code will be available on https://github.com/jinzhuwei/OrigoAb-CoDesign.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag972",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag972",
+      "openalex_id": "https://openalex.org/W7222878619",
+      "primary_topic": {
+        "id": "https://openalex.org/T11016",
+        "display_name": "Monoclonal and Polyclonal Antibodies Research",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "DeCoBase: Real-Time Data Readout in DNA Storage System via Decoding-Coupled Basecalling",
+      "authors": [
+        "Jiyeon Park",
+        "Mibang Kim",
+        "Jeong Wook Lee",
+        "Hosung Park"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag971",
+      "abstract": "MOTIVATION: To transition deoxyribonucleic acid (DNA) data storage from a conceptual cold-storage archive to a broadly applicable technology, in which data are accessed repeatedly, establishing rapid and low-cost data access has emerged as an essential requirement. Illumina sequencing is widely adopted for large-scale archiving owing to its low error rate and high throughput, but readout is bottlenecked by post-run batch processing for analysis and decoding, while real-time adaptation is hindered by insertion and deletion (indel) errors. RESULTS: We propose DeCoBase, a real-time readout pipeline that eliminates batch delays by executing sequence analysis and decoding at each sequencing cycle. A streaming tracking mechanism identifies and corrects indels during sequencing without extra error-correcting codes. Selective signal evaluation prevents corrupted observations from degrading decoding, and adaptive re-clustering salvages discarded reads. In a cycle-by-cycle replay of Illumina MiSeq run data, the pipeline starts recovering data 13.5 hours earlier than conventional pipelines and achieves perfect recovery at 10.3% lower reading cost (3.85 bases/bit) without code changes, 86% of the reduction by an oracle with ideal clustering and alignment. By extending real-time readout, previously confined to nanopore sequencing, to the Illumina platform, this method advances DNA data storage toward a practical medium for rapid-access applications. AVAILABILITY AND IMPLEMENTATION: https://github.com/PParkJy/DeCoBase (10.5281/zenodo.24676799).",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag971",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag971",
+      "openalex_id": "https://openalex.org/W7254784040",
+      "primary_topic": {
+        "id": "https://openalex.org/T12029",
+        "display_name": "DNA and Biological Computing",
+        "field": {
+          "id": "https://openalex.org/fields/26",
+          "display_name": "Mathematics"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2614",
+          "display_name": "Theoretical Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
+      "authors": [
+        "Victor A Gaya-Martín",
+        "Sonia Tarazona",
+        "Ana Conesa"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag127",
+      "abstract": "Spatial transcriptomics (ST) enables the study of gene expression while preserving spatial context. However, comparing ST data across subjects remains challenging due to variations in tissue shape, size, and orientation. While various alignment methods have been developed, many combine alignment to a common coordinate system with gene expression integration into a single dataset, which may compromise transcriptomic independence across subjects. Here, we present an open-source R package, STIMA, that performs pairwise alignment of ST data based solely on the tissue image, without relying on gene expression. It offers three alignment approaches: geometric transformation estimation model (GTEM), Procrustes transformation, and ImageJ plugin Register Virtual Stack Slices, which differ in the selection of reference landmarks and the estimation of transformation parameters. We benchmarked STIMA against various widely used alignment tools, using healthy human spinal cord tissue sections and a mouse brain dataset. Our results demonstrate that STIMA consistently outperformed published methods in alignment accuracy. Among its approaches, GTEM achieved the highest performance. Overall, STIMA provides a robust, flexible, and accurate solution for spot grid and histological image alignment independent of gene expression profiles without deforming tissue structure, supporting downstream analyses while preserving biological independence. STIMA is available at https://github.com/ConesaLab/STIMA.",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag127",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag127",
+      "openalex_id": "https://openalex.org/W7254809052",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution",
       "authors": [
@@ -2053,7 +2194,7 @@
       "authors": [
         "Elisabetta Giuffra",
         "Ramiro Alberio",
-        "Derek Bickhart",
+        "Derek M. Bickhart",
         "Victor L. Boyartchuk",
         "Tiziana A. L. Brevini",
         "Donatella Carpi",
@@ -15173,7 +15314,7 @@
         "Kirill Tsukanov",
         "Juan María Roldán‐Romero",
         "Chintan Mehta",
-        "Poonam Uniyal",
+        "Prashant Uniyal",
         "Yue Ji",
         "Laura Wiseman Harris",
         "Helen Parkinson",
@@ -17273,102 +17414,6 @@
       }
     },
     {
-      "title": "scSAGA: single-cell sampled Gromov–Wasserstein alignment for scalable and memory-efficient integration of multimodal single-cell data",
-      "authors": [
-        "Swethasree Bhattaram",
-        "Sriram P. Chockalingam",
-        "Maneesha R. Aluru",
-        "Srinivas Aluru"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag883",
-      "abstract": "MOTIVATION: Several different methods exist for multimodal integration of single-cell RNA-seq (scRNA-seq) and chromatin accessibility (scATAC-seq) data. However, these methods either suffer from quadratic memory and runtime complexity, which hinders their applicability to large datasets, or trade-off geometric fidelity for efficiency, which limits performance when modalities have disjoint features. Consequently, there is no existing framework that simultaneously preserves manifold structure and scales to organism-wide multimodal single-cell datasets. RESULTS: We present scSAGA (single-cell sampled Gromov-Wasserstein alignment), a geometry-preserving, scalable, and memory-efficient method designed for integration of paired and unpaired scRNA-seq and scATAC-seq datasets. scSAGA combines (i) sparse k-nearest-neighbor graph geometry with on-demand geodesic distances, (ii) plan-guided sampled Gromov-Wasserstein optimization, and (iii) a matrix-free joint embedding computed with sparse iterative linear algebra. Across paired and unpaired benchmark datasets from various organisms including human peripheral blood mononuclear cell (PBMC) and bone marrow mononuclear cell (BMMC), mouse Alzheimer's brain, Zebrafish, and Arabidopsis root, scSAGA achieves significantly improved one-to-one matching accuracy and/or modality mixing relative to well-established methods such as Pamona, SCOT, Seurat, LIGER, and GLUE, while also scaling to integrations exceeding 1 million cells with near-linear growth in runtime and memory. Furthermore, scSAGA yields stronger downstream clustering of the integrated multimodal data, resulting in more coherent clusters for cell-type identification. scSAGA is thus the first geometry-preserving, memory-efficient optimal transport framework capable of accurate and scalable single-cell multimodal integration. AVAILABILITY AND IMPLEMENTATION: Code is available at https://github.com/AluruLab/scSAGA, and on Zenodo at https://doi.org/10.5281/zenodo.22903413. The full list of datasets, along with details such as modality and number of cells, is provided in Table S1, available as supplementary data at Bioinformatics online.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag883",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag883",
-      "openalex_id": "https://openalex.org/W7143408412",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants",
-      "authors": [
-        "Prima Sanjaya",
-        "Riku Katainen",
-        "Esa Pitkänen"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag920",
-      "abstract": "MOTIVATION: Deep neural networks have proven effective in classifying tumour types using next-generation sequencing data. However, developing transferable models that work across heterogeneous operating environments remains challenging due to differences in cohort compositions and data generation protocols, privacy concerns, and limited computational capabilities. RESULTS: We introduce muat, a transformer-based software for tumour classification and representation learning from somatic variants in whole-genome and whole-exome sequencing data, packaging the previously published MuAt and MuAt2 architectures for portable, reproducible deployment via Bioconda and Docker. On the open-access Pan-Cancer Analysis of Whole Genomes (PCAWG) whole-genome cohort, muat classifies 17 tumour types with 86.4% top-1 accuracy (macro-F1 0.83, macro-recall 0.84). Training converges to the same checkpoint across repeats within a fixed environment, and inference reaches the same classification decisions and performance metrics across operating system, install method, and device within a fixed instruction-set architecture; reproducibility does not extend across instruction-set architectures (ARM64 versus x86_64) or, at the level of raw prediction logits, across single instruction, multiple data width within the same architecture. muat's learned representation predicts homologous recombination deficiency (HRD) status without HRD supervision, forms tumour-type clusters with quality far exceeding chance, and yields a stable, individual tumour signature robust to mutation subsampling. AVAILABILITY AND IMPLEMENTATION: muat is available through conda (www.anaconda.org/bioconda/muat) and GitHub (https://github.com/primasanjaya/muat), under the Apache 2.0 License. Source code is archived on Zenodo (https://doi.org/10.5281/zenodo.22704605). Preprocessed data and reproducibility checkpoints are archived on Zenodo (https://doi.org/10.5281/zenodo.21873079).",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag920",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag920",
-      "openalex_id": "https://openalex.org/W7148855005",
-      "primary_topic": {
-        "id": "https://openalex.org/T11287",
-        "display_name": "Cancer Genomics and Diagnostics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1306",
-          "display_name": "Cancer Research"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "MR-CCC: Bayesian Mendelian randomization for causal cell–cell communication",
-      "authors": [
-        "Bitan Sarkar",
-        "Yang Ni"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag852",
-      "abstract": "MOTIVATION: Cell-cell communication (CCC) is commonly inferred from ligand-receptor co-expression, an associational paradigm that cannot distinguish causal signaling from shared regulation or unmeasured confounding, which can lead to many false discoveries. RESULTS: We propose MR-CCC, a Bayesian Mendelian randomization (MR) framework that uses cis-eQTLs as instruments for ligand and receptor expression and models receptor-modulated ligand effects through an interaction term. A spike-and-slab prior yields posterior inclusion probabilities; an efficient Gibbs sampler provides scalable inference. Benchmarked against associational and standard MR approaches, MR-CCC is the only method that both removes confounding-driven false positives (at most 4% of correctly specified nulls rejected, versus 100% for naive regression) and jointly estimates ligand main and receptor-modulated interaction effects; it retains more power than standard MR methods under the weak instruments typical of single-cell eQTL data, with its error rates quantified by simulation and a Bayesian false discovery rate reported for every real-data discovery set. Applied to 20 ordered cell-type pairs of the OneK1K cohort (836 triplets, 46 discoveries), MR-CCC identifies candidate causal signals, including opposite-sign IL-18 receptor-chain interactions in NK cells → monocytes signaling. AVAILABILITY AND IMPLEMENTATION: R/Rcpp source code and reproducibility scripts are at https://github.com/bitansa/MR-CCC (MIT license), archived on Zenodo (https://doi.org/10.5281/zenodo.23167575); the MRCCC R package is available from Bioconductor (https://bioconductor.org/packages/MRCCC).",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag852",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag852",
-      "openalex_id": "https://openalex.org/W7156997897",
-      "primary_topic": {
-        "id": "https://openalex.org/T10261",
-        "display_name": "Genetic Associations and Epidemiology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
       "authors": [
         "Logan Brase",
@@ -18173,532 +18218,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "PFPTok enables efficient long-context genomic sequence modeling",
-      "authors": [
-        "Conrad Testagrose",
-        "Rahul Varki",
-        "Christina A. Boucher"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1186/s13059-026-04363-w",
-      "abstract": "Tokenization limits the genomic context accessible to transformer models. We develop PFPTok, a genomic tokenizer based on Prefix-Free Parsing (PFP) that exploits sequence repetitiveness for compact dictionary-based representation. PFPTok achieves comparable or higher performance than Byte-Pair Encoding and Unigram for antimicrobial resistance prediction in Mycobacterium tuberculosis , while enabling direct tokenization and modeling of whole genomes. On DNALongBench, PFPTok achieves competitive performance with nucleotide-level models on enhancer–target gene prediction and eQTL classification under a fixed token budget, while reducing fine-tuning cost. PFPTok provides a compact and scalable approach to modeling whole-genome and long-range genomic sequences within standard transformer architectures.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04363-w",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04363-w",
-      "openalex_id": "https://openalex.org/W7240212471",
-      "primary_topic": {
-        "id": "https://openalex.org/T12254",
-        "display_name": "Machine Learning in Bioinformatics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "ClusteredNR: a less redundant BLAST protein sequence database that gives faster and more informative results",
-      "authors": [
-        "Jian Ye",
-        "Preye Akuiyibo",
-        "Grzegorz M. Boratyn",
-        "Camacho Christiam",
-        "Peter Cooper",
-        "Amelia Fong",
-        "Thomas L. Madden",
-        "Wayne T. Matten",
-        "Scott McGinnis",
-        "Yuri Merezhuk",
-        "Tao Tao",
-        "Yan Raytselis",
-        "Irena Zaretskaya"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1093/nar/gkag1274",
-      "abstract": "Sequence similarity search using BLAST is a common task in biological studies. However, the exponential growth of NCBI's popular protein sequence database, the non-redundant protein sequence database (nr), has negatively impacted the performance and sustainability of BLAST search services, resulting in slower searches, highly redundant and less informative hits. To address these issues, we developed the ClusteredNR database by grouping similar sequences together via clustering. The new database is less than half the size of the original nr database and searching this database is significantly faster and shows little or no loss of homolog detection sensitivity. Most importantly, this database significantly improves web BLAST experience for ordinary users by producing hits that are less redundant, more diverse in similarity level and broader in taxonomical spectrum. Capability to explore sequences from the original nr is also supported. ClusteredNR is now the default database for web protein BLAST at NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) and is freely downloadable to use with standalone BLAST tool (https://ftp.ncbi.nlm.nih.gov/blast/db).",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1274",
-      "license": "public-domain",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1274",
-      "openalex_id": "https://openalex.org/W7241589546",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "DrugCentral 2027: expanded drug annotations, predicted pharmacokinetic profiles, and improved data access",
-      "authors": [
-        "Sorin I. Avram",
-        "Gian Marco Ghiandoni",
-        "Bivek Sharma Panthi",
-        "Manjil Man Pradhan",
-        "Liliana Halip",
-        "Ramona F. Curpan",
-        "Jayme Holmes",
-        "Jessica L Maine",
-        "Alina Bora",
-        "Ana Borota",
-        "Cristian G. Bologa",
-        "Christophe Gerard Lambert",
-        "Anders Hogner",
-        "Jeremy J. Yang",
-        "Tudor Ionel Oprea"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1093/nar/gkag1171",
-      "abstract": "DrugCentral (https://drugcentral.org) is an open-access, actively curated drug information resource integrating chemical, pharmacological, regulatory, and clinical information. DrugCentral 2027 contains 5116 active pharmaceutical ingredients, including 189 drugs newly added following FDA, EMA, and/or PMDA approvals through January 31, 2026. Mechanism-of-action targets, bioactivity data, off-patent status, pharmacological classifications, pharmaceutical products, and FAERS adverse-event signals were correspondingly updated. A major addition is an applicability-domain-aware layer of predicted pharmacokinetic and safety properties generated using AstraZeneca's Predictive Insight Platform. Among 4228 structurally eligible drugs, 1784 have at least one retained model-derived prediction, yielding 30 610 confidence-annotated values; structure-derived PFAS alerts are available for all 4228 compounds. DrugCentral also introduces a retrieval-augmented conversational interface providing provenance-linked natural-language access to database content. Evaluation across 240 questions showed high answer faithfulness but category-dependent retrieval and correctness. Additional enhancements include cross-referencing with NCATS Inxight Drugs, integration of DrugRepoDb for clinical-trial-driven repurposing analyses, a FAIR/DRS-oriented REST API, graphical chemical-structure input, and modernized containerized deployment supporting interoperability within the NIH Common Fund Data Ecosystem.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1171",
-      "license": "cc-by-sa",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1171",
-      "openalex_id": "https://openalex.org/W7241617783",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A novel approach for integrating Mamba and diffusion in 3D medical imaging",
-      "authors": [
-        "Afifa Khaled",
-        "Said Jadid Abdulkadir",
-        "Majdy Mohamed Eltayeb Eltahir"
-      ],
-      "journal": "BMC Bioinformatics",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1186/s12859-026-06742-3",
-      "abstract": "Volume reconstruction for three-dimensional medical imaging is crucial for clinical analysis but poses serious problems of ill-posedness as well as anatomical consistency. State-of-the-art algorithms are inherently limited by their shortcomings: small receptive fields of CNNs, quadratic complexity $${\\mathcal{O}}({N}^{2})$$ of transformers, and anatomical inconsistency of diffusion models with no accurate uncertainty estimation. We introduce MedMamba3D, a novel hybrid approach that incorporates four complementary techniques into a single architecture with the guidance of uncertainties: (i) a 3D selective state space encoder (Mamba) that has linear complexity $${\\mathcal{O}}(N)$$ with bidirectional scan; (ii) a deterministic 3D U-Net branch that provides anatomical priors; (iii) a conditional diffusion model for generating high-frequency features; and (iv) a fusion module for merging predictions with optimal inverse variance weighting. Our extensive experiments on BraTS 2021, fastMRI, and MIMIC-CXR show state-of-the-art results (PSNR gain of 3.7 dB against transformers and 3.4 dB against diffusion model), top calibration metrics (ECE=0.08), robust reconstruction for 90% missing data, and clinically significant segmentation improvement (Dice+8.9%).",
-      "oa_url": "https://doi.org/10.1186/s12859-026-06742-3",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s12859-026-06742-3",
-      "openalex_id": "https://openalex.org/W7202175617",
-      "primary_topic": {
-        "id": "https://openalex.org/T10775",
-        "display_name": "Generative Adversarial Networks and Image Synthesis",
-        "field": {
-          "id": "https://openalex.org/fields/17",
-          "display_name": "Computer Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1707",
-          "display_name": "Computer Vision and Pattern Recognition"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Communication breakdown and evolution of the cancer cell",
-      "authors": [
-        "Lorenzo Amir Nemati Fard",
-        "Chakit Arora",
-        "Pasquale Miglionico",
-        "Martina Varisco",
-        "Luisa Bisceglia",
-        "Fardin Zahid",
-        "Ranka Vukotic",
-        "Francesco Maria Raimondi"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44320-026-00251-4",
-      "abstract": "Understanding the mechanisms through which cancer cells communicate with their microenvironment could boost novel precision therapies in oncology. Here, we studied cell-cell communication networks in large-scale transcriptomic datasets, finding that cancer cell-cell interactions (CCIs) are more co-expressed than any other protein-protein interaction (PPI) type and, likewise, they are the most co-evolved PPI class in sequenced genomes. Similar regulation and evolutionary trends are observed when comparing extracellular vs intracellular interactions mediated by G protein-coupled receptors (GPCRs), whose ligand interactions are also characterized by a higher mutational burden in later tumor stages. CCIs undergo the most extensive rewiring of their tumor co-expression networks relative to healthy tissues, more so than any other PPI type, with a set of CCI hubs highly conserved across multiple tumor tissues, and a higher diversity in healthy ones. Cancer rewiring is also associated with the formation of recurrent circuits of co-expressed CCI pairs, represented by enriched network motifs such as triad or tetrad cliques. These act as integrative hotspots to facilitate the crosstalk of distinct processes and the interaction of the cancer cell with its tumor microenvironment (TME). Remarkably, many CCI circuits are significantly associated with patient survival and are predictive of patient response to immunotherapy. CCI circuits mapping to Allograft Rejection and Inflammatory Response inform immunotherapy response prediction, while those related to Epithelial Mesenchymal Transition are associated with poorer prognosis. CCI cliques highlight the potential for combination targeting opportunities. We found that most drug combinations targeting CCI clique receptors are reported to be synergistic in cancer cell lines screens. In particular, the clique FLT1-KDR-PGF & PDGFB-PDGFRA-PDGFRB, which is synergistically targeted by the Axitinib-Sorafenib combination in breast carcinoma cell lines, is also found to be significantly associated with lower survival in breast cancer patients. Overall, we show that CCI expression signatures could be effectively exploited to stratify patients and, at the same time, they offer new combination therapy opportunities in personalized oncology settings.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00251-4",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00251-4",
-      "openalex_id": "https://openalex.org/W4413347086",
-      "primary_topic": {
-        "id": "https://openalex.org/T10887",
-        "display_name": "Bioinformatics and Genomic Networks",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SENNA: hypothesis-driven spatial omics analysis via curve-based coordinate systems",
-      "authors": [
-        "Minseok Lee",
-        "Dong Ryeol Shin",
-        "Yongjae Kim",
-        "Yoonho Lee",
-        "Brian H Lee",
-        "Hyo Jeong Nam",
-        "Ho-Su Lee",
-        "Eung Re Kim",
-        "Hyun Je Kim",
-        "Buhm Han"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44320-026-00258-x",
-      "abstract": "Current frameworks for spatial omics analysis provide limited support for researchers to design analyses that leverage prior knowledge, such as tissue morphology or visually defined regions with marker overexpression. Here, we present SENNA (Spatial Expression aNalysis with spliNe Axes), a framework that mathematically projects spots onto their closest point on a user-defined curve axis and models continuous spatial variation along the mapped coordinates. Given a curve axis that represents a specific path or a region boundary, SENNA transforms the original spatial coordinates into a new system defined by position along and distance from the axis. This transformation relies on mathematical projection rather than heuristic approximation, enabling precise spot positioning. Researchers can leverage this new system in their tailored downstream analysis, including spatial variable gene (SVG) identification along spatial trajectory and cell-type trends visualization from tumor periphery to core. We also demonstrate SENNA's versatility across spatial multi-omics platforms beyond SRT.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00258-x",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00258-x",
-      "openalex_id": "https://openalex.org/W7240267938",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation",
-      "authors": [
-        "Daniela Sofia Valdes",
-        "Jose Nimo",
-        "Olivia Nonn",
-        "Juliane Ulrich",
-        "Désirée Forstner",
-        "Sandra Haider",
-        "Miriam Ressler",
-        "Marc Pignitter",
-        "Barbara Obermayer-Pietsch",
-        "Dominik N. Müller",
-        "Ralf Dechend",
-        "Martin Gauster",
-        "Fabian Coscia",
-        "Florian Herse"
-      ],
-      "journal": "Cell Systems",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1016/j.cels.2026.101785",
-      "abstract": "Smoking in pregnancy is a leading avoidable cause of adverse pregnancy and perinatal outcomes that is causally linked to fetal growth restriction (FGR), partly through impaired placental function. The placenta, the functional interface between mother and fetus, is essential for fetal development. We studied cell type-resolved smoking effects on human placental development using single-nucleus RNA sequencing and deep visual proteomics of matched tissues, validated in an independent cohort and in vitro cigarette smoke exposure to primary human trophoblast cells. The syncytiotrophoblast (STB) barrier and Hofbauer cells (placental macrophages) are most affected, with dysregulated cell-cell adhesion, extracellular matrix organization, and stress phenotypes. The trophoblast shows in silico preferential differentiation toward the STB, upregulated pro-angiogenic effectors, increased xenobiotic detoxification, reduced mitochondrial function, and altered transmembrane transport, all of which contribute to abnormal placental development. We provide insight into placental dysfunction linked to pregnancy complications early in pregnancy in order to inform diagnostics and therapies for fetal and maternal health. A record of this paper's transparent peer review process is included in the supplemental information.",
-      "oa_url": "https://doi.org/10.1016/j.cels.2026.101785",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.cels.2026.101785",
-      "openalex_id": "https://openalex.org/W4412463871",
-      "primary_topic": {
-        "id": "https://openalex.org/T10290",
-        "display_name": "Pregnancy and preeclampsia studies",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2729",
-          "display_name": "Obstetrics and Gynecology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
-      "authors": [
-        "Sarah M. C. Colbert",
-        "Maria Koromina",
-        "Alexander S. Hatoum",
-        "Mallory E. Stephenson",
-        "Alexis C. Edwards",
-        "Emma C. Johnson",
-        "Xuejun Qin",
-        "Andrey A. Shabalin",
-        "Lucas Toshio Ito",
-        "Kevin Sean O'Connell",
-        "Arvid Harder",
-        "Jens Hjerling‐Leffler",
-        "Min Ji Kim",
-        "Ikuo Otsuka",
-        "Laura Vilar‐Ribó",
-        "Arpana Agrawal",
-        "Martin Alda",
-        "Lars S. Alfredsson",
-        "Fazil Alıev",
-        "Till F. M. Andlauer",
-        "Celso Arango",
-        "Arnoud Roger Arntz",
-        "Swapnil Awasthi",
-        "Olatunde Olayinka Ayinde",
-        "Silviu‐Alin Bacanu",
-        "Peter B. Barr",
-        "Claiton H.D. Bau",
-        "B. T. Baune",
-        "Jean C. Beckham",
-        "Cosmin Adrian Bejan",
-        "Sintia Iole Belangero",
-        "Klaus Berger",
-        "Joanna M. Biernacka",
-        "Ryan Bogdan",
-        "Dorret Irene Boomsma",
-        "Anders Dupont Børglum",
-        "Kyle J. Bourassa",
-        "David L. Braff",
-        "Alice Braun",
-        "Rodrigo Affonseca Bressan",
-        "Tanja M. Brueckl",
-        "Monika Budde",
-        "Brenda Cabrera‐Mendoza",
-        "Bernardo Carpiniello",
-        "Zuriel Ceja",
-        "Jorge Antonio Cervilla",
-        "Chiao-Erh Chang",
-        "Boris Chaumette",
-        "Myeong Jae Cheon",
-        "Sven Cichon",
-        "Jonathan R. I. Coleman",
-        "Hilary H Coon",
-        "William E. Copeland Jr.",
-        "Darina Czamara",
-        "Nina Dalkner",
-        "Udo Dannlowski",
-        "Friederike Sophie David",
-        "Ditte Demontis",
-        "Arianna Di Florio",
-        "Carmen C. Diaconu",
-        "Danielle M. Dick",
-        "Dimitris Dikeos",
-        "Srdjan Djurovic",
-        "Howard J. Edenberg",
-        "Annette Erlangsen",
-        "Sebastian Euler",
-        "Peter G. Falkai",
-        "Giuseppe Fanelli",
-        "Frederike Tabea Fellendorf",
-        "Panagiotis Ferentinos",
-        "Fernando Fernández‐Aranda",
-        "Andreas J. Forstner",
-        "Oleksandr Frei",
-        "Gabriel Rodrigo Fries",
-        "Janice M. Fullerton",
-        "Marie E. Gaine",
-        "Hanga Galfalvy",
-        "Marco Galimberti",
-        "Judith Garcia-Aymerich",
-        "Melanie E. Garrett",
-        "Micha Gawlik",
-        "Joel E. Gelernter",
-        "Katherine Gordon-Smith",
-        "Aaron J. Gorelik",
-        "Philip A. P. M. Gorwood",
-        "Hans J. Grabe",
-        "Melissa J. Green",
-        "Maria Grigoroiu‐Serbânescu",
-        "Priya Gupta",
-        "Blanca Gutiérrez",
-        "José Guzman-Parra",
-        "Seonggyun Han",
-        "Marit Haram",
-        "Elizabeth R. Hauser",
-        "Urs Heilbronner",
-        "Sabine C. Herpertz",
-        "Jesús Herrera-Imbroda",
-        "Victor M. Hesselbrock",
-        "Akitoyo Hishimoto",
-        "Bharath Holla"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s41588-026-02789-3",
-      "abstract": "Suicidality contributes substantially to global morbidity and mortality, yet, despite its heritability, its biological etiology remains largely elusive. Here we conducted multi-ancestry genome-wide association study meta-analyses of suicidal ideation (259,747 cases), suicide attempt (64,993 cases), suicide death (9,197 cases) and suicidal behavior (suicide attempt/death, 75,300 cases), across 54 cohorts (for example, the Psychiatric Genomics Consortium, Million Veteran Program and UK Biobank). We identified 77 significant loci across meta-analyses, including 59 previously unreported for suicidality. Single-nucleotide polymorphism-based heritability ranged from 2.0% to 6.7%, and there were strong, yet incomplete, genetic correlations between suicidality phenotypes (0.70-0.88). Fine-mapping prioritized putative causal single-nucleotide polymorphisms and 20 credible genes. Enrichment analyses implicated synaptic pathways and neuronal populations predominantly in subcortical brain regions (for example, amygdala excitatory, medium spiny and hippocampal CA1-3). Together, these findings establish suicidality as a polygenic set of traits with both shared and distinct genetic influences, providing a foundation for future studies of suicide biology and etiology.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02789-3",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02789-3",
-      "openalex_id": "https://openalex.org/W4415484240",
-      "primary_topic": {
-        "id": "https://openalex.org/T10376",
-        "display_name": "Suicide and Self-Harm Studies",
-        "field": {
-          "id": "https://openalex.org/fields/32",
-          "display_name": "Psychology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3203",
-          "display_name": "Clinical Psychology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
-      "authors": [
-        "Yuwei Hao",
-        "Alexis Maillard",
-        "Cindy Eunhee Lee",
-        "Allison Lewis",
-        "Jalila Alshekaili",
-        "Xueyan Liu",
-        "Jacob C. Phillips",
-        "Kristy Kwong",
-        "Bahar Miraghazadeh",
-        "Min Ku Kang",
-        "Fangrui Liu",
-        "Brittany Fraser",
-        "Sneha Suresh",
-        "Nicola A. M. Wright",
-        "Victor Lewis",
-        "Luigi Boccuto",
-        "Lauren Cascio",
-        "Rini Pauly",
-        "Christine Walker",
-        "Rhonda Owens",
-        "Andrew L Muranyi",
-        "Poonam Dharmani",
-        "Rebecca Brasington",
-        "Julinor T. C. Bacani",
-        "Leo Spyracopoulos",
-        "Mahmood A. Al Kindi",
-        "Hamad Al Balushi",
-        "Mohammed S. Al Balushi",
-        "Clarisse Lemattre",
-        "Xiang Zhang",
-        "Cuixi Wu",
-        "Ashley Smith",
-        "David Thomas",
-        "Shen Ying Zhang",
-        "Bertrand Boisson",
-        "David D. Eisenstat",
-        "Edan Foley",
-        "Daniele Merico",
-        "Linda Vong",
-        "Khwater Ahmed Rahman",
-        "Nasser Al Rahbi",
-        "Adil Al Hinai",
-        "Aliya Al Hosni",
-        "Ashwaq Al Maimani",
-        "Zafer Bıçakçı",
-        "Anne Puel",
-        "Emily Farrow",
-        "Sean Li",
-        "Zhiping Feng",
-        "Philip Hei Li",
-        "Marcus J. Hinchcliffe",
-        "Chaim M. Roifman",
-        "Tariq Al Farsi",
-        "Jean-Laurent Casanova",
-        "Serdar Ceylaner",
-        "Nashat Al Sukaiti",
-        "Oana Caluseriu",
-        "Tom Le Voyer",
-        "Matthew C. Cook"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s41588-026-02833-2",
-      "abstract": "Tumor necrosis factor receptor-associated factor 6 (TRAF6) is an E3 ubiquitin ligase that operates downstream of receptors critical for innate and adaptive immunity. TRAF6-deficient mice die perinatally, precluding analysis of TRAF6 immune function in intact animals. The nonredundant actions of TRAF6 in human immunity remain unknown. We report patients in three kindreds of different ancestries with autosomal recessive TRAF6 deficiency. Patients presented with life-threatening recurrent bacterial and viral infections, ectodermal dysplasia, osteopetrosis and CD4+ T cell lymphocytosis. TRAF6 deficiency impaired myeloid differentiation primary response protein MyD88-dependent NF-κB and mitogen-activated protein kinase activation downstream of interleukin-1R and Toll-like receptors 2, 4, 6, 7 and 8, as well as Toll-like receptor 3-mediated type I and III interferon production despite intact interferon regulatory factor 3 activation. TRAF6-deficient monocytes showed impaired degranulation. Loss of TRAF6-mediated restraint on mucosa-associated lymphoid tissue lymphoma translocation protein 1 led to constitutive paracaspase activity, driving polyclonal CD4+ T cell effector expansion. Successful hematopoietic stem cell transplantation established that hematopoietic-cell-intrinsic TRAF6 is essential for bone remodeling, immunity to viral and pyogenic infections, and CD4+ T cell homeostasis.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02833-2",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02833-2",
-      "openalex_id": "https://openalex.org/W7240210134",
-      "primary_topic": {
-        "id": "https://openalex.org/T11725",
-        "display_name": "Immunodeficiency and Autoimmune Disorders",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "End-to-end deep learning versus machine learning for biomarker discovery in cancer genomes",
-      "authors": [
-        "Michaela Unger",
-        "Chiara Maria Lavinia Loeffler",
-        "Julien Vibert",
-        "Laura Žigutytė",
-        "S. Sainath",
-        "Tim Lenz",
-        "Andreas Möck",
-        "Stefan Fröhling",
-        "Trevor A. Graham",
-        "Zunamys Itzell Carrero",
-        "Jakob Nikolas Kather"
-      ],
-      "journal": "Genome Medicine",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1186/s13073-026-01829-1",
-      "abstract": "BACKGROUND: Accurate determination of genomic biomarkers from tumor sequencing is fundamental to precision oncology. In practice, biomarker inference relies on computational pipelines that compress high-dimensional data into predefined summaries that may not fully capture the complexity of cancer genomes. Deep learning (DL) offers an end-to-end alternative by learning features directly from raw genomic data. However, clinical translation remains limited by insufficient validation and systematic comparisons with established machine learning (ML) baselines, particularly in real-world settings. Here, we compare state-of-the-art DL with ML on mutation data using microsatellite instability (MSI) and homologous recombination deficiency (HRD) prediction as oncologically relevant tasks. We aim to derive practical guidance on modeling strategies across data modalities and sequencing contexts. METHODS: We trained supervised and self-supervised DL encoders alongside ML models using single nucleotide (SNVs) and copy-number variants (CNVs), and their multimodal combinations from TCGA, CPTAC, GENIE, and GeneseeqPrime® cohorts (n = 5,365). Model performance was evaluated across whole-exome (WES), pseudo and real panel datasets using confidence intervals and clinically motivated operating points. We benchmarked against established MSI and HRD tools, assessed calibration and applied explainability analyses. RESULTS: For MSI, DL and ML demonstrated similar generalization on WES data (PR-AUC 1.00 vs. 1.00). DL maintained comparatively high performance under (pseudo-) panel settings, with performance affected by cross-assay variability. For HRD, multimodal integration was the primary determinant of predictive performance, while DL and ML achieved similar external performance (PR-AUC 0.83 vs. 0.84). In panel-based settings, DL retained an advantage over ML (PR-AUC 0.94 vs. 0.89), while panel-specific training improved discrimination performance for both approaches. Comparisons with MANTIS/MSIsensor and HRProfiler/SigMA showed broad concordance, with tool-specific scores capturing related but distinct signals. Model interpretation indicated that both DL and ML relied on mutational patterns consistent with established biomarker biology. CONCLUSIONS: Overall, predictive performance depended strongly on data availability and sequencing context. With information-rich inputs, DL generally matched classical ML, whereas the clearest advantages emerged in cross-assay and data-sparse settings. The best-performing DL models were lightweight and interpretable. With assay-specific calibration and independent validation, these models could provide complementary computational readouts from routine sequencing data.",
-      "oa_url": "https://doi.org/10.1186/s13073-026-01829-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13073-026-01829-1",
-      "openalex_id": "https://openalex.org/W4406122587",
-      "primary_topic": {
-        "id": "https://openalex.org/T11287",
-        "display_name": "Cancer Genomics and Diagnostics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1306",
-          "display_name": "Cancer Research"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",

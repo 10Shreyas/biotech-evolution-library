@@ -1,38 +1,102 @@
 {
   "subject": "Genetics and genomics",
   "subject_slug": "genetics-and-genomics",
-  "fetched_at": "2026-12-27T06:43:19.698853+00:00",
+  "fetched_at": "2026-12-28T07:41:35.908031+00:00",
   "period": {
-    "from": "2026-11-27",
-    "to": "2026-12-27"
+    "from": "2026-11-28",
+    "to": "2026-12-28"
   },
   "counts_by_journal": {
-    "Nature Genetics": 42,
+    "Nature Genetics": 40,
     "Nature Reviews Genetics": 0,
     "Nature Reviews Molecular Cell Biology": 4,
-    "Molecular Cell": 33,
+    "Molecular Cell": 34,
     "Genes & Development": 11,
     "Genome Research": 18,
-    "Genome biology": 29,
-    "Nucleic Acids Research": 23,
+    "Genome biology": 28,
+    "Nucleic Acids Research": 21,
     "Trends in Genetics": 9,
     "Annual Review of Genetics": 0,
-    "The EMBO Journal": 25,
+    "The EMBO Journal": 21,
     "PLoS Genetics": 23,
     "Molecular Biology and Evolution": 36,
-    "Genetics": 31,
+    "Genetics": 32,
     "RNA": 16,
     "Cell Genomics": 15,
-    "Cell Systems": 14,
-    "Molecular Systems Biology": 5,
+    "Cell Systems": 13,
+    "Molecular Systems Biology": 3,
     "Annual Review of Genomics and Human Genetics": 0,
-    "Genome Medicine": 22,
+    "Genome Medicine": 21,
     "GigaScience": 2,
     "Nature Methods": 50,
     "The American Journal of Human Genetics": 1,
-    "Genomics Proteomics & Bioinformatics": 13
+    "Genomics Proteomics & Bioinformatics": 14
   },
   "works": [
+    {
+      "title": "Spo77 is a coactivator of Sps1 for the meiotic exit pathway in Saccharomyces cerevisiae",
+      "authors": [
+        "Erin Klee",
+        "Kelymar Del Rosario",
+        "Linda S. Huang"
+      ],
+      "journal": "Genetics",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1093/genetics/iyag379",
+      "abstract": "When cells exit from meiosis II, cellular events must be coordinated. In the budding yeast Saccharomyces cerevisiae, these events include closure of prospore membranes (the cellularization event in meiosis II), disassembly of meiotic spindles, and release of the Cdc14 phosphatase from the nucleolus. The Hippo-like kinase Cdc15 and the STE20-family GCKIII kinase Sps1 act together to regulate these events of meiosis II. SPO77 was identified as a high copy suppressor of a sps1 hypomorphic allele and found to be required for timely prospore membrane closure. We find that SPO77 is also required for meiosis II spindle disassembly and sustained Cdc14 nucleolar release. Additionally, we show that Spo77 is a phosphoprotein that acts in the meiosis II exit pathway, downstream of Cdc15. While SPO77 is required for the phosphorylation of Sps1 and for enabling wild-type levels of complexing between Cdc15 and Sps1, Spo77 is not acting to simply scaffold the two kinases and is needed for SPS1 activity. Our results are consistent with Spo77 acting as a co-activator of Sps1 in the meiotic exit pathway.",
+      "oa_url": "https://doi.org/10.1093/genetics/iyag379",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/genetics/iyag379",
+      "openalex_id": "https://openalex.org/W7254808905",
+      "primary_topic": {
+        "id": "https://openalex.org/T10492",
+        "display_name": "Microtubule and mitosis dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1307",
+          "display_name": "Cell Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
+      "authors": [
+        "Victor A Gaya-Martín",
+        "Sonia Tarazona",
+        "Ana Conesa"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag127",
+      "abstract": "Spatial transcriptomics (ST) enables the study of gene expression while preserving spatial context. However, comparing ST data across subjects remains challenging due to variations in tissue shape, size, and orientation. While various alignment methods have been developed, many combine alignment to a common coordinate system with gene expression integration into a single dataset, which may compromise transcriptomic independence across subjects. Here, we present an open-source R package, STIMA, that performs pairwise alignment of ST data based solely on the tissue image, without relying on gene expression. It offers three alignment approaches: geometric transformation estimation model (GTEM), Procrustes transformation, and ImageJ plugin Register Virtual Stack Slices, which differ in the selection of reference landmarks and the estimation of transformation parameters. We benchmarked STIMA against various widely used alignment tools, using healthy human spinal cord tissue sections and a mouse brain dataset. Our results demonstrate that STIMA consistently outperformed published methods in alignment accuracy. Among its approaches, GTEM achieved the highest performance. Overall, STIMA provides a robust, flexible, and accurate solution for spot grid and histological image alignment independent of gene expression profiles without deforming tissue structure, supporting downstream analyses while preserving biological independence. STIMA is available at https://github.com/ConesaLab/STIMA.",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag127",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag127",
+      "openalex_id": "https://openalex.org/W7254809052",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "PIWI-dependent DNA methylation preserves genome integrity in Oxytricha",
       "authors": [
@@ -1473,7 +1537,7 @@
       "authors": [
         "Elisabetta Giuffra",
         "Ramiro Alberio",
-        "Derek Bickhart",
+        "Derek M. Bickhart",
         "Victor L. Boyartchuk",
         "Tiziana A. L. Brevini",
         "Donatella Carpi",
@@ -7633,7 +7697,7 @@
       "journal": "Molecular Biology and Evolution",
       "date": "2026-12-11",
       "doi": "https://doi.org/10.1093/molbev/msag299",
-      "abstract": "Across western Canada, populations of conifer species, such as lodgepole pine and interior spruce, are adapted to their regional winter climates (Fig. 1). In these northern latitudes, trees grown from local seeds are more likely to survive harsh winter conditions than those grown from nonlocal seeds. This phenomenon is known as local adaptation—whereby a local population has higher fitness in its native environment than any introduced population (Kawecki and Ebert 2004). Yet, many locally adapted forest tree species inhabit regions that remained covered by ice until about 10,000 to 20,000 years ago, during glacial periods; this means that their populations spread into new environments and became locally adapted within a few hundred generations. Understanding how populations adapt to local conditions has been a central focus in evolutionary biology, one which has been hampered by unclear expectations about the number, effect size, frequency, and the age of adaptive alleles, i.e. the genetic architecture of local adaptation. Conifer populations in mist-covered mountains and cascading waters in western Canada. Image courtesy of Dr. Tom Booker, University of British Columbia, Canada. In a new article now published in Molecular Biology and Evolution (Duan et al. 2026), researchers Tianlin Duan, Michael Whitlock, and Tom Booker of Uppsala University (Sweden) and the University of British Columbia (Canada) conducted population genetics simulations to study the effects of common genetic and ecological factors on the genetic architecture of local adaptation. Their results shed light on how to improve the performance of genotype-environment association (GEA) analyses, which identify adaptive alleles whose frequency tracks environmental variables. “Most methods for identifying adaptive alleles have specific assumptions on the genetic architecture of local adaptation,” says Booker, a professor at the University of British Columbia, pointing out that “when these assumptions are violated, the accumulating investigations may add up to a biased view and prevent us from forming a comprehensive understanding of local adaptation.” For their study, Duan et al. (2026) simulated roughly 5,000 individuals mating and dispersing across a continuous two-dimensional landscape. Each individual carries a single trait subject to spatially heterogeneous stabilizing selection, meaning that individuals whose traits are tuned to the environment are more likely to survive. The authors then varied several genetic and ecological parameters across simulation runs. Among them was the degree of mutational polygenicity, i.e. whether the trait was influenced by many mutations of small effect (high mutational polygenicity) or fewer of larger effect (low mutational polygenicity). They also considered migration level, the spatial pattern of environmental variation (either a gradual gradient or a patchy landscape), and demographic history, including constant populations. The simulations recorded the full genealogy of every genome, so the authors could recover the age, frequency, and effect size of every allele. They measured local adaptation by virtually transplanting foreign individuals into each local patch and comparing their fitness with that of local individuals. For each allele, they quantified its contribution as the change in local adaptation after reshuffling the allele among existing individuals in space, with its frequency and all other alleles unchanged. Local adaptation emerged in all simulated scenarios, but the genetic basis differed greatly. The largest difference was attributed to mutational polygenicity. At a similar level of local adaptation, three alleles can account for 80% of the total adaptive contribution with low mutational polygenicity. By contrast, with high mutational polygenicity, about 190 alleles are needed, approximately 30% of which are low-frequency alleles that GEA analyses and population-specific selection scans often fail to detect. Among the genetic and ecological parameters investigated, a species' demographic history stood out as particularly important. Under high mutational polygenicity, a single population expansion cut the number of alleles accounting for 80% of the total adaptive contribution by about 40%, compared with a population of constant size, and recurrent cycles of population expansion and contraction lowered this number by about 30%. Environmental variation and migration rate, by comparison, appeared to matter less. “We were a bit surprised to see the relatively weak effect of migration, given that the two migration levels in the simulations already led to distinct levels of population differentiation”, explains Duan, a former postdoc in Booker's group and now a postdoc at Uppsala University, acknowledging that the simulations may not capture the full variation of migration levels found in nature. The result, Duan adds, “raises the caution that theoretical work with limited parameters may distort the relative importance of complex parameters in nature.” The authors also found that population expansion had a long-lasting impact on the genetic architecture. To reach this conclusion, they contrasted populations that have expanded with populations of constant size under high mutational polygenicity, sampling repeatedly over 100,000 simulated years after the last environmental change. Once the expansion was complete, the populations had the same size. In expanded populations, which had been much smaller in the past, local adaptation was quickly established within about 1,000 years of an environmental change and held steady, yet the genetic architecture beneath it kept changing. Notably, after a single population expansion, it took at least 60,000 simulated years for the number of alleles accounting for 80% of the total adaptive contribution to reach the level of a population that had never expanded. In constant-size populations, by contrast, this number fluctuated only mildly after an environmental change. In expanded populations, the total number of locally adapted alleles increased over time after an expansion, but the net allelic contribution to local adaptation stayed almost constant. Many of these changes stem from compensatory evolution. “As time goes by, new mutations arise that give their carriers a slightly better fit to their local conditions, and the initially advantageous alleles are made redundant,” explains Booker, adding that “as new deleterious mutations kept entering the population and drove phenotypes away from local optima, more mutations contributed to local adaptation by compensating for the effects of new deleterious mutations, until the population reached an equilibrium architecture as that in a population with constant large population size.” Shifts in allele frequency rather than phenotypic effect size could also drive the changes—a growing contribution to local adaptation came from low-frequency alleles, so each allele had less effect, and more were needed. An allele's age also mattered. A key question in local adaptation is whether adaptation draws primarily on preexisting genetic variation or new mutations, and because the authors could date every allele, they could explore it. They found that alleles arising around the time of environmental changes can contribute disproportionately to local adaptation, especially when traits are less polygenic, populations have expanded, or the environment changes. For example, when mutations are rare and have large effect sizes, new mutations arising around the time of a change were almost the only source of local adaptation. By contrast, when mutational polygenicity was high and a constant-size population with low migration had repeatedly adapted to the same environmental factor, allelic contribution to local adaptation declined smoothly with allele age. Any departure from these conditions could increase the contribution of alleles that arose around the time of a change. The simulations also have implications for a long-standing challenge in GEA analysis: true associations between adaptive alleles and environments are confounded with spurious ones arising from population structure. “We hypothesized this confounding effect is moderated by allele age,” adds Duan. Indeed, simulations showed that along an environmental gradient, young neutral alleles were the most likely to correlate with the environmental factors by chance. After a population expansion along the gradient, old alleles may also correlate spuriously with the environmental gradient. This is consistent with observations of “allele surfing,” in which population expansion stochastically increases the frequency of low-frequency alleles, forming gradients along the direction of expansion. “Developing new statistical methods to incorporate allele age, for example as an interaction term, or as a weighting or grouping factor, could help control the confounding effect of population structure,” says Booker. This seems especially valid when a species or population has experienced limited dispersal, recent population growth, or occurs along an environmental cline. Modeling the interaction between age and environmental variables would add power too, but that relationship varied so much across the scenarios tested by Duan et al. (2026) that it may be hard to capture in practice. These findings were based on simulations of a single trait in 10 Mb genomes, with parameter sets resembling real tree species. But real traits may be far more polygenic than even the most polygenic models tested by Duan et al. (2026). It is thus clear that, while the study sheds light on the genetic architecture of local adaptation, it has done so only partially. Broadly, the study shows that the associations that GEA analyses detect depend on a trait's mutational target size and the path a species has taken to reach its present range. Want to learn more? You can check out other articles on local adaptation recently published in Molecular Biology and Evolution: “Dynamic Phytomeric Growth Contributes to Local Adaptation in Barley.” (Huang et al. 2024) “Pan-Genome Analysis Reveals Local Adaptation to Climate Driven by Introgression in Oak Species.” (Liang et al. 2025) “Replicated Hybrid Zones Reveal Genomic Patterns of Local Adaptation and Introgression in Spruce.” (Nocchi et al. 2026) None declared.",
+      "abstract": "",
       "oa_url": "https://doi.org/10.1093/molbev/msag299",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1093/molbev/msag299",
@@ -12234,7 +12298,7 @@
         "Kirill Tsukanov",
         "Juan María Roldán‐Romero",
         "Chintan Mehta",
-        "Poonam Uniyal",
+        "Prashant Uniyal",
         "Yue Ji",
         "Laura Wiseman Harris",
         "Helen Parkinson",
@@ -14011,6 +14075,44 @@
       "primary_topic": {
         "id": "https://openalex.org/T11482",
         "display_name": "RNA modifications and cancer",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "PARP5A and RNF146 phase separation restrains RIPK1-dependent necroptosis",
+      "authors": [
+        "Shouqiao Hou",
+        "Jian Zhang",
+        "Xiaoyan Jiang",
+        "Yuanxin Yang",
+        "Bing Shan",
+        "Mengmeng Zhang",
+        "Cong Liu",
+        "Junying Yuan",
+        "Daichao Xu"
+      ],
+      "journal": "Molecular Cell",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.molcel.2026.12.038",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1016/j.molcel.2026.12.038",
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.molcel.2026.12.038",
+      "openalex_id": "https://openalex.org/W7254779236",
+      "primary_topic": {
+        "id": "https://openalex.org/T10294",
+        "display_name": "Cell death mechanisms and regulation",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -16533,643 +16635,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
-      "authors": [
-        "Sarah M. C. Colbert",
-        "Maria Koromina",
-        "Alexander S. Hatoum",
-        "Mallory E. Stephenson",
-        "Alexis C. Edwards",
-        "Emma C. Johnson",
-        "Xuejun Qin",
-        "Andrey A. Shabalin",
-        "Lucas Toshio Ito",
-        "Kevin Sean O'Connell",
-        "Arvid Harder",
-        "Jens Hjerling‐Leffler",
-        "Min Ji Kim",
-        "Ikuo Otsuka",
-        "Laura Vilar‐Ribó",
-        "Arpana Agrawal",
-        "Martin Alda",
-        "Lars S. Alfredsson",
-        "Fazil Alıev",
-        "Till F. M. Andlauer",
-        "Celso Arango",
-        "Arnoud Roger Arntz",
-        "Swapnil Awasthi",
-        "Olatunde Olayinka Ayinde",
-        "Silviu‐Alin Bacanu",
-        "Peter B. Barr",
-        "Claiton H.D. Bau",
-        "B. T. Baune",
-        "Jean C. Beckham",
-        "Cosmin Adrian Bejan",
-        "Sintia Iole Belangero",
-        "Klaus Berger",
-        "Joanna M. Biernacka",
-        "Ryan Bogdan",
-        "Dorret Irene Boomsma",
-        "Anders Dupont Børglum",
-        "Kyle J. Bourassa",
-        "David L. Braff",
-        "Alice Braun",
-        "Rodrigo Affonseca Bressan",
-        "Tanja M. Brueckl",
-        "Monika Budde",
-        "Brenda Cabrera‐Mendoza",
-        "Bernardo Carpiniello",
-        "Zuriel Ceja",
-        "Jorge Antonio Cervilla",
-        "Chiao-Erh Chang",
-        "Boris Chaumette",
-        "Myeong Jae Cheon",
-        "Sven Cichon",
-        "Jonathan R. I. Coleman",
-        "Hilary H Coon",
-        "William E. Copeland Jr.",
-        "Darina Czamara",
-        "Nina Dalkner",
-        "Udo Dannlowski",
-        "Friederike Sophie David",
-        "Ditte Demontis",
-        "Arianna Di Florio",
-        "Carmen C. Diaconu",
-        "Danielle M. Dick",
-        "Dimitris Dikeos",
-        "Srdjan Djurovic",
-        "Howard J. Edenberg",
-        "Annette Erlangsen",
-        "Sebastian Euler",
-        "Peter G. Falkai",
-        "Giuseppe Fanelli",
-        "Frederike Tabea Fellendorf",
-        "Panagiotis Ferentinos",
-        "Fernando Fernández‐Aranda",
-        "Andreas J. Forstner",
-        "Oleksandr Frei",
-        "Gabriel Rodrigo Fries",
-        "Janice M. Fullerton",
-        "Marie E. Gaine",
-        "Hanga Galfalvy",
-        "Marco Galimberti",
-        "Judith Garcia-Aymerich",
-        "Melanie E. Garrett",
-        "Micha Gawlik",
-        "Joel E. Gelernter",
-        "Katherine Gordon-Smith",
-        "Aaron J. Gorelik",
-        "Philip A. P. M. Gorwood",
-        "Hans J. Grabe",
-        "Melissa J. Green",
-        "Maria Grigoroiu‐Serbânescu",
-        "Priya Gupta",
-        "Blanca Gutiérrez",
-        "José Guzman-Parra",
-        "Seonggyun Han",
-        "Marit Haram",
-        "Elizabeth R. Hauser",
-        "Urs Heilbronner",
-        "Sabine C. Herpertz",
-        "Jesús Herrera-Imbroda",
-        "Victor M. Hesselbrock",
-        "Akitoyo Hishimoto",
-        "Bharath Holla"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s41588-026-02789-3",
-      "abstract": "Suicidality contributes substantially to global morbidity and mortality, yet, despite its heritability, its biological etiology remains largely elusive. Here we conducted multi-ancestry genome-wide association study meta-analyses of suicidal ideation (259,747 cases), suicide attempt (64,993 cases), suicide death (9,197 cases) and suicidal behavior (suicide attempt/death, 75,300 cases), across 54 cohorts (for example, the Psychiatric Genomics Consortium, Million Veteran Program and UK Biobank). We identified 77 significant loci across meta-analyses, including 59 previously unreported for suicidality. Single-nucleotide polymorphism-based heritability ranged from 2.0% to 6.7%, and there were strong, yet incomplete, genetic correlations between suicidality phenotypes (0.70-0.88). Fine-mapping prioritized putative causal single-nucleotide polymorphisms and 20 credible genes. Enrichment analyses implicated synaptic pathways and neuronal populations predominantly in subcortical brain regions (for example, amygdala excitatory, medium spiny and hippocampal CA1-3). Together, these findings establish suicidality as a polygenic set of traits with both shared and distinct genetic influences, providing a foundation for future studies of suicide biology and etiology.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02789-3",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02789-3",
-      "openalex_id": "https://openalex.org/W4415484240",
-      "primary_topic": {
-        "id": "https://openalex.org/T10376",
-        "display_name": "Suicide and Self-Harm Studies",
-        "field": {
-          "id": "https://openalex.org/fields/32",
-          "display_name": "Psychology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3203",
-          "display_name": "Clinical Psychology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
-      "authors": [
-        "Yuwei Hao",
-        "Alexis Maillard",
-        "Cindy Eunhee Lee",
-        "Allison Lewis",
-        "Jalila Alshekaili",
-        "Xueyan Liu",
-        "Jacob C. Phillips",
-        "Kristy Kwong",
-        "Bahar Miraghazadeh",
-        "Min Ku Kang",
-        "Fangrui Liu",
-        "Brittany Fraser",
-        "Sneha Suresh",
-        "Nicola A. M. Wright",
-        "Victor Lewis",
-        "Luigi Boccuto",
-        "Lauren Cascio",
-        "Rini Pauly",
-        "Christine Walker",
-        "Rhonda Owens",
-        "Andrew L Muranyi",
-        "Poonam Dharmani",
-        "Rebecca Brasington",
-        "Julinor T. C. Bacani",
-        "Leo Spyracopoulos",
-        "Mahmood A. Al Kindi",
-        "Hamad Al Balushi",
-        "Mohammed S. Al Balushi",
-        "Clarisse Lemattre",
-        "Xiang Zhang",
-        "Cuixi Wu",
-        "Ashley Smith",
-        "David Thomas",
-        "Shen Ying Zhang",
-        "Bertrand Boisson",
-        "David D. Eisenstat",
-        "Edan Foley",
-        "Daniele Merico",
-        "Linda Vong",
-        "Khwater Ahmed Rahman",
-        "Nasser Al Rahbi",
-        "Adil Al Hinai",
-        "Aliya Al Hosni",
-        "Ashwaq Al Maimani",
-        "Zafer Bıçakçı",
-        "Anne Puel",
-        "Emily Farrow",
-        "Sean Li",
-        "Zhiping Feng",
-        "Philip Hei Li",
-        "Marcus J. Hinchcliffe",
-        "Chaim M. Roifman",
-        "Tariq Al Farsi",
-        "Jean-Laurent Casanova",
-        "Serdar Ceylaner",
-        "Nashat Al Sukaiti",
-        "Oana Caluseriu",
-        "Tom Le Voyer",
-        "Matthew C. Cook"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s41588-026-02833-2",
-      "abstract": "Tumor necrosis factor receptor-associated factor 6 (TRAF6) is an E3 ubiquitin ligase that operates downstream of receptors critical for innate and adaptive immunity. TRAF6-deficient mice die perinatally, precluding analysis of TRAF6 immune function in intact animals. The nonredundant actions of TRAF6 in human immunity remain unknown. We report patients in three kindreds of different ancestries with autosomal recessive TRAF6 deficiency. Patients presented with life-threatening recurrent bacterial and viral infections, ectodermal dysplasia, osteopetrosis and CD4+ T cell lymphocytosis. TRAF6 deficiency impaired myeloid differentiation primary response protein MyD88-dependent NF-κB and mitogen-activated protein kinase activation downstream of interleukin-1R and Toll-like receptors 2, 4, 6, 7 and 8, as well as Toll-like receptor 3-mediated type I and III interferon production despite intact interferon regulatory factor 3 activation. TRAF6-deficient monocytes showed impaired degranulation. Loss of TRAF6-mediated restraint on mucosa-associated lymphoid tissue lymphoma translocation protein 1 led to constitutive paracaspase activity, driving polyclonal CD4+ T cell effector expansion. Successful hematopoietic stem cell transplantation established that hematopoietic-cell-intrinsic TRAF6 is essential for bone remodeling, immunity to viral and pyogenic infections, and CD4+ T cell homeostasis.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02833-2",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02833-2",
-      "openalex_id": "https://openalex.org/W7240210134",
-      "primary_topic": {
-        "id": "https://openalex.org/T11725",
-        "display_name": "Immunodeficiency and Autoimmune Disorders",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "PFPTok enables efficient long-context genomic sequence modeling",
-      "authors": [
-        "Conrad Testagrose",
-        "Rahul Varki",
-        "Christina A. Boucher"
-      ],
-      "journal": "Genome biology",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1186/s13059-026-04363-w",
-      "abstract": "Tokenization limits the genomic context accessible to transformer models. We develop PFPTok, a genomic tokenizer based on Prefix-Free Parsing (PFP) that exploits sequence repetitiveness for compact dictionary-based representation. PFPTok achieves comparable or higher performance than Byte-Pair Encoding and Unigram for antimicrobial resistance prediction in Mycobacterium tuberculosis , while enabling direct tokenization and modeling of whole genomes. On DNALongBench, PFPTok achieves competitive performance with nucleotide-level models on enhancer–target gene prediction and eQTL classification under a fixed token budget, while reducing fine-tuning cost. PFPTok provides a compact and scalable approach to modeling whole-genome and long-range genomic sequences within standard transformer architectures.",
-      "oa_url": "https://doi.org/10.1186/s13059-026-04363-w",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13059-026-04363-w",
-      "openalex_id": "https://openalex.org/W7240212471",
-      "primary_topic": {
-        "id": "https://openalex.org/T12254",
-        "display_name": "Machine Learning in Bioinformatics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "ClusteredNR: a less redundant BLAST protein sequence database that gives faster and more informative results",
-      "authors": [
-        "Jian Ye",
-        "Preye Akuiyibo",
-        "Grzegorz M. Boratyn",
-        "Camacho Christiam",
-        "Peter Cooper",
-        "Amelia Fong",
-        "Thomas L. Madden",
-        "Wayne T. Matten",
-        "Scott McGinnis",
-        "Yuri Merezhuk",
-        "Tao Tao",
-        "Yan Raytselis",
-        "Irena Zaretskaya"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1093/nar/gkag1274",
-      "abstract": "Sequence similarity search using BLAST is a common task in biological studies. However, the exponential growth of NCBI's popular protein sequence database, the non-redundant protein sequence database (nr), has negatively impacted the performance and sustainability of BLAST search services, resulting in slower searches, highly redundant and less informative hits. To address these issues, we developed the ClusteredNR database by grouping similar sequences together via clustering. The new database is less than half the size of the original nr database and searching this database is significantly faster and shows little or no loss of homolog detection sensitivity. Most importantly, this database significantly improves web BLAST experience for ordinary users by producing hits that are less redundant, more diverse in similarity level and broader in taxonomical spectrum. Capability to explore sequences from the original nr is also supported. ClusteredNR is now the default database for web protein BLAST at NCBI (https://blast.ncbi.nlm.nih.gov/Blast.cgi) and is freely downloadable to use with standalone BLAST tool (https://ftp.ncbi.nlm.nih.gov/blast/db).",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1274",
-      "license": "public-domain",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1274",
-      "openalex_id": "https://openalex.org/W7241589546",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "DrugCentral 2027: expanded drug annotations, predicted pharmacokinetic profiles, and improved data access",
-      "authors": [
-        "Sorin I. Avram",
-        "Gian Marco Ghiandoni",
-        "Bivek Sharma Panthi",
-        "Manjil Man Pradhan",
-        "Liliana Halip",
-        "Ramona F. Curpan",
-        "Jayme Holmes",
-        "Jessica L Maine",
-        "Alina Bora",
-        "Ana Borota",
-        "Cristian G. Bologa",
-        "Christophe Gerard Lambert",
-        "Anders Hogner",
-        "Jeremy J. Yang",
-        "Tudor Ionel Oprea"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1093/nar/gkag1171",
-      "abstract": "DrugCentral (https://drugcentral.org) is an open-access, actively curated drug information resource integrating chemical, pharmacological, regulatory, and clinical information. DrugCentral 2027 contains 5116 active pharmaceutical ingredients, including 189 drugs newly added following FDA, EMA, and/or PMDA approvals through January 31, 2026. Mechanism-of-action targets, bioactivity data, off-patent status, pharmacological classifications, pharmaceutical products, and FAERS adverse-event signals were correspondingly updated. A major addition is an applicability-domain-aware layer of predicted pharmacokinetic and safety properties generated using AstraZeneca's Predictive Insight Platform. Among 4228 structurally eligible drugs, 1784 have at least one retained model-derived prediction, yielding 30 610 confidence-annotated values; structure-derived PFAS alerts are available for all 4228 compounds. DrugCentral also introduces a retrieval-augmented conversational interface providing provenance-linked natural-language access to database content. Evaluation across 240 questions showed high answer faithfulness but category-dependent retrieval and correctness. Additional enhancements include cross-referencing with NCATS Inxight Drugs, integration of DrugRepoDb for clinical-trial-driven repurposing analyses, a FAIR/DRS-oriented REST API, graphical chemical-structure input, and modernized containerized deployment supporting interoperability within the NIH Common Fund Data Ecosystem.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1171",
-      "license": "cc-by-sa",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1171",
-      "openalex_id": "https://openalex.org/W7241617783",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Distinct flagellins differentially tune biofilm initiation via a flagellar stator-associated protein",
-      "authors": [
-        "Xiaolin Liu",
-        "Gunnar N. Eastep",
-        "Ana Ponce",
-        "Nataly Torres-Mejia",
-        "Ayisha Zia",
-        "Karen M. Ottemann",
-        "Fengbin Wang"
-      ],
-      "journal": "The EMBO Journal",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44318-026-00968-w",
-      "abstract": "The pathogenic bacterium Helicobacter pylori uses flagellar motility to colonize the gastric niche. Beyond the role in swimming motility, flagellar basal body properties contribute to biofilm initiation. The H. pylori flagellar filament contains two spatially segregated flagellins, FlaA and FlaB, whose roles in biofilm formation were undefined. We confirmed both are required for motility, but found they exert opposite effects on biofilm initiation: ΔflaA cells show low initiation, while ΔflaB cells show elevated initiation. Cryo-electron microscopy (cryo-EM) of native flagellar filaments revealed that FlaA and FlaB have distinct supercoiled waveforms. These intrinsic curvatures might provide a physical basis for their functional specialization. Genetic epistasis experiments demonstrated that the enhanced biofilm formation of ΔflaB mutants is strictly PilO-dependent, linking this response to a stator-associated motor component that coordinates reciprocal biofilm and motility behaviors. Our findings indicate that H. pylori utilizes specialized flagellins alongside motor-associated components to balance surface colonization and motility.",
-      "oa_url": "https://doi.org/10.1038/s44318-026-00968-w",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44318-026-00968-w",
-      "openalex_id": "https://openalex.org/W7117734860",
-      "primary_topic": {
-        "id": "https://openalex.org/T10593",
-        "display_name": "Bacterial biofilms and quorum sensing",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Ambiguous peptide identifications for SUMO4 challenge the case for its existence",
-      "authors": [
-        "Michael H. Tatham",
-        "Ronald Thomas Hay"
-      ],
-      "journal": "The EMBO Journal",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44318-026-00965-z",
-      "abstract": "The Small Ubiquitin-like Modifiers (SUMOs) are proteinaceous post-translational modifiers (PTMs) that alter the function of modified proteins by recruiting SUMO-binding effector proteins. Originally, three human paralogs, SUMO1/2/3, had been described, but in 2004 a genomic region homologous to SUMO2 was defined as SUMO4. Although implicated in many human diseases, evidence that SUMO4 is expressed as a protein is limited. To find credible evidence for SUMO4, we have reassessed publicly available proteomic data and found that, while apparently good MS/MS spectral annotations exist for unique SUMO4 peptides, they can also be assigned to unique SUMO2 peptides by changing PTMs considered during peptide spectral matching (PSM). Most commonly, considering asparagine deamidation (DeN) causes spectra derived from some SUMO2 peptides to be assigned to SUMO4. We developed a heavy-labelled SUMO4 spike-in proteomic strategy to detect SUMO4, but despite using the most sensitive instrumentation and methods currently available, we failed to find convincing evidence for endogenous SUMO4 expression. We propose that SUMO4 is a non-expressed pseudogene, but make recommendations for future attempts to evidence the protein.",
-      "oa_url": "https://doi.org/10.1038/s44318-026-00965-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44318-026-00965-z",
-      "openalex_id": "https://openalex.org/W7240220288",
-      "primary_topic": {
-        "id": "https://openalex.org/T11041",
-        "display_name": "Ubiquitin and proteasome pathways",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "An Rhs effector uses distinct target cell functions to intoxicate bacterial and fungal competitors",
-      "authors": [
-        "Gabriela M. Avelar",
-        "Genady Pankov",
-        "Tina Sarapa",
-        "Janet Quinn",
-        "William N. Hunter",
-        "Colin Rickman",
-        "Sarah J. Coulthurst"
-      ],
-      "journal": "The EMBO Journal",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44318-026-00978-8",
-      "abstract": "Many bacteria use Type VI secretion systems (T6SSs) to deliver toxic effector proteins into bacterial or fungal cells during inter-microbial competition. However, few antifungal effectors have been described and how T6SS-delivered effectors reach their site-of-action in target cells remains poorly understood. Here, we combine structural and in vivo approaches to show that Rhs2 from Serratia marcescens is a dual-kingdom T6SS-dependent DNase effector which hijacks distinct, essential target cell functions in order to reach its site-of-action in bacterial and fungal cells. In bacterial cells, the Rhs2 toxin domain (Rhs2CT) interacts specifically with the elongation factor EF-Tu, and, in sibling cells, interacts with the cognate immunity protein in an unusual manner. Interaction with EF-Tu is essential for T6SS-mediated intoxication of bacterial cells by Rhs2, but not for DNase activity or intoxication of fungal cells, implying it facilitates entry of Rhs2CT across the inner membrane to the cytoplasm. In contrast, in fungal cells, Rhs2CT accumulates in the nucleus in an importin-α-dependent manner. Our findings reveal how a single effector domain can act against targets with distinct cellular architectures.",
-      "oa_url": "https://doi.org/10.1038/s44318-026-00978-8",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44318-026-00978-8",
-      "openalex_id": "https://openalex.org/W7240253064",
-      "primary_topic": {
-        "id": "https://openalex.org/T10120",
-        "display_name": "Bacterial Genetics and Biotechnology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Tracking recently recruited immune cells reveals determinants of cell homing to tumors",
-      "authors": [
-        "Giulia D’Uonnolo",
-        "Serena Ranucci",
-        "Carlotta Tacconi",
-        "Micol Ravà",
-        "Bianca Nesti",
-        "Marco Bianchi",
-        "Martina Giampetraglia",
-        "Donato Inverso",
-        "Luca G. Guidotti",
-        "Matteo Iannacone",
-        "Marco De Giovanni"
-      ],
-      "journal": "The EMBO Journal",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44318-026-00973-z",
-      "abstract": "Progress in understanding immune cell extravasation has been hindered by the rapid adaptation of leukocytes to the tissue microenvironment, which can quickly mask the cell-surface molecular signals that guided their recruitment. Current methodological approaches often cannot unambiguously identify endogenous immune cells that have newly entered the parenchyma, hampering the identification of novel determinants of tissue entry. To address this challenge, we report here Recruit-labeling, a versatile in vivo method combining intravascular labeling and flow cytometry to identify recently recruited immune cells in secondary lymphoid organs and subcutaneous tumors. Applying Recruit-labeling to tumors, we identify tumor size, the transmembrane receptor/enzyme CD38, and the G protein-coupled receptor GPR35 as previously unrecognized determinants of innate immune cell homing. Overall, our results demonstrate the potential of Recruit-labeling to investigate endogenous immune cell recruitment across tissues and inflammatory contexts, provided that the injected antibodies remain confined to the vasculature.",
-      "oa_url": "https://doi.org/10.1038/s44318-026-00973-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44318-026-00973-z",
-      "openalex_id": "https://openalex.org/W7240263230",
-      "primary_topic": {
-        "id": "https://openalex.org/T10831",
-        "display_name": "Cell Adhesion Molecules Research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2723",
-          "display_name": "Immunology and Allergy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation",
-      "authors": [
-        "Daniela Sofia Valdes",
-        "Jose Nimo",
-        "Olivia Nonn",
-        "Juliane Ulrich",
-        "Désirée Forstner",
-        "Sandra Haider",
-        "Miriam Ressler",
-        "Marc Pignitter",
-        "Barbara Obermayer-Pietsch",
-        "Dominik N. Müller",
-        "Ralf Dechend",
-        "Martin Gauster",
-        "Fabian Coscia",
-        "Florian Herse"
-      ],
-      "journal": "Cell Systems",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1016/j.cels.2026.101785",
-      "abstract": "Smoking in pregnancy is a leading avoidable cause of adverse pregnancy and perinatal outcomes that is causally linked to fetal growth restriction (FGR), partly through impaired placental function. The placenta, the functional interface between mother and fetus, is essential for fetal development. We studied cell type-resolved smoking effects on human placental development using single-nucleus RNA sequencing and deep visual proteomics of matched tissues, validated in an independent cohort and in vitro cigarette smoke exposure to primary human trophoblast cells. The syncytiotrophoblast (STB) barrier and Hofbauer cells (placental macrophages) are most affected, with dysregulated cell-cell adhesion, extracellular matrix organization, and stress phenotypes. The trophoblast shows in silico preferential differentiation toward the STB, upregulated pro-angiogenic effectors, increased xenobiotic detoxification, reduced mitochondrial function, and altered transmembrane transport, all of which contribute to abnormal placental development. We provide insight into placental dysfunction linked to pregnancy complications early in pregnancy in order to inform diagnostics and therapies for fetal and maternal health. A record of this paper's transparent peer review process is included in the supplemental information.",
-      "oa_url": "https://doi.org/10.1016/j.cels.2026.101785",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.cels.2026.101785",
-      "openalex_id": "https://openalex.org/W4412463871",
-      "primary_topic": {
-        "id": "https://openalex.org/T10290",
-        "display_name": "Pregnancy and preeclampsia studies",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2729",
-          "display_name": "Obstetrics and Gynecology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Communication breakdown and evolution of the cancer cell",
-      "authors": [
-        "Lorenzo Amir Nemati Fard",
-        "Chakit Arora",
-        "Pasquale Miglionico",
-        "Martina Varisco",
-        "Luisa Bisceglia",
-        "Fardin Zahid",
-        "Ranka Vukotic",
-        "Francesco Maria Raimondi"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44320-026-00251-4",
-      "abstract": "Understanding the mechanisms through which cancer cells communicate with their microenvironment could boost novel precision therapies in oncology. Here, we studied cell-cell communication networks in large-scale transcriptomic datasets, finding that cancer cell-cell interactions (CCIs) are more co-expressed than any other protein-protein interaction (PPI) type and, likewise, they are the most co-evolved PPI class in sequenced genomes. Similar regulation and evolutionary trends are observed when comparing extracellular vs intracellular interactions mediated by G protein-coupled receptors (GPCRs), whose ligand interactions are also characterized by a higher mutational burden in later tumor stages. CCIs undergo the most extensive rewiring of their tumor co-expression networks relative to healthy tissues, more so than any other PPI type, with a set of CCI hubs highly conserved across multiple tumor tissues, and a higher diversity in healthy ones. Cancer rewiring is also associated with the formation of recurrent circuits of co-expressed CCI pairs, represented by enriched network motifs such as triad or tetrad cliques. These act as integrative hotspots to facilitate the crosstalk of distinct processes and the interaction of the cancer cell with its tumor microenvironment (TME). Remarkably, many CCI circuits are significantly associated with patient survival and are predictive of patient response to immunotherapy. CCI circuits mapping to Allograft Rejection and Inflammatory Response inform immunotherapy response prediction, while those related to Epithelial Mesenchymal Transition are associated with poorer prognosis. CCI cliques highlight the potential for combination targeting opportunities. We found that most drug combinations targeting CCI clique receptors are reported to be synergistic in cancer cell lines screens. In particular, the clique FLT1-KDR-PGF & PDGFB-PDGFRA-PDGFRB, which is synergistically targeted by the Axitinib-Sorafenib combination in breast carcinoma cell lines, is also found to be significantly associated with lower survival in breast cancer patients. Overall, we show that CCI expression signatures could be effectively exploited to stratify patients and, at the same time, they offer new combination therapy opportunities in personalized oncology settings.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00251-4",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00251-4",
-      "openalex_id": "https://openalex.org/W4413347086",
-      "primary_topic": {
-        "id": "https://openalex.org/T10887",
-        "display_name": "Bioinformatics and Genomic Networks",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SENNA: hypothesis-driven spatial omics analysis via curve-based coordinate systems",
-      "authors": [
-        "Minseok Lee",
-        "Dong Ryeol Shin",
-        "Yongjae Kim",
-        "Yoonho Lee",
-        "Brian H Lee",
-        "Hyo Jeong Nam",
-        "Ho-Su Lee",
-        "Eung Re Kim",
-        "Hyun Je Kim",
-        "Buhm Han"
-      ],
-      "journal": "Molecular Systems Biology",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1038/s44320-026-00258-x",
-      "abstract": "Current frameworks for spatial omics analysis provide limited support for researchers to design analyses that leverage prior knowledge, such as tissue morphology or visually defined regions with marker overexpression. Here, we present SENNA (Spatial Expression aNalysis with spliNe Axes), a framework that mathematically projects spots onto their closest point on a user-defined curve axis and models continuous spatial variation along the mapped coordinates. Given a curve axis that represents a specific path or a region boundary, SENNA transforms the original spatial coordinates into a new system defined by position along and distance from the axis. This transformation relies on mathematical projection rather than heuristic approximation, enabling precise spot positioning. Researchers can leverage this new system in their tailored downstream analysis, including spatial variable gene (SVG) identification along spatial trajectory and cell-type trends visualization from tumor periphery to core. We also demonstrate SENNA's versatility across spatial multi-omics platforms beyond SRT.",
-      "oa_url": "https://doi.org/10.1038/s44320-026-00258-x",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44320-026-00258-x",
-      "openalex_id": "https://openalex.org/W7240267938",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "End-to-end deep learning versus machine learning for biomarker discovery in cancer genomes",
-      "authors": [
-        "Michaela Unger",
-        "Chiara Maria Lavinia Loeffler",
-        "Julien Vibert",
-        "Laura Žigutytė",
-        "S. Sainath",
-        "Tim Lenz",
-        "Andreas Möck",
-        "Stefan Fröhling",
-        "Trevor A. Graham",
-        "Zunamys Itzell Carrero",
-        "Jakob Nikolas Kather"
-      ],
-      "journal": "Genome Medicine",
-      "date": "2026-11-27",
-      "doi": "https://doi.org/10.1186/s13073-026-01829-1",
-      "abstract": "BACKGROUND: Accurate determination of genomic biomarkers from tumor sequencing is fundamental to precision oncology. In practice, biomarker inference relies on computational pipelines that compress high-dimensional data into predefined summaries that may not fully capture the complexity of cancer genomes. Deep learning (DL) offers an end-to-end alternative by learning features directly from raw genomic data. However, clinical translation remains limited by insufficient validation and systematic comparisons with established machine learning (ML) baselines, particularly in real-world settings. Here, we compare state-of-the-art DL with ML on mutation data using microsatellite instability (MSI) and homologous recombination deficiency (HRD) prediction as oncologically relevant tasks. We aim to derive practical guidance on modeling strategies across data modalities and sequencing contexts. METHODS: We trained supervised and self-supervised DL encoders alongside ML models using single nucleotide (SNVs) and copy-number variants (CNVs), and their multimodal combinations from TCGA, CPTAC, GENIE, and GeneseeqPrime® cohorts (n = 5,365). Model performance was evaluated across whole-exome (WES), pseudo and real panel datasets using confidence intervals and clinically motivated operating points. We benchmarked against established MSI and HRD tools, assessed calibration and applied explainability analyses. RESULTS: For MSI, DL and ML demonstrated similar generalization on WES data (PR-AUC 1.00 vs. 1.00). DL maintained comparatively high performance under (pseudo-) panel settings, with performance affected by cross-assay variability. For HRD, multimodal integration was the primary determinant of predictive performance, while DL and ML achieved similar external performance (PR-AUC 0.83 vs. 0.84). In panel-based settings, DL retained an advantage over ML (PR-AUC 0.94 vs. 0.89), while panel-specific training improved discrimination performance for both approaches. Comparisons with MANTIS/MSIsensor and HRProfiler/SigMA showed broad concordance, with tool-specific scores capturing related but distinct signals. Model interpretation indicated that both DL and ML relied on mutational patterns consistent with established biomarker biology. CONCLUSIONS: Overall, predictive performance depended strongly on data availability and sequencing context. With information-rich inputs, DL generally matched classical ML, whereas the clearest advantages emerged in cross-assay and data-sparse settings. The best-performing DL models were lightweight and interpretable. With assay-specific calibration and independent validation, these models could provide complementary computational readouts from routine sequencing data.",
-      "oa_url": "https://doi.org/10.1186/s13073-026-01829-1",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1186/s13073-026-01829-1",
-      "openalex_id": "https://openalex.org/W4406122587",
-      "primary_topic": {
-        "id": "https://openalex.org/T11287",
-        "display_name": "Cancer Genomics and Diagnostics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1306",
-          "display_name": "Cancer Research"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
