@@ -1,28 +1,135 @@
 {
   "subject": "Biotechnology (general)",
   "subject_slug": "biotechnology-general",
-  "fetched_at": "2026-12-28T07:20:31.886781+00:00",
+  "fetched_at": "2026-12-29T07:40:29.973971+00:00",
   "period": {
-    "from": "2026-11-28",
-    "to": "2026-12-28"
+    "from": "2026-11-29",
+    "to": "2026-12-29"
   },
   "counts_by_journal": {
     "Nature Biotechnology": 21,
     "Trends in biotechnology": 23,
-    "Biotechnology Advances": 31,
+    "Biotechnology Advances": 30,
     "Current Opinion in Biotechnology": 11,
     "Nature Reviews Bioengineering": 2,
-    "Biotechnology and Bioengineering": 19,
+    "Biotechnology and Bioengineering": 22,
     "Biotechnology Journal": 20,
     "Microbial Biotechnology": 6,
     "Applied Microbiology and Biotechnology": 27,
     "Critical Reviews in Biotechnology": 1,
     "Journal of Biotechnology": 17,
-    "New Biotechnology": 14,
+    "New Biotechnology": 12,
     "BMC Biotechnology": 11,
     "Biotechnology for Biofuels and Bioproducts": 6
   },
   "works": [
+    {
+      "title": "OpenPCR: An Integrated Web Application for PCR Analysis, Primer Design, and In Silico Validation",
+      "authors": [
+        "Padival Shruptha",
+        "Pradyumna Jayaram",
+        "Jagadeesha Poyya",
+        "Thanvanthri Gururajan Vasudevan",
+        "Saketh Shetty",
+        "Angela M. Brand",
+        "Kapaettu Satyamoorthy"
+      ],
+      "journal": "Biotechnology and Bioengineering",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1002/bit.70482",
+      "abstract": "The PCR toolkit has grown to include qPCR, LAMP, multiplex PCR, methylation-specific PCR, and others, each with distinct design and thermodynamic requirements. Software exists for each format but not for all together, requiring researchers to bridge tools with differing conventions and incompatible outputs. No single free platform unifies these diverse experimental settings. OpenPCR is a free web application that integrates 11 modules on one shared thermodynamic engine, spanning primer design, qPCR (TaqMan and SYBR Green), LAMP, multiplex PCR, methylation-specific PCR, FISH probe design, restriction digest and cloning, 16S rDNA primer advisor, in silico PCR validation, oligonucleotide QC, and fetch results (run history logging). Users interact with OpenPCR through a standard browser without installation, and computations run on the platform (https://openpcr.in). The engine applies the unified nearest-neighbor model with Mg2+ correction, thereby keeping Tm values comparable across modules. The engine reproduced the nearest neighbor parameters (RMSE = 0.00°C; n = 10) and matched with Primer3 (r = 0.94; n = 16; offset from terminal stacking differences). Self-dimer ΔG matched IDT OligoAnalyzer exactly (n = 17), and hairpin ΔG agreed closely (r = 0.993, RMSE = 0.68 kcal/mol; n = 5). In silico PCR matched NCBI Primer-BLAST coordinates (n = 10 pairs), restriction digest matched REBASE (33 enzymes), and 16S rDNA primer sets achieved ≥ 95% SILVA SSU r138.1 coverage. A total of 452 tests were conducted across all modules.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/bit.70482",
+      "openalex_id": "https://openalex.org/W7254830272",
+      "primary_topic": {
+        "id": "https://openalex.org/T11970",
+        "display_name": "Molecular Biology Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Gas‐Phase Monitoring of Fermentation Processes: Analytical Methods, Practical Challenges, and Validation",
+      "authors": [
+        "Jinghao Yang",
+        "Yongheng Zhang",
+        "Bang‐Ce Ye",
+        "Min Zhang"
+      ],
+      "journal": "Biotechnology and Bioengineering",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1002/bit.70469",
+      "abstract": "Respiration and volatile release provide access to fermentation physiology, but the gas reaching an analyzer also reflects phase transfer, cultivation conditions, and sampling. This review examines how these effects determine the biological and operational value of gas-phase monitoring in microbial liquid and solid-state fermentation. We compare respiratory-gas analyzers, chromatography, mass spectrometry, and electronic noses according to the information they provide and the decisions they can support. Published studies show particular value in resolving metabolic transitions, estimating selected liquid-phase variables, and guiding feeding or medium exchange. The evidence for these uses differs substantially from that required for unknown-contaminant warnings or quality-based harvest decisions. We organize the literature around four outputs: measured signals, balance-derived quantities, biological estimates, and process actions. This distinction explains why accurate gas analysis may coexist with uncertain biological interpretation, and why successful process operation does not isolate the contribution of gas information. Building on established validation principles, we connect gas-path recovery, phase transfer, and measurement delay to biological references, independent-culture testing, and process comparators. An application-oriented synthesis then relates platform selection and validation requirements to quantitative metabolite monitoring, metabolic-state recognition, early warning, and process control. The resulting guidance identifies where gas monitoring already informs bioprocess development and which experiments would establish reliable use under changing cultivation conditions.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/bit.70469",
+      "openalex_id": "https://openalex.org/W7254838246",
+      "primary_topic": {
+        "id": "https://openalex.org/T10864",
+        "display_name": "Fluid Dynamics and Mixing",
+        "field": {
+          "id": "https://openalex.org/fields/15",
+          "display_name": "Chemical Engineering"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1507",
+          "display_name": "Fluid Flow and Transfer Processes"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
+      "title": "Development of a Fusion gRNA‐Mediated Dual Cas Genome Editing Platform in Rhodotorula toruloides",
+      "authors": [
+        "Huihui Qiu",
+        "Lin Hu",
+        "Meiling Dong",
+        "Ziyue Meng",
+        "Kaiqi Wen",
+        "Jingwen Zuo",
+        "Dongjie Yu",
+        "Yunzi Luo",
+        "Mingfeng Cao"
+      ],
+      "journal": "Biotechnology and Bioengineering",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1002/bit.70484",
+      "abstract": "Rhodotorula toruloides is a promising oleaginous yeast with industrial potential. However, its development as a microbial cell factory is constrained by the lack of versatile genome-editing tools. Although CRISPR/Cas9 has been implemented in R. toruloides, tools for multiplex genome editing and DNA fragment deletion remain lacking. Here, we describe an efficient CRISPR/Cas12a (Cpf1) genome editing system in R. toruloides IFO0880 that achieved a triple-gene editing efficiency of 64.6%. We further developed a fusion guide RNA (fgRNA) comprising a gRNA (corresponding to Cas9) and a crRNA (corresponding to Cas12a), which is recognized by both Cas9 and Cas12a proteins and enables fragment deletion in R. toruloides. Using this system, a genomic fragment of approximately 2 kb was precisely excised, with a deletion efficiency of approximately 34.0%. Together, these CRISPR/Cas12a and fgRNA-mediated dual Cas systems provide a robust toolset for metabolic engineering and the functional analysis of sizable genomic regions.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/bit.70484",
+      "openalex_id": "https://openalex.org/W7254842969",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Engineering Light‐Gated Catalysis: Multilayered Activation Mechanism and Tunable Characteristics of Photonanozymes",
       "authors": [
@@ -6992,104 +7099,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Biotechnological approaches for the production of paclitaxel",
-      "authors": [
-        "Supreeth Holenarasipura Subramanya",
-        "Praveen Nagella",
-        "Vasantha Veerappa Lakshamaiah",
-        "Chandrawali Nath",
-        "Hosakatte Niranjana Murthy",
-        "Jameel Mohammed Al-Khayri"
-      ],
-      "journal": "Biotechnology Advances",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1016/j.biotechadv.2026.109117",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.biotechadv.2026.109117",
-      "openalex_id": "https://openalex.org/W7240216319",
-      "primary_topic": {
-        "id": "https://openalex.org/T10240",
-        "display_name": "Plant tissue culture and regeneration",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1110",
-          "display_name": "Plant Science"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "ContiDesigner: Bioprocess intensification through system-level design of continuous multi-stage fermentation processes",
-      "authors": [
-        "Andrea C Graf",
-        "Jürgen Zanghellini"
-      ],
-      "journal": "New Biotechnology",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1016/j.nbt.2026.11.010",
-      "abstract": "Multi-stage continuous bioprocessing can increase volumetric productivity, i.e. space-time yield (STY), operational consistency, and process throughput, but its design is complicated by coupling among dilution rate, reactor volume, feed allocation, and cellular physiology. Here, we present ContiDesigner, available at https://chemnettools.anc.univie.ac.at/ContiDesigner/, a mechanistic steady state framework and interactive web tool for the system-level design of continuous multi-stage fermentation processes. Comparing one- and two-stage configurations at equal total reactor volume and outlet flow, ContiDesigner reveals how internal flow and reactor volume allocation shape STY and identifies optimal operating conditions. Compared with one-stage processes, two-stage processes favor lower overall dilution rates, thereby preserving residence time in the production stage. The first-stage dilution rate approaches the corresponding one-stage STY optimum, but the two-stage optimum occurs at a lower overall dilution rate, reflecting a system-level compromise between biomass generation and production-stage residence time. However, two-stage operation outperforms optimized one-stage operation only when non-growth-associated production in the second stage is sufficiently strong, whereas increasing growth-associated production favors one-stage operation. Two case studies demonstrate both the potential and limits of process intensification. An optimized two-stage design is predicted to achieve a 1.6-fold increase in STY for poly-R-3-hydroxybutyrate (PHB) production compared with a published experimental five-stage process, whereas the lactic acid case study identifies conditions under which staging offers no advantage. ContiDesigner translates these design principles into an accessible workflow to explore feasible operating regions and prioritize multi-stage designs for experimental evaluation.",
-      "oa_url": "https://doi.org/10.1016/j.nbt.2026.11.010",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.nbt.2026.11.010",
-      "openalex_id": "https://openalex.org/W7202137838",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "High-yield production of soluble, receptor-binding-competent SARS-CoV-2 RBD using a VNp-mediated vesicle platform",
-      "authors": [
-        "Elena Rosini",
-        "Nataša Z. Kuštrimović",
-        "Loredano Pollegioni"
-      ],
-      "journal": "New Biotechnology",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1016/j.nbt.2026.11.015",
-      "abstract": "The efficient production of soluble and functional recombinant proteins in E. coli remains challenging for structurally complex targets, particularly disulfide-rich proteins such as the SARS-CoV-2 receptor-binding domain (RBD), which frequently accumulates as inclusion bodies. Conventional approaches often require refolding procedures or eukaryotic expression systems, increasing process complexity and cost. Vesicle nucleating peptide (VNp) technology has recently emerged as a strategy to induce extracellular vesicle formation and promote protein export. In this study, we evaluated the applicability of a previously established VNp-based platform for soluble RBD production in E. coli. Fusion to VNp enabled efficient targeting, encapsulation, and export of RBD into extracellular vesicles. Approximately 30% of the total expressed protein (160 of 560 mg/L) was recovered in vesicle-associated form, whereas RBD expressed without VNp accumulated almost entirely as insoluble intracellular aggregates. Vesicle isolation by a single filtration step yielded highly enriched protein preparations (≥95% purity), significantly simplifying downstream processing. Following vesicle disruption, up to 80 mg/L of soluble VNp_RBD-His6 were obtained. Proteolytic removal of the VNp tag followed by chelating chromatography yielded ~38 mg/L of purified RBD-His6. Biophysical and functional analyses showed that the recombinant protein is monomeric, exhibits a secondary structure consistent with native RBD, and retains hACE2-binding ability. Furthermore, vesicle-associated RBD remained stable for extended storage at 4 °C. The VNp-mediated vesicle system provides an effective approach for producing soluble RBD in E. coli while simplifying protein recovery and downstream processing. This platform may offer a potentially scalable strategy for the production of non-glycosylated, structurally complex recombinant proteins for diagnostic and biotechnological applications.",
-      "oa_url": "https://doi.org/10.1016/j.nbt.2026.11.015",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.nbt.2026.11.015",
-      "openalex_id": "https://openalex.org/W7240554807",
-      "primary_topic": {
-        "id": "https://openalex.org/T11124",
-        "display_name": "Protein purification and stability",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"

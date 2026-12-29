@@ -1,10 +1,10 @@
 {
   "subject": "Genetics and genomics",
   "subject_slug": "genetics-and-genomics",
-  "fetched_at": "2026-12-28T07:41:35.908031+00:00",
+  "fetched_at": "2026-12-29T08:07:23.070325+00:00",
   "period": {
-    "from": "2026-11-28",
-    "to": "2026-12-28"
+    "from": "2026-11-29",
+    "to": "2026-12-29"
   },
   "counts_by_journal": {
     "Nature Genetics": 40,
@@ -14,10 +14,10 @@
     "Genes & Development": 11,
     "Genome Research": 18,
     "Genome biology": 28,
-    "Nucleic Acids Research": 21,
+    "Nucleic Acids Research": 18,
     "Trends in Genetics": 9,
     "Annual Review of Genetics": 0,
-    "The EMBO Journal": 21,
+    "The EMBO Journal": 19,
     "PLoS Genetics": 23,
     "Molecular Biology and Evolution": 36,
     "Genetics": 32,
@@ -16427,207 +16427,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10044",
         "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "BiGG 2026: an interoperable repository of genome-scale metabolic models with reconciled identifiers, explicit metabolite charge states, taxonomic collections, and integrated quality control and visualization",
-      "authors": [
-        "Omid Ardalani",
-        "Pascal A. Pieters",
-        "Xindi Wu",
-        "Daniel Craig Zielinski",
-        "Emre Özdemir",
-        "Andreas Dräger",
-        "Lars Keld Nielsen",
-        "Bernhard Ørn Palsson",
-        "Patrick V. Phaneuf"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1093/nar/gkag1224",
-      "abstract": "Genome-scale metabolic models (GEMs) are generated at single-strain and pangenome scales, but comparative reuse is constrained by three barriers: inconsistent identifiers, heterogeneous protonation and charge conventions, and fragmented organization of related models. We present BiGG 2026, an interoperable repository that extends BiGG with a universal entity layer addressing each barrier. First, to resolve identifier inconsistency, metabolites and reactions are represented as universal entities that merge redundant previous BiGG identifiers under one canonical identifier while retaining them as searchable aliases, and anchor entries to external chemical and reaction references. Second, to make charge conventions explicit, universal metabolites group charge-specific components and universal reactions group proton-stoichiometry variants, preserving model-specific stoichiometry and compartmentalization. Third, to organize related models, taxonomically anchored collections span single-model, multi-strain, and pangenome-scale metabolic resource (panGEM) resources. The platform embeds MEMOTE reports and Escher maps, and links genes to genome assemblies. The current release hosts 4881 models, including three panGEMs: Lactobacillaceae (2377 strains), Escherichia coli (2313), and Clostridiaceae (97). By exposing identifier reconciliation, charge-state grouping, quality control, and visualization at the repository layer, BiGG 2026 supports comparative, cross-pipeline analysis, and panGEM-scale dissemination. It is open-source and freely available at bigg.bio, with a versioned API and bulk downloads.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1224",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1224",
-      "openalex_id": "https://openalex.org/W7241631336",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "CircaNet: a circadian biology atlas",
-      "authors": [
-        "Shweta Pandey",
-        "Harsh Bajetha",
-        "Raghav Sankhdher",
-        "Prasun Kumar",
-        "Rounak Kumawat",
-        "Anshu Bhardwaj"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1093/nar/gkag1239",
-      "abstract": "The circadian rhythm contributes to physiological homeostasis by coordinating biological processes across tissues and temporal scales. Disruption of circadian rhythm has been associated with a broad spectrum of human diseases, highlighting the need for an integrated framework to understand the molecular basis of circadian function. Towards this, CircaNet is designed as a gene-centric circadian biology atlas integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources-the source being explicitly mentioned for data provenance. CircaNet has three core modules: Base, Integrative and Search, each offering curated data, including data analysed with custom-built pipelines. The Base module has three submodules: Gene Catalog, Gene Profile, and Orthologs. The Integrative module comprises six submodules, namely, Variants, Structure, Rhythmicity, Network, Disease, and Expression. The Search module has three submodules, namely, Simple, Comparative, and Advanced search. These modules integrate information spanning rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships. The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs. CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology. CircaNet is freely available at: https://datascience.imtech.res.in/anshu/circanet.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1239",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1239",
-      "openalex_id": "https://openalex.org/W7241657920",
-      "primary_topic": {
-        "id": "https://openalex.org/T10342",
-        "display_name": "Circadian rhythm and melatonin",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2807",
-          "display_name": "Endocrine and Autonomic Systems"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SCOPe: updates to the Structural Classification of Proteins–extended knowledgebase for agent-assisted research",
-      "authors": [
-        "John‐Marc Chandonia",
-        "Maryam Akelyan",
-        "Steven E. Brenner"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1093/nar/gkag1233",
-      "abstract": "The Structural Classification of Proteins-extended (SCOPe, https://scop.berkeley.edu) knowledgebase provides curated annotations of structural and evolutionary relationships among proteins, together with resources for analyzing their structures and sequences. Rapid adoption of artificial intelligence in scientific research suggests that agents powered by generative AI will soon be the vehicles for most biological research. We have therefore developed interfaces that enable agents to retrieve and interpret SCOPe evidence: an OpenAPI-compliant REST API, a Model Context Protocol server, and two installable agent skills. These resources connect research questions to SCOPe classifications, sequence alignments, structural confidence, and relevant caveats, supporting evidence-based hypotheses that researchers can inspect. We also newly provide sequence and structure comparisons between SCOPe domains and human AlphaFold models, and interfaces for investigating unclassified structures from the Protein Data Bank (PDB). Our latest periodic update, SCOPe 2.08-2026-08-16, formally classifies 117 189 PDB entries into 382 349 domains, and also annotates sequence and structural similarities between these domains and an additional 127 156 PDB entries and 23 391 human AlphaFold models.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1233",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1233",
-      "openalex_id": "https://openalex.org/W7241658754",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Human NK cells engage a cell-intrinsic non-canonical inflammasome",
-      "authors": [
-        "Nathan Georges François Leborgne",
-        "Alexander J. Hogg",
-        "Jadie Acklam",
-        "Davey Kneafsey",
-        "Freya Pealing",
-        "Zarema Albakova",
-        "Karen G. Hogg",
-        "Kim Samirah Robinson",
-        "Arnel Villamin",
-        "Callum Robson",
-        "Monika Gońka",
-        "Grant M. Calder",
-        "Matthew A. Care",
-        "James M. Fox",
-        "James Iremonger",
-        "Frances Elizabeth Pearson",
-        "Max Ewan Noble",
-        "Alison Layton",
-        "James P. Hewitson",
-        "David G. Kent",
-        "William E. Grey",
-        "Jillian L. Barlow",
-        "Dave Boucher"
-      ],
-      "journal": "The EMBO Journal",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1038/s44318-026-00992-w",
-      "abstract": "Inflammasome pathways are critical for detecting pathogens and initiating inflammatory responses, yet how individual cell types configure these signalling platforms remains poorly understood. Here, we demonstrate that human natural killer (NK) cells possess distinct inflammasome machinery, lacking key canonical inflammasome components and innate immune sensors (NLRP3, NLRC4 and TLR4) but harbouring a functional non-canonical inflammasome. Using primary human NK cells infected with Salmonella enterica serovar Typhimurium, we show that cytosolic bacterial access triggers caspase-4-dependent pyroptosis and IL-18 secretion without canonical inflammasome activation, ASC speck formation or IL-1β production. In contrast, murine NK cells express inflammasome-related transcripts but lack functional caspase-11 protein and do not undergo pyroptosis upon infection, suggesting species-specific post-transcriptional regulation. We further identify IL-12, but not IFNγ, as a priming signal for non-canonical inflammasome components in human NK cells, distinguishing their regulation from that in macrophages and epithelial cells. Our findings reveal a specialised inflammasome pathway in human natural killer cells with distinct regulatory inputs, establishing these cells as autonomous sensors of intracellular Gram-negative bacterial infection.",
-      "oa_url": "https://doi.org/10.1038/s44318-026-00992-w",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44318-026-00992-w",
-      "openalex_id": "https://openalex.org/W4415378679",
-      "primary_topic": {
-        "id": "https://openalex.org/T11078",
-        "display_name": "Inflammasome and immune disorders",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mechanistic insights into polyamine-regulated antizyme +1 ribosomal frameshifting",
-      "authors": [
-        "Adrian Bothe",
-        "Apoorva N Suresh",
-        "Pramod R. Bhatt",
-        "Andrew M. Hudson",
-        "Alain Scaiola",
-        "Gionmattia Carancini",
-        "Eric Kummerant",
-        "Daniel Böhringer",
-        "Marc Leibundgut",
-        "Senya Matsufuji",
-        "Gary Loughran",
-        "Pavel V. Baranov",
-        "Lynn Cooley",
-        "Nenad Ban",
-        "John F. Atkins"
-      ],
-      "journal": "The EMBO Journal",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1038/s44318-026-00981-z",
-      "abstract": "The ornithine decarboxylase antizyme proteins (\"antizymes\") regulate cellular polyamine concentrations. Biosynthesis of full-length antizyme requires a programmed +1 ribosomal frameshift that occurs when the termination codon of open reading frame 1 occupies the ribosomal A-site, shifting translation to the +1 frame containing the partially overlapping open reading frame 2. Polyamine levels influence the efficiency of frameshifting, which acts as a sensor and effector of polyamine regulation. Here, we characterize frameshifting-stimulatory elements in the antizyme nascent chain surrounding the frameshift site using cryo-EM of stalled pre-frameshift ribosomes, in vivo frameshifting assays, and ribosome profiling. We integrate these results into a mechanistic model of antizyme frameshifting, emphasizing the \"tug of war\" between frameshifting and termination. We propose that polyamines preclude accommodation of termination factors, favoring tRNA binding to the overlapping +1 codon. We highlight the remarkable billion-year conservation of the antizyme frameshifting site and rationalize the partial loss of frameshifting-stimulatory elements in the Drosophila antizyme. Finally, we reveal substantial levels of frameshifting in mammalian antizyme 3, which lacks apparent frameshift-stimulatory sequences.",
-      "oa_url": "https://doi.org/10.1038/s44318-026-00981-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s44318-026-00981-z",
-      "openalex_id": "https://openalex.org/W7240564739",
-      "primary_topic": {
-        "id": "https://openalex.org/T10521",
-        "display_name": "RNA and protein synthesis mechanisms",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"

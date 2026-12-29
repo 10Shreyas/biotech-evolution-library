@@ -1,10 +1,10 @@
 {
   "subject": "Biochemistry and structural biology",
   "subject_slug": "biochemistry-and-structural-biology",
-  "fetched_at": "2026-12-28T07:29:59.122326+00:00",
+  "fetched_at": "2026-12-29T07:53:13.732241+00:00",
   "period": {
-    "from": "2026-11-28",
-    "to": "2026-12-28"
+    "from": "2026-11-29",
+    "to": "2026-12-29"
   },
   "counts_by_journal": {
     "Annual Review of Biochemistry": 0,
@@ -13,11 +13,11 @@
     "Journal of Biological Chemistry": 50,
     "Cell chemical biology": 10,
     "Trends in Biochemical Sciences": 14,
-    "ACS Chemical Biology": 29,
-    "Biochemistry": 20,
+    "ACS Chemical Biology": 30,
+    "Biochemistry": 19,
     "FEBS Journal": 23,
     "Biochemical Journal": 14,
-    "Molecular & Cellular Proteomics": 21,
+    "Molecular & Cellular Proteomics": 19,
     "Protein Science": 35,
     "Structure": 13,
     "Current Opinion in Structural Biology": 15,
@@ -48,6 +48,43 @@
       "primary_topic": {
         "id": "https://openalex.org/T10044",
         "display_name": "Protein Structure and Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Lipid Changes due to Low O -GlcNAc and the Downstream Consequences",
+      "authors": [
+        "George Q. Fei",
+        "Victoria M. Marando",
+        "Kellen L. Olszewski",
+        "Bettine E. Gibbs",
+        "Wyatt G. Jensen",
+        "Alexander M. J. Hall",
+        "Marco Jost",
+        "Suzanne Walker"
+      ],
+      "journal": "ACS Chemical Biology",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1021/acschembio.6c00698",
+      "abstract": "O-GlcNAc transferase (OGT) is an essential mammalian glycosyltransferase that installs O-GlcNAc onto thousands of cytosolic and nuclear proteins. Dysregulated glycosylation by OGT is associated with disease states, including cancer and neurodegeneration. However, cellular consequences of acute loss of O-GlcNAc remain poorly understood. Here, we employed a cell-permeable small molecule inhibitor of OGT, OSMI-4, coupled with transcriptomic and lipidomic analyses to characterize the effects of O-GlcNAc depletion in human cell lines. Loss of O-GlcNAc led to changes in expression of lipid metabolism genes and remodeling of the lipidome, with unsaturated phosphatidylcholines (PCs), saturated lysophosphatidylcholines (LPCs), and unsaturated storage lipids accumulating. We also observed increased lipid droplets (LDs). Our results suggest that polyunsaturated fatty acids (PUFAs) accumulate in the membrane under low O-GlcNAc conditions and that cells buffer this accumulation by removing PUFAs from membrane lipids and sequestering them in LDs. We found that treatment with OSMI-4 sensitizes cells to ferroptosis inducers, likely because accumulated cell membrane PUFAs undergo peroxidation. Taken together, our results highlight lipid remodeling as an important process that mediates the downstream effects of the loss of O-GlcNAc. It may be possible to exploit the synergy between OGT inhibitors and ferroptosis inducers for therapeutic benefit.",
+      "oa_url": "https://doi.org/10.64898/2026.10.13.758586",
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acschembio.6c00698",
+      "openalex_id": "https://openalex.org/W7221831550",
+      "primary_topic": {
+        "id": "https://openalex.org/T10602",
+        "display_name": "Glycosylation and Glycoproteins Research",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -169,7 +206,7 @@
       "journal": "Current Opinion in Structural Biology",
       "date": "2026-12-26",
       "doi": "https://doi.org/10.1016/j.sbi.2026.103466",
-      "abstract": "",
+      "abstract": "Deep learning has transformed protein structure prediction, but equivalent breakthroughs for RNA remain hindered by scarce experimental structures, high conformational flexibility, and shallow sequence alignments. Here, we survey recent deep learning advances in RNA secondary structure, tertiary structure, and small-molecule interaction prediction. Three observations frame this review. First, although various architectures have been explored, gains in generalization to unseen data have so far come mainly from richer biological and physical inputs. Second, generalization remains a critical weakness, with thermodynamic and expert-guided methods still outperforming learned models on non-homologous benchmarks. Third, the structural resolution needed for RNA-ligand modeling remains an open question, challenging the assumption that high-throughput virtual screening always requires full 3D atomic coordinates. We highlight underexplored routes to predicting RNA-ligand complexes, and argue that simultaneous folding and binding (SFB) approaches, which jointly predict folding and small-molecule binding predictions, at intermediate resolution, could complement existing computational drug discovery pipelines.",
       "oa_url": "https://doi.org/10.1016/j.sbi.2026.103466",
       "license": "cc-by-nc",
       "journal_url": "https://doi.org/10.1016/j.sbi.2026.103466",
@@ -5923,6 +5960,76 @@
       }
     },
     {
+      "title": "Peptide-MHC structures reveal determinants of autoreactive T cell receptor cross-reactivity in type 1 diabetes",
+      "authors": [
+        "Ruby Sharma",
+        "Agnidipta Ghosh",
+        "John Sidney",
+        "Scott J. Garforth",
+        "Alessandro Sette",
+        "Steven C. Almo",
+        "Teresa P. DiLorenzo"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113816",
+      "abstract": "Type 1 diabetes is a T cell-mediated autoimmune disease characterized by elimination of insulin-producing pancreatic beta cells. It is modeled in the nonobese diabetic (NOD) mouse. Cross-reactivity of an autoreactive T cell receptor (TCR) with microbial or multiple host peptides presented by major histocompatibility complex (MHC) molecules is often associated with autoimmune processes. To probe the structural basis of cross-reactivity in type 1 diabetes, we selected the TCR from the highly pathogenic NOD islet-derived CD8+ T cell clone AI4, for which multiple natural and synthetic ligands have been identified. We determined the X-ray structures of three of its ligands (YQLENYCAL, FQDENYLYL, and YFIENYLEL) presented by H2-Db. This enabled the identification of common determinants critical for T cell recognition. Notably, Glu4 and Tyr6 were solvent-exposed across all peptides, making them accessible for TCR interaction, while the residue at position 8 was only solvent-exposed in two of them. Comparison of the electrostatic surfaces of the H2-Db complexes revealed a negative patch formed by peptide residue Glu4 and the backbone carbonyl oxygens of neighboring H2-Db residues, whereas the Tyr6 side chain contributes to a neutral surface. Modeling of the AI4 TCR-ligand interfaces suggests that these electrostatic features serve as focal points for AI4 engagement, driving its cross-reactivity. Our results complement the limited information available regarding how autoreactive class I MHC-restricted TCRs interact with multiple ligands and will aid in the development of strategies to reduce the pathogenic consequences of cross-reactivity in autoimmune processes.",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113816",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113816",
+      "openalex_id": "https://openalex.org/W7242605013",
+      "primary_topic": {
+        "id": "https://openalex.org/T11171",
+        "display_name": "Diabetes and associated disorders",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1311",
+          "display_name": "Genetics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Structural determinants of substrate specificity in LigV, an aromatic aldehyde dehydrogenase from Sphingobium lignivorans SYK-6",
+      "authors": [
+        "Logan D. Robeck",
+        "J.C. Grigg",
+        "Michael Zahn",
+        "John E. McGeehan",
+        "Lindsay D. Eltis"
+      ],
+      "journal": "Journal of Biological Chemistry",
+      "date": "2026-12-04",
+      "doi": "https://doi.org/10.1016/j.jbc.2026.113813",
+      "abstract": "Vanillin and other aromatic aldehydes are major components of many industrial lignin streams. At high concentrations, these compounds are deleterious to microbial biocatalysts designed to convert such streams to commodity chemicals. This toxicity can be mitigated by the overproduction of dehydrogenases that catalyze the NAD+-dependent oxidation of aromatic aldehydes to their corresponding carboxylates. Among these enzymes, LigV from Sphingobium lignivorans SYK-6 oxidizes a range of aromatic aldehydes with remarkable efficiency, converting vanillin with a kcat/KM greater than 50 μM-1 s-1. To investigate the basis of this activity, we determined an X-ray structure to 2.41 Å of LigV in complex with vanillin and NADH. Crystallographic flash cooling experiments trapped a species where continuous electron density was clearly observed consistent with the proposed catalytically relevant aromatic substrate-thioester. Of the two other conserved catalytic residues, Asn146 hydrogen bonds with the carbonyl oxygen of the substrate consistent with it forming the oxyanion hole while Glu247 hydrogen bonds with the nicotinamide oxygen. Finally, Arg154 and Asp437 are part of a hydrogen bonding network that interacts with the p-hydroxyl of vanillin. The R154N variant of LigV had significantly lower activity for all tested substrates. By contrast, substitution of Asp437 with alanine lowered the kcat/KM value of LigV for vanillin by over three orders of magnitude and increased it for veratraldehyde and p-anisaldehyde by a similar degree. Overall, these findings provide structural evidence for a key catalytic intermediate in an enzyme superfamily and identify determinants of substrate specificity in a family of biocatalytically important aldehyde dehydrogenases.",
+      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113813",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113813",
+      "openalex_id": "https://openalex.org/W7242611636",
+      "primary_topic": {
+        "id": "https://openalex.org/T11162",
+        "display_name": "Enzyme Structure and Function",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1315",
+          "display_name": "Structural Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "The proneural ASCL1-TCF3 transcription factor complex activates the polycomb protein CBX8 to block neuronal differentiation in neuroblastoma",
       "authors": [
         "Fei Guo",
@@ -7592,76 +7699,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Peptide-MHC structures reveal determinants of autoreactive T cell receptor cross-reactivity in type 1 diabetes",
-      "authors": [
-        "Ruby Sharma",
-        "Agnidipta Ghosh",
-        "John Sidney",
-        "Scott J. Garforth",
-        "Alessandro Sette",
-        "Steven C. Almo",
-        "Teresa P. DiLorenzo"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113816",
-      "abstract": "Type 1 diabetes is a T cell-mediated autoimmune disease characterized by elimination of insulin-producing pancreatic beta cells. It is modeled in the nonobese diabetic (NOD) mouse. Cross-reactivity of an autoreactive T cell receptor (TCR) with microbial or multiple host peptides presented by major histocompatibility complex (MHC) molecules is often associated with autoimmune processes. To probe the structural basis of cross-reactivity in type 1 diabetes, we selected the TCR from the highly pathogenic NOD islet-derived CD8+ T cell clone AI4, for which multiple natural and synthetic ligands have been identified. We determined the X-ray structures of three of its ligands (YQLENYCAL, FQDENYLYL, and YFIENYLEL) presented by H2-Db. This enabled the identification of common determinants critical for T cell recognition. Notably, Glu4 and Tyr6 were solvent-exposed across all peptides, making them accessible for TCR interaction, while the residue at position 8 was only solvent-exposed in two of them. Comparison of the electrostatic surfaces of the H2-Db complexes revealed a negative patch formed by peptide residue Glu4 and the backbone carbonyl oxygens of neighboring H2-Db residues, whereas the Tyr6 side chain contributes to a neutral surface. Modeling of the AI4 TCR-ligand interfaces suggests that these electrostatic features serve as focal points for AI4 engagement, driving its cross-reactivity. Our results complement the limited information available regarding how autoreactive class I MHC-restricted TCRs interact with multiple ligands and will aid in the development of strategies to reduce the pathogenic consequences of cross-reactivity in autoimmune processes.",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113816",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113816",
-      "openalex_id": "https://openalex.org/W7242605013",
-      "primary_topic": {
-        "id": "https://openalex.org/T11171",
-        "display_name": "Diabetes and associated disorders",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1311",
-          "display_name": "Genetics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Structural determinants of substrate specificity in LigV, an aromatic aldehyde dehydrogenase from Sphingobium lignivorans SYK-6",
-      "authors": [
-        "Logan D. Robeck",
-        "J.C. Grigg",
-        "Michael Zahn",
-        "John E. McGeehan",
-        "Lindsay D. Eltis"
-      ],
-      "journal": "Journal of Biological Chemistry",
-      "date": "2026-12-01",
-      "doi": "https://doi.org/10.1016/j.jbc.2026.113813",
-      "abstract": "Vanillin and other aromatic aldehydes are major components of many industrial lignin streams. At high concentrations, these compounds are deleterious to microbial biocatalysts designed to convert such streams to commodity chemicals. This toxicity can be mitigated by the overproduction of dehydrogenases that catalyze the NAD+-dependent oxidation of aromatic aldehydes to their corresponding carboxylates. Among these enzymes, LigV from Sphingobium lignivorans SYK-6 oxidizes a range of aromatic aldehydes with remarkable efficiency, converting vanillin with a kcat/KM greater than 50 μM-1 s-1. To investigate the basis of this activity, we determined an X-ray structure to 2.41 Å of LigV in complex with vanillin and NADH. Crystallographic flash cooling experiments trapped a species where continuous electron density was clearly observed consistent with the proposed catalytically relevant aromatic substrate-thioester. Of the two other conserved catalytic residues, Asn146 hydrogen bonds with the carbonyl oxygen of the substrate consistent with it forming the oxyanion hole while Glu247 hydrogen bonds with the nicotinamide oxygen. Finally, Arg154 and Asp437 are part of a hydrogen bonding network that interacts with the p-hydroxyl of vanillin. The R154N variant of LigV had significantly lower activity for all tested substrates. By contrast, substitution of Asp437 with alanine lowered the kcat/KM value of LigV for vanillin by over three orders of magnitude and increased it for veratraldehyde and p-anisaldehyde by a similar degree. Overall, these findings provide structural evidence for a key catalytic intermediate in an enzyme superfamily and identify determinants of substrate specificity in a family of biocatalytically important aldehyde dehydrogenases.",
-      "oa_url": "https://doi.org/10.1016/j.jbc.2026.113813",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.jbc.2026.113813",
-      "openalex_id": "https://openalex.org/W7242611636",
-      "primary_topic": {
-        "id": "https://openalex.org/T11162",
-        "display_name": "Enzyme Structure and Function",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1315",
-          "display_name": "Structural Biology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -11327,113 +11364,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Microenvironmental pH Controls Oxidative Protein Modification Pathways: Insights from Persulfate Oxidation of Ribonuclease A",
-      "authors": [
-        "Kabira Sabnam",
-        "Soumyajit Karmakar",
-        "Sabyashachi Mishra",
-        "Swagata Dasgupta"
-      ],
-      "journal": "Biochemistry",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1021/acs.biochem.6c00345",
-      "abstract": "Oxidative stress-induced protein modification is a hallmark of numerous age-related diseases. Interestingly, the influence of pH on the pathways of protein oxidation to a large extent remains unexplored. This study investigates the oxidative modification of Ribonuclease A by ammonium persulfate (APS) in the presence of a cobalt(II) acetate catalyst at three relevant pH values of near-neutral to mildly alkaline over a 24-h incubation period. Using a variety of spectroscopic, biochemical, assay-based, and simulation techniques, the structural and functional consequences of oxidative modification are systematically characterized. At pH 7.4, oxidation proceeds predominantly through tyrosyl radical-mediated dityrosine cross-linking, generating lower-extent oligomeric species with partial retention of ribonucleolytic activity. At pH 8.0, while all oxidation characteristics mimic that of pH 7.4, there is a decrease in dityrosine formation compared to the former pH. At pH 8.5, however, competition between the primary sulfate radical (SO4•-) and the alkaline pH-generated hydroxyl radical (OH•) redirects the oxidative pathway toward DOPA formation, resulting in a rapid higher-order oligomerization, pronounced secondary and tertiary structural perturbations, and a near-complete loss of enzymatic activity. Nonreactive molecular dynamics simulations show that Tyr76, Tyr92, and Tyr115 frequently encounter sulfate radicals at pH 7.4, while only Tyr115 sparsely interacts with hydroxyl radicals at pH 8.5 modeled condition. These findings demonstrate that the oxidative chemistry of APS on protein is strongly pH dependent and cannot be described by sulfate radical activity alone. This study enhances our understanding of how cellular environments, such as pH, affect oxidative stress-induced effects in proteins and its applicability toward persulfate-based industries.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1021/acs.biochem.6c00345",
-      "openalex_id": "https://openalex.org/W7240558407",
-      "primary_topic": {
-        "id": "https://openalex.org/T11884",
-        "display_name": "Redox biology and oxidative stress",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Subcellular Distribution of Small Open Reading Frame-Encoded Peptides in Hep3B Cells",
-      "authors": [
-        "Tianjing Wang",
-        "Yajiao Fan",
-        "Jiahao Yan",
-        "Cuihong Wan"
-      ],
-      "journal": "Molecular & Cellular Proteomics",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1016/j.mcpro.2026.101716",
-      "abstract": "Small open reading frame-encoded peptides (SEPs) are short peptides translated from small open reading frames and are typically no longer than 100 amino acids. Many SEPs have been identified across species. However, their functional annotation remains limited. Subcellular localization provides important clues for studying SEP function. In this study, we combined four subcellular fractionation strategies with LC-MS/MS-based proteomics to construct an experimentally supported subcellular localization map of SEPs in Hep3B cells. Finally, 580 SEPs were identified, including 133 in the nucleus and 94 in the mitochondria. Confocal imaging of SEP-GFP fusion proteins confirmed the proteomics-based localization assignments, supporting the reliability of the experiment results. Most SEPs originated from ncRNAs and lacked canonical domains or predictable localization signals. Around 10% of SEPs showed detectable sequence conservation, and one-third contained predicted functional domains. We identified several SEPs with potential functions. For example, NC_151#910 was found in the ER and contained a single predicted transmembrane segment corresponding to a single-pass membrane topology with an N-terminal luminal and C-terminal cytoplasmic orientation, suggesting a potential relation to ER stress-related processes. Experimental localization differed from bioinformatics predictions, indicating that computational prediction alone cannot fully reflect the actual subcellular distribution of SEPs. This study establishes an experimentally supported subcellular localization landscape of SEPs in Hep3B cells and identifies SEPs with potential functional clues, providing a resource for future studies of compartment-specific SEP functions.",
-      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101716",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101716",
-      "openalex_id": "https://openalex.org/W7240261635",
-      "primary_topic": {
-        "id": "https://openalex.org/T10519",
-        "display_name": "Advanced Proteomics Techniques and Applications",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1607",
-          "display_name": "Spectroscopy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Succinylated-Proteome Analysis Reveals Host Cellular Pathways Perturbed by Monkeypox Virus Infection for Antiviral Targets",
-      "authors": [
-        "Runze Li",
-        "Jianxiong Guo",
-        "Yuanyuan Song",
-        "Yicheng Zhao",
-        "Chao Shang",
-        "Heming Wang",
-        "Jie Wang",
-        "Jian Zhang",
-        "Xiao Li",
-        "Yan Liu",
-        "Liyan Sui",
-        "Quan Liu"
-      ],
-      "journal": "Molecular & Cellular Proteomics",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1016/j.mcpro.2026.101717",
-      "abstract": "Monkeypox virus (MPXV) is a zoonotic pathogen that poses an increasing global public health threat, yet its molecular characterization remains limited. In this study, we performed time-resolved proteomic and succinylomic analyses of human cells infected with MPXV. Our results revealed increased succinylation of both host and viral proteins following infection. Integration with MPXV-host interactome data highlighted enhanced inflammatory signaling alongside the suppression of AKT-associated pathways, and AKT overexpression reduced viral replication. MPXV infection was also associated with altered succinylation of host proteins involved in the tricarboxylic acid cycle and carbon/fatty acid metabolism. We further found that viral protein OPG149 reduced DLAT expression, a component of the pyruvate dehydrogenase complex, which was accompanied by increased cellular protein succinylation. Importantly, DLAT overexpression and pharmacological perturbation of host metabolic pathways associated with succinylation reduced MPXV replication. Collectively, these findings provide a time-resolved proteomic and succinylomic resource for MPXV infection and identify host succinylation remodeling as a prominent feature of the MPXV-host interaction.",
-      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101717",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101717",
-      "openalex_id": "https://openalex.org/W7240266449",
-      "primary_topic": {
-        "id": "https://openalex.org/T11767",
-        "display_name": "Poxvirus research and outbreaks",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2406",
-          "display_name": "Virology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",

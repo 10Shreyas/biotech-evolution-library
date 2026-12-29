@@ -1,10 +1,10 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-28T07:49:06.206791+00:00",
+  "fetched_at": "2026-12-29T08:13:55.166460+00:00",
   "period": {
-    "from": "2026-11-28",
-    "to": "2026-12-28"
+    "from": "2026-11-29",
+    "to": "2026-12-29"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
@@ -12,7 +12,7 @@
     "Nature Methods": 50,
     "Genome biology": 28,
     "Genome Research": 18,
-    "Nucleic Acids Research": 21,
+    "Nucleic Acids Research": 18,
     "PLoS Computational Biology": 50,
     "BMC Bioinformatics": 33,
     "Molecular Systems Biology": 3,
@@ -18117,111 +18117,6 @@
         "domain": {
           "id": "https://openalex.org/domains/4",
           "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "BiGG 2026: an interoperable repository of genome-scale metabolic models with reconciled identifiers, explicit metabolite charge states, taxonomic collections, and integrated quality control and visualization",
-      "authors": [
-        "Omid Ardalani",
-        "Pascal A. Pieters",
-        "Xindi Wu",
-        "Daniel Craig Zielinski",
-        "Emre Özdemir",
-        "Andreas Dräger",
-        "Lars Keld Nielsen",
-        "Bernhard Ørn Palsson",
-        "Patrick V. Phaneuf"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1093/nar/gkag1224",
-      "abstract": "Genome-scale metabolic models (GEMs) are generated at single-strain and pangenome scales, but comparative reuse is constrained by three barriers: inconsistent identifiers, heterogeneous protonation and charge conventions, and fragmented organization of related models. We present BiGG 2026, an interoperable repository that extends BiGG with a universal entity layer addressing each barrier. First, to resolve identifier inconsistency, metabolites and reactions are represented as universal entities that merge redundant previous BiGG identifiers under one canonical identifier while retaining them as searchable aliases, and anchor entries to external chemical and reaction references. Second, to make charge conventions explicit, universal metabolites group charge-specific components and universal reactions group proton-stoichiometry variants, preserving model-specific stoichiometry and compartmentalization. Third, to organize related models, taxonomically anchored collections span single-model, multi-strain, and pangenome-scale metabolic resource (panGEM) resources. The platform embeds MEMOTE reports and Escher maps, and links genes to genome assemblies. The current release hosts 4881 models, including three panGEMs: Lactobacillaceae (2377 strains), Escherichia coli (2313), and Clostridiaceae (97). By exposing identifier reconciliation, charge-state grouping, quality control, and visualization at the repository layer, BiGG 2026 supports comparative, cross-pipeline analysis, and panGEM-scale dissemination. It is open-source and freely available at bigg.bio, with a versioned API and bulk downloads.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1224",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1224",
-      "openalex_id": "https://openalex.org/W7241631336",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "CircaNet: a circadian biology atlas",
-      "authors": [
-        "Shweta Pandey",
-        "Harsh Bajetha",
-        "Raghav Sankhdher",
-        "Prasun Kumar",
-        "Rounak Kumawat",
-        "Anshu Bhardwaj"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1093/nar/gkag1239",
-      "abstract": "The circadian rhythm contributes to physiological homeostasis by coordinating biological processes across tissues and temporal scales. Disruption of circadian rhythm has been associated with a broad spectrum of human diseases, highlighting the need for an integrated framework to understand the molecular basis of circadian function. Towards this, CircaNet is designed as a gene-centric circadian biology atlas integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources-the source being explicitly mentioned for data provenance. CircaNet has three core modules: Base, Integrative and Search, each offering curated data, including data analysed with custom-built pipelines. The Base module has three submodules: Gene Catalog, Gene Profile, and Orthologs. The Integrative module comprises six submodules, namely, Variants, Structure, Rhythmicity, Network, Disease, and Expression. The Search module has three submodules, namely, Simple, Comparative, and Advanced search. These modules integrate information spanning rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships. The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs. CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology. CircaNet is freely available at: https://datascience.imtech.res.in/anshu/circanet.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1239",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1239",
-      "openalex_id": "https://openalex.org/W7241657920",
-      "primary_topic": {
-        "id": "https://openalex.org/T10342",
-        "display_name": "Circadian rhythm and melatonin",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2807",
-          "display_name": "Endocrine and Autonomic Systems"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "SCOPe: updates to the Structural Classification of Proteins–extended knowledgebase for agent-assisted research",
-      "authors": [
-        "John‐Marc Chandonia",
-        "Maryam Akelyan",
-        "Steven E. Brenner"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-11-28",
-      "doi": "https://doi.org/10.1093/nar/gkag1233",
-      "abstract": "The Structural Classification of Proteins-extended (SCOPe, https://scop.berkeley.edu) knowledgebase provides curated annotations of structural and evolutionary relationships among proteins, together with resources for analyzing their structures and sequences. Rapid adoption of artificial intelligence in scientific research suggests that agents powered by generative AI will soon be the vehicles for most biological research. We have therefore developed interfaces that enable agents to retrieve and interpret SCOPe evidence: an OpenAPI-compliant REST API, a Model Context Protocol server, and two installable agent skills. These resources connect research questions to SCOPe classifications, sequence alignments, structural confidence, and relevant caveats, supporting evidence-based hypotheses that researchers can inspect. We also newly provide sequence and structure comparisons between SCOPe domains and human AlphaFold models, and interfaces for investigating unclassified structures from the Protein Data Bank (PDB). Our latest periodic update, SCOPe 2.08-2026-08-16, formally classifies 117 189 PDB entries into 382 349 domains, and also annotates sequence and structural similarities between these domains and an additional 127 156 PDB entries and 23 391 human AlphaFold models.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1233",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1233",
-      "openalex_id": "https://openalex.org/W7241658754",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     }
