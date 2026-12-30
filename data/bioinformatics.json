@@ -1,17 +1,17 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2026-12-29T08:13:55.166460+00:00",
+  "fetched_at": "2026-12-30T07:38:02.899578+00:00",
   "period": {
-    "from": "2026-11-29",
-    "to": "2026-12-29"
+    "from": "2026-11-30",
+    "to": "2026-12-30"
   },
   "counts_by_journal": {
     "Bioinformatics": 50,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
     "Genome biology": 28,
-    "Genome Research": 18,
+    "Genome Research": 23,
     "Nucleic Acids Research": 18,
     "PLoS Computational Biology": 50,
     "BMC Bioinformatics": 33,
@@ -28,10 +28,504 @@
     "Annual Review of Genomics and Human Genetics": 0,
     "Genome Medicine": 21,
     "The American Journal of Human Genetics": 1,
-    "Genomics Proteomics & Bioinformatics": 14,
+    "Genomics Proteomics & Bioinformatics": 15,
     "PLoS Genetics": 23
   },
   "works": [
+    {
+      "title": "PlasChain: an algorithm for improving long plasmid reconstruction from metagenome assemblies",
+      "authors": [
+        "Haonan Song",
+        "Shi Feng",
+        "Ron Shamir",
+        "Lianrong Pu"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag961",
+      "abstract": "BACKGROUND: Plasmids play a critical role in horizontal gene transfer and the spread of antibiotic resistance. However, recovering complete plasmid sequences from metagenomic samples remains highly challenging due to extensive repeat content, structural heterogeneity, and large variation in plasmid size. Existing methods typically identify plasmids from metagenome assemblies by exploiting coverage differences or detecting minimum-weight cycles in assembly graphs. While effective for dominant plasmids, these approaches often fail to recover low-abundance and long plasmids. RESULTS: Here we present PlasChain, a novel algorithm designed to improve plasmid assembly and identification from complex metagenomic data. Building upon the cycle-peeling strategy of SCAPP, PlasChain incorporates contig path information and a cycle-merging procedure to prevent long plasmids from being fragmented into multiple shorter cycles. In addition, PlasChain jointly leverages paired-end read alignments, sequence composition patterns, and coverage variation to filter out assembly artifacts and reduce false positives. We evaluated PlasChain against state-of-the-art methods, including SCAPP, metaplasmidSPAdes, and PlasMAAG, using a diverse set of simulated and real metagenomic datasets. Across nearly all benchmarks, PlasChain demonstrates superior performance in recovering long plasmids while maintaining competitive accuracy in assembling short plasmids. Furthermore, results from a marine metagenomic sample suggest that PlasChain may help recover previously uncharacterized plasmids, including putative megaplasmids that are typically underrepresented in current plasmid databases. AVAILABILITY AND IMPLEMENTATION: The source code and testing data of PlasChain are available at https://github.com/SDU-ACG-Lab/PlasChain. The v1.0.0 release is archived on Zenodo at https://doi.org/10.5281/zenodo.24215979. SUPPLEMENTARY INFORMATION: This manuscript is accompanied by a supplementary file.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag961",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag961",
+      "openalex_id": "https://openalex.org/W7171814366",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics",
+      "authors": [
+        "Yun Ding",
+        "Rui He",
+        "Miaoran Zou",
+        "Chunhou Zheng",
+        "Kaifang Pang",
+        "Yansen Su"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag967",
+      "abstract": "MOTIVATION: Spatial transcriptomics enables the characterization of gene expression within its spatial context, providing insights into tissue organization and cellular interactions. However, accurate spatial domain identification remains challenging, particularly for low-resolution, spot-based data, where fixed spatial neighborhoods and expression similarity may be insufficient to resolve fine-grained tissue structures. RESULTS: We develop SEMGC (Structural Enhancement with Multi-Group Consistency), a novel spatial domain identification framework for alleviating the influence of low-resolution in spatial transcriptomics. SEMGC first designs structural position enhancement module to refine spatial neighborhoods and incorporating complementary spectral position embeddings. Second, SEMGC designs multi-group space consistency module to learn feature consistency from multiple group spaces via mutual information restriction. Extensive experiments on several datasets show that SEMGC consistently improves spatial clustering accuracy, proving its effectiveness from the perspective of the UMAP visualization, trajectory inference. Moreover, SEMGC provides molecular and functional evidence supporting the biological plausibility via the marker gene localization and GO enrichment analysis. Furthermore, SEMGC supports biological interpretation by linking ligand-receptor pairs to cell-cell communication signals as well as spatially coherent activity in domain-associated transcriptional programs. AVAILABILITY AND IMPLEMENTATION: Code and datasets are released at https://zenodo.org/records/19160669.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag967",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag967",
+      "openalex_id": "https://openalex.org/W7254885609",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "bedder: flexible genome interval intersection with user-defined scripting and index-aware streaming",
+      "authors": [
+        "Brent S Pedersen",
+        "Mitchell Robert Vollger",
+        "Aaron R. Quinlan"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag968",
+      "abstract": "SUMMARY: bedder is a command-line tool and a Rust library for interval intersections. As authors and maintainers of BEDTools, we found that users often want custom tools, and to change output formats. We designed bedder to complement BEDTools by empowering users to customize output intersections, columns, and VCF fields through small Python functions that operate directly on the intersection results. This approach provides a balance of simplicity and functionality. We demonstrate the use of the scripting interface and highlight other useful features of bedder, including leveraging indexes for faster queries and the ability to customize how intersections are evaluated and reported. AVAILABILITY AND IMPLEMENTATION: bedder is implemented in Rust and available at https://github.com/quinlan-lab/bedder-rs under the MIT license. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag968",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag968",
+      "openalex_id": "https://openalex.org/W7254898353",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics",
+      "authors": [
+        "Văn Hoàn Đỗ",
+        "Thi Le Vuong",
+        "Nam S Vo",
+        "Stefan Canzar"
+      ],
+      "journal": "Bioinformatics",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1093/bioinformatics/btag954",
+      "abstract": "MOTIVATION: Spatial transcriptomics enables the identification of spatial domains by mapping gene expression within tissues while preserving spatial context. However, most existing methods rely on unsupervised clustering, limiting their ability to leverage annotated data and to generalize across studies. RESULTS: Here we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling. By combining large-scale single-cell representations with spatial context, stGPTNet enables supervised spatial domain identification and robust transfer of spatial annotations across samples and platforms. We show that stGPTNet improves spatial domain identification across diverse experimental settings, including scenarios with limited labeled data, and supports reliable transfer of spatial annotations between datasets. Notably, the model enables cross-species transfer, where representations pretrained on human data can be adapted to mouse tissues while maintaining strong performance. Together, these results establish foundation model-based spatial learning as a scalable and transferable approach for analyzing tissue organization beyond dataset-specific clustering. AVAILABILITY AND IMPLEMENTATION: The source code of stGPTNet is available at https://github.com/CamiLQDTULab/stGPTNet and at https://doi.org/10.5281/zenodo.23163672. SUPPLEMENTARY INFORMATION: Supplementary Information is available at Bioinformatics online.",
+      "oa_url": "https://doi.org/10.1093/bioinformatics/btag954",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/bioinformatics/btag954",
+      "openalex_id": "https://openalex.org/W7254920369",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing",
+      "authors": [
+        "Chong Li",
+        "Mohammad Erfan Mowlaei",
+        "Lingbin Ni",
+        "HGSVC Functional Analysis Working Group",
+        "Vincenzo Carnevale",
+        "Sudhir Kumar",
+        "Mark J. P. Chaisson",
+        "Evan E. Eichler",
+        "Xinghua Mindy Shi"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.281939.126",
+      "abstract": "High-throughput chromosome conformation capture sequencing (Hi-C) is a key technology for studying the three-dimensional (3D) structure of genomes and chromatin folding. Hi-C data reveal underlying patterns of genome organization, such as topologically associating domains (TADs) and chromatin loops, with critical roles in transcriptional regulation and disease etiology and progression. However, the low sequencing depth of existing Hi-C data often hinders robust and reliable inference of 3D structures, resulting in limited capabilities to investigate the impact of 3D genome organization. Hence, we propose TRUHiC, a new computational method that leverages recent state-of-the-art deep generative modeling to augment low-resolution Hi-C data for the characterization of 3D chromatin structures. Applied to low-coverage Hi-C data from the GM12329 cell line, NA19317 cell line, and an independently generated ultra-high-resolution data set from the same individual, as well as additional human and mouse data sets, TRUHiC consistently improves the 3D genome structure characterization resulting from these Hi-C data, facilitating more reliable identification of TADs and loops across diverse cell lines and species. We further present a pretrained TRUHiC-LCL model for human lymphoblastoid cell lines (LCLs) that can be adaptable and transferable to improve chromatin characterization and understand the underlying mechanisms of 3D genome organization of various cell lines, tissues, and species.",
+      "oa_url": "https://doi.org/10.1101/2025.03.29.646133",
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.281939.126",
+      "openalex_id": "https://openalex.org/W4409132633",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Predicting cell type–specific coverage profiles from DNA sequence",
+      "authors": [
+        "Johannes Linder",
+        "Han Yuan",
+        "David R. Kelley"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.281028.125",
+      "abstract": "Predicting RNA-seq expression profiles directly from DNA sequence provides a powerful approach for universal variant effect prediction, enabling researchers to score variants that affect total gene expression and relative isoform abundances. While these models can be repurposed for new prediction tasks through transfer learning, current base models train primarily on bulk RNA-seq profiles derived from tissues and cell lines, overlooking the wealth of single-cell 3′-seq data that capture cell type–specific gene regulation. Here, we extend the capabilities of our recently developed Borzoi model by training on single-cell 3′-seq expression profiles from the Tabula Sapiens, Tabula Muris, and the Adult Brain Atlas, aggregated by cell type. This new model, Borzoi Prime, enables accurate variant interpretation across diverse cells, spanning erythrocytes to microglia, and performs well in new cellular contexts with fine-tuning. Incorporating 3′-seq profiles also improves the model’s ability to predict cell- and tissue-specific alternative polyadenylation, even in the original bulk RNA-seq data. Through UTR-wide simulation and mutagenesis experiments of alternatively polyadenylated genes, we reveal determinants of cell type–specific 3′ UTR regulation learned by the model. This cell type–resolved approach opens new possibilities for understanding genetic variant effects via multiple layers of regulation in specific cellular contexts.",
+      "oa_url": "https://doi.org/10.1101/2025.06.10.658961",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1101/gr.281028.125",
+      "openalex_id": "https://openalex.org/W4411249796",
+      "primary_topic": {
+        "id": "https://openalex.org/T10604",
+        "display_name": "RNA Research and Splicing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Stage-dependent chromatin accessibility remodeling defines an architectural state in facioscapulohumeral muscular dystrophy myoblasts",
+      "authors": [
+        "Francesca Losi",
+        "Bruno Fosso",
+        "Rossella Ginevra Tupler",
+        "Valentina Salsi"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.282057.126",
+      "abstract": "Facioscapulohumeral muscular dystrophy (FSHD) has been linked to alterations in higher-order genome organization, yet how these structural perturbations shape chromatin accessibility across muscle developmental stages remains unclear. Here, we identify a stage-specific architectural chromatin accessibility state that defines proliferating FSHD myoblasts. Using genome-wide ATAC-seq profiling of primary human myoblasts and differentiated myotubes, analyzed using the telomere-to-telomere (T2T-CHM13) human reference genome, we map the genome-wide distribution and hierarchical organization of this state. We detect extensive chromatin accessibility remodeling, with more than 12,000 differentially accessible regions in myoblasts and marked attenuation of this state upon terminal differentiation. Remodeling predominantly affects intronic and distal intergenic regions enriched in noncoding and repeat-proximal sequences, indicating redistribution of regulatory accessibility beyond promoter-centered regulation. At the chromosome scale, accessibility losses cluster within megabase domains enriched in heterochromatin- and nucleolus-associated regions, revealing coordinated reorganization of nuclear architecture. No reproducible accessibility changes occur within the D4Z4 repeat array or canonical DUX4 target loci, demonstrating that early architectural remodeling in FSHD myoblasts is largely uncoupled from DUX4-driven programs. These findings define a transient architectural chromatin accessibility state that emerges in proliferating FSHD myoblasts and is largely resolved upon terminal differentiation. Our work supports a model in which disruption of higher-order genome organization represents a stage-restricted determinant of disease susceptibility.",
+      "oa_url": "https://doi.org/10.64898/2026.03.06.710110",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1101/gr.282057.126",
+      "openalex_id": "https://openalex.org/W7134968574",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning framework scLineagePred",
+      "authors": [
+        "Hongye Wang",
+        "Zeyu Tang",
+        "Liying Wang",
+        "Jiayuan Zhong",
+        "Rui Liu"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.282468.126",
+      "abstract": "Single-cell RNA sequencing and lineage tracing have revealed rich spatiotemporal gene expression dynamics during development and disease progression. However, experimental clonal annotations are often incomplete or unavailable in time-resolved single-cell data sets. Here, we introduce scLineagePred, a spatiotemporal dynamical deep learning framework for predicting cell lineage progression from single-cell data with incomplete clonal annotations. scLineagePred first employs a dynamic optimal transport strategy to reconstruct continuous pseudoclonal trajectories from single-cell data lacking explicit clonal labels. It then uses a spatiotemporal dynamical deep learning model to infer cell lineage progression from locally observed trajectory prefixes, enabling cell fate prediction using only cells observed up to the prediction point. Furthermore, perturbation of the learned latent dynamics enables prioritization of candidate cell-state transition markers and pathways associated with lineage divergence and terminal stabilization. Applications to five real-world single-cell data sets demonstrate that scLineagePred provides a unified and powerful framework for reconstructing dynamic pseudoclonal developmental trajectories, predicting early cell fate specifications, recovering terminal transcriptional programs, and prioritizing biologically interpretable markers associated with cell type or cell-state transitions, while achieving higher accuracy than existing methods.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.282468.126",
+      "openalex_id": "https://openalex.org/W7254885079",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Targeted recruitment of NHEJ factors reshapes CRISPR-Cas9-induced double-strand break repair outcomes in Saccharomyces cerevisiae",
+      "authors": [
+        "Gašper Žun",
+        "Uroš Petrovič"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.281801.125",
+      "abstract": "DNA repair pathways determine the outcomes of CRISPR-Cas9 genome editing, yet how individual repair activities shape the diversity of error-prone repair remains poorly understood. This is particularly evident in Saccharomyces cerevisiae, in which nonhomologous end joining (NHEJ) is inefficient despite the presence of a functional NHEJ machinery. Here, we engineer the local repair environment at Cas9-induced double-strand breaks by tethering individual NHEJ factors to Cas9 and determine how targeted recruitment influences repair outcomes. Combining phenotypic assays, deep amplicon sequencing, and long-read whole-genome sequencing, we show that targeted recruitment strongly enhances end joining, increasing repair frequencies by up to 79-fold while producing distinct outcome spectra associated with individual factors. Mre11 and Rad50 preferentially promote deletion-associated outcomes, whereas Pol4 promotes polymerase-dependent insertions and expands the diversity of generated edits. In contrast, recruitment of several other canonical NHEJ factors has limited effects, indicating that fusion to Cas9 does not uniformly enhance repair-associated outcomes. Across target loci and repair backgrounds, repair outcomes also vary with chromosomal position and local sequence features. Together, our findings establish targeted recruitment of repair factors as a strategy to dissect and modulate CRISPR-Cas9 repair outcomes and demonstrate that individual repair activities can bias the spectrum of genome-editing products.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.281801.125",
+      "openalex_id": "https://openalex.org/W7254885742",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Ten simple rules for hosting more equitable academic job interviews",
+      "authors": [
+        "Sarah L. Sheffield",
+        "Rebecca Morris",
+        "Andrew Jeffrey Fraass",
+        "Jennifer E. Bauer",
+        "Ananya Mallik",
+        "N. M. Gasparini",
+        "Julie C. Libarkin",
+        "Brendan Matthew Anderson",
+        "James C. Lamsdell",
+        "Michele Lynn Cooke",
+        "Adriane R. Lam",
+        "Katherine D. Ryker",
+        "Joy Buongiorno",
+        "Steven J. Jaret",
+        "Elisabeth Gallant",
+        "Vashan Wright",
+        "Nour Al‐Muhtasib",
+        "Karena H. Nguyen",
+        "Shamindri Dinusha Tennakoon",
+        "Rocío Paola Caballero-Gill",
+        "J. N. Wilson",
+        "Elizabeth Hare",
+        "Christy C. Visaggi",
+        "Rebecca T. Barnes"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015025",
+      "abstract": "On-campus faculty interviews are widely recognized as quite time-intensive for both the candidates and the interviewing entity. Beyond being time-intensive, faculty interviews also introduce a number of inequities that negatively and unfairly impact candidates. Here, we introduce 10 rules to help those hiring bodies plan and execute faculty interviews that promote equity and positively impact both the candidates and those involved in the search. These rules were developed from a broad survey of personal experiences from people who have been involved in all parts of the hiring process at academic institutions in the United States. Within this article, we also provide example documents and checklists to help hiring bodies plan more equitable faculty interviews.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015025",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015025",
+      "openalex_id": "https://openalex.org/W7254920982",
+      "primary_topic": {
+        "id": "https://openalex.org/T11756",
+        "display_name": "Mentoring and Academic Development",
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/3304",
+          "display_name": "Education"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    },
+    {
+      "title": "From Regulatory Potential to Realization: Integrating AI Sequence Models with Organoid Systems",
+      "authors": [
+        "Rokhyun Kim",
+        "Ye-Ah Kim",
+        "Hyeon Soo Kim",
+        "Soon‐Hyo Kwon",
+        "Man Su Kim"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.34133/csbj.0355",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.34133/csbj.0355",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0355",
+      "openalex_id": "https://openalex.org/W7254861748",
+      "primary_topic": {
+        "id": "https://openalex.org/T10505",
+        "display_name": "Pluripotent Stem Cells Research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Joint immune–remodeling transcriptional organization and heterogeneity across gastrointestinal malignancies",
+      "authors": [
+        "Chia Hung Chen",
+        "Tzu‐Han Weng",
+        "Hui-Ju Kao",
+        "Chen-Lin Yu",
+        "Cheng‐Yi Pan",
+        "C. T. Huang",
+        "Kuang-Wen Liao",
+        "Kai-Yao Huang",
+        "Shun-Long Weng"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.34133/csbj.0354",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.34133/csbj.0354",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0354",
+      "openalex_id": "https://openalex.org/W7254914309",
+      "primary_topic": {
+        "id": "https://openalex.org/T10158",
+        "display_name": "Cancer Immunotherapy and Biomarkers",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2730",
+          "display_name": "Oncology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "fGPB: A Graph Pangenome Browser Integrating Flow-based Visualization with Genome Annotations and Phenotypes",
+      "authors": [
+        "Xiaorui Dong",
+        "Hongzhang Xue",
+        "Kun Li",
+        "Mingwei Liu",
+        "Wensheng Wang",
+        "Yingyan Yu",
+        "Chaochun Wei"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag128",
+      "abstract": "A pangenome contains all genetic information of a species or population, and has been widely adopted in genomics research. Graph-based pangenome employs topological structures to encode genomic variations intuitively and accurately and is prevalent in pangenome studies. Nevertheless, current visualization methods often become visually overloaded, obscuring population‑level patterns when handling a large number of individuals. Moreover, graph-based representations require dedicated support to maintain base-level coordinate consistency across the displayed reference genome and its annotations. Here, we introduce fGPB, a flow-based graph pangenome visualization tool for effectively presenting both graph topology and population frequency. In addition, fGPB displays reference genome annotations alongside the pangenome graph, facilitating evaluation of variant impacts on gene structures in specific genomic regions. Furthermore, fGPB enables the integration and visualization of phenotypic data alongside genetic sequence nodes, providing an immediate foundation for downstream functional analyses and biological insights. Results are accessible via an interactive web interface supporting zooming and data inspection. Finally, we demonstrated fGPB using a rice graph-based pangenome constructed from 113 rice genomes and human variation data from 2504 individuals. Notably, we observed that the variable number tandem repeat exhibited a discrete stepwise distribution across the population. Integration with phenotypic data tracks further revealed a clear trend linking repeat number in multiple genes to rice phenotypes such as culm number and thousand-grain weight. This demonstrates the advantage of fGPB for genomics and related research fields. fGPB is freely available on GitHub (https://github.com/SJTU-CGM/fGPB).",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag128",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag128",
+      "openalex_id": "https://openalex.org/W7254874201",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "DEAR-OWL: a fully browser-based hybrid resource for fast screening or DESeq2-based differential gene expression analysis",
+      "authors": [
+        "Kota Kambara",
+        "Sintho Wahyuning Ardie",
+        "Daisuke Tsugama"
+      ],
+      "journal": "Computational and Structural Biotechnology Journal",
+      "date": "2026-12-27",
+      "doi": "https://doi.org/10.34133/csbj.0353",
+      "abstract": "Motivation Differential gene expression analysis (DEA) via RNA sequencing (RNA-seq) is essential but remains challenging for wet-lab biologists due to command-line complexities. Centralized web platforms democratize this process but suffer from server congestion, long queuing delays, data privacy risks with proprietary datasets, and limited long-term sustainability due to hosting fees. Results We present DEAR-OWL (Differential Expression Analysis Resource on the Web (Lite)), a fully serverless, privacy-preserving web application that performs the DEA locally inside the user’s web browser. To combine instant exploratory speed with rigorous verification, the application runs two distinct analysis options. The first option is a fast screening tool written in native browser language (JavaScript) that delivers immediate, genome-wide fold-change calculations and statistical screening based on an edgeR-equivalent logic. The second option is a heavy-duty statistical tool that brings the standard R package (DESeq2) directly into the browser using WebR and WebAssembly technology, ensuring publication-grade validation without needing server power. Interactive visual plots (volcano plots, minus-average plots, and heatmaps) are seamlessly generated from the results of either analysis choice. Benchmarking proved its hardware compatibility: the browser-based DESeq2 engine completed the analysis in ∼30 seconds on a 64 GB RAM workstation and in ∼3 minutes on an 8 GB RAM laptop without crashing. DEAR-OWL can utilize the Grass Expression Atlas (GExA) data as built-in and supports secure local file uploads, ensuring total data privacy with neither queuing delays nor cloud infrastructure costs. Availability and implementation DEAR-OWL is freely accessible at https://webpark2116.sakura.ne.jp/deseq2/. The source code is available at https://github.com/kota200/DEAR-OWL.",
+      "oa_url": "https://doi.org/10.34133/csbj.0353",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.34133/csbj.0353",
+      "openalex_id": "https://openalex.org/W7172214556",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "The Portable Microhaplotype Object and Tools",
       "authors": [
@@ -6003,7 +6497,7 @@
       }
     },
     {
-      "title": "The transcription factor Vca0578 (DsvR) mediated expression of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae",
+      "title": "The transcription factor Vca0578 (DsvR)-mediated induction of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae",
       "authors": [
         "Upasana Basu",
         "Anna Isabell Weaver",
@@ -10606,8 +11100,8 @@
           "display_name": "Social Sciences"
         },
         "subfield": {
-          "id": "https://openalex.org/subfields/3320",
-          "display_name": "Political Science and International Relations"
+          "id": "https://openalex.org/subfields/3321",
+          "display_name": "Public Administration"
         },
         "domain": {
           "id": "https://openalex.org/domains/2",
@@ -13045,7 +13539,7 @@
         "Jamie K. Teer",
         "Tomáš Jelínek",
         "Patrick R. Hagner",
-        "Rachid Baz",
+        "Rachid C Baz",
         "Melissa Alsina",
         "Anusuya M. Ramasubramanian",
         "Eric L. Smith",
@@ -15354,38 +15848,6 @@
       }
     },
     {
-      "title": "Modeling echolocation as an active pursuit of information via infotaxis",
-      "authors": [
-        "Wu-Jung Lee",
-        "John R. Buck",
-        "Peter Lloyd Tyack"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1014983",
-      "abstract": "Echolocation is a closed-loop active sensing modality in which animals not only choose how they move to acquire information, but also actively modulate incoming sensory (echo) information by shaping the acoustic signals they emit to probe the environment. While many models describe how echolocating animals react to prior echoes by adjusting subsequent behavior, few explicitly model how they cognitively reason about information embedded in echoes when determining future actions. Here, we extend \"infotaxis,\" an information-greedy algorithm originally developed for olfactory search, to sonar sensing by formulating an echolocating agent searching for a single target under sensory uncertainty characterized by probabilities of miss and false alarm. Through analytical and computational analyses, we show that the characteristic exploration-exploitation balance of infotaxis also emerges in echolocation, and that the efficiency and reliability of infotaxis search depend strongly on sensory information quality. Compared with a maximum a posteriori agent that always directs the beam to the most probable target location, the infotaxis agent consistently completes searches with fewer pings and greater robustness to sensory uncertainty. These results highlight information as a powerful concept for understanding active sensing and developing models for sonar-guided autonomy in both biological and engineered systems.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014983",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014983",
-      "openalex_id": "https://openalex.org/W7118096350",
-      "primary_topic": {
-        "id": "https://openalex.org/T11228",
-        "display_name": "Bat Biology and Ecology Studies",
-        "field": {
-          "id": "https://openalex.org/fields/11",
-          "display_name": "Agricultural and Biological Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1105",
-          "display_name": "Ecology, Evolution, Behavior and Systematics"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Temporal drift confound correction in multi-cohort microbiome studies: a cross-validated machine learning framework",
       "authors": [
         "Sachin S Desh",
@@ -17278,142 +17740,6 @@
       }
     },
     {
-      "title": "HiCInterpolate: 4D spatiotemporal interpolation and analysis of Hi-C data for dynamic genome architecture",
-      "authors": [
-        "H. M. A. Mohit Chowdhury",
-        "Oluwatosin Oluwadare"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag890",
-      "abstract": "MOTIVATION: Studying the three-dimensional (3D) structure of a genome, including chromatin loops and topologically associating domains (TADs), is essential for understanding genome organization and biological processes such as gene regulation and cellular development. The Hi-C protocol enables the study of 3D genome structure and organization. Chromatin structure changes dynamically over time, and modeling these continuous changes is crucial for understanding genome organization during development and disease progression. The high expense and impracticality of Hi-C profiling, particularly at intermediate time points, limit the analysis of dynamic genome organization. Therefore, a straightforward and cost-effective method for predicting Hi-C contact maps between experimentally observed time points is needed to address these limitations. RESULTS: In this study, we developed HiCInterpolate, a 4D spatiotemporal interpolation architecture that uses Hi-C contact matrices from two observed time points to predict an intermediate Hi-C contact matrix through a deep-learning-based flow predictor, feature encoder, and decoder. In addition, HiCInterpolate supports downstream analysis of multiple 3D genomic features, including A/B compartments, chromatin loops, TADs, and 3D genome structures. Across multiple evaluation metrics and biological analyses, HiCInterpolate achieved consistently strong performance. Moreover, HiCInterpolate demonstrated its utility in elucidating the dynamics of 3D genome architecture during early mammalian development. Together, these results indicate that HiCInterpolate provides a robust computer-vision-based framework for high-resolution interpolation of intermediate Hi-C contact matrices and facilitates biologically meaningful downstream analyses. AVAILABILITY: HiCInterpolate is publicly available at https://github.com/OluwadareLab/HiCInterpolate.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag890",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag890",
-      "openalex_id": "https://openalex.org/W7128523145",
-      "primary_topic": {
-        "id": "https://openalex.org/T10222",
-        "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "MetaTracer: an alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads",
-      "authors": [
-        "Tara N. Furstenau",
-        "Isaac N. Shaffer",
-        "Kuei-Ling C. Hsu",
-        "Talima R. Pearson",
-        "Robert K. Ernst",
-        "Viacheslav Y. Fofanov"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag870",
-      "abstract": "SUMMARY: MetaTracer is a nucleotide alignment-based tool for metatranscriptomic analysis of complex bacterial communities that assigns sequence reads to both taxonomic groups and expressed genes in a single pass. Full nucleotide-level alignment improves accuracy relative to k-mer-based classifiers and preserves species-level resolution that is often lost in protein-based approaches. By retaining alignment coordinates and mapping reads directly to annotated genomic features, MetaTracer enables direct attribution of gene expression to specific microbial species. On simulated datasets, MetaTracer achieves high accuracy for both taxonomic and gene assignment. Applied to real dental plaque metatranscriptomic datasets, MetaTracer resolves species-specific transcriptional activity and detects reproducible differences in microbial gene expression between children with early childhood caries and healthy controls. AVAILABILITY AND IMPLEMENTATION: MetaTracer is implemented as a Python-based command line tool that depends on the mtsv-tools core engine, which is written in Rust. Both packages are open source under the MIT license and are available at github.com/FofanovLab/metatracer and github.com/FofanovLab/mtsv_tools. Versioned releases are archived at Zenodo (DOI: 10.5281/zenodo.18665766 and DOI: 10.5281/zenodo.18718002). Installation is supported via Bioconda.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag870",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag870",
-      "openalex_id": "https://openalex.org/W7131061801",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "PhyMapNet: A Phylogeny-Guided Bayesian Framework for Reliable Microbiome Network Inference",
-      "authors": [
-        "Rosa Aghdam",
-        "Maryam Shahdoust",
-        "Golnaz Taheri"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag874",
-      "abstract": "MOTIVATION: Understanding microbial interactions is essential for characterizing microbiome structure and function, motivating the use of network-based inference approaches. However, microbiome data are compositional, sparse, and high-dimensional, making network inference challenging. In addition, inferred microbiome networks can vary across methods, and the absence of gold-standard interaction networks limits direct evaluation. RESULTS: We introduce PhyMapNet, a phylogeny-informed Bayesian Gaussian graphical model framework that incorporates evolutionary relationships into precision matrix estimation through kernel-informed shrinkage prior distributions. By deriving closed-form maximum a posteriori (MAP) updates, PhyMapNet evaluates hyperparameter ensembles and constructs consensus microbiome networks that summarize edge reliability across thousands of configurations. We evaluated PhyMapNet across the Smoking, Caffeine, and Human Microbiome Project (HMP) stool datasets. Compared with established non-phylogenetic methods, PhyMapNet showed higher structural reproducibility on the Smoking and Caffeine datasets, whereas on the HMP stool dataset some comparators performed similarly or better. In the HMP stool dataset, PhyMapNet inferred a consensus network and identified influential taxa, including Bacteroides and Parabacteroides. AVAILABILITY AND IMPLEMENTATION: The PhyMapNet R package (version 0.1.3) is available from CRAN (https://CRAN.R-project.org/package=phymapnet) and GitHub (https://github.com/rosaaghdam/PhyMapNet), with an archived citable version on Zenodo (https://doi.org/10.5281/zenodo.20806547).",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag874",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag874",
-      "openalex_id": "https://openalex.org/W7131673089",
-      "primary_topic": {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning",
-      "authors": [
-        "Daniel Gómez‐Pérez",
-        "Sébastien Raguideau",
-        "Sally D. Warring",
-        "Robert S James",
-        "Hugo Doré",
-        "Martial Marbouty",
-        "Loïs Maignien",
-        "Falk Hildebrand",
-        "Christopher Quince"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-11-30",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag901",
-      "abstract": "SUMMARY: Metagenome-assembled genomes (MAGs) are central to exploring microbial communities. Yet, despite the relevance of protists and fungi to diverse ecosystems, eukaryotic MAG recovery lags behind that of prokaryotes. A major bottleneck is that most state-of-the-art binning pipelines exclusively rely on prokaryotic single-copy core gene reference databases and are optimized for smaller genomes. To address this gap, we present REMAG (Recovery of Eukaryotic MAGs), a tool designed to recover high-quality eukaryotic genomes suited for long-read metagenomic data. REMAG uses a fine-tuned HyenaDNA genomic foundation model to efficiently filter eukaryotic contigs. It then employs a dual-encoder Siamese network trained with the non-contrastive Barlow Twins loss to learn a shared embedding space by integrating contig composition and differential coverage. Finally, high-quality bins are extracted using greedy iterative Leiden clustering optimized with eukaryotic single-copy core gene constraints. In benchmarks based on simulated mixed prokaryotic/eukaryotic communities and real datasets of varying sizes and origin, we demonstrate REMAG's ability to recover more near-complete eukaryotic genomes than state-of-the-art tools, which often produce highly fragmented eukaryotic bins. REMAG provides an automated eukaryotic binning method that scales effectively with the increasing size and sequencing depth of metagenomic datasets. AVAILABILITY AND IMPLEMENTATION: REMAG is open source and available at https://github.com/danielzmbp/remag under the MIT license. An archived release (v0.6.2) is available at https://doi.org/10.5281/zenodo.23942988.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag901",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag901",
-      "openalex_id": "https://openalex.org/W7134248052",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
       "authors": [
         "Logan Brase",
@@ -18003,116 +18329,6 @@
         "subfield": {
           "id": "https://openalex.org/subfields/2730",
           "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "EnzymeNet-web: A web server for EC number prediction and reference-guided enzyme candidate prioritization",
-      "authors": [
-        "Naoki Watanabe",
-        "Shuhei Noda",
-        "Masahiro Murata",
-        "Shunsuke Fushimi",
-        "Mellissa C. Alcantara",
-        "Yuttamol Muangkram",
-        "Jun Ishi",
-        "Michihiro Araki"
-      ],
-      "journal": "Computational and Structural Biotechnology Journal",
-      "date": "2026-11-29",
-      "doi": "https://doi.org/10.34133/csbj.0311",
-      "abstract": "Prioritizing enzyme candidates from rapidly expanding protein sequence datasets remains a major challenge in enzyme discovery. We developed EnzymeNet-web, a web server integrating Enzyme Commission (EC) number prediction with reference-guided candidate prioritization using learned protein embeddings. Given protein sequences in FASTA format, the server predicts EC numbers and ranks candidates by embedding similarity to one or more user-defined reference enzymes. To evaluate this workflow, EC prediction performance was first assessed using UbiD (EC 4.1.1.98) as a benchmark, yielding a recall of 94.4% for 621 UbiD sequences, although recall was lower for sequences with low sequence similarity to the training dataset. We then analyzed approximately 8.2 million metagenome-derived protein sequences to identify UbiD candidates. Among 168 sequences predicted to share this EC number, embedding similarity showed a moderate positive correlation with sequence identity to the Escherichia coli UbiD reference (Kendall's τ = 0.57), indicating that the two similarity measures are related but not identical. Structural comparison using AlphaFold-predicted models showed that representative high-ranked candidates were structurally conserved relative to the reference enzyme. Comparison with BLASTP revealed overlapping but non-identical candidate rankings: representative candidates prioritized by both approaches showed high structural similarity to UbiD, while individual ranking orders differed. Analyses of three additional enzyme families further showed that the relationship between embedding similarity and sequence similarity varied among enzyme families and may depend on their representation in the training data. EnzymeNet-web therefore provides a complementary framework for prioritizing candidates",
-      "oa_url": "https://doi.org/10.34133/csbj.0311",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.34133/csbj.0311",
-      "openalex_id": "https://openalex.org/W7240946462",
-      "primary_topic": {
-        "id": "https://openalex.org/T12254",
-        "display_name": "Machine Learning in Bioinformatics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Molecular Foundation Model-Enabled Screening of Pin1 Inhibitors in Triple-Negative Breast Cancer",
-      "authors": [
-        "Dongkyu Eugene Kim",
-        "Jingyan Gao",
-        "Yan Yi Li",
-        "George Xin Liang Xie",
-        "Pingzhao Hu"
-      ],
-      "journal": "Computational and Structural Biotechnology Journal",
-      "date": "2026-11-29",
-      "doi": "https://doi.org/10.34133/csbj.0310",
-      "abstract": "Triple-negative breast cancer (TNBC) is an aggressive subtype of breast cancer characterized by high metastatic potential, poor prognosis, and a lack of effective targeted therapies. The prolyl isomerase Pin1, a regulator of multiple oncogenic pathways, has emerged as a promising therapeutic target, yet clinically viable inhibitors remain limited. Here, we develop a scalable, artificial intelligence (AI)-enabled virtual screening framework that integrates molecular foundation modeling with pharmacotranscriptomic and structure-based evaluation to identify candidate mRNA level Pin1 inhibitors. A pretrained chemical language model, MolFormer, was hierarchically fine-tuned on the pharmacotranscriptomic data to predict compound-induced log₂ fold changes in Pin1 expression from SMILES representations. The optimized model was applied to screen 10,181,316 ZINC20 compounds, and candidates were prioritized through a four-stage pipeline comprising transcriptomic activity prediction, molecular docking to the Pin1 catalytic pocket, molecular dynamics simulations, and ADMET profiling. Seven compounds satisfied stringent thresholds for predicted Pin1 downregulation, favorable binding affinity, stable target engagement, and drug-like properties. In silico validation using known Pin1 inhibitors and non-inhibitors demonstrated good concordance between predictions and experimental annotations. Additional docking and dynamics analyses on catalytically impaired (C113A) and function-preserving (R14A) Pin1 mutants further supported the framework's sensitivity to functionally relevant structural alterations. Overall, this study highlights the utility of pretrained chemical models for large-scale virtual screening and establishes a reproducible strategy for coupling deep learning with structural and pharmacological filters to accelerate Pin1-centered drug discovery in TNBC.",
-      "oa_url": "https://doi.org/10.34133/csbj.0310",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.34133/csbj.0310",
-      "openalex_id": "https://openalex.org/W7240947926",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "OpenCurateGPT: A Hybrid Literature-Augmented Large Language Model Application for Extracting Structured Oncology Evidence",
-      "authors": [
-        "Mohammad Naushad Alam",
-        "Kyung rim Kim",
-        "Jung Heon Choi",
-        "Muhammad Junaid",
-        "Karolina Hanna Prazanowska",
-        "Haeun Jung",
-        "Yebin Ryu",
-        "Jiwon Hong",
-        "Joon‐Yong An",
-        "Su Bin Lim"
-      ],
-      "journal": "Computational and Structural Biotechnology Journal",
-      "date": "2026-11-29",
-      "doi": "https://doi.org/10.34133/csbj.0312",
-      "abstract": "OpenCurateGPT combines PubMed, Europe PMC and open-access retrieval with rules or language-model extraction for expert-guided oncology evidence curation. We evaluated stored-text agreement, reviewer assessment, direction and retrieval separately. Two biomedical reviewers independently labelled 50 cases; each confirmed 31/40 accepted rows (both 26/40; Cohen's kappa 0.284). Pool-weighted recall was 19.4-26.2% and specificity 89.9-93.1%. Rules using full text where available assigned directions in 41/267 CIViC Supports items (post hoc subset), agreeing in 26; alteration-aware queries agreed with OncoKB in 18/50 cases. On 60 shared CIViC cases with unequal inputs, reference-label accuracy was numerically higher for the GeneRxGPT-style PubMed adaptation (71.7%) than OpenCurateGPT LLM extraction (60.0%; exact McNemar p = 0.14). Higher apparent specificity largely reflected more abstention and accompanied lower recall; it does not establish superior identification of unsupported biological relationships. Accepted evidence text matched stored retrieval fields, which could concatenate excerpts; this establishes neither a contiguous original-publication quotation nor biological correctness. Expanded retrieval recovered 31/60 reference publications versus 19/60 with baseline retrieval. On held-out set 3, model-directed retrieval recovered 31 versus 24; the full pipeline and rules each made 14 correct accepted calls, with eight correct only under each configuration and no net increase. Given its low recall, OpenCurateGPT supports evidence organisation and expert-guided curation rather than comprehensive or fully automated relationship identification. The application is available at https://opencurate.shinyapps.io/opencurate/.",
-      "oa_url": "https://doi.org/10.34133/csbj.0312",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.34133/csbj.0312",
-      "openalex_id": "https://openalex.org/W7241589370",
-      "primary_topic": {
-        "id": "https://openalex.org/T11710",
-        "display_name": "Biomedical Text Mining and Ontologies",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2718",
-          "display_name": "Health Informatics"
         },
         "domain": {
           "id": "https://openalex.org/domains/4",

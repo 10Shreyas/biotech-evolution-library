@@ -1,18 +1,18 @@
 {
   "subject": "Genetics and genomics",
   "subject_slug": "genetics-and-genomics",
-  "fetched_at": "2026-12-29T08:07:23.070325+00:00",
+  "fetched_at": "2026-12-30T07:30:08.389790+00:00",
   "period": {
-    "from": "2026-11-29",
-    "to": "2026-12-29"
+    "from": "2026-11-30",
+    "to": "2026-12-30"
   },
   "counts_by_journal": {
     "Nature Genetics": 40,
     "Nature Reviews Genetics": 0,
     "Nature Reviews Molecular Cell Biology": 4,
-    "Molecular Cell": 34,
+    "Molecular Cell": 36,
     "Genes & Development": 11,
-    "Genome Research": 18,
+    "Genome Research": 23,
     "Genome biology": 28,
     "Nucleic Acids Research": 18,
     "Trends in Genetics": 9,
@@ -30,9 +30,213 @@
     "GigaScience": 2,
     "Nature Methods": 50,
     "The American Journal of Human Genetics": 1,
-    "Genomics Proteomics & Bioinformatics": 14
+    "Genomics Proteomics & Bioinformatics": 15
   },
   "works": [
+    {
+      "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing",
+      "authors": [
+        "Chong Li",
+        "Mohammad Erfan Mowlaei",
+        "Lingbin Ni",
+        "HGSVC Functional Analysis Working Group",
+        "Vincenzo Carnevale",
+        "Sudhir Kumar",
+        "Mark J. P. Chaisson",
+        "Evan E. Eichler",
+        "Xinghua Mindy Shi"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.281939.126",
+      "abstract": "High-throughput chromosome conformation capture sequencing (Hi-C) is a key technology for studying the three-dimensional (3D) structure of genomes and chromatin folding. Hi-C data reveal underlying patterns of genome organization, such as topologically associating domains (TADs) and chromatin loops, with critical roles in transcriptional regulation and disease etiology and progression. However, the low sequencing depth of existing Hi-C data often hinders robust and reliable inference of 3D structures, resulting in limited capabilities to investigate the impact of 3D genome organization. Hence, we propose TRUHiC, a new computational method that leverages recent state-of-the-art deep generative modeling to augment low-resolution Hi-C data for the characterization of 3D chromatin structures. Applied to low-coverage Hi-C data from the GM12329 cell line, NA19317 cell line, and an independently generated ultra-high-resolution data set from the same individual, as well as additional human and mouse data sets, TRUHiC consistently improves the 3D genome structure characterization resulting from these Hi-C data, facilitating more reliable identification of TADs and loops across diverse cell lines and species. We further present a pretrained TRUHiC-LCL model for human lymphoblastoid cell lines (LCLs) that can be adaptable and transferable to improve chromatin characterization and understand the underlying mechanisms of 3D genome organization of various cell lines, tissues, and species.",
+      "oa_url": "https://doi.org/10.1101/2025.03.29.646133",
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.281939.126",
+      "openalex_id": "https://openalex.org/W4409132633",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Predicting cell type–specific coverage profiles from DNA sequence",
+      "authors": [
+        "Johannes Linder",
+        "Han Yuan",
+        "David R. Kelley"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.281028.125",
+      "abstract": "Predicting RNA-seq expression profiles directly from DNA sequence provides a powerful approach for universal variant effect prediction, enabling researchers to score variants that affect total gene expression and relative isoform abundances. While these models can be repurposed for new prediction tasks through transfer learning, current base models train primarily on bulk RNA-seq profiles derived from tissues and cell lines, overlooking the wealth of single-cell 3′-seq data that capture cell type–specific gene regulation. Here, we extend the capabilities of our recently developed Borzoi model by training on single-cell 3′-seq expression profiles from the Tabula Sapiens, Tabula Muris, and the Adult Brain Atlas, aggregated by cell type. This new model, Borzoi Prime, enables accurate variant interpretation across diverse cells, spanning erythrocytes to microglia, and performs well in new cellular contexts with fine-tuning. Incorporating 3′-seq profiles also improves the model’s ability to predict cell- and tissue-specific alternative polyadenylation, even in the original bulk RNA-seq data. Through UTR-wide simulation and mutagenesis experiments of alternatively polyadenylated genes, we reveal determinants of cell type–specific 3′ UTR regulation learned by the model. This cell type–resolved approach opens new possibilities for understanding genetic variant effects via multiple layers of regulation in specific cellular contexts.",
+      "oa_url": "https://doi.org/10.1101/2025.06.10.658961",
+      "license": "cc-by-nc-nd",
+      "journal_url": "https://doi.org/10.1101/gr.281028.125",
+      "openalex_id": "https://openalex.org/W4411249796",
+      "primary_topic": {
+        "id": "https://openalex.org/T10604",
+        "display_name": "RNA Research and Splicing",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Stage-dependent chromatin accessibility remodeling defines an architectural state in facioscapulohumeral muscular dystrophy myoblasts",
+      "authors": [
+        "Francesca Losi",
+        "Bruno Fosso",
+        "Rossella Ginevra Tupler",
+        "Valentina Salsi"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.282057.126",
+      "abstract": "Facioscapulohumeral muscular dystrophy (FSHD) has been linked to alterations in higher-order genome organization, yet how these structural perturbations shape chromatin accessibility across muscle developmental stages remains unclear. Here, we identify a stage-specific architectural chromatin accessibility state that defines proliferating FSHD myoblasts. Using genome-wide ATAC-seq profiling of primary human myoblasts and differentiated myotubes, analyzed using the telomere-to-telomere (T2T-CHM13) human reference genome, we map the genome-wide distribution and hierarchical organization of this state. We detect extensive chromatin accessibility remodeling, with more than 12,000 differentially accessible regions in myoblasts and marked attenuation of this state upon terminal differentiation. Remodeling predominantly affects intronic and distal intergenic regions enriched in noncoding and repeat-proximal sequences, indicating redistribution of regulatory accessibility beyond promoter-centered regulation. At the chromosome scale, accessibility losses cluster within megabase domains enriched in heterochromatin- and nucleolus-associated regions, revealing coordinated reorganization of nuclear architecture. No reproducible accessibility changes occur within the D4Z4 repeat array or canonical DUX4 target loci, demonstrating that early architectural remodeling in FSHD myoblasts is largely uncoupled from DUX4-driven programs. These findings define a transient architectural chromatin accessibility state that emerges in proliferating FSHD myoblasts and is largely resolved upon terminal differentiation. Our work supports a model in which disruption of higher-order genome organization represents a stage-restricted determinant of disease susceptibility.",
+      "oa_url": "https://doi.org/10.64898/2026.03.06.710110",
+      "license": "cc-by-nc",
+      "journal_url": "https://doi.org/10.1101/gr.282057.126",
+      "openalex_id": "https://openalex.org/W7134968574",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning framework scLineagePred",
+      "authors": [
+        "Hongye Wang",
+        "Zeyu Tang",
+        "Liying Wang",
+        "Jiayuan Zhong",
+        "Rui Liu"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.282468.126",
+      "abstract": "Single-cell RNA sequencing and lineage tracing have revealed rich spatiotemporal gene expression dynamics during development and disease progression. However, experimental clonal annotations are often incomplete or unavailable in time-resolved single-cell data sets. Here, we introduce scLineagePred, a spatiotemporal dynamical deep learning framework for predicting cell lineage progression from single-cell data with incomplete clonal annotations. scLineagePred first employs a dynamic optimal transport strategy to reconstruct continuous pseudoclonal trajectories from single-cell data lacking explicit clonal labels. It then uses a spatiotemporal dynamical deep learning model to infer cell lineage progression from locally observed trajectory prefixes, enabling cell fate prediction using only cells observed up to the prediction point. Furthermore, perturbation of the learned latent dynamics enables prioritization of candidate cell-state transition markers and pathways associated with lineage divergence and terminal stabilization. Applications to five real-world single-cell data sets demonstrate that scLineagePred provides a unified and powerful framework for reconstructing dynamic pseudoclonal developmental trajectories, predicting early cell fate specifications, recovering terminal transcriptional programs, and prioritizing biologically interpretable markers associated with cell type or cell-state transitions, while achieving higher accuracy than existing methods.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.282468.126",
+      "openalex_id": "https://openalex.org/W7254885079",
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Targeted recruitment of NHEJ factors reshapes CRISPR-Cas9-induced double-strand break repair outcomes in Saccharomyces cerevisiae",
+      "authors": [
+        "Gašper Žun",
+        "Uroš Petrovič"
+      ],
+      "journal": "Genome Research",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1101/gr.281801.125",
+      "abstract": "DNA repair pathways determine the outcomes of CRISPR-Cas9 genome editing, yet how individual repair activities shape the diversity of error-prone repair remains poorly understood. This is particularly evident in Saccharomyces cerevisiae, in which nonhomologous end joining (NHEJ) is inefficient despite the presence of a functional NHEJ machinery. Here, we engineer the local repair environment at Cas9-induced double-strand breaks by tethering individual NHEJ factors to Cas9 and determine how targeted recruitment influences repair outcomes. Combining phenotypic assays, deep amplicon sequencing, and long-read whole-genome sequencing, we show that targeted recruitment strongly enhances end joining, increasing repair frequencies by up to 79-fold while producing distinct outcome spectra associated with individual factors. Mre11 and Rad50 preferentially promote deletion-associated outcomes, whereas Pol4 promotes polymerase-dependent insertions and expands the diversity of generated edits. In contrast, recruitment of several other canonical NHEJ factors has limited effects, indicating that fusion to Cas9 does not uniformly enhance repair-associated outcomes. Across target loci and repair backgrounds, repair outcomes also vary with chromosomal position and local sequence features. Together, our findings establish targeted recruitment of repair factors as a strategy to dissect and modulate CRISPR-Cas9 repair outcomes and demonstrate that individual repair activities can bias the spectrum of genome-editing products.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1101/gr.281801.125",
+      "openalex_id": "https://openalex.org/W7254885742",
+      "primary_topic": {
+        "id": "https://openalex.org/T10878",
+        "display_name": "CRISPR and Genetic Engineering",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "fGPB: A Graph Pangenome Browser Integrating Flow-based Visualization with Genome Annotations and Phenotypes",
+      "authors": [
+        "Xiaorui Dong",
+        "Hongzhang Xue",
+        "Kun Li",
+        "Mingwei Liu",
+        "Wensheng Wang",
+        "Yingyan Yu",
+        "Chaochun Wei"
+      ],
+      "journal": "Genomics Proteomics & Bioinformatics",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1093/gpbjnl/qzag128",
+      "abstract": "A pangenome contains all genetic information of a species or population, and has been widely adopted in genomics research. Graph-based pangenome employs topological structures to encode genomic variations intuitively and accurately and is prevalent in pangenome studies. Nevertheless, current visualization methods often become visually overloaded, obscuring population‑level patterns when handling a large number of individuals. Moreover, graph-based representations require dedicated support to maintain base-level coordinate consistency across the displayed reference genome and its annotations. Here, we introduce fGPB, a flow-based graph pangenome visualization tool for effectively presenting both graph topology and population frequency. In addition, fGPB displays reference genome annotations alongside the pangenome graph, facilitating evaluation of variant impacts on gene structures in specific genomic regions. Furthermore, fGPB enables the integration and visualization of phenotypic data alongside genetic sequence nodes, providing an immediate foundation for downstream functional analyses and biological insights. Results are accessible via an interactive web interface supporting zooming and data inspection. Finally, we demonstrated fGPB using a rice graph-based pangenome constructed from 113 rice genomes and human variation data from 2504 individuals. Notably, we observed that the variable number tandem repeat exhibited a discrete stepwise distribution across the population. Integration with phenotypic data tracks further revealed a clear trend linking repeat number in multiple genes to rice phenotypes such as culm number and thousand-grain weight. This demonstrates the advantage of fGPB for genomics and related research fields. fGPB is freely available on GitHub (https://github.com/SJTU-CGM/fGPB).",
+      "oa_url": "https://doi.org/10.1093/gpbjnl/qzag128",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1093/gpbjnl/qzag128",
+      "openalex_id": "https://openalex.org/W7254874201",
+      "primary_topic": {
+        "id": "https://openalex.org/T10015",
+        "display_name": "Genomics and Phylogenetic Studies",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Spo77 is a coactivator of Sps1 for the meiotic exit pathway in Saccharomyces cerevisiae",
       "authors": [
@@ -3644,7 +3848,7 @@
       }
     },
     {
-      "title": "The transcription factor Vca0578 (DsvR) mediated expression of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae",
+      "title": "The transcription factor Vca0578 (DsvR)-mediated induction of ZapC is required to promote cell division during lytic transglycosylase insufficiency in Vibrio cholerae",
       "authors": [
         "Upasana Basu",
         "Anna Isabell Weaver",
@@ -9085,7 +9289,7 @@
         "Jamie K. Teer",
         "Tomáš Jelínek",
         "Patrick R. Hagner",
-        "Rachid Baz",
+        "Rachid C Baz",
         "Melissa Alsina",
         "Anusuya M. Ramasubramanian",
         "Eric L. Smith",
@@ -13270,6 +13474,37 @@
       }
     },
     {
+      "title": "Transvection dynamics resolve proximity requirements for enhancer-promoter communication",
+      "authors": [
+        "Koji Kawasaki",
+        "Takashi Fukaya"
+      ],
+      "journal": "Molecular Cell",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.molcel.2026.12.013",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.5281/zenodo.22928306",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.molcel.2026.12.013",
+      "openalex_id": "https://openalex.org/W7214979274",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
       "title": "Fine architecture and mechanism of PIC assembly at natural genomic promoters",
       "authors": [
         "Haining Chen",
@@ -14113,6 +14348,65 @@
       "primary_topic": {
         "id": "https://openalex.org/T10294",
         "display_name": "Cell death mechanisms and regulation",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Identification of SLC15A2/PepT2 as a membrane transporter for NAD+ cellular entry",
+      "authors": [
+        "Yufeng Yao",
+        "Boyu Yang",
+        "Yingjie Ning",
+        "Li Zhang",
+        "Mengyao Zhang",
+        "Ye Li",
+        "Jinxin Li",
+        "Yiran Wu",
+        "Zijun Song",
+        "Hongjie Zou",
+        "Ruijie Feng",
+        "Jiajun Liu",
+        "Xiaotong Zhu",
+        "Guran Li",
+        "Ting Zhang",
+        "Qi Zhu",
+        "Shengmiao Chen",
+        "Shuaifeng Han",
+        "Yuetong Wang",
+        "Ruoning Wang",
+        "Tiffany Horng",
+        "Fanfan Zhou",
+        "Ling Zhu",
+        "Suwen Zhao",
+        "Haopeng Wang",
+        "Nan Liu",
+        "Huanhu Zhu",
+        "Guisheng Zhong",
+        "Jingpeng Ge",
+        "Gaofeng Fan"
+      ],
+      "journal": "Molecular Cell",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.molcel.2026.12.015",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.molcel.2026.12.015",
+      "openalex_id": "https://openalex.org/W7254901958",
+      "primary_topic": {
+        "id": "https://openalex.org/T11051",
+        "display_name": "Sirtuins and Resveratrol in Medicine",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"

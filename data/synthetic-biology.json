@@ -1,14 +1,14 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2026-12-29T08:24:18.712351+00:00",
+  "fetched_at": "2026-12-30T07:50:39.267310+00:00",
   "period": {
-    "from": "2026-11-29",
-    "to": "2026-12-29"
+    "from": "2026-11-30",
+    "to": "2026-12-30"
   },
   "counts_by_journal": {
     "ACS Synthetic Biology": 28,
-    "Metabolic Engineering": 6,
+    "Metabolic Engineering": 7,
     "Nature Chemical Biology": 21,
     "Nature Biotechnology": 21,
     "Synthetic Biology": 0,
@@ -17,13 +17,57 @@
     "Journal of Biological Engineering": 7,
     "Synthetic and Systems Biotechnology": 9,
     "Current Opinion in Biotechnology": 11,
-    "Biotechnology Journal": 20,
-    "Trends in biotechnology": 23,
+    "Biotechnology Journal": 22,
+    "Trends in biotechnology": 25,
     "ACS Chemical Biology": 30,
     "Nature Reviews Bioengineering": 2,
     "Microbial Biotechnology": 6
   },
   "works": [
+    {
+      "title": "Decoding transcription factor recognition logic enables biosensor-driven evolution of steroid biocatalysts",
+      "authors": [
+        "Tao Long",
+        "Jing Tao",
+        "Ting Zhang",
+        "Zaixin Long",
+        "Ziyi Zhou",
+        "Guojuan Yi",
+        "Hong Deng",
+        "Bo Zhao",
+        "Kun Jiang",
+        "Chen Fu",
+        "Chunlin Tan",
+        "Yong Zhao",
+        "Mengfei Long",
+        "Xinxin Xu",
+        "Guojian Liao"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-12-28",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102607",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102607",
+      "openalex_id": "https://openalex.org/W7254916373",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking",
       "authors": [
@@ -92,6 +136,83 @@
         "subfield": {
           "id": "https://openalex.org/subfields/1312",
           "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Machine Learning‐Guided Engineering of an Amidase for Enhanced Enantioselectivity and Catalytic Efficiency in the Asymmetric Synthesis of a Friedreich's Ataxia Intermediate",
+      "authors": [
+        "Xiafeng Lu",
+        "Min Cao",
+        "Yan Wu",
+        "Xie Wei",
+        "YuanYuan Chen",
+        "Kai Liu",
+        "Feng Du",
+        "Sainan Zhang",
+        "Mimi Duan",
+        "Leichi Dong",
+        "Rongtao Ji",
+        "Zhibo Luo"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-27",
+      "doi": "https://doi.org/10.1002/biot.70362",
+      "abstract": "Amidases are pivotal biocatalysts for the asymmetric synthesis of chiral building blocks, valued for high enantioselectivity, mild conditions, and broad utility in pharmaceutical and agrochemical manufacturing. In this study, we report a practical enzymatic route to a key chiral intermediate for Friedreich's ataxia. Screening a focused panel of amidases identified an enzyme from Pantoea endophytica (Ami-5) as a promising lead. Using an engineering strategy in which machine-learning-guided screening served as a complementary prioritization aid, we generated the quintuple mutant V152I/W308H/C203Y/L205F/F392W (designated Ami-5-5 M), with substantially enhanced catalytic performance versus wild type. Specifically, Ami-5-5 M affords a 22.8-fold increase in catalytic activity (based on resting cells) and achieves an enantiomeric excess (ee) of 98.5%, improved from 65.1% ee. Model-based molecular dynamics simulations suggest that the activity gain is associated with an enlarged substrate-binding tunnel arising from W308H, while the improved enantioselectivity is attributed to diminished (S)-enantiomer recognition, primarily driven by mutations V152I and L205F. Furthermore, Ami-5-5 M demonstrates robust performance under industrially relevant conditions, with a substrate loading of 60 g/L and a low biocatalyst dosage of 15 g/L dry cell weight (DCW), supporting its potential for large-scale application.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70362",
+      "openalex_id": "https://openalex.org/W7254858923",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "A Tri‐Layer Gene‐to‐Compound Cascade Platform for Aminoglycoside Clearance in Streptomyces",
+      "authors": [
+        "Ligui Wang",
+        "Yuncong Xu",
+        "Jingyan Mei",
+        "Lei Jin",
+        "Jufen Wang",
+        "Deli Xiao",
+        "Xuri Wu"
+      ],
+      "journal": "Biotechnology Journal",
+      "date": "2026-12-27",
+      "doi": "https://doi.org/10.1002/biot.70365",
+      "abstract": "The rediscovery of ubiquitous antibiotics such as streptomycin and streptothricin remains a major obstacle to bioactivity-guided discovery of new antimicrobial metabolites from the genus Streptomyces. Although our previously established CI-ARS3 system, combining tandem transcriptional repression with antisense RNA-mediated translational blockade, represented a significant advance, a minor residual leakage (<3%) frequently persists, potentially obscuring the detection of novel, low-abundance antipathogenic metabolites. Herein, we engineered the ASci framework (AadA and SatA catalytic inactivation module) to neutralize these antibiotics via enzyme-mediated structural modification, specifically utilizing streptomycin adenylyltransferase (AadA) and streptothricin acetyltransferase (SatA). Validation in model strains demonstrated that the ASci module achieved >82% inactivation efficiency against both antibiotic scaffolds. Building on this performance, a tri-layer \"Nucleic acid-Protein-Compound Clearance Cascade (NAProC-2C)\" platform was established through the plug-and-play integration of ASci into the CI-ARS3 architecture, by which aminoglycoside production across all tested Streptomyces was suppressed along the \"gene-to-compound\" continuum to levels below the limit of detection. Collectively, NAProC-2C effectively addresses the potential limitations of CI-ARS3 by reducing both target antibiotics to below their detection limits, thereby minimizing background interference in downstream screening for novel antibacterials.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1002/biot.70365",
+      "openalex_id": "https://openalex.org/W7254864389",
+      "primary_topic": {
+        "id": "https://openalex.org/T10252",
+        "display_name": "Microbial Natural Products and Biosynthesis",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2402",
+          "display_name": "Applied Microbiology and Biotechnology"
         },
         "domain": {
           "id": "https://openalex.org/domains/1",
@@ -6511,6 +6632,76 @@
       "primary_topic": {
         "id": "https://openalex.org/T10773",
         "display_name": "Extracellular vesicles in disease",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "mRNA–LNP-engineered CAR–dendritic cells enhance neoantigen vaccine immunogenicity for potent antitumor immunity",
+      "authors": [
+        "Zhiyuan Luo",
+        "Lingling Han",
+        "Zhanni Ma",
+        "Yifan Huang",
+        "谭家铨",
+        "Lei Zhao",
+        "Weiqing Tan",
+        "Li Ma",
+        "Tian Xie",
+        "Pengfei Zhang"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.11.017",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.11.017",
+      "openalex_id": "https://openalex.org/W7254879436",
+      "primary_topic": {
+        "id": "https://openalex.org/T10580",
+        "display_name": "Immunotherapy and Immune Responses",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Plasmid DNA offers a new route to durable incretin therapy",
+      "authors": [
+        "Jiahui Yan",
+        "Dehua Yang"
+      ],
+      "journal": "Trends in biotechnology",
+      "date": "2026-12-01",
+      "doi": "https://doi.org/10.1016/j.tibtech.2026.12.001",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.tibtech.2026.12.001",
+      "openalex_id": "https://openalex.org/W7254919304",
+      "primary_topic": {
+        "id": "https://openalex.org/T10725",
+        "display_name": "RNA Interference and Gene Delivery",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
