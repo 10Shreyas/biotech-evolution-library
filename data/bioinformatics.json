@@ -1,18 +1,18 @@
 {
   "subject": "Bioinformatics",
   "subject_slug": "bioinformatics",
-  "fetched_at": "2027-01-01T07:39:19.763991+00:00",
+  "fetched_at": "2027-01-02T07:08:57.031838+00:00",
   "period": {
-    "from": "2026-12-02",
-    "to": "2027-01-01"
+    "from": "2026-12-03",
+    "to": "2027-01-02"
   },
   "counts_by_journal": {
-    "Bioinformatics": 49,
+    "Bioinformatics": 48,
     "Briefings in Bioinformatics": 0,
     "Nature Methods": 50,
     "Genome biology": 50,
-    "Genome Research": 24,
-    "Nucleic Acids Research": 14,
+    "Genome Research": 23,
+    "Nucleic Acids Research": 13,
     "PLoS Computational Biology": 50,
     "BMC Bioinformatics": 30,
     "Molecular Systems Biology": 2,
@@ -21,17 +21,308 @@
     "NAR Genomics and Bioinformatics": 0,
     "Computational and Structural Biotechnology Journal": 42,
     "Nature Computational Science": 22,
-    "Bioinformatics Advances": 23,
-    "Nature Genetics": 36,
+    "Bioinformatics Advances": 22,
+    "Nature Genetics": 33,
     "Nature Reviews Genetics": 0,
     "Cell Genomics": 0,
     "Annual Review of Genomics and Human Genetics": 0,
     "Genome Medicine": 21,
     "The American Journal of Human Genetics": 0,
     "Genomics Proteomics & Bioinformatics": 14,
-    "PLoS Genetics": 19
+    "PLoS Genetics": 20
   },
   "works": [
+    {
+      "title": "Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa",
+      "authors": [
+        "Adrian Denz",
+        "Mara D. Kont",
+        "Antoine Sanou",
+        "Thomas S. Churcher",
+        "Ben C. Lambert"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015048",
+      "abstract": "Malaria claims approximately 500,000 lives each year, and insecticide-treated nets (ITNs), which kill mosquitoes that transmit the disease, remain the most effective intervention. However, resistance to pyrethroids, the primary insecticide class used in ITNs, has risen dramatically in Africa, making it difficult to assess the current public health impact of pyrethroid-ITNs. Past work has modelled the relation between pyrethroid susceptibility measured in discriminating-dose susceptibility bioassays and ITN effectiveness in experimental hut trials. Here, we introduce a new predictive approach that accounts for heterogeneity in insecticide resistance within wild mosquito populations, for example, due to genetic variability, by incorporating data from newly recommended intensity-dose susceptibility bioassays. We fit our mathematical model to a comprehensive data set that combines discriminating dose bioassays from all over Africa, intensity dose bioassays from Burkina Faso, and concurrent experimental hut trials. Our analysis estimates location- and insecticide-specific variation in resistance heterogeneity in Burkina Faso and quantifies differences in insecticide exposure in bioassays and experimental huts. By providing a mechanistic understanding of these experimental data, our approach could be integrated into malaria transmission models to account for the public health impact of insecticide resistance detected by surveillance programmes.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015048",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015048",
+      "openalex_id": "https://openalex.org/W4392740078",
+      "primary_topic": {
+        "id": "https://openalex.org/T10091",
+        "display_name": "Malaria Research and Control",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2739",
+          "display_name": "Public Health, Environmental and Occupational Health"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+      "authors": [
+        "Davide Cortinovis",
+        "Martin N. Hebart",
+        "Stefania Bracci"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015045",
+      "abstract": "Occipitotemporal cortex (OTC) contains multiple regions that respond preferentially to the same category. Yet, regions selective for the same category may differ in their functional profile depending on their cortical location. Prior work suggests these functionally similar areas may serve different computational roles, motivating a systematic comparison of their broader response profiles beyond their shared category preference. Here, we collected densely sampled fMRI data from three participants scanned across six sessions, and combine image-level analyses with artificial neural network (ANN)-based encoding models to characterize the functional profiles of body-, hand-, and tool-selective areas in ventral and lateral OTC. Category-specific encoding models accurately predicted held-out images within the fMRI stimulus set, and generated predictions for millions of novel images. The highest-ranked images confirmed each region’s expected category preference. Critically, direct comparison between models of regions selective for the same category revealed systematic differences associated with their cortical location (lateral vs. ventral OTC) or hemispheric lateralization (left vs. right), consistent with previously reported functional distinctions. Specifically, the lateral OTC tool model was tuned to canonical tools and handheld manipulable objects, whereas its ventral counterpart showed broader tuning to inanimate objects. Similarly, the left lateral OTC hand model showed relatively stronger predicted responses to end-effector objects whereas the right lateral OTC hand model favoured whole-bodies. These findings show that areas sharing the same functional label (e.g., “hand selective”) can differ in their relative category preference, and that ANN-based encoding models can characterize those differences at a scale unobtainable with conventional designs.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015045",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015045",
+      "openalex_id": "https://openalex.org/W7154062511",
+      "primary_topic": {
+        "id": "https://openalex.org/T10427",
+        "display_name": "Visual perception and processing mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2805",
+          "display_name": "Cognitive Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Metabolites form a globally connected chemical network across protein families",
+      "authors": [
+        "Jeffrey Skolnick",
+        "Bharath Srinivasan"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015037",
+      "abstract": "Shared metabolite binding could connect otherwise unrelated protein families across the structural record. Mapping 989,058 BioLiP2 sites to ECOD groups showed that a prespecified 40-member ancient-reference set connects all 6,798 associated ECOD F-groups, while the complete ligand network places 9,787 of 9,833 qualifying F-groups in one giant component. After stringent filtering, 32 ancient-reference metabolites connected 3,135 families and exhibited 29.35-fold greater mean breadth than the non-ancient comparison set. This enrichment persisted in controls for structural sampling and molecular size and in a post-2020 split of protein structures. Degree-preserving null models also produced near-complete connectivity, indicating that global reach follows readily from the observed degree distributions. Sampling-matched non-ancient sets sometimes achieved comparable aggregate coverage. Targeted removal of eight ancient-referenced metabolites reduced the giant component to 49.4% of its initial family count. The result identifies extensive, selective chemical reuse and candidate Entabolons (metabolically coupled proteins) for experimental tests, without establishing evolutionary age as its cause or coordinated behavior in a cell.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015037",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015037",
+      "openalex_id": "https://openalex.org/W7203616631",
+      "primary_topic": {
+        "id": "https://openalex.org/T10887",
+        "display_name": "Bioinformatics and Genomic Networks",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Heritability-informed multi-atlas mapping prioritizes a candidate synovial fibroblast state in knee osteoarthritis",
+      "authors": [
+        "Xinyu Wang",
+        "Dacheng Liu",
+        "Jiaxuan Li",
+        "Xiangru Qi",
+        "Yuanming Ouyang"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015043",
+      "abstract": "Synovial fibrosis contributes to pain and stiffness in knee osteoarthritis. Cross-sectional abundance alone cannot indicate which fibroblast state warrants experimental priority. We asked whether inherited disease risk can prioritize fibroblast states across public single-cell datasets. Our protocol tests gene-architecture-adjusted heritability enrichment across independent atlases and genome-wide association studies alongside prevalence, spatial, temporal and perturbation data. Applied to knee osteoarthritis, it prioritized a PRG4 + SOX5 + ITGB8 + PCSK6 + state, called the activator state as a working label. Among 13 discovery states it ranked first for FinnGen knee-osteoarthritis heritability, exploratory P = 0.010, within-atlas FDR = 0.14. That single-cluster estimate attenuated under gene-length and gene-density matching. Across 27 core readout-by-atlas-by-study tests and 140 primary and conditional tests in total, no continuous readout survived study-wide multiplicity correction. Exploratory enrichment persisted in two independent atlases through length-neutral family or cluster-free program readouts, P = 0.008 to 0.027, while single-cluster readouts were null. In discrete competitive gene-set tests adjusted for gene length, SNP density, fibroblast expression and metabolic genetics, a 230-gene intersection shared by both independent atlases remained enriched. It reached P = 0.020 in FinnGen and P = 0.046 in Boer 2021. Comparable type-2 diabetes enrichment in one independent atlas leaves disease specificity open and compatible with a broader fibroblast activation or metabolic program. Anchor co-expression was 3.5-fold higher across 17 diseased than 14 control donors and 3.7-fold higher in osteoarthritic than healthy knees within one study. Co-expression inference nominated elevated FN1, FGF10 and class-3 semaphorin signalling toward POSTN+ myofibroblasts. Across ten hip spatial sections, density adjustment removed overall activator-myofibroblast co-localization and placed the state in the PRG4 + lining, leaving stage-dependent differences preliminary. These functional, spatial and trajectory findings are correlative and do not establish causality, temporal order or necessity, defining a reproducible candidate for experimental testing.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015043",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015043",
+      "openalex_id": "https://openalex.org/W7255374693",
+      "primary_topic": {
+        "id": "https://openalex.org/T10105",
+        "display_name": "Osteoarthritis Treatment and Mechanisms",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2745",
+          "display_name": "Rheumatology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    },
+    {
+      "title": "circIRESMap: Distance-aware contextual modeling for nucleotide-resolution localization of internal ribosome entry sites in circular RNAs",
+      "authors": [
+        "Zheng Wang",
+        "Lian Liu",
+        "Xiujuan Lei"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015042",
+      "abstract": "Internal ribosome entry sites (IRESs) are key elements for cap-independent translation of circular RNAs (circRNAs), which can also be initiated through N6-methyladenosine (m 6 A)-mediated mechanisms. However, position-wise localization of IRES elements remains a major computational challenge. Most existing IRES predictors perform fragment-level classification and do not produce prediction profiles at nucleotide resolution. To address this limitation, we present circIRESMap, a deep learning framework for nucleotide-resolution IRES prediction in circRNAs. The model integrates one-dimensional convolutional feature extraction with a dual-branch architecture. One branch uses a distance-aware multi-scale retention module to model local positional relationships, while the other branch uses a bidirectional gated recurrent unit to capture broader sequential context. To mitigate severe class imbalance, a partition-based ensemble strategy is adopted. Nucleotide-wise probabilities are further converted into continuous candidate IRES regions by circular Gaussian smoothing and dual-threshold hysteresis binarization. Evaluation on independent test sets demonstrates that the proposed framework produces nucleotide-resolution prediction profiles and candidate IRES regions that are consistent with curated annotations, and may support downstream experimental investigation of circRNA translation.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015042",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015042",
+      "openalex_id": "https://openalex.org/W7255387434",
+      "primary_topic": {
+        "id": "https://openalex.org/T11765",
+        "display_name": "Circular RNAs in diseases",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline",
+      "authors": [
+        "The PLOS Computational Biology Staff"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015040",
+      "abstract": "",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015040",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015040",
+      "openalex_id": "https://openalex.org/W7255426331",
+      "primary_topic": {
+        "id": "https://openalex.org/T10222",
+        "display_name": "Genomics and Chromatin Dynamics",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+      "authors": [
+        "Camille Godin",
+        "Jean‐Philippe Thivierge"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1015035",
+      "abstract": "A central challenge in neuroscience is to explain how cortical circuits maintain stable responses to external inputs while preserving the rich, internally generated variability that underlies flexible behavior. Homeostatic plasticity (HP) is a widely studied mechanism that stabilizes firing rates by adjusting synaptic strengths toward target setpoints. However, conventional formulations treat these setpoints independently across neurons and therefore do not account for the low-dimensional structure consistently observed in population activity, where a small number of latent modes captures most of the variance. Here, we introduce a population-level extension of HP in which firing-rate setpoints are constrained to lie within a shared low-dimensional subspace. As in standard HP, we remain agnostic to the biological origin of these setpoints; instead, we isolate the dynamical consequences of imposing structure on them, without additional mechanistic assumptions. Using recurrent network models, we show that this constraint is sufficient to generate low-dimensional structure in synaptic connectivity, stabilize network responses under strong input, and preserve internally generated variability under weak drive. Strikingly, the dimensionality of the setpoint subspace controls the computational regime of the network, governing a transition between irregular dynamics dominated by intrinsic fluctuations and stable dynamics capable of preserving transient stimulus-dependent ordering. This framework yields experimentally testable predictions linking connectivity structure, population dynamics, and variability suppression. Overall, low-rank HP provides a biologically motivated mechanism for regulating recurrent networks while shaping both connectivity and synaptic stability, showing that structuring homeostatic setpoints offers a route to balancing stability and flexibility in cortical circuits.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015035",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015035",
+      "openalex_id": "https://openalex.org/W7255430525",
+      "primary_topic": {
+        "id": "https://openalex.org/T10581",
+        "display_name": "Neural dynamics and brain function",
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2805",
+          "display_name": "Cognitive Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
+      "authors": [
+        "邱太兴",
+        "Senyu Tang",
+        "Jiaqi Deng",
+        "Jijun Tang",
+        "Xiaoyi Liu"
+      ],
+      "journal": "PLoS Computational Biology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pcbi.1014988",
+      "abstract": "Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data. To address this, we propose CancerText, a multimodal hypergraph-enhanced framework for cancer subtype prediction via semantic representation learning, which integrates mRNA, miRNA, DNA methylation, and copy number variation into a unified representation. Omics features are encoded as contextualized textual sequences to enable the modeling of cross-modal dependencies, while patient-specific graphs and hypergraphs are simultaneously constructed to model both pairwise relationships and higher-order correlations. Specifically, the hypergraph framework is further equipped with an adaptive gating mechanism to weight multimodal contributions dynamically. Extensive experiments on breast cancer benchmarks demonstrate that CancerText outperforms the evaluated state-of-the-art methods, notably achieving a 12.44% relative improvement in Macro F1 score for four-class subtyping while maintaining stable performance across multiple evaluation metrics, even in challenging binary tasks involving highly similar subtypes. These results highlight the robustness and effectiveness of CancerText in capturing complex molecular heterogeneity for reliable cancer subtyping.",
+      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014988",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014988",
+      "openalex_id": "https://openalex.org/W7255432694",
+      "primary_topic": {
+        "id": "https://openalex.org/T10885",
+        "display_name": "Gene expression and cancer classification",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Spatiotemporal dynamics of protein recruitment during cell wound repair",
+      "authors": [
+        "Mitsutoshi Nakamura",
+        "Justin Hui",
+        "Jeffrey M. Verboon",
+        "Susan M. Parkhurst"
+      ],
+      "journal": "PLoS Genetics",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1371/journal.pgen.1012407",
+      "abstract": "Injuries to individual cells happen frequently as a result of physiological and environmental stresses during their normal daily functions that can lead to a ruptured cell cortex (plasma membrane and underlying cortical cytoskeleton). The capacity of cells to rapidly repair general daily injuries, as well as ones resulting from trauma, infection, or diseases/cancer, is essential for their survival. While we know the general cell biological outline of the highly-conserved physiological events taking place during cell wound repair, our knowledge of the molecular mechanisms governing the repair process is still fairly limited, due in large part to the lack of information regarding the molecules, machineries, and pathways involved. Here, we performed a genetic screen of 1322 fluorescent-tagged proteins to identify cell wound repair components that are recruited upon laser wounding or whose expression is lost and/or altered upon laser wounding using a Drosophila cell wound model. We identified 129 proteins that are recruited to wounds during the cell repair process through high resolution spatio-temporal expression analyses of these gene fusions in conjunction with a fluorescent actin reporter. Strikingly, we find that many members of the Rab family GTPases are recruited to wounds where, in addition to their well-known roles in intracellular membrane trafficking, they are affecting actin cytoskeletal organization and dynamics during the repair process. These studies are allowing us to define the earliest acting proteins, as well as those required at specific steps in the repair process based on their recruitment patterns and the precise timing of their recruitment to wounds. Thus, our imaging-based screen is providing us with a global view of the repair processes, as well as a large number of genes/gene families that provide new entry points for examining specific steps in the cell wound repair process.",
+      "oa_url": "https://doi.org/10.1371/journal.pgen.1012407",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1371/journal.pgen.1012407",
+      "openalex_id": "https://openalex.org/W7203649915",
+      "primary_topic": {
+        "id": "https://openalex.org/T10617",
+        "display_name": "Cellular transport and secretion",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1307",
+          "display_name": "Cell Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "STRUCT: a statistical approach to detect conserved RNA secondary structures from raw sequencing data without multiple sequence alignment",
       "authors": [
@@ -3124,7 +3415,7 @@
       "journal": "Computational and Structural Biotechnology Journal",
       "date": "2026-12-28",
       "doi": "https://doi.org/10.34133/csbj.0356",
-      "abstract": "",
+      "abstract": "Segment Anything Model (SAM",
       "oa_url": "https://doi.org/10.34133/csbj.0356",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.34133/csbj.0356",
@@ -10575,7 +10866,7 @@
       "journal": "PLoS Genetics",
       "date": "2026-12-16",
       "doi": "https://doi.org/10.1371/journal.pgen.1012402",
-      "abstract": "Cells with high secretory and metabolic loads such as adipocytes and hepatocytes rely on constitutive activation of stress response pathways for their homeostatic function and to cope with exogenous stressors such as nutrient deprivation or excess lipids. The evolutionarily conserved stress response factor, Activating Transcription Factor 4 (ATF4), is known to be required for both homeostatic function and exogenous burden in these tissues. However, the molecular mechanism by which ATF4 specifies distinct transcriptional targets under homeostasis versus stress conditions remains an open question. Here, we use the Drosophila larval fat tissue as a model to establish that ATF4 interacts with the steroid hormone receptor Ecdysone Receptor (EcR) to transcriptionally activate and repress genes involved in lipid metabolism. Our data show that EcR and its ligand, 20-hydroxyecdysone, are required for transcription activation of the bona fide ATF4 target 4E-BP in the fat body. We also find that ATF4 and EcR co-repress transcription of the triglyceride lipase brummer (bmm). Consequently, depleting either ATF4 or EcR results in reduced triglyceride levels which is rescued by concomitant depletion of bmm. In Förster resonance energy transfer (FRET) experiments, we find that ATF4 interacts with EcR and does so by competing with the canonical EcR-binding partner, Ultraspiracle (Usp). Using a genetic model of nutrient deprivation, we find that while EcR is required for homeostatic signaling, it is dispensable for the elevated ATF4 signaling associated with nutrient deprivation as measured by induction of 4E-BP. Together, these data provide a mechanistic starting point for understanding how changes in interaction partner allows ATF4 to engage in context-specific transcriptional programs in metabolic tissues.",
+      "abstract": "Cells with high secretory and metabolic loads such as adipocytes and hepatocytes rely on constitutive activation of stress response pathways for their homeostatic function and to cope with exogenous stressors such as nutrient deprivation or excess lipids. The evolutionarily conserved stress response factor, Activating Transcription Factor 4 (ATF4), is known to be required for both homeostatic function and exogenous burden in these tissues. However, the molecular mechanism by which ATF4 specifies distinct transcriptional targets under homeostasis versus stress conditions remains an open question. Here, we use the Drosophila larval fat tissue as a model to establish that ATF4 interacts with the steroid hormone receptor Ecdysone Receptor (EcR) to transcriptionally activate and repress genes involved in lipid metabolism. Our data show that EcR and its ligand, 20-hydroxyecdysone, are required for transcription activation of the bona fide ATF4 target 4E-BP in the fat body. We also find that ATF4 and EcR co-repress transcription of the triglyceride lipase brummer (bmm). Consequently, depleting either ATF4 or EcR results in reduced triglyceride levels which is rescued by concomitant depletion of bmm. In Förster resonance energy transfer (FRET) experiments, we find that ATF4 interacts with EcR and does so by competing with the canonical EcR-binding partner, Ultraspiracle (Usp). Using a genetic model of nutrient deprivation, we find that while EcR is required for homeostatic signaling, it is dispensable for the elevated ATF4 signaling associated with ISR activation as measured by induction of 4E-BP. Together, these data provide a mechanistic starting point for understanding how changes in interaction partner allows ATF4 to engage in context-specific transcriptional programs in metabolic tissues.",
       "oa_url": "https://doi.org/10.1371/journal.pgen.1012402",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1371/journal.pgen.1012402",
@@ -12063,107 +12354,6 @@
       }
     },
     {
-      "title": "Long-range input to cortical microcircuits shapes EEG-BOLD correlation",
-      "authors": [
-        "Vincent S.C. Chien",
-        "Stanislav Jiříček",
-        "Thomas R. Knösche",
-        "Jaroslav Hlinka",
-        "Helmut J. Schmidt"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-14",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1015011",
-      "abstract": "Brain activity generates correlated electroencephalography (EEG) and blood-oxygen-level-dependent (BOLD) signals. It has been shown that the level of correlation varies across EEG frequency bands, brain regions, and experimental paradigms, but the mechanisms underlying this correlation remain poorly understood. Here, we develop a mathematical, data-informed model of a cortical microcircuit encompassing all major neuron types across cortical layers to simulate EEG and BOLD signals under various external input conditions. The model generates distinct EEG spectra that are determined by long-range inputs from different sources. Consistent with experimental findings, we observe negative alpha-BOLD correlations and positive gamma-BOLD correlations across different input configurations. Temporal variability of the input is found to increase EEG-BOLD correlation and to improve the correspondence with experimental results. The model provides a mechanism for the experimentally observed variability across brain regions and subjects and reproduces results on the correlation between local field potentials (LFPs) and BOLD. This computationally tractable framework identifies model populations associated with the generation of EEG rhythms and EEG-BOLD coupling.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015011",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015011",
-      "openalex_id": "https://openalex.org/W4411159248",
-      "primary_topic": {
-        "id": "https://openalex.org/T10581",
-        "display_name": "Neural dynamics and brain function",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2805",
-          "display_name": "Cognitive Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Improved inference of multiscale sequence statistics in generative protein models",
-      "authors": [
-        "Marion Chauveau",
-        "Yaakov Kleeorin",
-        "Emily C. Hinds",
-        "Ivan Junier",
-        "Rama Ranganathan",
-        "Olivier Rivoire"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-14",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1014966",
-      "abstract": "High dimensionality and multiscale statistical structure are pervasive features of biological data, posing fundamental challenges for modeling. Because model inference generally proceeds with far fewer data than parameters, statistical patterns across scales are often unevenly represented. Protein sequences provide a paradigmatic example: statistics across homologs are inherently multiscale, displaying collective correlations among conserved residue sectors that encode function, alongside localized correlations corresponding to physical contacts outside these sectors. Standard regularization strategies used to mitigate undersampling during model inference have been shown to capture these patterns unevenly, a bias that compromises generative models of protein sequences by limiting their ability to produce both functional and diverse proteins. This limitation is exemplified by Boltzmann Machine-based generative models, which so far have required post hoc corrections to recover functionality, at the cost of reduced sequence diversity and novelty. Here, we introduce the stochastic Boltzmann Machine (sBM), a new regularization strategy that more accurately captures different correlation scales. Through analyses of theoretical models with known ground-truth parameters and experiments on the chorismate mutase family, we show that sBM effectively mitigates distortions in the estimation of model parameters, enabling the generation of functional sequences with greater diversity and without the need for post hoc corrections. These results advance the inference of generative models that more faithfully reflect the evolutionary constraints shaping protein sequences.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014966",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014966",
-      "openalex_id": "https://openalex.org/W7152462115",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction: Physical models of embryonic epithelial healing",
-      "authors": [
-        "Rafael Franco Almada",
-        "Nuno Azevedo Machado Araújo",
-        "Pedro Patrício"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-14",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1015007",
-      "abstract": "[This corrects the article DOI: 10.1371/journal.pcbi.1014078.].",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015007",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015007",
-      "openalex_id": "https://openalex.org/W7252021291",
-      "primary_topic": {
-        "id": "https://openalex.org/T10379",
-        "display_name": "Cellular Mechanics and Interactions",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1307",
-          "display_name": "Cell Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "SparseAEH: Scalable automatic expression histology in spatial transcriptomics via block-conditional Gaussian approximation",
       "authors": [
         "Tianjie Wang",
@@ -13582,73 +13772,6 @@
       }
     },
     {
-      "title": "Musculoskeletal simulations reveal how kinematic degrees of freedom and effort shape shoulder neuromuscular control",
-      "authors": [
-        "Daanish M. Mulla",
-        "Dimitra Blana",
-        "Edward K. Chadwick",
-        "Peter J. Keir"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-10",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1015010",
-      "abstract": "The shoulder complex is a unique musculoskeletal structure capable of versatile motor behaviour yet requiring delicate control. The purpose of our work was to better understand the nature of musculoskeletal redundancy at the shoulder accounting for biomechanical demands and motor control strategies. Using a biomechanical model of the shoulder, we simulated a series of static exertions. Joint moment results from inverse dynamics were combined with an iterative sampling method to survey the landscape of feasible muscle activity patterns. By repeating the sampling process across different numbers of degrees of freedom at the shoulder, we demonstrate how emergent solutions are shaped by the biomechanical demands at each of the shoulder joints. Furthermore, we observed that the degree of musculoskeletal redundancy appears to be higher among the scapulohumeral muscles than the thoracohumeral and thoracoscapular muscles. Finally, we found that many of the muscle activity patterns requiring similar effort costs as the minimal effort solution have similar activation profiles, but there can be a wide range of possibilities especially at greater task intensities. Altogether, the simulations provide insight into neuromuscular control and musculoskeletal model decision-making process for the shoulder.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015010",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015010",
-      "openalex_id": "https://openalex.org/W7125579675",
-      "primary_topic": {
-        "id": "https://openalex.org/T10784",
-        "display_name": "Muscle activation and electromyography studies",
-        "field": {
-          "id": "https://openalex.org/fields/22",
-          "display_name": "Engineering"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2204",
-          "display_name": "Biomedical Engineering"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Bayesian account of line bisection in spatial neglect",
-      "authors": [
-        "Tianwei Gong",
-        "Bonan Zhao",
-        "Neil R Bramley",
-        "Christopher G. Lucas",
-        "Robert D. McIntosh"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-10",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1014930",
-      "abstract": "Spatial neglect is a neuropsychological syndrome characterized by an asymmetry of attention and behavior away from one side of space, following unilateral brain damage. We develop a Bayesian framework for understanding a specific manifestation of spatial neglect: the characteristic pattern of responses observed on line bisection tasks. When asked to mark the middle of a horizontal line, patients with neglect often bisect lines away from the neglected side, but can also show paradoxical \"cross-over\" responses, deviating toward the neglected side under some stimulus conditions. We model bisection as perceptual inference under uncertainty, in which an observer combines noisy estimates of the line endpoints with prior expectations about line length. In this framework, increased uncertainty about the left endpoint reduces the constraining influence of sensory evidence from that side, increasing the role of a task-level prior expectation about line length in shaping the direction and magnitude of bisection errors, including crossover effects. Applied to patient and control data, we found that neglect patients showed greater estimated uncertainty for the left endpoint than healthy controls, whereas right-endpoint uncertainty was comparatively similar across groups. Model-derived parameters were also associated with established measures of neglect and distinguished previously classified neglect patients from controls. These findings suggest that Bayesian perceptual inference provides a useful quantitative account of line bisection behavior in neglect, enriching our understanding of spatial neglect through the lens of perceptual uncertainty and top-down influences on perception.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014930",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014930",
-      "openalex_id": "https://openalex.org/W7250270915",
-      "primary_topic": {
-        "id": "https://openalex.org/T12608",
-        "display_name": "Spatial Neglect and Hemispheric Dysfunction",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2805",
-          "display_name": "Cognitive Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
       "title": "External biological validation of foundation-model gene regulatory networks: perturbation bridging, ChIP-Seq binding support, and essential-gene agreement",
       "authors": [
         "Ihor Kendiukhov"
@@ -14398,108 +14521,6 @@
         "domain": {
           "id": "https://openalex.org/domains/3",
           "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Ten simple rules for running a science-communication roadshow with a mobile research lab",
-      "authors": [
-        "Marie Luise Schreiter",
-        "Manuel Spitschan"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-09",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1014877",
-      "abstract": "Science communication increasingly emphasizes accessibility and participation, yet few initiatives combine rigorous scientific research with public engagement outside traditional laboratory settings. Here, we present ten simple rules for designing and operating a mobile research laboratory, a hybrid of scientific fieldwork and outreach that enables data collection, education, and dialogue beyond conventional laboratory settings. Drawing on our experience developing and touring a neuroscience roadshow on circadian rhythms and light, we provide practical guidance on defining target audiences, building interdisciplinary teams, managing logistics, and meeting ethical and data protection standards. We also reflect on co-creation with the public, the challenges of working outside controlled environments, and strategies for sustainability and evaluation. Together, these lessons offer a roadmap for researchers seeking to combine high-quality science with meaningful and inclusive engagement in public spaces.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014877",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014877",
-      "openalex_id": "https://openalex.org/W4415274226",
-      "primary_topic": {
-        "id": "https://openalex.org/T13607",
-        "display_name": "Academic Publishing and Open Access",
-        "field": {
-          "id": "https://openalex.org/fields/33",
-          "display_name": "Social Sciences"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3309",
-          "display_name": "Library and Information Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/2",
-          "display_name": "Social Sciences"
-        }
-      }
-    },
-    {
-      "title": "A biologically-grounded cerebellar spiking network model with realistic synaptic transmission captures complex circuit dynamics",
-      "authors": [
-        "Marialaura De Grazia",
-        "Danilo Benozzo",
-        "Dimitri Rodarie",
-        "Lisa Mapelli",
-        "Filippo Marchetti",
-        "Egidio Ugo D'Angelo",
-        "Claudia Casellato"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-09",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1014984",
-      "abstract": "Cerebellar neural circuit dynamics rely on a rich repertoire of synaptic and excitability mechanisms, which are thought to determine network computation in physiological and pathological conditions. In this work, we develop and validate a biologically-grounded spiking neural network of the cerebellar cortex, embedding key mechanisms of cellular excitability and synaptic transmission, and assess their impact on signal processing. Neuronal input-output functions, short-term synaptic plasticity, receptor-specific kinetics, and NMDA channel voltage-dependent gating were calibrated against detailed multicompartmental models through automatic tuning procedures. Incorporating these realistic biological properties allowed the network model to simulate key features observed in recordings from acute cerebellar slices. The neuronal discharge and local field potentials elicited by mossy fiber stimulation faithfully reproduced the natural patterns with millisecond precision. Then, selective receptor switch-off revealed the contribution of NMDA, GABA, and AMPA receptors to the frequency-dependent input-output function of the granular layer and Purkinje cells, linking previous empirical findings to specific synaptic mechanisms. This model combines high computational performance with biological realism and offers a computationally efficient framework to investigate neurophysiological phenomena and the neural correlates of behavior in large-scale long-lasting simulations, such as those needed to address the neural underpinnings of learning and of cerebellar pathologies.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1014984",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1014984",
-      "openalex_id": "https://openalex.org/W7161281613",
-      "primary_topic": {
-        "id": "https://openalex.org/T10581",
-        "display_name": "Neural dynamics and brain function",
-        "field": {
-          "id": "https://openalex.org/fields/28",
-          "display_name": "Neuroscience"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2805",
-          "display_name": "Cognitive Neuroscience"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
-      "authors": [
-        "BingWei Zhou",
-        "Hao Zhang",
-        "Xingmingyue Chen",
-        "Xiting Cai",
-        "Bo Liu",
-        "Haixia Long"
-      ],
-      "journal": "PLoS Computational Biology",
-      "date": "2026-12-09",
-      "doi": "https://doi.org/10.1371/journal.pcbi.1015009",
-      "abstract": "Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive learning framework for cancer drug response prediction that integrates drug molecular structures with multi-omics profiles of cancer cell lines. GCB-MCDRP incorporates gene expression, somatic mutation, DNA methylation, and pathway activity information to characterize heterogeneous cellular states. Drug molecules are represented as molecular graphs, and Chebyshev graph convolution is employed to learn topology-aware drug representations. Graph contrastive learning is further introduced to improve the consistency and robustness of drug representations under graph perturbations. The resulting drug and multi-omics cell-line representations are integrated through a bilinear interaction module to model drug-cell associations for IC50 prediction. Experiments on benchmark datasets show that GCB-MCDRP consistently outperforms representative deep learning and graph-based models across multiple evaluation metrics. Case studies and interpretability analyses further identify molecular features and pathways associated with the predicted drug response patterns.",
-      "oa_url": "https://doi.org/10.1371/journal.pcbi.1015009",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1371/journal.pcbi.1015009",
-      "openalex_id": "https://openalex.org/W7249507718",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
         }
       }
     },
@@ -16423,7 +16444,7 @@
         "Yuetong Wang",
         "Chunyan Yuan",
         "Shuming Wang",
-        "Chen Lif",
+        "Chen Li",
         "Zixin Hug"
       ],
       "journal": "Genomics Proteomics & Bioinformatics",
@@ -17270,332 +17291,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10222",
         "display_name": "Genomics and Chromatin Dynamics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "DOST: Distance-preserving optimization for spatial transcriptomics",
-      "authors": [
-        "Mısra Tascı",
-        "Mehmet Gönen"
-      ],
-      "journal": "Bioinformatics",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1093/bioinformatics/btag906",
-      "abstract": "MOTIVATION: Spatial transcriptomics (ST) technologies enable transcriptome-wide measurement of gene expression while preserving spatial context, yet existing computational methods for identifying spatial domains often rely on computationally expensive Bayesian inference or deep learning models with limited interpretability. There is a need for efficient and explainable approaches that accurately delineate spatial domains in complex biological tissues. RESULTS: We present DOST, a distance-preserving optimization-based method for clustering ST spots into spatial domains, employing an explainable loss function that jointly models gene expression similarity and spatial organization. DOST achieves competitive or superior clustering accuracy compared with eight recent ST clustering methods (BASS, ADEPT, GraphST, stCluster, STAGATE, SpaGCN, BANKSY and DR.SC), while providing a practical runtime. AVAILABILITY AND IMPLEMENTATION: The DOST R package and R scripts to replicate the computational experiments presented are available at https://github.com/misratasci/DOST and in the Zenodo archive at https://doi.org/10.5281/zenodo.23477260. Results of the experiments are deposited at https://doi.org/10.5281/zenodo.23486290. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
-      "oa_url": "https://doi.org/10.1093/bioinformatics/btag906",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioinformatics/btag906",
-      "openalex_id": "https://openalex.org/W7242318973",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport",
-      "authors": [
-        "Chenghan Jiang",
-        "Ren Zheng",
-        "Yongle Ji",
-        "Shubin Cao",
-        "Yanhua Fang",
-        "Zhe Wang",
-        "Ruoyu Wang",
-        "Shanshan Liang",
-        "Shuai Tao"
-      ],
-      "journal": "Genome Research",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1101/gr.282012.126",
-      "abstract": "Single-cell RNA sequencing enables high-resolution characterization of cellular heterogeneity, yet integrating datasets from diverse sources remains challenging due to batch effects. Current methods rely on implicit feature disentanglement and lack geometric constraints, often resulting in under-correction, over-correction, or compromised biological fidelity. Here, we present iDLC, a geometry-aware deep learning framework that performs dual-level correction through explicit feature disentanglement and optimal transport-regularized adversarial alignment. iDLC separates biological and technical components within a structured latent space, then leverages high-confidence mutual nearest neighbor pairs to guide geometrically constrained distribution alignment. Systematic evaluation across pancreatic cancer datasets with varying batch effect intensities, multi-cancer drug perturbation datasets, multi-source human immune cells, and large-scale cross-species atlases demonstrates that iDLC robustly eliminates complex batch effects while preserving fine-grained cell subtypes, continuous developmental trajectories, and rare populations. The framework scales efficiently to datasets approaching one million cells and shows favorable performance over existing methods in both batch correction and biological conservation metrics. iDLC provides a principled and reliable tool for constructing unified single-cell reference atlases across diverse experimental conditions and biological systems.",
-      "oa_url": "https://doi.org/10.64898/2026.02.17.706490",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1101/gr.282012.126",
-      "openalex_id": "https://openalex.org/W7130718365",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Open Targets Platform: a unified resource for target-disease associations and therapeutic hypothesis building",
-      "authors": [
-        "Dániel Süveges",
-        "Annalisa Buniello",
-        "Carlos Cruz-Castillo",
-        "Javier Ferrer",
-        "Irene Lopez",
-        "Helena Cornu",
-        "James D. Hayhurst",
-        "Graham McNeill",
-        "Tobi Alegbe",
-        "Vivien W. Ho",
-        "Daniel Considine",
-        "Xiangyu Jack Ge",
-        "Szymon Szyszkowski",
-        "Polina V. Rusina",
-        "David Oluwasusi",
-        "Viktorija Leimane",
-        "Ricardo Esteban Martinez Osorio",
-        "Manuel Bernal Llinares",
-        "Kirill Tsukanov",
-        "Juan María Roldán‐Romero",
-        "Chintan Mehta",
-        "Prashant Uniyal",
-        "Yue Ji",
-        "Laura Wiseman Harris",
-        "Helen Parkinson",
-        "Kaur Alasoo",
-        "Paul Ka Po To",
-        "Francesco Carli",
-        "Julio Sáez-Rodríguez",
-        "David G. Hulcoop",
-        "Gosia Trynka",
-        "Yakov A. Tsepilov",
-        "David Ochoa",
-        "Ellen M. McDonagh"
-      ],
-      "journal": "Nucleic Acids Research",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1093/nar/gkag1232",
-      "abstract": "The Open Targets Platform (https://platform.opentargets.org) is an open-source, freely available resource that integrates genetic, functional, clinical, and literature-derived evidence to support systematic drug target identification and prioritization. Since our last report we have completed the integration of Open Targets Genetics, bringing genetic variants and molecular quantitative trait loci into the same knowledgebase as the target, drug, and disease annotations that give them therapeutic context. The unified resource analyses 150 827 GWAS studies and 1 865 582 molecular QTL studies, and describes 7 538 243 variants alongside their predicted consequences, clinical annotations, and pharmacogenetic associations. Target-disease evidence has grown 2.4-fold to 42.4 million records, and dates now cover 97% of it, so associations reported for the first time can be identified systematically. A new clinical mining pipeline harmonizes 289 955 clinical reports from 23 sources across 13 development stages, applying large language models to recover the indication under investigation and expanding drug-indication pairs from 53 950 to 86 468. Baseline expression has been rebuilt across 131 tissues and 178 cell types. We have made the Platform natively accessible to AI agents through an open-source Model Context Protocol server, machine-readable dataset descriptions and distribution through the open-data programmes of the major cloud providers. All Platform data remain freely available under a CC0 licence.",
-      "oa_url": "https://doi.org/10.1093/nar/gkag1232",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/nar/gkag1232",
-      "openalex_id": "https://openalex.org/W7242226623",
-      "primary_topic": {
-        "id": "https://openalex.org/T10211",
-        "display_name": "Computational Drug Discovery Methods",
-        "field": {
-          "id": "https://openalex.org/fields/30",
-          "display_name": "Pharmacology, Toxicology and Pharmaceutics"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/3002",
-          "display_name": "Drug Discovery"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Temporal drift confound correction in multi-cohort microbiome studies: a cross-validated machine learning framework",
-      "authors": [
-        "Sachin S Desh",
-        "Nivedhitha Jose",
-        "Anudeep P P",
-        "Saurav Nayak"
-      ],
-      "journal": "Bioinformatics Advances",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1093/bioadv/vbag353",
-      "abstract": "Motivation Supervised classifiers applied to longitudinal multi-cohort microbiome data can learn temporal drift—systematic community shifts correlated with sampling timepoint, whether biological, technical, or mixed in origin—yet correction for this confound remains underimplemented in multi-study machine learning frameworks. Results We present a six-layer cross-validated framework applied to 11 harmonised dietary fiber intervention studies (2,283 samples, 463 participants, 9,612 operational taxonomic units). A Random Forest trained to discriminate pre- from post-intervention timepoints within fiber-arm samples achieved a higher area under the curve on untreated controls (0.988) than on treated subjects (0.971), indicating a timepoint-associated signal rather than a fiber-specific effect. Coordinated correction via within-subject change in centred log-ratio abundance, linear mixed effects modelling, and temporal tensor decomposition recovered 96 fiber-specific taxonomic units (93 enriched, 3 depleted). Concordance between feature attribution and mixed-model results (p=7.06×10−63; not independent) and annotation of short-chain fatty acid producers supported biological coherence. Study-stratified responder classification achieved an area under the curve of 0.935; baseline composition modestly predicted fiber response (0.688). Availability and implementation Raw data are available via BioProject PRJNA891951. Code is available at https://github.com/dr-desh/temporal_drift_microbiome.",
-      "oa_url": "https://doi.org/10.1093/bioadv/vbag353",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1093/bioadv/vbag353",
-      "openalex_id": "https://openalex.org/W7242512377",
-      "primary_topic": {
-        "id": "https://openalex.org/T10066",
-        "display_name": "Gut microbiota and health",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mitochondrial mutation, drift and selection during human development and aging",
-      "authors": [
-        "Michael Spencer Chapman",
-        "Moritz Jakob Przybilla",
-        "Andrew R. J. Lawson",
-        "Emily Mitchell",
-        "Kevin J. Dawson",
-        "Nicholas Williams",
-        "Luke M. R. Harvey",
-        "Emily F. Calderbank",
-        "Anna Maria Ranzoni",
-        "O. Isaac Garcia-Salinas",
-        "Ana Cvejic",
-        "Krishnaa T. A. Mahbubani",
-        "Kourosh Saeb‐Parsy",
-        "Anthony Richard Green",
-        "Jyoti Nangalia",
-        "Elisa Laurenti",
-        "Iñigo Martincorena",
-        "Peter J. Campbell"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41588-026-02858-7",
-      "abstract": "Progressive mitochondrial dysfunction is a hallmark of aging, but how this accrues over a lifetime remains unclear, given transient free-radical damage and rapid turnover. Here, we used whole-genome sequencing from 4,049 single-cell-derived hematopoietic stem and progenitor cell colonies from 12 individuals, and 3,831 genomes from colon, endometrium, bronchial epithelium and lymphocytes to study mitochondrial mutation, drift and selection throughout life. Point mutations accrued linearly with age at ~0.008 mutations per genome per year, at similar rates across most tissues. Allele frequency distributions indicate mitochondrial genomes are replicated every 4-18 weeks in adult blood stem cells, faster during development and clonal expansion. Coding variants showed heteroplasmy-dependent selection in blood stem cells: positive below ~20% heteroplasmy and negative above it, especially in respiratory complex I and III genes and clonally expanding populations. Genetic drift, low sensitivity and independent recurrence limit their use as lineage markers. These findings position mitochondrial genomes as independent, dynamic evolutionary systems that may contribute to aging.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02858-7",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02858-7",
-      "openalex_id": "https://openalex.org/W4382022295",
-      "primary_topic": {
-        "id": "https://openalex.org/T10301",
-        "display_name": "Mitochondrial Function and Pathology",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
-      "authors": [
-        "Zheqi Hu",
-        "Zirui Zhu",
-        "Linghan Cai",
-        "Yangen Zhan",
-        "Xiangming Yan",
-        "Zhikang Wang",
-        "Jingyun Chen",
-        "Bingqian Sun",
-        "Songhan Jiang",
-        "Sijing Du",
-        "Hongpeng Wang",
-        "Xiangtao Li",
-        "Fang Wang",
-        "Guohua Wang",
-        "Qi Zou",
-        "Yixuan Du",
-        "Zhiyuan Yuan",
-        "Yongbing Zhang"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41588-026-02846-x",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1101/2024.11.22.624797",
-      "license": "cc-by-nc",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02846-x",
-      "openalex_id": "https://openalex.org/W4404632007",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
-      "authors": [
-        "Roser Vilarrasa‐Blasi",
-        "Seungjoon Kim",
-        "Jakov Korzhenevich",
-        "Franziska Schmidt",
-        "Jan Patrick Pett",
-        "Batuhan Çakır",
-        "Michael Svatoň",
-        "Chenqu Suo",
-        "Oxana Nashchekina",
-        "Frederick C.K. Wong",
-        "Di Zhou",
-        "Carmen Sancho‐Serra",
-        "Ryan M. Colligan",
-        "Yale S. Michaels",
-        "Carla Zimmerman",
-        "Kevin Troulé",
-        "Yinshui Chang",
-        "Rina Sakata",
-        "Hananeh Aliee",
-        "Valentina Lorenzi",
-        "Marie Moullet",
-        "Davide Carra",
-        "Leonardo Morsut",
-        "Elena Prigmore",
-        "Martin Prete",
-        "Moritz Florian Mayr",
-        "Hagen Schmal",
-        "Khalid Shoumariyeh",
-        "Antonia M. S. Müller",
-        "Charlotte U. Zajc",
-        "Iva Kelava",
-        "Sarah Amalia Teichmann",
-        "Klaus Warnatz",
-        "Biola Maria Javierre",
-        "Luz García‐Alonso",
-        "Peter W. Zandstra",
-        "Marta Rizzi",
-        "Roser Vento‐Tormo"
-      ],
-      "journal": "Nature Genetics",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41588-026-02836-z",
-      "abstract": "Human bone marrow becomes the site of B lymphopoiesis from the second trimester of pregnancy onward. Prenatal and adult B cell progenitors contribute differently to hematopoietic malignancies, with an unclear molecular basis. Here we created a single-cell atlas of gene expression and chromatin accessibility from over 1.5 million bone marrow cells covering immune and stromal compartments across the human lifespan. Integration of our cohort with public datasets resolved intrinsic and extrinsic regulators of prenatal and adult B lymphopoiesis. Despite similar B cell developmental trajectories, we identify a postnatal 'preProB-like' population and uncover prenatal cells with leukemia-associated features, including enhanced proliferation, higher RAG1/RAG2 activity, extrinsic IL7 signaling and reduced bone marrow retention. Our dataset informed a feeder-free protocol for B cell precursor generation from human induced pluripotent stem cells. Together, our in vivo and in vitro atlas provides a resource for investigating the molecular features of B lymphopoiesis and hematological malignancies.",
-      "oa_url": "https://doi.org/10.1038/s41588-026-02836-z",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41588-026-02836-z",
-      "openalex_id": "https://openalex.org/W4414000922",
-      "primary_topic": {
-        "id": "https://openalex.org/T11289",
-        "display_name": "Single-cell and spatial transcriptomics",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"

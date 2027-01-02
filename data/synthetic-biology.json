@@ -1,29 +1,65 @@
 {
   "subject": "Synthetic biology",
   "subject_slug": "synthetic-biology",
-  "fetched_at": "2027-01-01T07:42:47.813281+00:00",
+  "fetched_at": "2027-01-02T07:13:12.027177+00:00",
   "period": {
-    "from": "2026-12-02",
-    "to": "2027-01-01"
+    "from": "2026-12-03",
+    "to": "2027-01-02"
   },
   "counts_by_journal": {
-    "ACS Synthetic Biology": 27,
-    "Metabolic Engineering": 6,
+    "ACS Synthetic Biology": 26,
+    "Metabolic Engineering": 7,
     "Nature Chemical Biology": 16,
     "Nature Biotechnology": 20,
     "Synthetic Biology": 0,
     "Cell Systems": 0,
     "Molecular Systems Biology": 2,
-    "Journal of Biological Engineering": 7,
+    "Journal of Biological Engineering": 6,
     "Synthetic and Systems Biotechnology": 10,
     "Current Opinion in Biotechnology": 12,
     "Biotechnology Journal": 20,
     "Trends in biotechnology": 0,
-    "ACS Chemical Biology": 31,
+    "ACS Chemical Biology": 30,
     "Nature Reviews Bioengineering": 1,
     "Microbial Biotechnology": 7
   },
   "works": [
+    {
+      "title": "Engineering agrD-mediated quorum sensing enhances butyrate production and butyrate tolerance in Clostridium tyrobutyricum",
+      "authors": [
+        "Shijie Ren",
+        "Junping Liu",
+        "Hui Cao",
+        "Zhongyi Yao",
+        "Yue Wang",
+        "Chao Zhu",
+        "Chuang Xue"
+      ],
+      "journal": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1016/j.synbio.2026.12.003",
+      "abstract": "The global regulatory mechanisms that coordinate acidogenic metabolism, sporulation and stress adaptation in Clostridium tyrobutyricum remain unclear. Most engineering studies have focused primarily on individual pathways or stress-responsive genes rather than these regulatory nodes. Here, we investigated the role of AgrD in C . tyrobutyricum , a key component of the Agr quorum-sensing system. Targeted deletion of this single gene resulted in an approximately 2.0-fold increase in the butyrate-to-acetate ratio (from 5.2 to 10.5) and an approximately 42.9% increase in butyrate productivity. In the ΔagrD mutant, transcription levels of the acetate kinase gene were downregulated, whereas those of the butyrate:acetate CoA transferase gene were upregulated than in the wild type, aligning with the increased butyrate selectivity. ΔagrD exhibited a 25.2% improvement in butyrate tolerance, with the 50% growth-inhibitory butyrate concentration increasing from 12.7 to 15.9 g/L. In addition, sporulation was reduced by approximately 29.7%, together with lower expression of the sporulation master regulator spo0A . These results are consistent with an involvement of AgrD in butyrate selectivity, butyrate tolerance and sporulation, and identify agrD as a novel global regulatory target for the metabolic regulation of C. tyrobutyricum .",
+      "oa_url": "https://doi.org/10.1016/j.synbio.2026.12.003",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.synbio.2026.12.003",
+      "openalex_id": "https://openalex.org/W7255391533",
+      "primary_topic": {
+        "id": "https://openalex.org/T10932",
+        "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Reconstitution of Kintamdin Reveals Pseudokinase-Catalyzed Macrocyclization and F420H2-Dependent Reduction",
       "authors": [
@@ -408,7 +444,7 @@
       "date": "2026-12-28",
       "doi": "https://doi.org/10.1021/acschembio.6c00698",
       "abstract": "O-GlcNAc transferase (OGT) is an essential mammalian glycosyltransferase that installs O-GlcNAc onto thousands of cytosolic and nuclear proteins. Dysregulated glycosylation by OGT is associated with disease states, including cancer and neurodegeneration. However, cellular consequences of acute loss of O-GlcNAc remain poorly understood. Here, we employed a cell-permeable small molecule inhibitor of OGT, OSMI-4, coupled with transcriptomic and lipidomic analyses to characterize the effects of O-GlcNAc depletion in human cell lines. Loss of O-GlcNAc led to changes in expression of lipid metabolism genes and remodeling of the lipidome, with unsaturated phosphatidylcholines (PCs), saturated lysophosphatidylcholines (LPCs), and unsaturated storage lipids accumulating. We also observed increased lipid droplets (LDs). Our results suggest that polyunsaturated fatty acids (PUFAs) accumulate in the membrane under low O-GlcNAc conditions and that cells buffer this accumulation by removing PUFAs from membrane lipids and sequestering them in LDs. We found that treatment with OSMI-4 sensitizes cells to ferroptosis inducers, likely because accumulated cell membrane PUFAs undergo peroxidation. Taken together, our results highlight lipid remodeling as an important process that mediates the downstream effects of the loss of O-GlcNAc. It may be possible to exploit the synergy between OGT inhibitors and ferroptosis inducers for therapeutic benefit.",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916708/",
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13916708",
       "license": null,
       "journal_url": "https://doi.org/10.1021/acschembio.6c00698",
       "openalex_id": "https://openalex.org/W7221831550",
@@ -595,6 +631,39 @@
       "primary_topic": {
         "id": "https://openalex.org/T10932",
         "display_name": "Microbial Metabolic Engineering and Bioproduction",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Engineering highly active enzymes with a transformer-based deep learning",
+      "authors": [
+        "Hyeongseop Kim",
+        "Geunyeong Lee",
+        "Donghyo Kim",
+        "Sanguk Kim"
+      ],
+      "journal": "Metabolic Engineering",
+      "date": "2026-12-26",
+      "doi": "https://doi.org/10.1016/j.ymben.2026.102605",
+      "abstract": "",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1016/j.ymben.2026.102605",
+      "openalex_id": "https://openalex.org/W7254784388",
+      "primary_topic": {
+        "id": "https://openalex.org/T10404",
+        "display_name": "Enzyme Catalysis and Immobilization",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"
@@ -1621,7 +1690,7 @@
       "journal": "Synthetic and Systems Biotechnology",
       "date": "2026-12-19",
       "doi": "https://doi.org/10.1016/j.synbio.2026.11.011",
-      "abstract": "Solanaceous plants produce the tropine-derived anticholinergic alkaloids hyoscyamine and scopolamine, as well as the pseudotropine-derived alkaloid tigloidine, a promising bioactive compound with potential applications in the treatment of neurodegenerative disorders. To enhance tigloidine production, three metabolic engineering strategies were implemented in Atropa belladonna , including AbTS S40T overexpression, AbP450-5021 RNA interference, and their combined implementation. Unexpectedly, all three engineering strategies led to substantial accumulation of tropinone, the central intermediate of tropane alkaloid biosynthesis. This finding indicates that genetic manipulation targeting tigloidine formation exerts a broader positive regulatory effect on tropinone biosynthesis and triggers extensive metabolic reprogramming of the tropane alkaloid pathway. All engineered lines exhibited enhanced tigloidine production relative to the control, with the combined engineering strategy showing the greatest effect. Tigloidine accumulation reached 140.63 μg/g DW, representing a 12.81-fold increase over the control. Notably, AbP450-5021 RNA interference and the combined engineering also significantly increased the accumulation of the tropine and tropine-derived alkaloids littorine, hyoscyamine, anisodamine and scopolamine. The qRT-PCR analysis further corroborated the extensive transcriptional reprogramming of tropane alkaloid biosynthesis induced by these engineering interventions. These engineered plants combine elevated production of both tigloidine and the medicinal alkaloids hyoscyamine and scopolamine, highlighting their potential for future pharmaceutical production and metabolic engineering applications.",
+      "abstract": "Solanaceous plants produce the tropine-derived anticholinergic alkaloids hyoscyamine and scopolamine, as well as the pseudotropine-derived alkaloid tigloidine, a promising bioactive compound with potential applications in the treatment of neurodegenerative disorders. To enhance tigloidine production, three metabolic engineering strategies were implemented in Atropa belladonna, including AbTS S40T overexpression, AbP450-5021 RNA interference, and their combined implementation. Unexpectedly, all three engineering strategies led to substantial accumulation of tropinone, the central intermediate of tropane alkaloid biosynthesis. This finding indicates that genetic manipulation targeting tigloidine formation exerts a broader positive regulatory effect on tropinone biosynthesis and triggers extensive metabolic reprogramming of the tropane alkaloid pathway. All engineered lines exhibited enhanced tigloidine production relative to the control, with the combined engineering strategy showing the greatest effect. Tigloidine accumulation reached 140.63 μg/g DW, representing a 12.81-fold increase over the control. Notably, AbP450-5021 RNA interference and the combined engineering also significantly increased the accumulation of the tropine and tropine-derived alkaloids littorine, hyoscyamine, anisodamine and scopolamine. The qRT-PCR analysis further corroborated the extensive transcriptional reprogramming of tropane alkaloid biosynthesis induced by these engineering interventions. These engineered plants combine elevated production of both tigloidine and the medicinal alkaloids hyoscyamine and scopolamine, highlighting their potential for future pharmaceutical production and metabolic engineering applications.",
       "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.011",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.011",
@@ -5395,148 +5464,6 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries",
-      "authors": [
-        "Micah B. Olivas",
-        "Patrick J. Almhjell",
-        "Lillian Kay Petersen",
-        "Jack D Shanahan",
-        "Polly Morrell Fordyce"
-      ],
-      "journal": "ACS Synthetic Biology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1021/acssynbio.6c00404",
-      "abstract": "Advances in high-throughput sequencing and computational protein design are expanding the catalog of known protein sequences far more rapidly than they can be functionally characterized, which often requires isolating individual DNA variants prior to a downstream assay. While obtaining large, pooled libraries has become commonplace, \"parsing\" the genes within these pools to yield physically isolated, sequence-verified constructs has increasingly represented a bottleneck. Here we develop user-defined Sorted Mutants (uSort-M) for the rapid and scalable isolation of desired DNA variants from widely available pooled DNA libraries. To demonstrate the uSort-M pipeline, we first parsed a 328-member scanning mutagenesis library of a ∼100-residue enzyme. Direct comparison between short-read and long-read sequencing demonstrated that both methods resolve variants with high fidelity, enabling recovery of 96% of desired library members by sorting eight 384-well plates at fivefold lower cost than traditional synthesis. We then demonstrated uSort-M's generalizability to complex libraries by parsing a sequence- and length-diverse 500-member library, recovering 88% of variants from shallow oversampling (<4-fold). Simulating each step in the workflow reproduced the observed recovery from measured library and sorting parameters alone, allowing us to predict the sampling depth needed for libraries containing thousands of sequences. To facilitate adoption, we package these simulations alongside data analysis and workflow management tools in an open-source Python toolkit. uSort-M provides a cost-effective and accessible solution to scale parsed library generation and removes a key barrier to large-scale protein functional characterization.",
-      "oa_url": "https://doi.org/10.1021/acssynbio.6c00404",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1021/acssynbio.6c00404",
-      "openalex_id": "https://openalex.org/W7123337390",
-      "primary_topic": {
-        "id": "https://openalex.org/T10015",
-        "display_name": "Genomics and Phylogenetic Studies",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "ROS-responsive hyaluronic acid hydrogel for localized anti-PD-1 delivery enhances radiotherapy-induced antitumor responses in esophageal squamous cell carcinoma",
-      "authors": [
-        "Yanan Liu",
-        "Velmurugan Ramaiyan",
-        "Ping Zhang"
-      ],
-      "journal": "Journal of Biological Engineering",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1186/s13036-026-00802-1",
-      "abstract": "Radiation-induced immune stimulation has usually been restricted due to adaptive immunity resistance via the PD-1/PD-L1 pathway. In this study, we fabricated an ROS-responsive thioketal-crosslinked hyaluronic acid hydrogel (HA-TK) that could deliver an anti-PD-1 (aPD-1) antibody in a localized and radiosensitized manner in esophageal cancer. The developed hydrogel showed a high encapsulation efficiency of 87.89% and drug loading of 4.98%, excellent injectability, ROS-induced disintegration property, and near-complete aPD-1 release under irradiation conditions. The in vitro study demonstrated that aPD-1 hydrogel combined with radiotherapy cooperatively increased oxidative stress, apoptosis, mitochondrial dysfunction, and suppression of tumor-cell wound closure compared with radiotherapy alone or blank hydrogel. In KYSE-150 cells, aPD-1 hydrogel combined with radiotherapy upregulated STING/HMGB1/IFN-β/CXCL10 expression and reduced the expression of migration-associated markers. Localized treatment of the immunohydrogel followed by radiotherapy led to reduction in tumor growth, significant tumor necrosis, extended survival time, and outstanding biocompatibility without observable systemic side effects in vivo. This radiosensitive immunohydrogel combines localized aPD-1 delivery with radiotherapy-induced oxidative stress, enhancing STING-associated signaling and antitumor responses against esophageal carcinoma.",
-      "oa_url": "https://doi.org/10.1186/s13036-026-00802-1",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1186/s13036-026-00802-1",
-      "openalex_id": "https://openalex.org/W7242163701",
-      "primary_topic": {
-        "id": "https://openalex.org/T10343",
-        "display_name": "Hydrogels: synthesis, properties, applications",
-        "field": {
-          "id": "https://openalex.org/fields/25",
-          "display_name": "Materials Science"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2502",
-          "display_name": "Biomaterials"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Integrated metabolic and enzyme engineering for high-level production of ergothioneine from xylose in Bacillus amyloliquefaciens",
-      "authors": [
-        "Ziyue Zhao",
-        "Can Song",
-        "Yifan Niu",
-        "Zhengyuan Zhai",
-        "魏雪团"
-      ],
-      "journal": "Synthetic and Systems Biotechnology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1016/j.synbio.2026.11.005",
-      "abstract": "Ergothioneine (EGT) is a high-value sulfur-containing amino acid derivative with potent antioxidant properties, making it a desirable functional food ingredient. However, conventional production via extraction and chemical synthesis is inefficient and unsustainable. In this study, B. amyloliquefaciens was engineered as a sustainable EGT-producing cell factory. By introducing heterologous EGT synthases, strengthening SAM supply, and engineering promoter strength, a titer of 783.26 mg/L was achieved. Next, multi-dimensional computational prediction-guided engineering of the key enzyme EgtE generated several beneficial mutants, including EgtET331R, EgtEH156A, EgtEL153A. Among them, EgtET331R exhibited the highest EGT production (1366.61 mg/L), and its yield-enhancing mechanism was revealed by molecular dynamics simulations. Finally, the optimal engineered strain produced 1.72 g/L EGT from xylose under optimized shake-flask conditions, with a productivity of 0.029 g/L/h. This study achieves efficient EGT production in B. amyloliquefaciens from xylose, providing a new avenue for the high-value utilization of lignocellulosic sugars.",
-      "oa_url": "https://doi.org/10.1016/j.synbio.2026.11.005",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1016/j.synbio.2026.11.005",
-      "openalex_id": "https://openalex.org/W7242089190",
-      "primary_topic": {
-        "id": "https://openalex.org/T10932",
-        "display_name": "Microbial Metabolic Engineering and Bioproduction",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction to “Chemokine-Binding All-D-CLIPS Peptides Identified Using Mirror-Image Phage Display”",
-      "authors": [
-        "Stepan S. Denisov",
-        "Emilia Laura Bialek",
-        "Fabio Beretta",
-        "Gintare Smagurauskaite",
-        "Christopher J. Lynch",
-        "Hans Ippel",
-        "Eline Fijlstra",
-        "Sangram S. Kale",
-        "Peter Timmerman",
-        "Tilman M. Hackeng",
-        "Paul Proost",
-        "Michael Goldflam",
-        "Ingrid Dijkgraaf"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1021/acschembio.6c00923",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00923",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00923",
-      "openalex_id": "https://openalex.org/W7242210689",
-      "primary_topic": {
-        "id": "https://openalex.org/T10911",
-        "display_name": "Chemical Synthesis and Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
         }
       }
     }

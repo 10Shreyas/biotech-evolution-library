@@ -1,26 +1,26 @@
 {
   "subject": "Biochemistry and structural biology",
   "subject_slug": "biochemistry-and-structural-biology",
-  "fetched_at": "2027-01-01T07:34:40.522365+00:00",
+  "fetched_at": "2027-01-02T07:03:33.857551+00:00",
   "period": {
-    "from": "2026-12-02",
-    "to": "2027-01-01"
+    "from": "2026-12-03",
+    "to": "2027-01-02"
   },
   "counts_by_journal": {
     "Annual Review of Biochemistry": 0,
     "Nature Chemical Biology": 16,
-    "Nature Structural & Molecular Biology": 33,
+    "Nature Structural & Molecular Biology": 32,
     "Journal of Biological Chemistry": 9,
     "Cell chemical biology": 0,
     "Trends in Biochemical Sciences": 0,
-    "ACS Chemical Biology": 31,
-    "Biochemistry": 21,
-    "FEBS Journal": 21,
+    "ACS Chemical Biology": 30,
+    "Biochemistry": 22,
+    "FEBS Journal": 20,
     "Biochemical Journal": 14,
-    "Molecular & Cellular Proteomics": 0,
+    "Molecular & Cellular Proteomics": 1,
     "Protein Science": 40,
     "Structure": 0,
-    "Current Opinion in Structural Biology": 14,
+    "Current Opinion in Structural Biology": 13,
     "ChemBioChem": 29
   },
   "works": [
@@ -54,6 +54,82 @@
         "domain": {
           "id": "https://openalex.org/domains/1",
           "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "Computational and Experimental Design of Renilla muelleri Luciferase Mutants with Improved Reporter Properties",
+      "authors": [
+        "Marina D. Larionova",
+        "Elena V. Eremeeva",
+        "Nikita V. Ivanisenko",
+        "Ludmila P. Burakova",
+        "Pavel V. Natashin",
+        "Igor A. Korotov",
+        "Svetlana V. Markova",
+        "В. А. Иванисенко",
+        "Eugene S. Vysotski"
+      ],
+      "journal": "Biochemistry",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1021/acs.biochem.6c00724",
+      "abstract": "Renilla luciferase (RLuc) is a well-known and effective bioluminescent reporter of intracellular and extracellular events that utilizes coelenterazine and its synthetic analogues as substrates in a cofactor-independent reaction. Here, we applied deep-learning-based computational approaches, including AlphaFold2 protein structure modeling and the ProteinMPNN inverse folding neural network, to the directed evolution of the yellow mutant of RLuc from Renilla muelleri (RmY) in order to shift the optimum of its bioluminescence reaction toward higher temperatures, increase its specific activity and thermal stability, and slow its bioluminescence kinetics. Screening of the predicted mutants for desirable traits, followed by the combination of the most effective amino acid substitutions, allowed us to obtain RmY variants with increased bioluminescence activity, a higher reaction temperature optimum, high stability at 37 °C, and slower bioluminescence kinetics. The mutant with enhanced bioluminescence activity and thermal stability, named TRmY, was shown to be a more effective reporter in comparison with the original RmY under constitutive expression in the human cell line HEK293, which is especially suitable for applications involving small-animal imaging when used in combination with the CTZ-v substrate. The newly designed mutants demonstrated the high potential of modern bioinformatic approaches in protein science and their utility for the improvement of both in vitro and in vivo bioluminescence assays involving RLuc.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1021/acs.biochem.6c00724",
+      "openalex_id": "https://openalex.org/W7255369615",
+      "primary_topic": {
+        "id": "https://openalex.org/T12561",
+        "display_name": "bioluminescence and chemiluminescence research",
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
+    {
+      "title": "FGD6 promotes pathological retinal neovascularization through selective activation of CDC42",
+      "authors": [
+        "Junlan Chuan",
+        "Shengliu Pan",
+        "Min Liu",
+        "Li Wei",
+        "Shiyu He",
+        "Zhongchuan Liu",
+        "Tian Xie",
+        "Ganggang Wang",
+        "Zhenglin Yang"
+      ],
+      "journal": "FEBS Journal",
+      "date": "2026-12-31",
+      "doi": "https://doi.org/10.1111/febs.70817",
+      "abstract": "Aberrant angiogenesis is a hallmark of retinal vascular diseases, including age-related macular degeneration (AMD). Although genetic studies have linked FGD6 variants to neovascular AMD and polypoidal choroidal vasculopathy, how FGD6 contributes to ocular vascular pathology remains unclear. Here, we show that FGD6 promotes endothelial activation and pathological retinal neovascularization through CDC42 signaling. Bioinformatic analysis of two independent published AMD datasets revealed elevated FGD6 expression in AMD-associated samples. In an oxygen-induced retinopathy animal model, lentivirus-mediated knockdown of FGD6 reduced pathological retinal neovascularization. In endothelial cells, FGD6 knockdown impaired cytoskeletal organization, migration, and proliferation, accompanied by reduced levels of active GTP-bound CDC42. Structural, biochemical, and cellular analyses identified FGD6 as a CDC42-selective guanine nucleotide exchange factor. The first pleckstrin homology (PH1) domain enhanced CDC42 binding and potentiated nucleotide exchange activity, thereby supporting efficient CDC42 activation. Together, our findings identify FGD6 as an upstream activator of endothelial CDC42 signaling and establish the FGD6-CDC42 axis as a driver of AMD-associated neovascular pathology, providing mechanistic insight into ocular angiogenesis and a potential therapeutic target for neovascular retinal disease.",
+      "oa_url": null,
+      "license": null,
+      "journal_url": "https://doi.org/10.1111/febs.70817",
+      "openalex_id": "https://openalex.org/W7255409141",
+      "primary_topic": {
+        "id": "https://openalex.org/T10170",
+        "display_name": "Retinal Diseases and Treatments",
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2731",
+          "display_name": "Ophthalmology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
         }
       }
     },
@@ -100,7 +176,7 @@
         "Jaimin K. Rana",
         "Lucy Robbie",
         "Daniela Ortiz-Salazar",
-        "Kristos I. Negrón Terón",
+        "Kristos I. Negrón Terón",
         "Jonathan Ng",
         "Michael J. Eck"
       ],
@@ -177,7 +253,7 @@
       "journal": "Biochemistry",
       "date": "2026-12-30",
       "doi": "https://doi.org/10.1021/acs.biochem.6c00696",
-      "abstract": "γ-Secretase is an intramembrane protease that produces amyloid β-peptides, which aggregate to form plaques in Alzheimer’s disease. The γ-secretase active site is located within the membrane interior and thus is sensitive to the surrounding membrane environment. Membrane cholesterol affects γ-secretase function, but the mechanisms underlying cholesterol’s effects are still unknown. We recently showed that mutations in the catalytic subunit of γ-secretase that cause familial Alzheimer’s disease result in enzyme-substrate (E-S) complex stalling during processive proteolysis. Here, we investigate whether cholesterol regulates γ-secretase function through E-S complex stalling. To understand how changes in membrane cholesterol affect amyloid β-peptide production by γ-secretase, we reconstituted purified γ-secretase into proteoliposomes with varying cholesterol content. Michaelis–Menten kinetics in this system revealed that cholesterol has little effect on KM but does increase the catalytic rate. Consistent with this finding, fluorescence lifetime imaging in intact cultured cells after pharmacological cholesterol depletion indicated increased E-S complex stabilization. Molecular dynamics revealed that reduced membrane cholesterol decreases the ability of the E-S complex to sample the active conformation necessary for proteolysis. Molecular dynamics, in conjunction with membrane biophysical studies in proteoliposomes, also suggested that cholesterol aids sampling of the active conformation, perhaps through direct interactions between cholesterol and the enzyme. Further experiments suggested secondary effects, such as membrane thickening, are less important. Thus, we demonstrate that γ-secretase E-S complex stalling can be affected by allosteric factors such as membrane lipids. This implies that γ-secretase function may be altered when lipid homeostasis is disrupted, such as in Alzheimer’s disease.",
+      "abstract": "γ-Secretase is an intramembrane protease that produces amyloid β-peptides, which aggregate to form plaques in Alzheimer's disease. The γ-secretase active site is located within the membrane interior and thus is sensitive to the surrounding membrane environment. Membrane cholesterol affects γ-secretase function, but the mechanisms underlying cholesterol's effects are still unknown. We recently showed that mutations in the catalytic subunit of γ-secretase that cause familial Alzheimer's disease result in enzyme-substrate (E-S) complex stalling during processive proteolysis. Here, we investigate whether cholesterol regulates γ-secretase function through E-S complex stalling. To understand how changes in membrane cholesterol affect amyloid β-peptide production by γ-secretase, we reconstituted purified γ-secretase into proteoliposomes with varying cholesterol content. Michaelis-Menten kinetics in this system revealed that cholesterol has little effect on KM but does increase the catalytic rate. Consistent with this finding, fluorescence lifetime imaging in intact cultured cells after pharmacological cholesterol depletion indicated increased E-S complex stabilization. Molecular dynamics revealed that reduced membrane cholesterol decreases the ability of the E-S complex to sample the active conformation necessary for proteolysis. Molecular dynamics, in conjunction with membrane biophysical studies in proteoliposomes, also suggested that cholesterol aids sampling of the active conformation, perhaps through direct interactions between cholesterol and the enzyme. Further experiments suggested secondary effects, such as membrane thickening, are less important. Thus, we demonstrate that γ-secretase E-S complex stalling can be affected by allosteric factors such as membrane lipids. This implies that γ-secretase function may be altered when lipid homeostasis is disrupted, such as in Alzheimer's disease.",
       "oa_url": "https://doi.org/10.1021/acs.biochem.6c00696",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1021/acs.biochem.6c00696",
@@ -470,7 +546,7 @@
       "date": "2026-12-28",
       "doi": "https://doi.org/10.1021/acschembio.6c00698",
       "abstract": "O-GlcNAc transferase (OGT) is an essential mammalian glycosyltransferase that installs O-GlcNAc onto thousands of cytosolic and nuclear proteins. Dysregulated glycosylation by OGT is associated with disease states, including cancer and neurodegeneration. However, cellular consequences of acute loss of O-GlcNAc remain poorly understood. Here, we employed a cell-permeable small molecule inhibitor of OGT, OSMI-4, coupled with transcriptomic and lipidomic analyses to characterize the effects of O-GlcNAc depletion in human cell lines. Loss of O-GlcNAc led to changes in expression of lipid metabolism genes and remodeling of the lipidome, with unsaturated phosphatidylcholines (PCs), saturated lysophosphatidylcholines (LPCs), and unsaturated storage lipids accumulating. We also observed increased lipid droplets (LDs). Our results suggest that polyunsaturated fatty acids (PUFAs) accumulate in the membrane under low O-GlcNAc conditions and that cells buffer this accumulation by removing PUFAs from membrane lipids and sequestering them in LDs. We found that treatment with OSMI-4 sensitizes cells to ferroptosis inducers, likely because accumulated cell membrane PUFAs undergo peroxidation. Taken together, our results highlight lipid remodeling as an important process that mediates the downstream effects of the loss of O-GlcNAc. It may be possible to exploit the synergy between OGT inhibitors and ferroptosis inducers for therapeutic benefit.",
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916708/",
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/13916708",
       "license": null,
       "journal_url": "https://doi.org/10.1021/acschembio.6c00698",
       "openalex_id": "https://openalex.org/W7221831550",
@@ -5084,6 +5160,41 @@
       }
     },
     {
+      "title": "Searching Post-translational Modifications in Cross-linking Mass Spectrometry Data",
+      "authors": [
+        "Chen Zhou",
+        "Shengzhi Lai",
+        "Shuaijian Dai",
+        "Peize Zhao",
+        "Ning Li",
+        "Weichuan Yu"
+      ],
+      "journal": "Molecular & Cellular Proteomics",
+      "date": "2026-12-10",
+      "doi": "https://doi.org/10.1016/j.mcpro.2026.101721",
+      "abstract": "Cross-linking mass spectrometry (XL-MS) is a technique for investigating protein-protein interactions (PPIs) and protein structures. In the realm of biology, post-translational modifications (PTMs) play a critical role in regulating PPIs and reshaping protein structures. However, existing cross-linking workflows generally require PTMs to be specified in advance, making it difficult to directly inspect modified cross-linked peptides in XL-MS data. Given the large number of candidate PTMs cataloged in the Unimod database, directly prioritizing plausible PTM hypotheses from complex cross-linked spectra remains a practical bottleneck. Here, we introduce SeaPIC, a computational screening tool that complements standard XL-MS workflows by prioritizing unspecified PTM candidates directly from cross-linked spectra and exporting compact candidate sets for downstream confirmation in regular XL-MS search engines. Using data from the Biological General Repository for Interaction Datasets (BioGRID), we identify 304,969 cross-linking spectrum matches (CSMs) containing 49 uncommon PTMs that would be difficult to examine in routine preset-modification searches. These results suggest that SeaPIC can facilitate PTM-oriented exploration in cross-linking studies without changing established downstream identification pipelines.",
+      "oa_url": "https://doi.org/10.1016/j.mcpro.2026.101721",
+      "license": "cc-by",
+      "journal_url": "https://doi.org/10.1016/j.mcpro.2026.101721",
+      "openalex_id": "https://openalex.org/W4393237500",
+      "primary_topic": {
+        "id": "https://openalex.org/T10519",
+        "display_name": "Advanced Proteomics Techniques and Applications",
+        "field": {
+          "id": "https://openalex.org/fields/16",
+          "display_name": "Chemistry"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/1607",
+          "display_name": "Spectroscopy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    },
+    {
       "title": "Structural and functional role of the extended C ‐terminus of glycoside hydrolase family 3 At Bgl3A β ‐glucosidase from Acetivibrio thermocellus",
       "authors": [
         "Rissadee Phetpradit",
@@ -5328,7 +5439,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-09",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113829",
-      "abstract": "Tudor Domain Containing 3 (TDRD3) is a methylarginine-reader, transcriptional regulation protein, however TDRD3 is also recruited to cytoplasmic stress granules (SGs) where its function remains largely unknown. TDRD3 is an antiviral restriction factor cleaved by enterovirus 2A protease, which modulates interferon and inflammatory signaling during stress and enterovirus infections. We found TDRD3 contains structural motifs similar to selective autophagy receptors (e.g. SQSTM1/p62) sharing ubiquitin associated domains (UBA) and LC3 interacting regions (LIR) integral to autophagic activation. Since enteroviruses hijack autophagy machinery to facilitate their own replication, we hypothesized TDRD3 may function in selective autophagy. We found that TDRD3 knockout in HeLa cells impaired LC3B-II activation during starvation, while its reintroduction restored activation. TDRD3 and SQSTM1/p62 levels responded similarly with increased cellular accumulation during starvation-Bafilomycin flux experiments and TDRD3 co-immunoprecipitated with LC3. Knockout of TDRD3 reduced autophagosome foci in cells, and reintroduction of TDRD3 increased them, however, TDRD3 was not concentrated in autophagosomes, indicating it may not function as a true autophagy receptor. TDRD3 also plays roles in stress granule (SG) condensate stability or clearance after stress, altering kinetics of SG formation, morphology, and decay. We found LC3 is strongly recruited to SG condensates, TDRD3 facilitated recruitment of LC3 to SG, and LC3 colocalized with SG more strongly than SQSTM1/p62. Several of these phenotypes involved the LIR3 motif on TDRD3. Overall, these data implicate TDRD3 in autophagy-associated processes and stress granule dynamics. Whether its effects on stress granule resolution are mediated through autophagic degradation remain to be established.",
+      "abstract": "Tudor Domain Containing 3 (TDRD3) is a methylarginine-reader, transcriptional regulation protein; however, TDRD3 is also recruited to cytoplasmic stress granules (SGs) where its function remains largely unknown. TDRD3 is an antiviral restriction factor cleaved by enterovirus 2A protease, which modulates interferon and inflammatory signaling during stress and enterovirus infections. We found TDRD3 contains structural motifs similar to selective autophagy receptors (e.g. SQSTM1/p62) sharing ubiquitin-associated domains (UBA) and LC3-interaction regions (LIR) integral to autophagic activation. Since enteroviruses hijack autophagy machinery to facilitate their own replication, we hypothesized TDRD3 may function in selective autophagy. We found that TDRD3 knockout in HeLa cells impaired LC3B-II activation during starvation, while its reintroduction restored activation. TDRD3 and SQSTM1/p62 levels responded similarly, with increased cellular accumulation during starvation; Bafilomycin flux experiments showed this, and TDRD3 co-immunoprecipitated with LC3. Knockout of TDRD3 reduced autophagosome foci in cells, and reintroduction of TDRD3 increased them; however, TDRD3 was not concentrated in autophagosomes, indicating it may not function as a true autophagy receptor. TDRD3 also plays roles in stress granule (SG) condensate stability or clearance after stress, altering kinetics of SG formation, morphology, and decay. We found LC3 is strongly recruited to SG condensates, TDRD3 facilitated recruitment of LC3 to SG, and LC3 colocalized with SG more strongly than SQSTM1/p62. Several of these phenotypes involved the LIR3 motif on TDRD3. Overall, these data implicate TDRD3 in autophagy-associated processes and stress granule dynamics. Whether its effects on stress granule resolution are mediated through autophagic degradation remain to be established.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113829",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113829",
@@ -5360,7 +5471,7 @@
       "journal": "Journal of Biological Chemistry",
       "date": "2026-12-09",
       "doi": "https://doi.org/10.1016/j.jbc.2026.113826",
-      "abstract": "Hypoxia is a defining feature of the solid tumour microenvironment and a major determinant of therapeutic response. Hypoxia-inducible factors (HIFs) are central regulators of transcriptional reprogramming under hypoxic stress. Hypoxia can paradoxically elicit both tumour-promoting and tumour-suppressive outcomes, suggesting regulatory mechanisms beyond canonical HIF-dependent pathways. Emerging evidence indicates that hypoxia-responsive RNAs (HRRs) may also be regulated independently of HIFs, with posttranscriptional stabilization playing a critical determinant of hypoxic adaptation. Cytoplasmic mRNA recapping mediated by the cytoplasmic capping enzyme (cCE) has recently emerged as an important posttranscriptional regulatory process, yet its role in hypoxia-driven RNA regulation remains poorly understood. Here, we aimed to identify novel HRRs that modulate cellular adaptability to hypoxia and to determine whether these transcripts are regulated by cCE. Using CoCl2-induced hypoxia, we observed a significant reduction in osteosarcoma cell aggressiveness, characterized by decreased proliferation, clonogenic survival, and migratory capacity. Transcriptomic profiling of hypoxic osteosarcoma cells identified RORA and KCTD16 as significantly upregulated and function as suppressors of tumour cell aggressiveness. Integrative in-silico CAGE tag analysis followed by cap-specific biochemical assays confirmed that both transcripts are posttranscriptionally stabilized by cCE. Mechanistically, hypoxia-induced stabilization of HIF1α transcriptionally elevated RORA and KCTD16 expression, while cCE further reinforced their stability posttranscriptionally. Stabilization of these cCE-targeted HRRs resulted in suppression of the oncogenic proliferation driver c-Myc, thereby attenuating the aggressive phenotype of hypoxic osteosarcoma cells. Collectively, our findings identify cCE as a previously unrecognized posttranscriptional regulator in hypoxia biology and reveal a RNA-centric mechanism by which hypoxia can restrain tumour aggressiveness.",
+      "abstract": "Hypoxia is a defining feature of the solid tumor microenvironment and a major determinant of therapeutic response. Hypoxia-inducible factors (HIFs) are central regulators of transcriptional reprogramming under hypoxic stress. Hypoxia can paradoxically elicit both tumor-promoting and tumor-suppressive outcomes, suggesting regulatory mechanisms beyond canonical HIF-dependent pathways. Emerging evidence indicates that hypoxia-responsive RNAs (HRRs) may also be regulated independently of HIFs, with posttranscriptional stabilization playing a critical determinant of hypoxic adaptation. Cytoplasmic mRNA recapping mediated by the cytoplasmic capping enzyme (cCE) has recently emerged as an important posttranscriptional regulatory process, yet its role in hypoxia-driven RNA regulation remains poorly understood. Here, we aimed to identify novel HRRs that modulate cellular adaptability to hypoxia and to determine whether these transcripts are regulated by cCE. Using CoCl2-induced hypoxia, we observed a significant reduction in osteosarcoma cell aggressiveness, characterized by decreased proliferation, clonogenic survival, and migratory capacity. Transcriptomic profiling of hypoxic osteosarcoma cells identified RORA and KCTD16 as significantly upregulated and function as suppressors of tumor cell aggressiveness. Integrative in silico CAGE tag analysis followed by cap-specific biochemical assays confirmed that both transcripts are posttranscriptionally stabilized by cCE. Mechanistically, hypoxia-induced stabilization of HIF1α transcriptionally elevated RORA and KCTD16 expression, while cCE further reinforced their stability posttranscriptionally. Stabilization of these cCE-targeted HRRs resulted in suppression of the oncogenic proliferation driver c-Myc, thereby attenuating the aggressive phenotype of hypoxic osteosarcoma cells. Collectively, our findings identify cCE as a previously unrecognized posttranscriptional regulator in hypoxia biology and reveal an RNA-centric mechanism by which hypoxia can restrain tumor aggressiveness.",
       "oa_url": "https://doi.org/10.1016/j.jbc.2026.113826",
       "license": "cc-by",
       "journal_url": "https://doi.org/10.1016/j.jbc.2026.113826",
@@ -7771,181 +7882,6 @@
       "primary_topic": {
         "id": "https://openalex.org/T10404",
         "display_name": "Enzyme Catalysis and Immobilization",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "MRN–CtIP actively removes Ku from DNA ends using a resection-independent mechanism",
-      "authors": [
-        "Pradeep Sathyanarayana",
-        "Yufan Wu",
-        "Johannes C. Walter",
-        "Joseph J. Loparo"
-      ],
-      "journal": "Nature Structural & Molecular Biology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41594-026-01920-6",
-      "abstract": "Error-prone nonhomologous end joining (NHEJ) and homologous recombination (HR) compete to repair DNA double-strand breaks (DSBs). Because the NHEJ factor Ku is rapidly recruited to DSBs and sterically occludes ends, it must be removed to enable 5' DNA end resection, the step committing breaks to HR-dependent repair. Here we performed single-molecule imaging in Xenopus laevis egg extracts to determine the mechanism of Ku removal. Contrary to current models that propose that DNA resection is required for Ku eviction, we identify that the MRN complex can remove Ku from DNA ends independently of its resection activity. By tracking Ku position using single-molecule fluorescence resonance energy transfer, we show that Ku exhibits ATP-dependent, directed and oscillatory motion along DNA and is ultimately pushed off DNA ends, even when resection is blocked. Furthermore, we demonstrate that phosphorylation of CtIP by cyclin-dependent kinase stimulates Ku removal by making specific interactions with the Rad50 head domain. Our results provide a mechanistic framework to understand how the eviction of Ku and other NHEJ factors is coordinated with DNA end resection to initiate HR.",
-      "oa_url": "https://doi.org/10.1038/s41594-026-01920-6",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41594-026-01920-6",
-      "openalex_id": "https://openalex.org/W4410466539",
-      "primary_topic": {
-        "id": "https://openalex.org/T10123",
-        "display_name": "DNA Repair Mechanisms",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Correction to “Chemokine-Binding All-D-CLIPS Peptides Identified Using Mirror-Image Phage Display”",
-      "authors": [
-        "Stepan S. Denisov",
-        "Emilia Laura Bialek",
-        "Fabio Beretta",
-        "Gintare Smagurauskaite",
-        "Christopher J. Lynch",
-        "Hans Ippel",
-        "Eline Fijlstra",
-        "Sangram S. Kale",
-        "Peter Timmerman",
-        "Tilman M. Hackeng",
-        "Paul Proost",
-        "Michael Goldflam",
-        "Ingrid Dijkgraaf"
-      ],
-      "journal": "ACS Chemical Biology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1021/acschembio.6c00923",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1021/acschembio.6c00923",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1021/acschembio.6c00923",
-      "openalex_id": "https://openalex.org/W7242210689",
-      "primary_topic": {
-        "id": "https://openalex.org/T10911",
-        "display_name": "Chemical Synthesis and Analysis",
-        "field": {
-          "id": "https://openalex.org/fields/16",
-          "display_name": "Chemistry"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1605",
-          "display_name": "Organic Chemistry"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      }
-    },
-    {
-      "title": "Research highlights",
-      "authors": [
-        "Cemre Coşkun",
-        "Yeliz Yılmaz",
-        "Hajrah A. Khawaja",
-        "Julija Hmeljak"
-      ],
-      "journal": "FEBS Journal",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1111/febs.70799",
-      "abstract": "This collection of Research Highlights features studies by Bartels et al. on how thermophilic organisms maintain functional S-adenosylmethionine at high temperatures, and by Saurabh and colleagues addressing how feeding schedules shape daily metabolite rhythms in Drosophila. We also highlight a single-nucleus chromatin accessibility atlas by An and co-authors revealing changes during skeletal muscle ageing in mice, as well as Tjo and colleagues' work on how Gram-positive bacteria recognize and transport xyloglucan oligosaccharides. Image created using Wordclouds.com.",
-      "oa_url": "https://doi.org/10.1111/febs.70799",
-      "license": null,
-      "journal_url": "https://doi.org/10.1111/febs.70799",
-      "openalex_id": "https://openalex.org/W7242186451",
-      "primary_topic": {
-        "id": "https://openalex.org/T12827",
-        "display_name": "Biochemical and Molecular Research",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1312",
-          "display_name": "Molecular Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "ISM1 is an antisenescence factor that inhibits genotoxic stress‐induced premature senescence",
-      "authors": [
-        "Chenyu Cao",
-        "Xinyi Lin",
-        "Xixi Lin",
-        "Xinyang Lin",
-        "Li Hui Kang",
-        "Nagyeong Heo",
-        "Mahalakshmi Shanmugasundaram",
-        "Ruowen Ge"
-      ],
-      "journal": "FEBS Journal",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1111/febs.70807",
-      "abstract": "Isthmin-1 (ISM1) is a secreted protein exhibiting anti-angiogenetic, antitumorigenic, anti-inflammatory, and pro-apoptotic activities. Cellular senescence is implicated in multiple lung diseases. We previously reported that Ism1-/- mouse presented an enhanced bleomycin-induced pulmonary fibrosis accompanied with heightened senescence in the lung, suggesting an antisenescence activity of ISM1. However, whether ISM1 directly regulates cellular senescence remains unknown. Here we report that Ism1 expression declines with age in the mouse lungs. Using the genotoxic chemotherapeutic drug doxorubicin (DOX)-induced premature senescence in cultured human type II alveolar epithelial cells and mouse fibroblasts, we showed that ISM1 suppressed DOX-induced senescence-associated β-galactosidase (SA-β-gal) activity, inhibited the expression of senescence molecular markers, and quenched DOX-induced cellular ROS elevation. Mechanistically, ISM1 inhibits senescence partially by promoting adiponectin (APN) secretion in alveolar epithelial cells and autocrine/paracrine signaling through APN's cell-surface receptor AdipoR1. This work demonstrated that ISM1 is an antisenescence factor that may play a role in lung aging and aging-related lung diseases.",
-      "oa_url": "https://doi.org/10.1111/febs.70807",
-      "license": "cc-by-nc-nd",
-      "journal_url": "https://doi.org/10.1111/febs.70807",
-      "openalex_id": "https://openalex.org/W7242248150",
-      "primary_topic": {
-        "id": "https://openalex.org/T10937",
-        "display_name": "Telomeres, Telomerase, and Senescence",
-        "field": {
-          "id": "https://openalex.org/fields/13",
-          "display_name": "Biochemistry, Genetics and Molecular Biology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/1307",
-          "display_name": "Cell Biology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Protein disorder prediction in the post-AlphaFold and protein language models era",
-      "authors": [
-        "Lukasz Kurgan"
-      ],
-      "journal": "Current Opinion in Structural Biology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1016/j.sbi.2026.103445",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1016/j.sbi.2026.103445",
-      "openalex_id": "https://openalex.org/W7242303710",
-      "primary_topic": {
-        "id": "https://openalex.org/T10044",
-        "display_name": "Protein Structure and Dynamics",
         "field": {
           "id": "https://openalex.org/fields/13",
           "display_name": "Biochemistry, Genetics and Molecular Biology"

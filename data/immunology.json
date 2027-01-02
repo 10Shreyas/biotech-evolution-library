@@ -1,28 +1,66 @@
 {
   "subject": "Immunology",
   "subject_slug": "immunology",
-  "fetched_at": "2027-01-01T07:38:44.270127+00:00",
+  "fetched_at": "2027-01-02T07:08:15.416011+00:00",
   "period": {
-    "from": "2026-12-02",
-    "to": "2027-01-01"
+    "from": "2026-12-03",
+    "to": "2027-01-02"
   },
   "counts_by_journal": {
     "Nature reviews. Immunology": 1,
     "Immunity": 0,
     "Nature Immunology": 4,
-    "The Journal of Experimental Medicine": 16,
+    "The Journal of Experimental Medicine": 14,
     "Science Immunology": 7,
     "Trends in Immunology": 0,
     "Annual Review of Immunology": 1,
-    "Immunological Reviews": 5,
+    "Immunological Reviews": 6,
     "Mucosal Immunology": 0,
-    "Cellular and Molecular Immunology": 18,
+    "Cellular and Molecular Immunology": 15,
     "The Journal of Immunology": 0,
     "Frontiers in Immunology": 50,
-    "Cancer Immunology Research": 23,
+    "Cancer Immunology Research": 22,
     "Journal of Allergy and Clinical Immunology": 0
   },
   "works": [
+    {
+      "title": "Computational Identification of Responding T Cell Clones From Longitudinal Repertoire Sequencing",
+      "authors": [
+        "Martina Milighetti",
+        "Zachary M. Sethna",
+        "Stephen Martis",
+        "Charlotte Reiche",
+        "Yuval Elhanati",
+        "Vinod P. Balachandran",
+        "Benjamin D. Greenbaum",
+        "Aleksandra M. Walczak",
+        "Thierry Mora"
+      ],
+      "journal": "Immunological Reviews",
+      "date": "2026-12-30",
+      "doi": "https://doi.org/10.1111/imr.70199",
+      "abstract": "T cells activate and expand upon interaction with cognate antigen, derived from pathogens or mutated proteins. T cell clones can be identified by their T cell receptor (TCR), which acts as a unique barcode to track their expansion. Longitudinal TCR sequencing can be used to track T cell responses to a large array of stimuli. However, experimental identification of T cell clones of interest is challenging, especially when information about the driving antigen is lacking. Computational identification based on clonal dynamics is an antigen-agnostic alternative. However, it is subject to sequencing noise and biological variability and relies on the choice of particular timepoints that are compared to find expanding and contracting clones. We review existing methods for the identification of responding T cell clones from TCR sequencing and the strategies that have been used to account for noise. We highlight that most methods look for clones at specific timepoints and discuss the need for unbiased methods to shed light on new dynamics. We showcase how to address these needs by proposing CloneSearch, a method to identify expanding and contracting T cell clones from longitudinal TCR sequencing, which is agnostic to the time of stimulus and can account for the noise these clones are subject to. CloneSearch can recapitulate previously identified responses from published data and expand the analysis to show identification of previously undetected responses from these same datasets.",
+      "oa_url": "https://doi.org/10.64898/2026.05.29.728700",
+      "license": null,
+      "journal_url": "https://doi.org/10.1111/imr.70199",
+      "openalex_id": "https://openalex.org/W7163214785",
+      "primary_topic": {
+        "id": "https://openalex.org/T10031",
+        "display_name": "T-cell and B-cell Immunology",
+        "field": {
+          "id": "https://openalex.org/fields/24",
+          "display_name": "Immunology and Microbiology"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2403",
+          "display_name": "Immunology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      }
+    },
     {
       "title": "Correction: Efficacy of PD-1/PD-L1 and LAG-3 immune checkpoint inhibitors in the treatment of patients with solid tumor",
       "authors": [
@@ -4646,235 +4684,6 @@
       "license": null,
       "journal_url": "https://doi.org/10.1158/2326-6066.cir-26-0099",
       "openalex_id": "https://openalex.org/W7242606735",
-      "primary_topic": {
-        "id": "https://openalex.org/T10158",
-        "display_name": "Cancer Immunotherapy and Biomarkers",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
-      "authors": [
-        "Chuan Yan",
-        "Qiqi Yang",
-        "Songfa Zhang",
-        "David G. Millar",
-        "Eric J. Alpert",
-        "Daniel Do",
-        "Alexandra Bacquelaine Veloso",
-        "Dalton C. Brunson",
-        "Benjamin Jacob Drapkin",
-        "Marcello Stanzione",
-        "Irene Scarfò",
-        "John C. Moore",
-        "Sowmya Iyer",
-        "Qian Qin",
-        "Yun Wei",
-        "Karin M. McCarthy",
-        "John Franklin Rawls",
-        "Nicholas J. Dyson",
-        "Mark Cobbold",
-        "Marcela Valderrama Maus",
-        "David M. Langenau"
-      ],
-      "journal": "The Journal of Experimental Medicine",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1084/jem.2021031411192026r",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1084/jem.2021031411192026r",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1084/jem.2021031411192026r",
-      "openalex_id": "https://openalex.org/W7242102386",
-      "primary_topic": {
-        "id": "https://openalex.org/T10158",
-        "display_name": "Cancer Immunotherapy and Biomarkers",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Immune takeover by FcRn",
-      "authors": [
-        "Gestur Vidarsson"
-      ],
-      "journal": "The Journal of Experimental Medicine",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1084/jem.20261635",
-      "abstract": "The neonatal Fc receptor (FcRn) is best known for extending IgG half-life. In this issue of JEM, Kozicky et al. (https://doi.org/10.1084/jem.20251940) reveal that myeloid FcRn also responds to IgG complexes, triggering signaling long thought to be the exclusive domain of FcγR.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1084/jem.20261635",
-      "openalex_id": "https://openalex.org/W7242227393",
-      "primary_topic": {
-        "id": "https://openalex.org/T11016",
-        "display_name": "Monoclonal and Polyclonal Antibodies Research",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "Author Correction: Phase I study of CAR-T cells with PD-1 and TCR disruption in mesothelin-positive solid tumors",
-      "authors": [
-        "Zhenguang Wang",
-        "Na Li",
-        "Kaichao Feng",
-        "Meixia Chen",
-        "Yan Zhang",
-        "Yang Liu",
-        "Qingming Yang",
-        "Jing Nie",
-        "Na Tang",
-        "Xingying ZHANG",
-        "Chen Cheng",
-        "Lianjun Shen",
-        "Jiaping He",
-        "叶迅",
-        "Wei William Cao",
-        "Haoyi Wang",
-        "Weidong Han"
-      ],
-      "journal": "Cellular and Molecular Immunology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41423-026-01478-9",
-      "abstract": "",
-      "oa_url": "https://doi.org/10.1038/s41423-026-01478-9",
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41423-026-01478-9",
-      "openalex_id": "https://openalex.org/W7242137573",
-      "primary_topic": {
-        "id": "https://openalex.org/T11491",
-        "display_name": "CAR-T cell therapy research",
-        "field": {
-          "id": "https://openalex.org/fields/27",
-          "display_name": "Medicine"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2730",
-          "display_name": "Oncology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/4",
-          "display_name": "Health Sciences"
-        }
-      }
-    },
-    {
-      "title": "Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX-deleted neuroblastoma",
-      "authors": [
-        "Magdalena Radoš",
-        "Sara Wernig-Zorc",
-        "Eva Bozsaky",
-        "Celine Prakash",
-        "Miriam Abele",
-        "Michelle C. Buri",
-        "Viktoria Humhal-Zeller",
-        "Ines Neuwirth",
-        "Faith Oluwakemi David",
-        "Maaike Bos",
-        "Eva Maria Putz",
-        "Dietmar Herndler‐Brandstetter",
-        "Florian Halbritter",
-        "Irfete Sh. Fetahu",
-        "Sabine Taschner‐Mandl"
-      ],
-      "journal": "Cellular and Molecular Immunology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41423-026-01476-x",
-      "abstract": "The bone marrow (BM) is a critical niche for natural killer (NK) cell development and, in cancer, provides a permissive environment for metastasis. How functional states of NK cells shape immune evasion during BM metastasis remains poorly understood. We show that in neuroblastoma (NB), a pediatric tumor, BM-associated NK cell states are dictated by the underlying genetic driver mutation. Patients harboring ATRX deletions (ATRXdel) exhibit a shift toward immunomodulatory NK cell phenotypes and a loss of cytotoxic subsets. Within the BM metastatic niche of ATRXdel NBs, NK cells upregulate cell adhesion pathways and express CD6, a receptor for ALCAM, which is overexpressed on ATRXdel NB cells. This finding identifies a ligand-receptor axis that abrogates the NK cell-mediated killing of ATRXdel NB metastases. Pharmacological disruption of the ALCAM-CD6 interaction restores NK cell cytotoxicity and cytokine release, revealing a targetable axis to re-engage the innate immune system in the ATRXdel BM metastatic niche.",
-      "oa_url": "https://doi.org/10.1038/s41423-026-01476-x",
-      "license": "cc-by",
-      "journal_url": "https://doi.org/10.1038/s41423-026-01476-x",
-      "openalex_id": "https://openalex.org/W7242159835",
-      "primary_topic": {
-        "id": "https://openalex.org/T11020",
-        "display_name": "Immune Cell Function and Interaction",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "p38α is a posttranslational switch that links dendritic cell development to functional competence",
-      "authors": [
-        "Cheng Qian",
-        "Xuetao Cao"
-      ],
-      "journal": "Cellular and Molecular Immunology",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1038/s41423-026-01485-w",
-      "abstract": "",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1038/s41423-026-01485-w",
-      "openalex_id": "https://openalex.org/W7242237067",
-      "primary_topic": {
-        "id": "https://openalex.org/T10580",
-        "display_name": "Immunotherapy and Immune Responses",
-        "field": {
-          "id": "https://openalex.org/fields/24",
-          "display_name": "Immunology and Microbiology"
-        },
-        "subfield": {
-          "id": "https://openalex.org/subfields/2403",
-          "display_name": "Immunology"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/1",
-          "display_name": "Life Sciences"
-        }
-      }
-    },
-    {
-      "title": "A Sampling of Highlights from the Literature: Article Recommendations from Our Deputy and Senior Editors",
-      "authors": [],
-      "journal": "Cancer Immunology Research",
-      "date": "2026-12-02",
-      "doi": "https://doi.org/10.1158/2326-6066.cir-14-12-wwr",
-      "abstract": "A western-style diet drives human-like susceptibility to irAEs (From Steve Webster via WikiMedia Commons). Understanding of the mechanisms underlying the immune-related adverse events (irAEs) that can occur with immune checkpoint blockade therapy is limited. To address this, Patra and colleagues developed the lifestyle-induced susceptibility to irAEs (LISA) mouse model. LISA is driven by a western-style diet, which leads to multi-organ irAEs resembling patient irAEs and differing in severity depending on sex, age, treatment modality, and immunotherapy response, as in patients. Mechanistically, microbial dysbiosis promotes regulatory T cell (Treg) fragility and cytotoxic tissue-resident T-cell responses. Dietary reversal and blocking IFNγ production or signaling in Tregs reduces irAEs. In patients, irAE colitis is associated with Treg fragility, highlighting the translational relevance of the preclinical data. Patra D, …, Overacre-Delgoffe AE. Cell, 2026 Oct 22;DOI:10.1016/j.cell.2026.09.055.Eosinophils can eliminate tumors in the absence of adaptive lymphocytes (From NIAID via Wikimedia Commons). The role of group 2 innate lymphoid cells (ILC2s) in tumor control is incompletely understood. Using genetic ablation and adoptive transfer mouse experiments, Ko and colleagues demonstrate that IL9 production by ILC2s induces intratumoral accumulation and antitumor cytotoxic function of eosinophils. In these ILC2s, glucocorticoid-induced tumor necrosis factor receptor (GITR) engagement induces activating transcription factor 3, resulting in IL9 production. In mice lacking T and B cells, pharmacologic engagement of the GITR–ILC2–IL9 axis reduces tumor growth. In RNA sequencing datasets of melanoma and lung adenocarcinoma patients, IL9 and eosinophil expression are associated with favorable prognosis, suggesting GITR agonism as a potential therapeutic intervention to induce eosinophil-mediated tumor killing. Ko YG, …, Kim HY. Science Immunology, 2026 Oct 23;11,eadz0989.PPARδ activation in distinct cellular compartments yields different immunotherapy outcomes (From Emw via Wikimedia Commons). The outcome of immunotherapy is determined by competition between cancer cells and immune cells. The complexity of this competition is highlighted by the discovery of Bunk and colleagues that activation of PPARδ in cancer cells promotes tumor growth, whereas its activation in immune cells promotes antitumor immunity by enhancing the fitness, function, and abundance of intratumoral CD8+ T cells. In preclinical models of immunotherapy-resistant tumors, PPARδ activation in CD8+ T cells enhances the efficacy of immune checkpoint blockade, and its activation in human CAR T cells enhances their efficacy in vitro and in vivo. Thus, compartment-specific activation of shared fitness programs can tip the balance between tumor growth and control. Bunk P, …, Beyaz S. Nat Immunol, 2026 Oct 14;27,2238–2251. In vivo engineered CAR NK cells can control tumor growth (From NIAID via Wikimedia Commons). In vivo engineering of CAR natural killer (NK) cells is difficult because of their low endocytic potential. Chen and colleagues develop a method to edit NK cells in vivo, using NK cell–targeted lipid nanoparticles (NtLNPs). These consist of single-chain variable fragments to NK receptors, which eliminates Fcγ receptor–mediated clearance and allows for engineering of biparatopic NK-cell ligands for receptor-specific uptake and mRNA delivery. Lead NtLNPs display up to 80% NK-cell transfection efficiencies with minimal off-target effects in mice, and engineered human CAR NK cells exhibit tumor control in two humanized hematologic malignancy models, supporting the therapeutic potential of in vivo generated CAR NK cells. Chen Y, …, Anderson DG. Nature Biotechnology, 2026 Oct 13;DOI:10.1038/s41587-026-03310-1.Lung cancer tumorigenesis drives a cross-tissue eTreg circuit that constrains antitumour immunity (From Librepath via Wikimedia Commons). Increasing understanding of the biology of preinvasive pulmonary neoplasia progression to invasive non–small cell lung cancer (NSCLC) could provide opportunities for cancer interception. Through multi-omic profiling of samples from patients with preinvasive lung lesions, Gamble and colleagues find that effector regulatory CD4+ T cells (eTreg) expressing BATF accumulate in premalignant airway lesions and the circulation. The frequency of these cells in the circulation increases with disease progression. In a carcinogen-induced lung cancer model, an analogous accumulation of eTreg occurs. PI3Kδ inhibition reduces circulating and pulmonary Treg cells and lung tumor development. The data highlight a potential eTreg axis for lung cancer detection and interception. Gamble S, …, Reading J. Nature, 2026 Oct 7;DOI:10.1038/s41586-026-11066-6.Serotonin from tumors reduces T-cell engager efficacy (From CYL via Wikimedia Commons). It is unclear why many neuroendocrine lung cancers expressing high levels of delta-like protein 3 (DLL3) do not respond to treatment with DLL3-targeted bispecific T-cell engagers such as tarlatumab. Nomura and colleagues report that DLL3high neuroendocrine lung cancers upregulate TPH1, leading to an increase in secretion of serotonin, which induces immunosuppressive HTR7+ tumor-associated macrophages (TAMs), impairs CD8+ T-cell function, and results in resistance to tarlatamab. Genetic ablation of HTR7 in TAMs or TPH1 in neuroendocrine cancers restores CD8+ T-cell antitumor function and enhances the efficacy of both tarlatamab and anti–PD-1 checkpoint blockade therapy. The data suggest a neuroimmunologic approach to combination therapy for neuroendocrine lung cancers. Nomura K, …, Nishikawa H. Cancer Cell, 2026 Oct 22;44,2154-2172.E11.",
-      "oa_url": null,
-      "license": null,
-      "journal_url": "https://doi.org/10.1158/2326-6066.cir-14-12-wwr",
-      "openalex_id": "https://openalex.org/W7242093696",
       "primary_topic": {
         "id": "https://openalex.org/T10158",
         "display_name": "Cancer Immunotherapy and Biomarkers",
